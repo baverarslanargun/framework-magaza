@@ -1,8 +1,5 @@
 <script setup lang="ts">
-useSeoMeta({
-  title: 'Modüler bilgisayarlar ve parçalar',
-  description: 'Framework modellerini inceleyin. Bilgisayarınızı seçin, yükseltin ve onarın.',
-})
+usePageMeta('Modüler bilgisayarlar ve parçalar', 'Framework modellerini inceleyin. Bilgisayarınızı seçin, yükseltin ve onarın.')
 </script>
 
 <template>
