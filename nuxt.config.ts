@@ -3,6 +3,7 @@ export default defineNuxtConfig({
   devtools: { enabled: false },
   telemetry: false,
   modules: ['@pinia/nuxt'],
+  css: ['~/assets/css/main.css'],
   typescript: { strict: true },
   components: [{ path: '~/components', pathPrefix: false }],
   routeRules: {
@@ -40,7 +41,10 @@ export default defineNuxtConfig({
   app: {
     head: {
       htmlAttrs: { lang: 'tr' },
-      link: [{ rel: 'icon', href: '/favicon.png', type: 'image/png' }],
+      link: [
+        { rel: 'icon', href: '/favicon.png', type: 'image/png' },
+        { rel: 'preload', as: 'font', href: '/fonts/graphik.woff2', type: 'font/woff2', crossorigin: 'anonymous' },
+      ],
       titleTemplate: '%s | Framework',
       meta: [{ name: 'theme-color', content: '#fafaf9' }],
     },
