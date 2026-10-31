@@ -6,19 +6,19 @@ defineProps<{ model: ModelLink }>()
 
 <template>
   <div class="model-links">
-    <NuxtLink :to="'/model/' + model.slug" :aria-label="model.name">
+    <NuxtLink :to="'/' + model.slug" :aria-label="model.name">
       <img :src="'/menu/' + model.slug + '.jpg'" alt="" width="200" height="200">
     </NuxtLink>
     <div class="links">
-      <NuxtLink :to="'/model/' + model.slug" class="name">{{ model.name }}</NuxtLink>
-      <NuxtLink :to="'/model/' + model.slug + '?sekme=ozellikler'">Teknik özellikler</NuxtLink>
-      <NuxtLink :to="'/magaza?model=' + model.slug">Uyumlu parçalar</NuxtLink>
-      <NuxtLink :to="'/model/' + model.slug + '?sekme=kilavuzlar'">İndirmeler ve kılavuzlar</NuxtLink>
+      <NuxtLink :to="'/' + model.slug" class="name">{{ model.name }}</NuxtLink>
+      <NuxtLink :to="'/' + model.slug + '?tab=specs'">Specs</NuxtLink>
+      <NuxtLink :to="'/marketplace?compatibility=' + model.slug">Shop parts</NuxtLink>
+      <NuxtLink :to="'/' + model.slug + '?tab=downloads-and-guides'">Downloads and guides</NuxtLink>
       <NuxtLink
         class="btn"
-        :to="model.slug === 'keyboard' ? '/urun/kablosuz-klavye' : '/yapilandir/' + model.slug"
+        :to="model.slug === 'keyboard' ? '/products/framework-wireless-touchpad-keyboard' : '/configure/' + model.slug"
       >
-        {{ model.slug === 'keyboard' ? 'Ürünü incele' : 'Yapılandır' }}
+        {{ model.slug === 'keyboard' ? 'Shop now' : 'Configure now' }}
       </NuxtLink>
     </div>
   </div>

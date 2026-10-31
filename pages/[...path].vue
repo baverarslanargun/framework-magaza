@@ -3,5 +3,5 @@ throw createError({ statusCode: 404, statusMessage: 'Page not found', fatal: tru
 </script>
 
 <template>
-  <main>Sayfa bulunamadı.</main>
+  <main>Page not found.</main>
 </template>

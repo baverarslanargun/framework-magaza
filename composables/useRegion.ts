@@ -4,9 +4,9 @@ import { useUiStore } from '~/stores/ui'
 
 // Örnek fiyatlar avro cinsinden tutulur. Sunumda canlı kur servisi kullanılmaz.
 const regions: Region[] = [
-  { country: 'Fransa', currency: 'EUR', rate: 1, flag: '🇫🇷' },
+  { country: 'France', currency: 'EUR', rate: 1, flag: '🇫🇷' },
   { country: 'Türkiye', currency: 'TRY', rate: 45, flag: '🇹🇷' },
-  { country: 'ABD', currency: 'USD', rate: 1.1, flag: '🇺🇸' },
+  { country: 'United States', currency: 'USD', rate: 1.1, flag: '🇺🇸' },
 ]
 
 export function useRegion() {

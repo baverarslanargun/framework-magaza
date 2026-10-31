@@ -17,7 +17,7 @@ defineEmits<{ click: [event: MouseEvent] }>()
     :aria-busy="busy"
     @click="$emit('click', $event)"
   >
-    <template v-if="busy">Lütfen bekleyin…</template>
+    <template v-if="busy">Please wait…</template>
     <slot v-else />
   </button>
 </template>

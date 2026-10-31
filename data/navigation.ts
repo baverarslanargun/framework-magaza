@@ -1,20 +1,20 @@
 import type { MenuGroup, NavLink } from '~/types/navigation'
 
 export const shopLinks: NavLink[] = [
-  { title: 'Tüm ürünler', to: '/magaza', image: '/menu/shop-0.png' },
-  { title: 'Outlet', to: '/kampanya/outlet', image: '/menu/shop-1.webp' },
-  { title: 'Framework Laptop', to: '/kategori/laptop', image: '/menu/shop-2.png' },
-  { title: 'Framework Desktop', to: '/kategori/desktop', image: '/menu/shop-3.jpg' },
-  { title: 'Anakartlar', to: '/kategori/anakartlar', image: '/menu/shop-4.png' },
-  { title: 'Aksesuarlar', to: '/kategori/aksesuarlar', image: '/menu/shop-0.png' },
-  { title: 'Genişletme kartları', to: '/kategori/kartlar', image: '/menu/shop-6.png' },
-  { title: 'Bellek ve depolama', to: '/kategori/bellek', image: '/menu/shop-7.png' },
-  { title: 'Klavyeler', to: '/kategori/klavyeler', image: '/menu/shop-8.png' },
-  { title: 'Yedek parçalar', to: '/kategori/parcalar', image: '/menu/shop-9.png' },
-  { title: 'Kişiselleştirme', to: '/kategori/kisisellestirme', image: '/menu/shop-10.png' },
-  { title: 'Aletler', to: '/kategori/aletler', image: '/menu/shop-11.png' },
-  { title: 'Yazılım', to: '/kategori/yazilim', image: '/menu/shop-12.png' },
-  { title: 'Koleksiyon', to: '/kategori/koleksiyon', image: '/menu/shop-0.png' },
+  { title: 'View all', to: '/marketplace', image: '/menu/shop-0.png' },
+  { title: 'Outlet', to: '/campaigns/outlet', image: '/menu/shop-1.webp' },
+  { title: 'Framework Laptop', to: '/marketplace/laptops', image: '/menu/shop-2.png' },
+  { title: 'Framework Desktop', to: '/marketplace/desktops', image: '/menu/shop-3.jpg' },
+  { title: 'Mainboards', to: '/marketplace/mainboards', image: '/menu/shop-4.png' },
+  { title: 'Accessories', to: '/marketplace/accessories', image: '/menu/shop-0.png' },
+  { title: 'Expansion Cards', to: '/marketplace/expansion-cards', image: '/menu/shop-6.png' },
+  { title: 'Memory & Storage', to: '/marketplace/memory-storage', image: '/menu/shop-7.png' },
+  { title: 'Keyboards', to: '/marketplace/keyboards', image: '/menu/shop-8.png' },
+  { title: 'Parts', to: '/marketplace/parts', image: '/menu/shop-9.png' },
+  { title: 'Customization', to: '/marketplace/customization', image: '/menu/shop-10.png' },
+  { title: 'Tools', to: '/marketplace/tools', image: '/menu/shop-11.png' },
+  { title: 'Software', to: '/marketplace/software', image: '/menu/shop-12.png' },
+  { title: 'Merch', to: '/marketplace/merch', image: '/menu/shop-0.png' },
 ]
 
 export const productMenus: MenuGroup[] = [
@@ -28,24 +28,24 @@ export const productMenus: MenuGroup[] = [
     ],
   },
   { title: 'Laptop 16', models: [{ slug: 'laptop16', name: 'Laptop 16' }] },
-  { title: 'Klavye', models: [{ slug: 'keyboard', name: 'Kablosuz dokunmatik klavye' }] },
-  { title: 'Mağaza', links: shopLinks },
+  { title: 'Keyboard', models: [{ slug: 'keyboard', name: 'Wireless Touchpad Keyboard' }] },
+  { title: 'Shop all', links: shopLinks },
 ]
 
 export const supportLinks = [
-  { title: 'Yardım merkezi', to: '/yardim' },
-  { title: 'Kurulum ve onarım kılavuzları', to: '/kilavuzlar' },
-  { title: 'Framework’te Linux', to: '/linux' },
-  { title: 'Destek talebi oluştur', to: '/iletisim' },
-  { title: 'İade ve değişim', to: '/iade' },
-  { title: 'Garanti', to: '/garanti' },
+  { title: 'Support center', to: '/support' },
+  { title: 'Setup and repair guides', to: '/guides' },
+  { title: 'Linux on Framework', to: '/linux' },
+  { title: 'Submit a support request', to: '/contact-us' },
+  { title: 'Returns and exchanges', to: '/returns' },
+  { title: 'Warranty', to: '/warranty' },
 ]
 
 export const companyLinks = [
-  { title: 'Hakkımızda', to: '/hakkimizda' },
-  { title: 'Sürdürülebilirlik', to: '/surdurulebilirlik' },
+  { title: 'About', to: '/about' },
+  { title: 'Sustainability', to: '/sustainability' },
   { title: 'Blog', to: '/blog' },
-  { title: 'Bize ulaşın', to: '/iletisim' },
-  { title: 'Erişilebilirlik', to: '/erisilebilirlik' },
-  { title: 'Kurumsal', to: '/kurumsal' },
+  { title: 'Contact us', to: '/contact-us' },
+  { title: 'Accessibility', to: '/accessibility-statement' },
+  { title: 'For Business', to: '/framework-for-business' },
 ]

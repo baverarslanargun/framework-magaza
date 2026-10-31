@@ -3,7 +3,7 @@ import type { NuxtError } from '#app'
 
 const props = defineProps<{ error: NuxtError }>()
 const missing = computed(() => props.error.statusCode === 404)
-const title = computed(() => missing.value ? 'Bu sayfayı bulamadık' : 'Sayfa yüklenemedi')
+const title = computed(() => missing.value ? 'We couldn’t find this page' : 'This page didn’t load')
 useSeoMeta({ title, robots: 'noindex' })
 </script>
 
@@ -12,9 +12,9 @@ useSeoMeta({ title, robots: 'noindex' })
     <img src="/logo.svg" width="160" height="22" alt="Framework">
     <p>{{ error.statusCode }}</p>
     <h1>{{ title }}</h1>
-    <p>{{ missing ? 'Adresi kontrol edin veya ana sayfaya dönün.' : 'Bağlantınızı kontrol edip sayfayı yenileyin.' }}</p>
-    <a v-if="!missing" href="">Yeniden dene</a>
-    <a href="/" @click.prevent="clearError({ redirect: '/' })">Ana sayfaya dön</a>
+    <p>{{ missing ? 'Check the address or go back to the home page.' : 'Check your connection and reload the page.' }}</p>
+    <a v-if="!missing" href="">Try again</a>
+    <a href="/" @click.prevent="clearError({ redirect: '/' })">Back to home</a>
   </main>
 </template>
 

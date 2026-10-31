@@ -5,21 +5,21 @@ import { useUiStore } from '~/stores/ui'
 const ui = useUiStore()
 const groups = [
   ...productMenus,
-  { title: 'Destek', links: supportLinks },
-  { title: 'Hakkımızda', links: companyLinks },
+  { title: 'Support', links: supportLinks },
+  { title: 'About', links: companyLinks },
 ]
 </script>
 
 <template>
-  <PanelShell side="left" title="Menü" @close="ui.close">
-    <nav aria-label="Mobil menü" @click="($event.target as Element).closest('a') && ui.close()">
+  <PanelShell side="left" title="Menu" @close="ui.close">
+    <nav aria-label="Mobile menu" @click="($event.target as Element).closest('a') && ui.close()">
       <details v-for="group in groups" :key="group.title" name="menu">
         <summary>{{ group.title }} <AppIcon name="keyboard_arrow_down" /></summary>
         <div class="submenu"><NavigationGroup :group="group" /></div>
       </details>
-      <NuxtLink to="/kurumsal">Kurumsal</NuxtLink>
-      <NuxtLink to="/hesap"><AppIcon name="account_circle" />Hesabım</NuxtLink>
-      <button type="button" @click="ui.open('region')"><AppIcon name="language" />Bölge seçimi</button>
+      <NuxtLink to="/framework-for-business">For Business</NuxtLink>
+      <NuxtLink to="/account"><AppIcon name="account_circle" />My account</NuxtLink>
+      <button type="button" @click="ui.open('region')"><AppIcon name="language" />Choose region</button>
     </nav>
   </PanelShell>
 </template>

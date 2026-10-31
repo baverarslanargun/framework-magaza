@@ -28,7 +28,7 @@ function outside(event: MouseEvent) {
     <div class="sheet">
       <div class="panel-top">
         <h2 :id="titleId">{{ title }}</h2>
-        <IconButton icon="close" label="Kapat" @click="emit('close')" />
+        <IconButton icon="close" label="Close" @click="emit('close')" />
       </div>
       <div class="panel-body"><slot /></div>
       <div v-if="$slots.footer" class="panel-footer"><slot name="footer" /></div>

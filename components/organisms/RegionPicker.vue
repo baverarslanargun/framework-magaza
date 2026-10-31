@@ -12,14 +12,14 @@ function select(code: Currency) {
 </script>
 
 <template>
-  <button class="locale" aria-label="Bölge ve para birimi" @click="ui.open('region')">
+  <button class="locale" aria-label="Region and currency" @click="ui.open('region')">
     <img v-if="currency === 'EUR'" src="/menu/fr.svg" alt="" width="24" height="17">
     <span v-else>{{ region.flag }}</span>
     {{ currency }}
   </button>
-  <PanelShell v-if="ui.panel === 'region'" title="Bölge seçimi" @close="ui.close">
+  <PanelShell v-if="ui.panel === 'region'" title="Choose region" @close="ui.close">
     <div class="stack">
-      <p class="small">Fiyatları seçtiğiniz para birimiyle gösteririz. Bu mağazada örnek kurlar kullanılır.</p>
+      <p class="small">Choose a region to see prices in your currency. This demo uses fixed exchange rates.</p>
       <button v-for="item in regions" :key="item.currency" class="region" @click="select(item.currency)">
         {{ item.flag }} {{ item.country }} ({{ item.currency }})
         <AppIcon v-if="item.currency === currency" name="check" />

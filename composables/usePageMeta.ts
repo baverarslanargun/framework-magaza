@@ -13,7 +13,7 @@ export function usePageMeta(
     ogDescription: () => toValue(description),
     ogType: 'website',
     ogSiteName: 'Framework',
-    ogLocale: 'tr_TR',
+    ogLocale: 'en_GB',
     ogUrl: url.href,
     ogImage: () => new URL(toValue(image), url.origin).href,
   })

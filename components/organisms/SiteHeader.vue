@@ -6,9 +6,9 @@ import { useUiStore } from '~/stores/ui'
 const ui = useUiStore()
 const route = useRoute()
 const information: MenuGroup[] = [
-  { title: 'Destek', links: supportLinks },
-  { title: 'Kurumsal' },
-  { title: 'Hakkımızda', links: companyLinks },
+  { title: 'Support', links: supportLinks },
+  { title: 'For Business' },
+  { title: 'About', links: companyLinks },
 ]
 const active = ref('')
 const header = ref<HTMLElement>()
@@ -36,11 +36,11 @@ watch(() => route.fullPath, close)
 <template>
   <header ref="header" @mouseleave="close" @keydown.esc="escape" @focusout="leave">
     <div class="bar">
-      <IconButton class="mobile" icon="menu" label="Menüyü aç" @click="ui.open('menu')" />
+      <IconButton class="mobile" icon="menu" label="Open menu" @click="ui.open('menu')" />
       <NuxtLink to="/" class="logo" @mouseenter="close"><BrandLogo /></NuxtLink>
-      <nav v-for="(groups, index) in [productMenus, information]" :key="index" :aria-label="index ? 'Bilgi' : 'Ürünler'">
+      <nav v-for="(groups, index) in [productMenus, information]" :key="index" :aria-label="index ? 'Information' : 'Products'">
         <div v-for="group in groups" :key="group.title" class="entry">
-          <NuxtLink v-if="!group.models && !group.links" to="/kurumsal" @mouseenter="close">{{ group.title }}</NuxtLink>
+          <NuxtLink v-if="!group.models && !group.links" to="/framework-for-business" @mouseenter="close">{{ group.title }}</NuxtLink>
           <template v-else>
             <button
               type="button"
@@ -58,8 +58,8 @@ watch(() => route.fullPath, close)
         </div>
       </nav>
       <div class="tools" @mouseenter="close">
-        <NuxtLink class="account" to="/hesap" aria-label="Hesabım"><AppIcon name="account_circle" /></NuxtLink>
-        <NuxtLink class="bag" to="/sepet" aria-label="Sepet"><AppIcon name="shopping_bag" /></NuxtLink>
+        <NuxtLink class="account" to="/account" aria-label="My account"><AppIcon name="account_circle" /></NuxtLink>
+        <NuxtLink class="bag" to="/cart" aria-label="Shopping bag"><AppIcon name="shopping_bag" /></NuxtLink>
         <RegionPicker />
       </div>
     </div>

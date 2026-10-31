@@ -17,7 +17,7 @@ onBeforeUnmount(() => clearTimeout(timer))
   <div role="status" aria-live="polite">
     <div v-if="ui.message" class="toast">
       <span>{{ ui.message }}</span>
-      <IconButton label="Bildirimi kapat" icon="close" @click="ui.message = ''" />
+      <IconButton label="Dismiss notification" icon="close" @click="ui.message = ''" />
     </div>
   </div>
 </template>
