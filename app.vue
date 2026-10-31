@@ -8,4 +8,5 @@ const route = useRoute()
   <NuxtLayout>
     <NuxtPage :page-key="route.path" />
   </NuxtLayout>
+  <SiteFeedback />
 </template>
