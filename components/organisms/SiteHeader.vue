@@ -1,0 +1,109 @@
+<script setup lang="ts">
+import { companyLinks, productMenus, supportLinks } from '~/data/navigation'
+import type { MenuGroup } from '~/types/navigation'
+import { useUiStore } from '~/stores/ui'
+
+const ui = useUiStore()
+const route = useRoute()
+const information: MenuGroup[] = [
+  { title: 'Destek', links: supportLinks },
+  { title: 'Kurumsal' },
+  { title: 'Hakkımızda', links: companyLinks },
+]
+const active = ref('')
+const header = ref<HTMLElement>()
+
+function close() {
+  active.value = ''
+}
+
+function escape() {
+  header.value?.querySelector<HTMLButtonElement>('[aria-expanded="true"]')?.focus()
+  close()
+}
+
+function leave(event: FocusEvent) {
+  if (!header.value?.contains(event.relatedTarget as Node)) close()
+}
+
+function hover(event: PointerEvent, group: MenuGroup) {
+  if (event.pointerType === 'mouse') active.value = group.title
+}
+
+watch(() => route.fullPath, close)
+</script>
+
+<template>
+  <header ref="header" @mouseleave="close" @keydown.esc="escape" @focusout="leave">
+    <div class="bar">
+      <IconButton class="mobile" icon="menu" label="Menüyü aç" @click="ui.open('menu')" />
+      <NuxtLink to="/" class="logo" @mouseenter="close"><BrandLogo /></NuxtLink>
+      <nav v-for="(groups, index) in [productMenus, information]" :key="index" :aria-label="index ? 'Bilgi' : 'Ürünler'">
+        <div v-for="group in groups" :key="group.title" class="entry">
+          <NuxtLink v-if="!group.models && !group.links" to="/kurumsal" @mouseenter="close">{{ group.title }}</NuxtLink>
+          <template v-else>
+            <button
+              type="button"
+              :aria-expanded="active === group.title"
+              @pointerenter="hover($event, group)"
+              @click="active = active === group.title && $event.detail === 0 ? '' : group.title"
+              @keydown.down.prevent="active = group.title"
+            >
+              {{ group.title }}
+            </button>
+            <div v-if="active === group.title" class="dropdown" @click="($event.target as Element).closest('a') && close()">
+              <div class="wrap"><NavigationGroup :group="group" /></div>
+            </div>
+          </template>
+        </div>
+      </nav>
+      <div class="tools" @mouseenter="close">
+        <NuxtLink class="account" to="/hesap" aria-label="Hesabım"><AppIcon name="account_circle" /></NuxtLink>
+        <NuxtLink class="bag" to="/sepet" aria-label="Sepet"><AppIcon name="shopping_bag" /></NuxtLink>
+        <RegionPicker />
+      </div>
+    </div>
+    <MobileMenu v-if="ui.panel === 'menu'" />
+  </header>
+  <div v-if="active" class="shade" @click="close" />
+</template>
+
+<style scoped>
+header { position: sticky; top: 0; z-index: 40; background: var(--paper); color: #141414; }
+.bar {
+  height: var(--nav-height);
+  display: flex;
+  align-items: center;
+  padding-inline: 40px;
+  font-weight: 500;
+  font-size: .875rem;
+  gap: 28px;
+}
+.logo { margin-right: 40px; flex: none; }
+nav { display: flex; align-items: stretch; height: 100%; gap: 24px; }
+nav + nav { margin-left: auto; }
+.entry { display: flex; align-items: stretch; }
+.entry > a, .entry > button { display: flex; align-items: center; white-space: nowrap; text-decoration: none; }
+.entry > a:hover, .entry > button[aria-expanded="true"] { box-shadow: inset 0 -3px #ff7747; }
+.tools {
+  height: 100%; display: flex; align-items: center; gap: 0;
+  border-left: 1px solid var(--line); padding-left: 32px;
+}
+.tools a { display: grid; width: 40px; height: 40px; place-items: center; }
+.dropdown { position: absolute; top: 100%; left: 0; width: 100%; padding: 40px 0; background: var(--paper); }
+.shade { position: fixed; inset: 0; background: rgb(0 0 0 / 35%); z-index: 39; }
+.mobile { display: none; }
+@media (min-width: 1024px) and (max-width: 1280px) {
+  .bar { gap: 16px; padding-inline: 20px; font-size: .8125rem; }
+  nav { gap: 14px; }
+  .logo { margin-right: 4px; width: 132px; }
+  .tools { padding-left: 8px; }
+}
+@media (max-width: 1023px) {
+  .bar { display: grid; grid-template-columns: 1fr auto 1fr; gap: 0; padding: 0 18px; }
+  nav, .tools .account, .shade { display: none; }
+  .mobile { display: inline-grid; margin-left: -2px; }
+  .logo { margin: 0; }
+  .tools { justify-self: end; border: 0; padding: 0; }
+}
+</style>

@@ -1,5 +1,11 @@
 <script setup lang="ts">
 const route = useRoute()
+const { regions, currency } = useRegion()
+
+onMounted(() => {
+  const saved = regions.find(item => item.currency === localStorage.getItem('region'))
+  if (saved) currency.value = saved.currency
+})
 </script>
 
 <template>

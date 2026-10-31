@@ -1,0 +1,22 @@
+import type { Currency, Region } from '~/types/region'
+import { storeToRefs } from 'pinia'
+import { useUiStore } from '~/stores/ui'
+
+// Örnek fiyatlar avro cinsinden tutulur. Sunumda canlı kur servisi kullanılmaz.
+const regions: Region[] = [
+  { country: 'Fransa', currency: 'EUR', rate: 1, flag: '🇫🇷' },
+  { country: 'Türkiye', currency: 'TRY', rate: 45, flag: '🇹🇷' },
+  { country: 'ABD', currency: 'USD', rate: 1.1, flag: '🇺🇸' },
+]
+
+export function useRegion() {
+  const { currency } = storeToRefs(useUiStore())
+  const region = computed(() => regions.find(item => item.currency === currency.value) ?? regions[0])
+
+  function change(code: Currency) {
+    currency.value = code
+    localStorage.setItem('region', code)
+  }
+
+  return { regions, region, currency, change }
+}
