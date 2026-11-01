@@ -4,10 +4,11 @@ defineOptions({ name: 'StoreLayout' })
 
 <template>
   <div>
-    <a class="skip-link" href="#icerik">Skip to content</a>
+    <a class="skip-link" href="#content">Skip to content</a>
     <SiteHeader />
-    <div id="icerik" tabindex="-1">
+    <div id="content" tabindex="-1">
       <slot />
     </div>
+    <SiteFooter />
   </div>
 </template>

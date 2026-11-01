@@ -92,7 +92,7 @@ nav + nav { margin-left: auto; }
 .tools a { display: grid; width: 40px; height: 40px; place-items: center; }
 .dropdown { position: absolute; top: 100%; left: 0; width: 100%; padding: 40px 0; background: var(--paper); }
 .shade { position: fixed; inset: 0; background: rgb(0 0 0 / 35%); z-index: 39; }
-.mobile { display: none; }
+.bar .mobile { display: none; }
 @media (min-width: 1024px) and (max-width: 1280px) {
   .bar { gap: 16px; padding-inline: 20px; font-size: .8125rem; }
   nav { gap: 14px; }
@@ -102,7 +102,7 @@ nav + nav { margin-left: auto; }
 @media (max-width: 1023px) {
   .bar { display: grid; grid-template-columns: 1fr auto 1fr; gap: 0; padding: 0 18px; }
   nav, .tools .account, .shade { display: none; }
-  .mobile { display: inline-grid; margin-left: -2px; }
+  .bar .mobile { display: inline-grid; margin-left: -2px; }
   .logo { margin: 0; }
   .tools { justify-self: end; border: 0; padding: 0; }
 }
