@@ -1,0 +1,17 @@
+[
+  {
+    "slug": "outlet",
+    "name": "Outlet",
+    "description": "Shop previous generations, refurbished products and factory seconds."
+  },
+  {
+    "slug": "bundles",
+    "name": "Bundles",
+    "description": "Find the parts you need together in one kit."
+  },
+  {
+    "slug": "sale",
+    "name": "On sale",
+    "description": "Explore computers, parts and modules with reduced prices."
+  }
+]

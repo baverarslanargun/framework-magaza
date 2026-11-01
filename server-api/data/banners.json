@@ -1,0 +1,44 @@
+[
+  {
+    "model": "laptop13pro",
+    "title": "The ultimate developer laptop",
+    "description": "Framework Laptop 13 Pro combines Intel® Core™ Ultra Series 3 processors, replaceable LPCAMM2 memory and a haptic touchpad. Build and test on the go with up to 20 hours of battery life.",
+    "image": "/home/pro.avif",
+    "mobile": "/home/pro-m.avif",
+    "light": true
+  },
+  {
+    "model": "laptop12",
+    "title": "Designed for joy. Built for ownership.",
+    "description": "A 12.2-inch touchscreen, a hinge that folds all the way back and five color combinations. Framework Laptop 12 now comes with Intel® Core™ Series 3 processors and Thunderbolt™ 4.",
+    "image": "/home/laptop12.jpg",
+    "mobile": "/home/laptop12-m.jpg",
+    "video": "/home/laptop12.mp4",
+    "mobileVideo": "/home/laptop12-m.mp4"
+  },
+  {
+    "model": "desktop",
+    "title": "Seize the means of computation",
+    "description": "A 4.5-liter workstation with AMD Ryzen™ AI Max processors and up to 192 GB of unified memory. Run local AI models, compile code or play your favorite games.",
+    "image": "/home/desktop.avif",
+    "mobile": "/home/desktop-m.avif",
+    "right": true
+  },
+  {
+    "model": "laptop16",
+    "title": "Configure once. Upgrade whenever ♥",
+    "description": "Swap the graphics module, move the keyboard or add a number pad. Framework Laptop 16 brings AMD Ryzen™ AI 300 processors and optional NVIDIA® GeForce RTX™ 5070 graphics.",
+    "image": "/home/laptop16.jpg",
+    "mobile": "/home/laptop16-m.jpg",
+    "video": "/home/laptop16.mp4",
+    "mobileVideo": "/home/laptop16-m.mp4",
+    "right": true
+  },
+  {
+    "model": "laptop13",
+    "title": "Framework Laptop 13 isn’t our computer. It’s yours.",
+    "description": "Choose an AMD Ryzen™ AI 300 Series processor with up to 12 CPU cores. Start with the ports, memory and storage you need today.",
+    "image": "/home/laptop13.avif",
+    "mobile": "/home/laptop13-m.avif"
+  }
+]

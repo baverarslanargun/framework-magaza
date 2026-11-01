@@ -2,6 +2,9 @@ export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   devtools: { enabled: false },
   telemetry: false,
+  runtimeConfig: {
+    public: { apiBase: 'http://127.0.0.1:3001/api' },
+  },
   modules: ['@pinia/nuxt'],
   css: ['~/assets/css/main.css'],
   typescript: { strict: true },

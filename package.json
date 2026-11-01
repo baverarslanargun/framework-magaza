@@ -7,6 +7,7 @@
     "node": ">=22.18.0"
   },
   "scripts": {
+    "api": "node server-api/index.ts",
     "dev": "nuxt dev",
     "build": "nuxt build",
     "generate": "nuxt generate",
@@ -16,12 +17,16 @@
   },
   "dependencies": {
     "@pinia/nuxt": "0.11.3",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
     "nuxt": "3.21.11",
     "pinia": "^3.0.4",
     "vue": "^3.5.26",
     "vue-router": "^4.6.4"
   },
   "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
     "@types/node": "^22.20.8",
     "typescript": "~5.9.3",
     "vue-tsc": "^3.2.0"
