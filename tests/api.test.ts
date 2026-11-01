@@ -1,0 +1,67 @@
+import { test } from 'node:test'
+import assert from 'node:assert/strict'
+import { once } from 'node:events'
+import { existsSync } from 'node:fs'
+import { app } from '../server-api/app.ts'
+import { brands, categories, products } from '../server-api/catalog.ts'
+import type { ProductList } from '../types/api.ts'
+
+test('ürün kodları, kategori ve görsel yolları tutarlı', () => {
+  assert.ok(products.length >= 100 && categories.length >= 10 && brands.length >= 8)
+  assert.equal(new Set(products.map(product => product.sku)).size, products.length)
+  assert.equal(new Set(products.map(product => product.slug)).size, products.length)
+  for (const product of products) {
+    assert.ok(brands.some(item => item.slug === product.brand))
+    assert.ok(product.categories.every(slug => categories.some(item => item.slug === slug)))
+    assert.ok(product.images.length > 0)
+    for (const image of product.images) assert.ok(existsSync('public' + image))
+    if (product.thumbnail) assert.ok(existsSync('public' + product.thumbnail))
+  }
+})
+
+test('Express istekleri', async (t) => {
+  const server = app.listen(0, '127.0.0.1')
+  t.after(() => server.close())
+  await once(server, 'listening')
+  const address = server.address()
+  assert.ok(address && typeof address !== 'string')
+  const base = `http://127.0.0.1:${address.port}/api/`
+  const get = (path: string) => fetch(base + path, { headers: { Origin: 'http://localhost:3000' } })
+
+  await t.test('tüm katalog kaynakları okunuyor', async () => {
+    const slug = 'laptop13pro-diy-intel-ultra-3'
+    for (const path of [
+      'health', 'banners', 'brands', 'brands/intel', 'categories', 'categories/parts',
+      'campaigns', 'campaigns/outlet', 'products/' + slug, 'products/' + slug + '/related',
+      'products/' + slug + '/variants', 'suggestions?q=Laptop',
+    ]) {
+      const response = await get(path)
+      assert.equal(response.status, 200, path)
+      assert.equal(response.headers.get('access-control-allow-origin'), 'http://localhost:3000')
+      assert.ok(await response.json())
+    }
+  })
+
+  for (const endpoint of ['products', 'search']) {
+    await t.test(endpoint + ' filtre, sıralama ve sayfalama', async () => {
+      const url = endpoint + '?q=usb&category=expansion-cards&limit=3&sort=price-asc'
+      const first: ProductList = await (await get(url)).json()
+      const next: ProductList = await (await get(url + '&page=2')).json()
+      assert.equal(first.items.length, 3)
+      assert.equal(next.page, 2)
+      const items = [...first.items, ...next.items]
+      assert.equal(new Set(items.map(item => item.sku)).size, 6)
+      assert.ok(items.every(item => item.categories.includes('expansion-cards')))
+      const prices = items.map(item => item.price)
+      assert.deepEqual(prices, [...prices].sort((a, b) => a - b))
+    })
+  }
+
+  await t.test('boş sonuç, hatalı sorgu ve eksik ürün ayrılıyor', async () => {
+    assert.equal((await (await get('search?q=doesnotexist')).json()).total, 0)
+    for (const query of ['page=0', 'min=30&max=20', 'limit=3000', 'sort=bad']) {
+      assert.equal((await get('products?' + query)).status, 400)
+    }
+    assert.equal((await get('products/missing')).status, 404)
+  })
+})

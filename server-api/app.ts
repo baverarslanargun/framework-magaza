@@ -1,7 +1,8 @@
 import express from 'express'
 import type { ErrorRequestHandler, Response } from 'express'
 import cors from 'cors'
-import type { ApiError, ProductDetail } from '../types/api.ts'
+import type { ApiError, ProductDetail, ProductList, Suggestion } from '../types/api.ts'
+import { getProductList, parseQuery, searchText } from './query.ts'
 import { banners, brands, campaigns, categories, productDetail, products } from './catalog.ts'
 
 export const app = express()
@@ -39,6 +40,33 @@ api.get('/campaigns/:slug', (req, res) => {
 api.get('/products/:slug', (req, res: Response<ProductDetail | ApiError>) => {
   const product = products.find(item => item.slug === req.params.slug)
   return product ? res.json(productDetail(product)) : missing(res)
+})
+
+api.get(['/products', '/search'], (req, res: Response<ProductList | ApiError>) => {
+  const filters = parseQuery(req.query)
+  if (!filters) {
+    return res.status(400).json({ code: 'invalid_filters', message: 'Check the filter values and page number.' })
+  }
+  return res.json(getProductList(products, filters))
+})
+
+api.get('/suggestions', (req, res: Response<Suggestion[]>) => {
+  const q = String(req.query.q ?? '').trim()
+  if (q.length < 2) return res.json([])
+  const matches = products.filter(product => searchText(product, q)).slice(0, 6)
+  res.json(matches.map(item => ({
+    slug: item.slug, title: item.title, image: item.thumbnail || item.images[0],
+  })))
+})
+
+api.get('/products/:slug/related', (req, res) => {
+  const product = products.find(item => item.slug === req.params.slug)
+  return product ? res.json(productDetail(product).related) : missing(res)
+})
+
+api.get('/products/:slug/variants', (req, res) => {
+  const product = products.find(item => item.slug === req.params.slug)
+  return product ? res.json(productDetail(product).variants) : missing(res)
 })
 
 app.use((_req, res) => missing(res))
