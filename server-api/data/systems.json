@@ -1,0 +1,2461 @@
+[
+  {
+    "slug": "laptop12-intel-series3",
+    "sku": "PLIA",
+    "group": "laptop12-intel-series3",
+    "title": "Framework Laptop 12 (Intel® Core™ Series 3)",
+    "brand": "framework",
+    "categories": [
+      "laptops"
+    ],
+    "price": 899,
+    "status": "preorder",
+    "stock": 3,
+    "images": [
+      "/catalog/systems/plia-1.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "model": "laptop12",
+    "thumbnail": "/catalog/systems/plia-small.jpg",
+    "bestSeller": true,
+    "newProduct": true
+  },
+  {
+    "slug": "laptop12-diy-intel-series3",
+    "sku": "PLIADIY",
+    "group": "laptop12-diy-intel-series3",
+    "title": "Framework Laptop 12 DIY Edition (Intel® Core™ Series 3)",
+    "brand": "framework",
+    "categories": [
+      "laptops"
+    ],
+    "price": 619,
+    "status": "preorder",
+    "stock": 20,
+    "images": [
+      "/catalog/systems/pliadiy-1.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "model": "laptop12",
+    "thumbnail": "/catalog/systems/pliadiy-small.jpg",
+    "bestSeller": true,
+    "newProduct": true
+  },
+  {
+    "slug": "laptop13pro-diy-amd-ai300",
+    "sku": "PR5005",
+    "group": "laptop13pro-diy-amd-ai300",
+    "title": "Framework Laptop 13 Pro DIY Edition (AMD Ryzen™ AI 300 Series)",
+    "brand": "framework",
+    "categories": [
+      "laptops"
+    ],
+    "price": 1579,
+    "status": "preorder",
+    "stock": 37,
+    "images": [
+      "/catalog/systems/pr5005-1.jpg"
+    ],
+    "compatibility": [
+      "laptop13pro"
+    ],
+    "model": "laptop13pro",
+    "thumbnail": "/catalog/systems/pr5005-small.jpg",
+    "newProduct": true
+  },
+  {
+    "slug": "laptop13pro-diy-intel-ultra-3",
+    "sku": "PKURADIY",
+    "group": "laptop13pro-diy-intel-ultra-3",
+    "title": "Framework Laptop 13 Pro DIY Edition (Intel® Core™ Ultra Series 3)",
+    "brand": "framework",
+    "categories": [
+      "laptops"
+    ],
+    "price": 1349,
+    "status": "preorder",
+    "stock": 18,
+    "images": [
+      "/catalog/systems/pr5005-1.jpg"
+    ],
+    "compatibility": [
+      "laptop13pro"
+    ],
+    "model": "laptop13pro",
+    "thumbnail": "/catalog/systems/pr5005-small.jpg",
+    "bestSeller": true,
+    "newProduct": true
+  },
+  {
+    "slug": "laptop13pro-amd-ai300",
+    "sku": "PR5004",
+    "group": "laptop13pro-amd-ai300",
+    "title": "Framework Laptop 13 Pro (AMD Ryzen™ AI 300 Series)",
+    "brand": "framework",
+    "categories": [
+      "laptops"
+    ],
+    "price": 4159,
+    "status": "preorder",
+    "stock": 35,
+    "images": [
+      "/catalog/systems/pr5004-1.jpg"
+    ],
+    "compatibility": [
+      "laptop13pro"
+    ],
+    "model": "laptop13pro",
+    "thumbnail": "/catalog/systems/pr5004-small.jpg"
+  },
+  {
+    "slug": "laptop16-amd-ai300",
+    "sku": "PLIP",
+    "group": "laptop16-amd-ai300",
+    "title": "Framework Laptop 16 (AMD Ryzen™ AI 300 Series)",
+    "brand": "framework",
+    "categories": [
+      "laptops"
+    ],
+    "price": 2069,
+    "status": "available",
+    "stock": 16,
+    "images": [
+      "/catalog/systems/plip-1.png",
+      "/catalog/systems/plip-2.png"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "model": "laptop16",
+    "thumbnail": "/catalog/systems/plip-small.png"
+  },
+  {
+    "slug": "laptop16-diy-amd-ai300",
+    "sku": "PLIPDIY",
+    "group": "laptop16-diy-amd-ai300",
+    "title": "Framework Laptop 16 DIY Edition (AMD Ryzen™ AI 300 Series)",
+    "brand": "framework",
+    "categories": [
+      "laptops"
+    ],
+    "price": 1409,
+    "status": "available",
+    "stock": 33,
+    "images": [
+      "/catalog/systems/plipdiy-1.jpg",
+      "/catalog/systems/plipdiy-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "model": "laptop16",
+    "thumbnail": "/catalog/systems/plipdiy-small.jpg",
+    "bestSeller": true
+  },
+  {
+    "slug": "laptop12-diy-intel-13gen",
+    "sku": "PSUNDIY",
+    "group": "laptop12-diy-intel-13gen",
+    "title": "Framework Laptop 12 DIY Edition (13th Gen Intel® Core™)",
+    "brand": "framework",
+    "categories": [
+      "laptops"
+    ],
+    "price": 539,
+    "status": "available",
+    "stock": 14,
+    "images": [
+      "/catalog/systems/psundiy-1.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "previousPrice": 569,
+    "model": "laptop12",
+    "thumbnail": "/catalog/systems/psundiy-small.jpg"
+  },
+  {
+    "slug": "laptop13-diy-amd-ai300",
+    "sku": "P5005",
+    "group": "laptop13-diy-amd-ai300",
+    "title": "Framework Laptop 13 DIY Edition (AMD Ryzen™ AI 300 Series)",
+    "brand": "framework",
+    "categories": [
+      "laptops"
+    ],
+    "price": 959,
+    "status": "available",
+    "stock": 31,
+    "images": [
+      "/catalog/systems/p5005-1.jpg",
+      "/catalog/systems/p5005-2.png"
+    ],
+    "compatibility": [
+      "laptop13"
+    ],
+    "previousPrice": 1059,
+    "model": "laptop13",
+    "thumbnail": "/catalog/systems/p5005-small.jpg"
+  },
+  {
+    "slug": "laptop13pro-intel-ultra-3",
+    "sku": "PKURA",
+    "group": "laptop13pro-intel-ultra-3",
+    "title": "Framework Laptop 13 Pro (Intel® Core™ Ultra Series 3)",
+    "brand": "framework",
+    "categories": [
+      "laptops"
+    ],
+    "price": 1799,
+    "status": "sold-out",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/pr5004-1.jpg"
+    ],
+    "compatibility": [
+      "laptop13pro"
+    ],
+    "model": "laptop13pro",
+    "thumbnail": "/catalog/systems/pr5004-small.jpg"
+  },
+  {
+    "slug": "laptop13-amd-ai300",
+    "sku": "P5004",
+    "group": "laptop13-amd-ai300",
+    "title": "Framework Laptop 13 (AMD Ryzen™ AI 300 Series)",
+    "brand": "framework",
+    "categories": [
+      "laptops"
+    ],
+    "price": 1179,
+    "status": "sold-out",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/p5004-1.jpg",
+      "/catalog/systems/p5005-2.png"
+    ],
+    "compatibility": [
+      "laptop13"
+    ],
+    "previousPrice": 1279,
+    "model": "laptop13",
+    "thumbnail": "/catalog/systems/p5004-small.jpg"
+  },
+  {
+    "slug": "laptop12-intel-13gen",
+    "sku": "PSUN",
+    "group": "laptop12-intel-13gen",
+    "title": "Framework Laptop 12 (13th Gen Intel® Core™)",
+    "brand": "framework",
+    "categories": [
+      "laptops"
+    ],
+    "price": 769,
+    "status": "sold-out",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/psun-1.jpg",
+      "/catalog/systems/psun-2.png"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "previousPrice": 849,
+    "model": "laptop12",
+    "thumbnail": "/catalog/systems/psun-small.jpg"
+  },
+  {
+    "slug": "factory-seconds-framework-laptop-13-diy-edition-11th-gen-intel-core-kit-eu",
+    "sku": "FRUPFSKIT02",
+    "group": "factory-seconds-framework-laptop-13-diy-edition-11th-gen-intel-core-kit-eu",
+    "title": "Factory Seconds Framework Laptop 13 DIY Edition (11th Gen Intel® Core™) Kit - UK/EU",
+    "brand": "framework",
+    "categories": [
+      "laptops"
+    ],
+    "price": 569,
+    "status": "sold-out",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/frupfskit02-1.jpg",
+      "/catalog/systems/frupfskit02-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13"
+    ],
+    "model": "laptop13",
+    "thumbnail": "/catalog/systems/frupfskit02-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "laptop13-intel-ultra-1",
+    "sku": "P4021",
+    "group": "laptop13-intel-ultra-1",
+    "title": "Framework Laptop 13 (Intel® Core™ Ultra Series 1)",
+    "brand": "framework",
+    "categories": [
+      "laptops"
+    ],
+    "price": 1129,
+    "status": "sold-out",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/p4021-1.jpg",
+      "/catalog/systems/p4021-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13"
+    ],
+    "previousPrice": 1249,
+    "model": "laptop13",
+    "thumbnail": "/catalog/systems/p4021-small.jpg"
+  },
+  {
+    "slug": "laptop13-diy-intel-ultra-1",
+    "sku": "P4011",
+    "group": "laptop13-diy-intel-ultra-1",
+    "title": "Framework Laptop 13 DIY Edition (Intel® Core™ Ultra Series 1)",
+    "brand": "framework",
+    "categories": [
+      "laptops"
+    ],
+    "price": 899,
+    "status": "sold-out",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/p4011-1.jpg",
+      "/catalog/systems/p4021-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13"
+    ],
+    "previousPrice": 1029,
+    "model": "laptop13",
+    "thumbnail": "/catalog/systems/p4011-small.jpg"
+  },
+  {
+    "slug": "laptop16-diy-amd-7040",
+    "sku": "P9111",
+    "group": "laptop16-diy-amd-7040",
+    "title": "Framework Laptop 16 DIY Edition (AMD Ryzen™ 7040 Series)",
+    "brand": "framework",
+    "categories": [
+      "laptops"
+    ],
+    "price": 1459,
+    "status": "sold-out",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/p9111-1.jpg",
+      "/catalog/systems/p9111-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "previousPrice": 1579,
+    "model": "laptop16",
+    "thumbnail": "/catalog/systems/plipdiy-small.jpg"
+  },
+  {
+    "slug": "laptop16-amd-7040",
+    "sku": "P5111",
+    "group": "laptop16-amd-7040",
+    "title": "Framework Laptop 16 (AMD Ryzen™ 7040 Series)",
+    "brand": "framework",
+    "categories": [
+      "laptops"
+    ],
+    "price": 1799,
+    "status": "sold-out",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/p5111-1.png",
+      "/catalog/systems/p5111-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "previousPrice": 1919,
+    "model": "laptop16",
+    "thumbnail": "/catalog/systems/plip-small.png"
+  },
+  {
+    "slug": "desktop-diy-amd-aimax300",
+    "sku": "PDOG",
+    "group": "desktop-diy-amd-aimax300",
+    "title": "Framework Desktop DIY Edition (AMD Ryzen™ AI Max 300 Series)",
+    "brand": "framework",
+    "categories": [
+      "desktops"
+    ],
+    "price": 1429,
+    "status": "available",
+    "stock": 4,
+    "images": [
+      "/catalog/systems/pdog-1.jpg",
+      "/catalog/systems/pdog-2.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "model": "desktop",
+    "thumbnail": "/catalog/systems/pdog-small.jpg",
+    "bestSeller": true,
+    "newProduct": true
+  },
+  {
+    "slug": "desktop-amd-aimax400",
+    "sku": "PYUC",
+    "group": "desktop-amd-aimax400",
+    "title": "Framework Desktop (AMD Ryzen™ AI Max PRO 400 Series)",
+    "brand": "framework",
+    "categories": [
+      "desktops"
+    ],
+    "price": 8379,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/pyuc-1.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "model": "desktop",
+    "thumbnail": "/catalog/systems/pyuc-small.jpg",
+    "bestSeller": true,
+    "newProduct": true
+  },
+  {
+    "slug": "desktop-diy-amd-aimax400",
+    "sku": "PYUCDIY",
+    "group": "desktop-diy-amd-aimax400",
+    "title": "Framework Desktop DIY Edition (AMD Ryzen™ AI Max PRO 400 Series)",
+    "brand": "framework",
+    "categories": [
+      "desktops"
+    ],
+    "price": 7659,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/pyucdiy-1.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "model": "desktop",
+    "thumbnail": "/catalog/systems/pyucdiy-small.jpg",
+    "newProduct": true
+  },
+  {
+    "slug": "laptop16-mainboard-amd-ai300",
+    "sku": "FRAKKE0005",
+    "group": "laptop16-mainboard-amd-ai300",
+    "title": "Framework Laptop 16 Mainboard (AMD Ryzen™ AI 300 Series) - Ryzen™ AI 5 340",
+    "brand": "amd",
+    "categories": [
+      "mainboards"
+    ],
+    "price": 569,
+    "status": "preorder",
+    "stock": 19,
+    "images": [
+      "/catalog/systems/frakke0005-1.jpg",
+      "/catalog/systems/frakke0005-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/frakke0005-small.jpg",
+    "bestSeller": true,
+    "newProduct": true
+  },
+  {
+    "slug": "laptop13pro-mainboard-intel-ultra-3",
+    "sku": "FRANJZ0005",
+    "group": "laptop13pro-mainboard-intel-ultra-3",
+    "title": "Framework Laptop 13 Pro Mainboard (Intel® Core™ Ultra Series 3) - Intel® Core™ Ultra 5 325",
+    "brand": "intel",
+    "categories": [
+      "mainboards"
+    ],
+    "price": 509,
+    "status": "available",
+    "stock": 36,
+    "images": [
+      "/catalog/systems/franjz0005-1.jpg",
+      "/catalog/systems/franjz0005-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "thumbnail": "/catalog/systems/franjz0005-small.jpg",
+    "bestSeller": true,
+    "newProduct": true
+  },
+  {
+    "slug": "laptop13pro-mainboard-intel-ultra-3-franjz0007",
+    "sku": "FRANJZ0007",
+    "group": "laptop13pro-mainboard-intel-ultra-3",
+    "title": "Framework Laptop 13 Pro Mainboard (Intel® Core™ Ultra Series 3) - Intel® Core™ Ultra X7 358H",
+    "brand": "intel",
+    "categories": [
+      "mainboards"
+    ],
+    "price": 1009,
+    "status": "available",
+    "stock": 17,
+    "images": [
+      "/catalog/systems/franjz0005-1.jpg",
+      "/catalog/systems/franjz0005-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "thumbnail": "/catalog/systems/franjz0005-small.jpg",
+    "newProduct": true
+  },
+  {
+    "slug": "laptop16-mainboard-amd-ai300-frakke0007",
+    "sku": "FRAKKE0007",
+    "group": "laptop16-mainboard-amd-ai300",
+    "title": "Framework Laptop 16 Mainboard (AMD Ryzen™ AI 300 Series) - Ryzen™ AI 7 350",
+    "brand": "amd",
+    "categories": [
+      "mainboards"
+    ],
+    "price": 849,
+    "status": "available",
+    "stock": 34,
+    "images": [
+      "/catalog/systems/frakke0007-1.jpg",
+      "/catalog/systems/frakke0007-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/frakke0007-small.jpg",
+    "newProduct": true
+  },
+  {
+    "slug": "laptop16-mainboard-amd-ai300-frakke0009",
+    "sku": "FRAKKE0009",
+    "group": "laptop16-mainboard-amd-ai300",
+    "title": "Framework Laptop 16 Mainboard (AMD Ryzen™ AI 300 Series) - Ryzen™ AI 9 HX 370",
+    "brand": "amd",
+    "categories": [
+      "mainboards"
+    ],
+    "price": 1189,
+    "status": "available",
+    "stock": 15,
+    "images": [
+      "/catalog/systems/frakke0009-1.jpg",
+      "/catalog/systems/frakke0007-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/frakke0009-small.jpg"
+  },
+  {
+    "slug": "laptop12-mainboard-series3",
+    "sku": "FRAPMC0003",
+    "group": "laptop12-mainboard-series3",
+    "title": "Framework Laptop 12 Mainboard (Intel® Core™ Series 3) - Core 3 304",
+    "brand": "intel",
+    "categories": [
+      "mainboards"
+    ],
+    "price": 359,
+    "status": "preorder",
+    "stock": 32,
+    "images": [
+      "/catalog/systems/frapmc0003-1.jpg",
+      "/catalog/systems/frapmc0003-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/systems/frapmc0003-small.jpg"
+  },
+  {
+    "slug": "laptop12-mainboard-series3-frapmc0005",
+    "sku": "FRAPMC0005",
+    "group": "laptop12-mainboard-series3",
+    "title": "Framework Laptop 12 Mainboard (Intel® Core™ Series 3) - Core 5 320",
+    "brand": "intel",
+    "categories": [
+      "mainboards"
+    ],
+    "price": 529,
+    "status": "preorder",
+    "stock": 13,
+    "images": [
+      "/catalog/systems/frapmc0003-1.jpg",
+      "/catalog/systems/frapmc0003-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/systems/frapmc0003-small.jpg"
+  },
+  {
+    "slug": "laptop12-mainboard-series3-frapmc0007",
+    "sku": "FRAPMC0007",
+    "group": "laptop12-mainboard-series3",
+    "title": "Framework Laptop 12 Mainboard (Intel® Core™ Series 3) - Core 7 350",
+    "brand": "intel",
+    "categories": [
+      "mainboards"
+    ],
+    "price": 749,
+    "status": "preorder",
+    "stock": 30,
+    "images": [
+      "/catalog/systems/frapmc0003-1.jpg",
+      "/catalog/systems/frapmc0003-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/systems/frapmc0003-small.jpg"
+  },
+  {
+    "slug": "laptop12-mainboard-13th-gen-intel-core",
+    "sku": "FRAPBK0003",
+    "group": "laptop12-mainboard-13th-gen-intel-core",
+    "title": "Framework Laptop 12 Mainboard (13th Gen Intel® Core™) - i3-1315U",
+    "brand": "intel",
+    "categories": [
+      "mainboards"
+    ],
+    "price": 319,
+    "status": "available",
+    "stock": 11,
+    "images": [
+      "/catalog/systems/frapbk0003-1.jpg",
+      "/catalog/systems/frapbk0003-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "previousPrice": 359,
+    "thumbnail": "/catalog/systems/frapbk0003-small.jpg"
+  },
+  {
+    "slug": "laptop12-mainboard-13th-gen-intel-core-frapbk0005",
+    "sku": "FRAPBK0005",
+    "group": "laptop12-mainboard-13th-gen-intel-core",
+    "title": "Framework Laptop 12 Mainboard (13th Gen Intel® Core™) - i5-1334U",
+    "brand": "intel",
+    "categories": [
+      "mainboards"
+    ],
+    "price": 429,
+    "status": "available",
+    "stock": 28,
+    "images": [
+      "/catalog/systems/frapbk0003-1.jpg",
+      "/catalog/systems/frapbk0003-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "previousPrice": 529,
+    "thumbnail": "/catalog/systems/frapbk0003-small.jpg"
+  },
+  {
+    "slug": "mainboard-amd-ai300",
+    "sku": "FRANTE0005",
+    "group": "mainboard-amd-ai300",
+    "title": "Framework Laptop 13 Mainboard (AMD Ryzen™ AI 300 Series) - Ryzen™ AI 5 340",
+    "brand": "amd",
+    "categories": [
+      "mainboards"
+    ],
+    "price": 449,
+    "status": "available",
+    "stock": 9,
+    "images": [
+      "/catalog/systems/frante0005-1.jpg",
+      "/catalog/systems/frante0005-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "previousPrice": 529,
+    "thumbnail": "/catalog/systems/frante0005-small.jpg"
+  },
+  {
+    "slug": "mainboard-amd-ai300-frante0007",
+    "sku": "FRANTE0007",
+    "group": "mainboard-amd-ai300",
+    "title": "Framework Laptop 13 Mainboard (AMD Ryzen™ AI 300 Series) - Ryzen™ AI 7 350",
+    "brand": "amd",
+    "categories": [
+      "mainboards"
+    ],
+    "price": 679,
+    "status": "available",
+    "stock": 26,
+    "images": [
+      "/catalog/systems/frante0005-1.jpg",
+      "/catalog/systems/frante0005-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "previousPrice": 819,
+    "thumbnail": "/catalog/systems/frante0005-small.jpg"
+  },
+  {
+    "slug": "mainboard-amd-ai300-frante0009",
+    "sku": "FRANTE0009",
+    "group": "mainboard-amd-ai300",
+    "title": "Framework Laptop 13 Mainboard (AMD Ryzen™ AI 300 Series) - Ryzen™ AI 9 HX 370",
+    "brand": "amd",
+    "categories": [
+      "mainboards"
+    ],
+    "price": 959,
+    "status": "available",
+    "stock": 7,
+    "images": [
+      "/catalog/systems/frante0005-1.jpg",
+      "/catalog/systems/frante0005-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "previousPrice": 1159,
+    "thumbnail": "/catalog/systems/frante0005-small.jpg"
+  },
+  {
+    "slug": "framework-laptop-13-mainboard-home-server-kit",
+    "sku": "FRUPCTKIT01",
+    "group": "framework-laptop-13-mainboard-home-server-kit",
+    "title": "Framework Laptop 13 Mainboard Home Server Kit",
+    "brand": "framework",
+    "categories": [
+      "mainboards"
+    ],
+    "price": 0,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/frupctkit01-1.jpg",
+      "/catalog/systems/frupctkit01-2.png"
+    ],
+    "compatibility": [
+      "laptop13"
+    ],
+    "thumbnail": "/catalog/systems/frupctkit01-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "deep-computing-risc-v-mainboard",
+    "sku": "FRANMV0001",
+    "group": "deep-computing-risc-v-mainboard",
+    "title": "DeepComputing RISC-V Mainboard",
+    "brand": "deepcomputing",
+    "categories": [
+      "mainboards"
+    ],
+    "price": 199,
+    "status": "available",
+    "stock": 5,
+    "images": [
+      "/catalog/systems/franmv0001-1.jpg",
+      "/catalog/systems/franmv0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13"
+    ],
+    "outlet": true,
+    "thumbnail": "/catalog/systems/franmv0001-small.jpg"
+  },
+  {
+    "slug": "mainboard-ultra-1-intel-core",
+    "sku": "FRANJK0002",
+    "group": "mainboard-ultra-1-intel-core",
+    "title": "Framework Laptop 13 Mainboard (Intel® Core™ Ultra Series 1) - Ultra 5 125H",
+    "brand": "intel",
+    "categories": [
+      "mainboards"
+    ],
+    "price": 419,
+    "status": "available",
+    "stock": 22,
+    "images": [
+      "/catalog/systems/franjk0002-1.jpg",
+      "/catalog/systems/franjk0002-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "previousPrice": 509,
+    "thumbnail": "/catalog/systems/franjk0002-small.jpg"
+  },
+  {
+    "slug": "mainboard-ultra-1-intel-core-franjk0006",
+    "sku": "FRANJK0006",
+    "group": "mainboard-ultra-1-intel-core",
+    "title": "Framework Laptop 13 Mainboard (Intel® Core™ Ultra Series 1) - Ultra 7 165H",
+    "brand": "intel",
+    "categories": [
+      "mainboards"
+    ],
+    "price": 839,
+    "status": "available",
+    "stock": 3,
+    "images": [
+      "/catalog/systems/franjk0002-1.jpg",
+      "/catalog/systems/franjk0002-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "previousPrice": 1139,
+    "thumbnail": "/catalog/systems/franjk0002-small.jpg"
+  },
+  {
+    "slug": "cooler-master-mainboard-case-and-mainboard-13th-gen-intel-core-kit",
+    "sku": "FRUPCMKIT02",
+    "group": "cooler-master-mainboard-case-and-mainboard-13th-gen-intel-core-kit",
+    "title": "Framework Laptop 13 Cooler Master Mainboard Case and Mainboard (Intel® Core™ Ultra Series 1) Kit",
+    "brand": "intel",
+    "categories": [
+      "mainboards"
+    ],
+    "price": 45,
+    "status": "available",
+    "stock": 20,
+    "images": [
+      "/catalog/systems/frupcmkit02-1.jpg",
+      "/catalog/systems/frupcmkit02-2.jpg",
+      "/catalog/systems/cooler-master-mainboard-case-and-mainboard-13th-gen-intel-core-kit-view-2.jpg",
+      "/catalog/systems/cooler-master-mainboard-case-and-mainboard-13th-gen-intel-core-kit-view-3.jpg"
+    ],
+    "compatibility": [
+      "laptop13"
+    ],
+    "outlet": true,
+    "thumbnail": "/catalog/systems/frupcmkit02-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "16-mainboard-amd-ryzen-7040-series",
+    "sku": "FRAKMA0007",
+    "group": "16-mainboard-amd-ryzen-7040-series",
+    "title": "Framework Laptop 16 Mainboard (AMD Ryzen™ 7040 Series) - Ryzen™ 7 7840HS",
+    "brand": "amd",
+    "categories": [
+      "mainboards"
+    ],
+    "price": 729,
+    "status": "available",
+    "stock": 37,
+    "images": [
+      "/catalog/systems/frakma0007-1.jpg",
+      "/catalog/systems/frakma0007-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "previousPrice": 849,
+    "thumbnail": "/catalog/systems/frakma0007-small.jpg"
+  },
+  {
+    "slug": "16-mainboard-amd-ryzen-7040-series-frakma0009",
+    "sku": "FRAKMA0009",
+    "group": "16-mainboard-amd-ryzen-7040-series",
+    "title": "Framework Laptop 16 Mainboard (AMD Ryzen™ 7040 Series) - Ryzen™ 9 7940HS",
+    "brand": "amd",
+    "categories": [
+      "mainboards"
+    ],
+    "price": 959,
+    "status": "available",
+    "stock": 18,
+    "images": [
+      "/catalog/systems/frakma0007-1.jpg",
+      "/catalog/systems/frakma0007-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "previousPrice": 1079,
+    "thumbnail": "/catalog/systems/frakma0007-small.jpg"
+  },
+  {
+    "slug": "framework-desktop-mainboard-amd-ryzen-ai-max-pro-400-series-fan",
+    "sku": "FRAFMK0007",
+    "group": "framework-desktop-mainboard-amd-ryzen-ai-max-pro-400-series-fan",
+    "title": "Framework Desktop Mainboard (AMD Ryzen™ AI Max PRO 400 Series) - Max+ PRO 495 - 192GB",
+    "brand": "amd",
+    "categories": [
+      "mainboards"
+    ],
+    "price": 7279,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/frafmk0007-1.jpg",
+      "/catalog/systems/frafmk0007-2.jpg",
+      "/catalog/systems/framework-desktop-mainboard-amd-ryzen-ai-max-pro-400-series-fan-view-2.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/systems/frafmk0007-small.jpg"
+  },
+  {
+    "slug": "framework-desktop-mainboard-amd-ryzen-ai-max-300-series",
+    "sku": "FRAFMK0002",
+    "group": "framework-desktop-mainboard-amd-ryzen-ai-max-300-series",
+    "title": "Framework Desktop Mainboard (AMD Ryzen™ AI Max 300 Series) - AMD Ryzen™ AI Max 385 - 32GB",
+    "brand": "amd",
+    "categories": [
+      "mainboards"
+    ],
+    "price": 1079,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/frafmk0007-1.jpg",
+      "/catalog/systems/frafmk0007-2.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/systems/frafmk0007-small.jpg"
+  },
+  {
+    "slug": "framework-desktop-mainboard-amd-ryzen-ai-max-300-series-frafmk0004",
+    "sku": "FRAFMK0004",
+    "group": "framework-desktop-mainboard-amd-ryzen-ai-max-300-series",
+    "title": "Framework Desktop Mainboard (AMD Ryzen™ AI Max 300 Series) - AMD Ryzen™ AI Max+ 395 - 64GB",
+    "brand": "amd",
+    "categories": [
+      "mainboards"
+    ],
+    "price": 1859,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/frafmk0007-1.jpg",
+      "/catalog/systems/frafmk0007-2.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/systems/frafmk0007-small.jpg"
+  },
+  {
+    "slug": "framework-desktop-mainboard-amd-ryzen-ai-max-300-series-frafmk0006",
+    "sku": "FRAFMK0006",
+    "group": "framework-desktop-mainboard-amd-ryzen-ai-max-300-series",
+    "title": "Framework Desktop Mainboard (AMD Ryzen™ AI Max 300 Series) - AMD Ryzen™ AI Max+ 395 - 128GB",
+    "brand": "amd",
+    "categories": [
+      "mainboards"
+    ],
+    "price": 3539,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/frafmk0007-1.jpg",
+      "/catalog/systems/frafmk0007-2.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/systems/frafmk0007-small.jpg"
+  },
+  {
+    "slug": "mainboard-ultra-1-intel-core-franjk0005",
+    "sku": "FRANJK0005",
+    "group": "mainboard-ultra-1-intel-core",
+    "title": "Framework Laptop 13 Mainboard (Intel® Core™ Ultra Series 1) - Ultra 7 155H",
+    "brand": "intel",
+    "categories": [
+      "mainboards"
+    ],
+    "price": 619,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/franjk0002-1.jpg",
+      "/catalog/systems/franjk0002-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "previousPrice": 799,
+    "thumbnail": "/catalog/systems/franjk0002-small.jpg"
+  },
+  {
+    "slug": "mainboard-amd-ryzen-7040-series",
+    "sku": "FRANGV0005",
+    "group": "mainboard-amd-ryzen-7040-series",
+    "title": "Framework Laptop 13 Mainboard (AMD Ryzen™ 7040 Series) - Ryzen™ 5 7640U",
+    "brand": "amd",
+    "categories": [
+      "mainboards"
+    ],
+    "price": 389,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/frangv0005-1.jpg",
+      "/catalog/systems/frangv0005-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "previousPrice": 509,
+    "thumbnail": "/catalog/systems/frangv0005-small.jpg"
+  },
+  {
+    "slug": "mainboard-amd-ryzen-7040-series-frangv0007",
+    "sku": "FRANGV0007",
+    "group": "mainboard-amd-ryzen-7040-series",
+    "title": "Framework Laptop 13 Mainboard (AMD Ryzen™ 7040 Series) - Ryzen™ 7 7840U",
+    "brand": "amd",
+    "categories": [
+      "mainboards"
+    ],
+    "price": 509,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/frangv0005-1.jpg",
+      "/catalog/systems/frangv0005-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "previousPrice": 799,
+    "thumbnail": "/catalog/systems/frangv0005-small.jpg"
+  },
+  {
+    "slug": "framework-wireless-touchpad-keyboard",
+    "sku": "FRAPCT00A1",
+    "group": "framework-wireless-touchpad-keyboard",
+    "title": "Framework Wireless Touchpad Keyboard",
+    "brand": "framework",
+    "categories": [
+      "accessories",
+      "keyboards"
+    ],
+    "price": 119,
+    "status": "preorder",
+    "stock": 10,
+    "images": [
+      "/catalog/systems/frapct00a1-1.jpg",
+      "/catalog/systems/frapct00a1-2.jpg"
+    ],
+    "compatibility": [
+      "desktop",
+      "desktop",
+      "laptop12",
+      "laptop12",
+      "laptop13",
+      "laptop13",
+      "laptop13pro",
+      "laptop13pro",
+      "laptop16",
+      "laptop16",
+      "keyboard",
+      "keyboard"
+    ],
+    "thumbnail": "/catalog/systems/frapct00a1-small.jpg",
+    "bestSeller": true,
+    "newProduct": true
+  },
+  {
+    "slug": "framework-laptop-sleeve",
+    "sku": "FRANJY0001",
+    "group": "framework-laptop-sleeve",
+    "title": "Laptop Sleeve - Smoke Black",
+    "brand": "framework",
+    "categories": [
+      "accessories",
+      "merch"
+    ],
+    "price": 45,
+    "status": "available",
+    "stock": 27,
+    "images": [
+      "/catalog/systems/franjy0001-1.jpg",
+      "/catalog/systems/franjy0001-2.jpg",
+      "/catalog/systems/framework-laptop-sleeve-view-0.jpg"
+    ],
+    "compatibility": [
+      "laptop12",
+      "laptop12",
+      "laptop13",
+      "laptop13",
+      "laptop13pro",
+      "laptop13pro"
+    ],
+    "thumbnail": "/catalog/systems/franjy0001-small.jpg",
+    "bestSeller": true,
+    "newProduct": true
+  },
+  {
+    "slug": "framework-laptop-sleeve-franjy0002",
+    "sku": "FRANJY0002",
+    "group": "framework-laptop-sleeve",
+    "title": "Laptop Sleeve - Space Silver",
+    "brand": "framework",
+    "categories": [
+      "accessories",
+      "merch"
+    ],
+    "price": 45,
+    "status": "available",
+    "stock": 8,
+    "images": [
+      "/catalog/systems/franjy0002-1.jpg",
+      "/catalog/systems/franjy0002-2.jpg",
+      "/catalog/systems/framework-laptop-sleeve-view-0.jpg"
+    ],
+    "compatibility": [
+      "laptop12",
+      "laptop12",
+      "laptop13",
+      "laptop13",
+      "laptop13pro",
+      "laptop13pro"
+    ],
+    "thumbnail": "/catalog/systems/franjy0002-small.jpg",
+    "newProduct": true
+  },
+  {
+    "slug": "laptop12-stylus",
+    "sku": "FRAPBR0001",
+    "group": "laptop12-stylus",
+    "title": "Framework Laptop 12 Stylus - Black",
+    "brand": "framework",
+    "categories": [
+      "accessories",
+      "parts"
+    ],
+    "price": 65,
+    "status": "available",
+    "stock": 25,
+    "images": [
+      "/catalog/systems/frapbr0001-1.jpg",
+      "/catalog/systems/frapbr0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12",
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/systems/frapbr0001-small.jpg",
+    "newProduct": true
+  },
+  {
+    "slug": "laptop12-stylus-frapbr0006",
+    "sku": "FRAPBR0006",
+    "group": "laptop12-stylus",
+    "title": "Framework Laptop 12 Stylus - Lavender",
+    "brand": "framework",
+    "categories": [
+      "accessories",
+      "parts"
+    ],
+    "price": 65,
+    "status": "available",
+    "stock": 6,
+    "images": [
+      "/catalog/systems/frapbr0006-1.jpg",
+      "/catalog/systems/frapbr0006-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12",
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/systems/frapbr0006-small.jpg"
+  },
+  {
+    "slug": "laptop12-stylus-frapbr000g",
+    "sku": "FRAPBR000G",
+    "group": "laptop12-stylus",
+    "title": "Framework Laptop 12 Stylus - Bubblegum",
+    "brand": "framework",
+    "categories": [
+      "accessories",
+      "parts"
+    ],
+    "price": 65,
+    "status": "available",
+    "stock": 23,
+    "images": [
+      "/catalog/systems/frapbr000g-1.jpg",
+      "/catalog/systems/frapbr000g-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12",
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/systems/frapbr000g-small.jpg"
+  },
+  {
+    "slug": "laptop12-stylus-frapbr000f",
+    "sku": "FRAPBR000F",
+    "group": "laptop12-stylus",
+    "title": "Framework Laptop 12 Stylus - Sage",
+    "brand": "framework",
+    "categories": [
+      "accessories",
+      "parts"
+    ],
+    "price": 65,
+    "status": "available",
+    "stock": 4,
+    "images": [
+      "/catalog/systems/frapbr000f-1.jpg",
+      "/catalog/systems/frapbr000f-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12",
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/systems/frapbr000f-small.jpg"
+  },
+  {
+    "slug": "laptop12-stylus-frapbr0002",
+    "sku": "FRAPBR0002",
+    "group": "laptop12-stylus",
+    "title": "Framework Laptop 12 Stylus - Gray",
+    "brand": "framework",
+    "categories": [
+      "accessories",
+      "parts"
+    ],
+    "price": 65,
+    "status": "available",
+    "stock": 21,
+    "images": [
+      "/catalog/systems/frapbr0002-1.jpg",
+      "/catalog/systems/frapbr0002-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12",
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/systems/frapbr0002-small.jpg"
+  },
+  {
+    "slug": "usb-a-2nd-gen-expansion-card",
+    "sku": "FRACDABZ01",
+    "group": "usb-a-2nd-gen-expansion-card",
+    "title": "USB-A (2nd Gen) Expansion Card - Aluminum - Silver",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 10,
+    "status": "available",
+    "stock": 38,
+    "images": [
+      "/catalog/systems/fracdabz01-1.png"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/fracdabz01-small.png",
+    "bestSeller": true,
+    "newProduct": true
+  },
+  {
+    "slug": "wisdpi-10g-ethernet-expansion-card",
+    "sku": "WPACDHWP01",
+    "group": "wisdpi-10g-ethernet-expansion-card",
+    "title": "WisdPi 10G Ethernet Expansion Card",
+    "brand": "wisdpi",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 109,
+    "status": "available",
+    "stock": 19,
+    "images": [
+      "/catalog/systems/wpacdhwp01-1.jpg"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/wpacdhwp01-small.jpg",
+    "bestSeller": true,
+    "newProduct": true
+  },
+  {
+    "slug": "usb-c-expansion-card",
+    "sku": "FRACCQ000F",
+    "group": "usb-c-expansion-card",
+    "title": "USB-C Expansion Card - Sage",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 10,
+    "status": "available",
+    "stock": 36,
+    "images": [
+      "/catalog/systems/fraccq000f-1.png",
+      "/catalog/systems/fraccq000f-2.png"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/fraccq000f-small.png",
+    "newProduct": true
+  },
+  {
+    "slug": "usb-c-expansion-card-fraccq000g",
+    "sku": "FRACCQ000G",
+    "group": "usb-c-expansion-card",
+    "title": "USB-C Expansion Card - Bubblegum",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 10,
+    "status": "available",
+    "stock": 17,
+    "images": [
+      "/catalog/systems/fraccq000g-1.png",
+      "/catalog/systems/fraccq000g-2.png"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/fraccq000g-small.png",
+    "newProduct": true
+  },
+  {
+    "slug": "usb-c-expansion-card-fraccq0001",
+    "sku": "FRACCQ0001",
+    "group": "usb-c-expansion-card",
+    "title": "USB-C Expansion Card - Black",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 10,
+    "status": "available",
+    "stock": 34,
+    "images": [
+      "/catalog/systems/fraccq0001-1.jpg",
+      "/catalog/systems/fraccq0001-2.png"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/fraccq0001-small.jpg"
+  },
+  {
+    "slug": "usb-c-expansion-card-fraccq0002",
+    "sku": "FRACCQ0002",
+    "group": "usb-c-expansion-card",
+    "title": "USB-C Expansion Card - Gray",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 10,
+    "status": "available",
+    "stock": 15,
+    "images": [
+      "/catalog/systems/fraccq0002-1.png",
+      "/catalog/systems/fraccq0002-2.png"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/fraccq0002-small.png"
+  },
+  {
+    "slug": "microsd-2nd-gen-expansion-card",
+    "sku": "FRACCVBZ01",
+    "group": "microsd-2nd-gen-expansion-card",
+    "title": "MicroSD (2nd Gen) Expansion Card",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 20,
+    "status": "available",
+    "stock": 32,
+    "images": [
+      "/catalog/systems/fraccvbz01-1.png",
+      "/catalog/systems/fraccvbz01-2.jpg"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/fraccvbz01-small.png"
+  },
+  {
+    "slug": "usb-c-expansion-card-fraccq0004",
+    "sku": "FRACCQ0004",
+    "group": "usb-c-expansion-card",
+    "title": "USB-C Expansion Card - Translucent",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 10,
+    "status": "available",
+    "stock": 13,
+    "images": [
+      "/catalog/systems/fraccq0004-1.jpg",
+      "/catalog/systems/fraccq0004-2.jpg"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/fraccq0004-small.jpg"
+  },
+  {
+    "slug": "usb-c-expansion-card-fraccq0009",
+    "sku": "FRACCQ0009",
+    "group": "usb-c-expansion-card",
+    "title": "USB-C Expansion Card - Translucent Purple",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 10,
+    "status": "available",
+    "stock": 30,
+    "images": [
+      "/catalog/systems/fraccq0009-1.jpg",
+      "/catalog/systems/fraccq0009-2.jpg"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/fraccq0009-small.jpg"
+  },
+  {
+    "slug": "usb-c-expansion-card-fraccq000c",
+    "sku": "FRACCQ000C",
+    "group": "usb-c-expansion-card",
+    "title": "USB-C Expansion Card - Translucent Orange",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 10,
+    "status": "available",
+    "stock": 11,
+    "images": [
+      "/catalog/systems/fraccq000c-1.jpg",
+      "/catalog/systems/fraccq000c-2.jpg"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/fraccq000c-small.jpg"
+  },
+  {
+    "slug": "usb-c-expansion-card-fraccq000d",
+    "sku": "FRACCQ000D",
+    "group": "usb-c-expansion-card",
+    "title": "USB-C Expansion Card - Translucent Green",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 10,
+    "status": "available",
+    "stock": 28,
+    "images": [
+      "/catalog/systems/fraccq000d-1.jpg",
+      "/catalog/systems/fraccq000d-2.jpg"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/fraccq000d-small.jpg"
+  },
+  {
+    "slug": "usb-c-expansion-card-fraccq0008",
+    "sku": "FRACCQ0008",
+    "group": "usb-c-expansion-card",
+    "title": "USB-C Expansion Card - Translucent Pink",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 10,
+    "status": "available",
+    "stock": 9,
+    "images": [
+      "/catalog/systems/fraccq0008-1.jpg",
+      "/catalog/systems/fraccq0008-2.jpg"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/fraccq0008-small.jpg"
+  },
+  {
+    "slug": "usb-c-expansion-card-fraccq000a",
+    "sku": "FRACCQ000A",
+    "group": "usb-c-expansion-card",
+    "title": "USB-C Expansion Card - Translucent Black",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 10,
+    "status": "available",
+    "stock": 26,
+    "images": [
+      "/catalog/systems/fraccq000a-1.jpg",
+      "/catalog/systems/fraccq000a-2.jpg"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/fraccq000a-small.jpg"
+  },
+  {
+    "slug": "sd-expansion-card",
+    "sku": "FRACCNBZ01",
+    "group": "sd-expansion-card",
+    "title": "SD Expansion Card - Silver",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 29,
+    "status": "available",
+    "stock": 7,
+    "images": [
+      "/catalog/systems/fraccnbz01-1.jpg",
+      "/catalog/systems/fraccnbz01-2.jpg"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/fraccnbz01-small.jpg"
+  },
+  {
+    "slug": "hdmi-expansion-card-3rd-gen",
+    "sku": "FRACCHBZ01-3",
+    "group": "hdmi-expansion-card-3rd-gen",
+    "title": "HDMI (3rd Gen) Expansion Card",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 20,
+    "status": "available",
+    "stock": 24,
+    "images": [
+      "/catalog/systems/fracchbz01-3-1.png",
+      "/catalog/systems/fracchbz01-3-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/fracchbz01-3-small.png"
+  },
+  {
+    "slug": "displayport-2nd-gen-expansion-card",
+    "sku": "FRACCDBZ01-2",
+    "group": "displayport-2nd-gen-expansion-card",
+    "title": "DisplayPort (2nd Gen) Expansion Card",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 20,
+    "status": "available",
+    "stock": 5,
+    "images": [
+      "/catalog/systems/fraccdbz01-2-1.png",
+      "/catalog/systems/fraccdbz01-2-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/fraccdbz01-2-small.png"
+  },
+  {
+    "slug": "audio-expansion-card",
+    "sku": "FRACCJBZ01",
+    "group": "audio-expansion-card",
+    "title": "Audio Expansion Card",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 20,
+    "status": "available",
+    "stock": 22,
+    "images": [
+      "/catalog/systems/fraccjbz01-1.png"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/fraccjbz01-small.png"
+  },
+  {
+    "slug": "usb-c-expansion-card-fracckbz01",
+    "sku": "FRACCKBZ01",
+    "group": "usb-c-expansion-card",
+    "title": "USB-C Expansion Card - Aluminum",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 10,
+    "status": "available",
+    "stock": 3,
+    "images": [
+      "/catalog/systems/fracckbz01-1.png",
+      "/catalog/systems/fracckbz01-2.png"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/fracckbz01-small.png"
+  },
+  {
+    "slug": "usb-c-expansion-card-fraccq0003",
+    "sku": "FRACCQ0003",
+    "group": "usb-c-expansion-card",
+    "title": "USB-C Expansion Card - Orange",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 10,
+    "status": "available",
+    "stock": 20,
+    "images": [
+      "/catalog/systems/fraccq0003-1.jpg",
+      "/catalog/systems/fraccq0003-2.jpg"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/fraccq0003-small.jpg"
+  },
+  {
+    "slug": "usb-c-expansion-card-fraccq0006",
+    "sku": "FRACCQ0006",
+    "group": "usb-c-expansion-card",
+    "title": "USB-C Expansion Card - Lavender",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 10,
+    "status": "available",
+    "stock": 37,
+    "images": [
+      "/catalog/systems/fraccq0006-1.jpg",
+      "/catalog/systems/fraccq0006-2.jpg"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/fraccq0006-small.jpg"
+  },
+  {
+    "slug": "usb-a-2nd-gen-expansion-card-fracddbz01",
+    "sku": "FRACDDBZ01",
+    "group": "usb-a-2nd-gen-expansion-card",
+    "title": "USB-A (2nd Gen) Expansion Card - Plastic - Black",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 10,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/fracddbz01-1.jpg",
+      "/catalog/systems/fracddbz01-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/systems/fracddbz01-small.jpg"
+  },
+  {
+    "slug": "usb-a-2nd-gen-expansion-card-fracddbz02",
+    "sku": "FRACDDBZ02",
+    "group": "usb-a-2nd-gen-expansion-card",
+    "title": "USB-A (2nd Gen) Expansion Card - Plastic - Gray",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 10,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/fracddbz02-1.png",
+      "/catalog/systems/fracddbz02-2.png"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/systems/fracddbz02-small.png"
+  },
+  {
+    "slug": "usb-a-2nd-gen-expansion-card-fracddbz06",
+    "sku": "FRACDDBZ06",
+    "group": "usb-a-2nd-gen-expansion-card",
+    "title": "USB-A (2nd Gen) Expansion Card - Plastic - Lavender",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 10,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/fracddbz06-1.png",
+      "/catalog/systems/fracddbz06-2.png"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/systems/fracddbz06-small.png"
+  },
+  {
+    "slug": "usb-a-2nd-gen-expansion-card-fracddbz0f",
+    "sku": "FRACDDBZ0F",
+    "group": "usb-a-2nd-gen-expansion-card",
+    "title": "USB-A (2nd Gen) Expansion Card - Plastic - Sage",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 10,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/fracddbz0f-1.png",
+      "/catalog/systems/fracddbz0f-2.png"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/systems/fracddbz0f-small.png"
+  },
+  {
+    "slug": "usb-a-2nd-gen-expansion-card-fracddbz0g",
+    "sku": "FRACDDBZ0G",
+    "group": "usb-a-2nd-gen-expansion-card",
+    "title": "USB-A (2nd Gen) Expansion Card - Plastic - Bubblegum",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 10,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/fracddbz0g-1.png",
+      "/catalog/systems/fracddbz0g-2.png"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/systems/fracddbz0g-small.png"
+  },
+  {
+    "slug": "usb-a-2nd-gen-expansion-card-fracdabz01-h",
+    "sku": "FRACDABZ01-H",
+    "group": "usb-a-2nd-gen-expansion-card",
+    "title": "USB-A (2nd Gen) Expansion Card - Aluminum - Graphite",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 10,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/fracdabz01-h-1.jpg"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/fracdabz01-h-small.jpg"
+  },
+  {
+    "slug": "framework-wireless-touchpad-keyboard-usb-a-adapter-expansion-card",
+    "sku": "FRAPCM0001",
+    "group": "framework-wireless-touchpad-keyboard-usb-a-adapter-expansion-card",
+    "title": "Framework Wireless Touchpad Keyboard USB-A Adapter Expansion Card",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 0,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/frapcm0001-1.jpg",
+      "/catalog/systems/frapcm0001-2.jpg"
+    ],
+    "compatibility": [
+      "keyboard"
+    ],
+    "thumbnail": "/catalog/systems/frapcm0001-small.jpg"
+  },
+  {
+    "slug": "hdmi-expansion-card-4th-gen",
+    "sku": "FRACDEBZ04",
+    "group": "hdmi-expansion-card-4th-gen",
+    "title": "HDMI (4th Gen) Expansion Card - Translucent",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 20,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/fracdebz04-1.jpg",
+      "/catalog/systems/fracdebz04-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/fracdebz04-small.jpg"
+  },
+  {
+    "slug": "microsd-2nd-gen-expansion-card-fraccvbz01-h",
+    "sku": "FRACCVBZ01-H",
+    "group": "microsd-2nd-gen-expansion-card",
+    "title": "MicroSD (2nd Gen) Expansion Card - Graphite",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 20,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/fraccvbz01-h-1.jpg",
+      "/catalog/systems/fraccvbz01-2.jpg"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/fraccvbz01-h-small.jpg"
+  },
+  {
+    "slug": "sd-expansion-card-fraccnbz01-h",
+    "sku": "FRACCNBZ01-H",
+    "group": "sd-expansion-card",
+    "title": "SD Expansion Card - Graphite",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 29,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/fraccnbz01-h-1.jpg"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/fraccnbz01-h-small.jpg"
+  },
+  {
+    "slug": "usb-c-expansion-card-fracckbz01-h",
+    "sku": "FRACCKBZ01-H",
+    "group": "usb-c-expansion-card",
+    "title": "USB-C Expansion Card - Aluminum - Graphite",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 10,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/fracckbz01-h-1.jpg",
+      "/catalog/systems/fracckbz01-h-2.jpg"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/fracckbz01-h-small.jpg"
+  },
+  {
+    "slug": "displayport-2nd-gen-expansion-card-fraccdbz01-h",
+    "sku": "FRACCDBZ01-H",
+    "group": "displayport-2nd-gen-expansion-card",
+    "title": "DisplayPort (2nd Gen) Expansion Card - Graphite",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 20,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/fraccdbz01-h-1.jpg"
+    ],
+    "compatibility": [
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/fraccdbz01-h-small.jpg"
+  },
+  {
+    "slug": "hdmi-expansion-card-3rd-gen-fracchbz01-h",
+    "sku": "FRACCHBZ01-H",
+    "group": "hdmi-expansion-card-3rd-gen",
+    "title": "HDMI (3rd Gen) Expansion Card - Graphite",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 20,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/fracchbz01-h-1.jpg"
+    ],
+    "compatibility": [
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/fracchbz01-h-small.jpg"
+  },
+  {
+    "slug": "storage-expansion-card-2nd-gen",
+    "sku": "FRACCFBZ02-2",
+    "group": "storage-expansion-card-2nd-gen",
+    "title": "250GB (2nd Gen) Expansion Card - Silver",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 50,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/fraccfbz02-2-1.png",
+      "/catalog/systems/fraccfbz02-2-2.jpg"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/fraccfbz02-2-small.png"
+  },
+  {
+    "slug": "ethernet-expansion-card",
+    "sku": "FRACCTBZ00",
+    "group": "ethernet-expansion-card",
+    "title": "Ethernet Expansion Card",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 45,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/fracctbz00-1.png",
+      "/catalog/systems/fracctbz00-2.png"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/fracctbz00-small.png"
+  },
+  {
+    "slug": "usb-a-expansion-card",
+    "sku": "FRACCABZ01",
+    "group": "usb-a-expansion-card",
+    "title": "USB-A Expansion Card",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 10,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/fraccabz01-1.png",
+      "/catalog/systems/fraccabz01-2.jpg"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/fraccabz01-small.png"
+  },
+  {
+    "slug": "storage-expansion-card",
+    "sku": "FRACCFBZ0A",
+    "group": "storage-expansion-card",
+    "title": "1TB (1st Gen) Expansion Card - Silver",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 140,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/fraccfbz0a-1.png",
+      "/catalog/systems/fraccfbz0a-2.jpg"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "previousPrice": 160,
+    "thumbnail": "/catalog/systems/fraccfbz0a-small.png"
+  },
+  {
+    "slug": "usb-c-expansion-card-fraccq0007",
+    "sku": "FRACCQ0007",
+    "group": "usb-c-expansion-card",
+    "title": "USB-C Expansion Card - Red",
+    "brand": "framework",
+    "categories": [
+      "expansion-cards"
+    ],
+    "price": 10,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/fraccq0007-1.jpg",
+      "/catalog/systems/fraccq0007-2.jpg"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/fraccq0007-small.jpg"
+  },
+  {
+    "slug": "wd-black-sn7100-nvme",
+    "sku": "FRANTJWD0D",
+    "group": "wd-black-sn7100-nvme",
+    "title": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 4TB",
+    "brand": "sandisk",
+    "categories": [
+      "memory-storage"
+    ],
+    "price": 979,
+    "status": "available",
+    "stock": 36,
+    "images": [
+      "/catalog/systems/frantjwd0d-1.jpg"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop13",
+      "laptop16"
+    ],
+    "bestSeller": true,
+    "newProduct": true
+  },
+  {
+    "slug": "wd-black-sn770m-nvme",
+    "sku": "FRANTAWD0B",
+    "group": "wd-black-sn770m-nvme",
+    "title": "SANDISK SN770M PCIe® 4.0 M.2 2230 - 2TB",
+    "brand": "sandisk",
+    "categories": [
+      "memory-storage"
+    ],
+    "price": 552,
+    "status": "available",
+    "stock": 17,
+    "images": [
+      "/catalog/systems/frantawd0b-1.jpg",
+      "/catalog/systems/frantawd0b-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/frantawd0b-small.jpg",
+    "bestSeller": true,
+    "newProduct": true
+  },
+  {
+    "slug": "wd-black-sn850x-nvme",
+    "sku": "FRANRYWD0B",
+    "group": "wd-black-sn850x-nvme",
+    "title": "SANDISK 850X PCIe® 4.0 M.2 2280 - 2TB",
+    "brand": "sandisk",
+    "categories": [
+      "memory-storage"
+    ],
+    "price": 699,
+    "status": "available",
+    "stock": 34,
+    "images": [
+      "/catalog/systems/franrywd0b-1.png"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop13",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/franrywd0b-small.png",
+    "newProduct": true
+  },
+  {
+    "slug": "wd-black-sn850x-nvme-franrywd0d",
+    "sku": "FRANRYWD0D",
+    "group": "wd-black-sn850x-nvme",
+    "title": "SANDISK 850X PCIe® 4.0 M.2 2280 - 4TB",
+    "brand": "sandisk",
+    "categories": [
+      "memory-storage"
+    ],
+    "price": 1325,
+    "status": "available",
+    "stock": 15,
+    "images": [
+      "/catalog/systems/franrywd0b-1.png"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop13",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/franrywd0b-small.png",
+    "newProduct": true
+  },
+  {
+    "slug": "ddr5-5600",
+    "sku": "FRANRM0001",
+    "group": "ddr5-5600",
+    "title": "DDR5-5600 - 8GB (1 x 8GB)",
+    "brand": "framework",
+    "categories": [
+      "memory-storage"
+    ],
+    "price": 179,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/franrm0001-1.png",
+      "/catalog/systems/franrm0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12",
+      "laptop13",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/franrm0001-small.png"
+  },
+  {
+    "slug": "ddr5-5600-franrm0001x2",
+    "sku": "FRANRM0001X2",
+    "group": "ddr5-5600",
+    "title": "DDR5-5600 - 16GB (2 x 8GB)",
+    "brand": "framework",
+    "categories": [
+      "memory-storage"
+    ],
+    "price": 358,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/franrm0001x2-1.jpg",
+      "/catalog/systems/franrm0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/franrm0001x2-small.jpg"
+  },
+  {
+    "slug": "ddr5-5600-franrm0002",
+    "sku": "FRANRM0002",
+    "group": "ddr5-5600",
+    "title": "DDR5-5600 - 16GB (1 x 16GB)",
+    "brand": "framework",
+    "categories": [
+      "memory-storage"
+    ],
+    "price": 305,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/franrm0001-1.png",
+      "/catalog/systems/franrm0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12",
+      "laptop13",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/franrm0001-small.png"
+  },
+  {
+    "slug": "ddr5-5600-franrm0002x2",
+    "sku": "FRANRM0002X2",
+    "group": "ddr5-5600",
+    "title": "DDR5-5600 - 32GB (2 x 16GB)",
+    "brand": "framework",
+    "categories": [
+      "memory-storage"
+    ],
+    "price": 610,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/franrm0001x2-1.jpg",
+      "/catalog/systems/franrm0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/franrm0001x2-small.jpg"
+  },
+  {
+    "slug": "ddr5-5600-franrm0003",
+    "sku": "FRANRM0003",
+    "group": "ddr5-5600",
+    "title": "DDR5-5600 - 32GB (1 x 32GB)",
+    "brand": "framework",
+    "categories": [
+      "memory-storage"
+    ],
+    "price": 600,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/franrm0001-1.png",
+      "/catalog/systems/franrm0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12",
+      "laptop13",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/franrm0001-small.png"
+  },
+  {
+    "slug": "ddr5-5600-franrm0004",
+    "sku": "FRANRM0004",
+    "group": "ddr5-5600",
+    "title": "DDR5-5600 - 48GB (1 x 48GB)",
+    "brand": "framework",
+    "categories": [
+      "memory-storage"
+    ],
+    "price": 1145,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/franrm0004-1.png",
+      "/catalog/systems/franrm0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12",
+      "laptop13",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/franrm0004-small.png"
+  },
+  {
+    "slug": "ddr5-5600-franrm0003x2",
+    "sku": "FRANRM0003X2",
+    "group": "ddr5-5600",
+    "title": "DDR5-5600 - 64GB (2 x 32GB)",
+    "brand": "framework",
+    "categories": [
+      "memory-storage"
+    ],
+    "price": 1200,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/franrm0001x2-1.jpg",
+      "/catalog/systems/franrm0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/franrm0001x2-small.jpg"
+  },
+  {
+    "slug": "ddr5-5600-franrm0004x2",
+    "sku": "FRANRM0004X2",
+    "group": "ddr5-5600",
+    "title": "DDR5-5600 - 96GB (2 x 48GB)",
+    "brand": "framework",
+    "categories": [
+      "memory-storage"
+    ],
+    "price": 2290,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/systems/franrm0004x2-1.jpg",
+      "/catalog/systems/franrm0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/systems/franrm0004x2-small.jpg"
+  }
+]

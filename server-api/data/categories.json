@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "laptops",
+    "name": "Framework Laptop",
+    "description": "Choose a pre-built laptop or assemble a DIY Edition. The keyboard, display, battery and mainboard can all be replaced."
+  },
+  {
+    "slug": "desktops",
+    "name": "Framework Desktop",
+    "description": "A compact computer built around an AMD Ryzen AI Max processor. Pick your memory, storage, ports and front panel."
+  },
+  {
+    "slug": "mainboards",
+    "name": "Mainboards",
+    "description": "Upgrade your machine without replacing the display, case or keyboard. Check your cooling and memory requirements before opening the case."
+  },
+  {
+    "slug": "accessories",
+    "name": "Accessories",
+    "description": "Find add-ons for your desk or your next trip. Check the model and size before ordering."
+  },
+  {
+    "slug": "expansion-cards",
+    "name": "Expansion Cards",
+    "description": "Slide this module into an open Expansion Card slot. To change it later, press the release button and pull the card straight out."
+  },
+  {
+    "slug": "memory-storage",
+    "name": "Memory & Storage",
+    "description": "Check the connector, module length and capacity against the specifications for your mainboard before installing."
+  },
+  {
+    "slug": "keyboards",
+    "name": "Keyboards",
+    "description": "Choose the layout printed on your keys and check the matching input cover or module for your computer."
+  },
+  {
+    "slug": "parts",
+    "name": "Parts",
+    "description": "Use the repair guide for your model to check the connector and mounting points. Power down your computer before replacing a component."
+  },
+  {
+    "slug": "customization",
+    "name": "Customization",
+    "description": "Change the look of your Framework device. Check the compatible models for the matching size and mounting points."
+  },
+  {
+    "slug": "tools",
+    "name": "Tools",
+    "description": "Keep the right tools nearby when working on your Framework system. Check the relevant guide before disassembly."
+  },
+  {
+    "slug": "software",
+    "name": "Software",
+    "description": "A digital operating system for installation on a compatible PC. This educational store does not issue activation keys."
+  },
+  {
+    "slug": "merch",
+    "name": "Merch",
+    "description": "Pick a color and check the item details before adding it to your bag."
+  }
+]

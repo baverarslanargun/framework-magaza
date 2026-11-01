@@ -1,0 +1,46 @@
+[
+  {
+    "slug": "framework",
+    "name": "Framework"
+  },
+  {
+    "slug": "intel",
+    "name": "Intel"
+  },
+  {
+    "slug": "amd",
+    "name": "AMD"
+  },
+  {
+    "slug": "nvidia",
+    "name": "NVIDIA"
+  },
+  {
+    "slug": "microsoft",
+    "name": "Microsoft"
+  },
+  {
+    "slug": "sandisk",
+    "name": "SanDisk"
+  },
+  {
+    "slug": "wisdpi",
+    "name": "WisdPi"
+  },
+  {
+    "slug": "cooler-master",
+    "name": "Cooler Master"
+  },
+  {
+    "slug": "noctua",
+    "name": "Noctua"
+  },
+  {
+    "slug": "deepcomputing",
+    "name": "DeepComputing"
+  },
+  {
+    "slug": "deskpi",
+    "name": "DeskPi"
+  }
+]
