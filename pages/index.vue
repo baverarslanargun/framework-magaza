@@ -1,10 +1,13 @@
 <script setup lang="ts">
-usePageMeta('Modüler bilgisayarlar ve parçalar', 'Framework modellerini inceleyin. Bilgisayarınızı seçin, yükseltin ve onarın.')
+usePageMeta(
+  'Modular laptops and desktop computers',
+  'Build, upgrade and repair your Framework computer. Explore laptops, desktops, keyboards and spare parts.',
+  '/home/keyboard.avif',
+)
 </script>
 
 <template>
   <main>
-    <h1>Framework</h1>
-    <p>Bilgisayarınızı seçin, yükseltin ve onarın.</p>
+    <HomeHero />
   </main>
 </template>
