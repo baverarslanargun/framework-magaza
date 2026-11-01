@@ -1,0 +1,4868 @@
+[
+  {
+    "slug": "power-adapter-240w",
+    "sku": "FRAKMX000F",
+    "group": "power-adapter-240w",
+    "title": "Power Adapter - 240W - EU/KR",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 120,
+    "status": "available",
+    "stock": 9,
+    "images": [
+      "/catalog/parts/frakmx000f-1.jpg",
+      "/catalog/parts/frakmx000f-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frakmx000f-small.jpg",
+    "bestSeller": true,
+    "newProduct": true
+  },
+  {
+    "slug": "power-adapter-240w-frakmx000g",
+    "sku": "FRAKMX000G",
+    "group": "power-adapter-240w",
+    "title": "Power Adapter - 240W - UK/IE/HK/SG",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 120,
+    "status": "available",
+    "stock": 26,
+    "images": [
+      "/catalog/parts/frakmx000f-1.jpg",
+      "/catalog/parts/frakmx000g-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frakmx000f-small.jpg",
+    "bestSeller": true,
+    "newProduct": true
+  },
+  {
+    "slug": "laptop16-graphics-module-nvidia-geforce-rtx-5070",
+    "sku": "FRAKMQ0002",
+    "group": "laptop16-graphics-module-nvidia-geforce-rtx-5070",
+    "title": "Framework Laptop 16 Graphics Module (NVIDIA® GeForce RTX™ 5070) - 12GB",
+    "brand": "nvidia",
+    "categories": [
+      "parts"
+    ],
+    "price": 1329,
+    "status": "available",
+    "stock": 7,
+    "images": [
+      "/catalog/parts/frakmq0002-1.jpg",
+      "/catalog/parts/frakmq0002-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frakmq0002-small.jpg",
+    "newProduct": true
+  },
+  {
+    "slug": "laptop13pro-speaker-kit",
+    "sku": "FRANKG0001",
+    "group": "laptop13pro-speaker-kit",
+    "title": "Framework Laptop 13 Pro Speaker Kit",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 20,
+    "status": "available",
+    "stock": 24,
+    "images": [
+      "/catalog/parts/frankg0001-1.jpg"
+    ],
+    "compatibility": [
+      "laptop13pro"
+    ],
+    "thumbnail": "/catalog/parts/frankg0001-small.jpg",
+    "bundle": true,
+    "newProduct": true
+  },
+  {
+    "slug": "laptop13pro-display-kit",
+    "sku": "FRANHY0001",
+    "group": "laptop13pro-display-kit",
+    "title": "Framework Laptop 13 Pro Touchscreen Display Kit - 2.8K",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 335,
+    "status": "available",
+    "stock": 5,
+    "images": [
+      "/catalog/parts/franhy0001-1.jpg",
+      "/catalog/parts/franhy0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "thumbnail": "/catalog/parts/franhy0001-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "framework-laptop-16-interposer-door",
+    "sku": "FRAGMM0001",
+    "group": "framework-laptop-16-interposer-door",
+    "title": "Framework Laptop 16 Interposer Door",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 10,
+    "status": "available",
+    "stock": 22,
+    "images": [
+      "/catalog/parts/fragmm0001-1.jpg",
+      "/catalog/parts/fragmm0001-2.jpg",
+      "/catalog/parts/framework-laptop-16-interposer-door-view-0.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/fragmm0001-small.jpg"
+  },
+  {
+    "slug": "16-display-kit",
+    "sku": "FRAKKM0001",
+    "group": "16-display-kit",
+    "title": "Framework Laptop 16 Display Kit (2nd Gen)",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 309,
+    "status": "available",
+    "stock": 3,
+    "images": [
+      "/catalog/parts/frakkm0001-1.jpg",
+      "/catalog/parts/frakkm0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frakkm0001-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "16-graphics-module-amd-radeon-rx-7700s",
+    "sku": "FRAKMB0004",
+    "group": "16-graphics-module-amd-radeon-rx-7700s",
+    "title": "Framework Laptop 16 Graphics Module (AMD Radeon™ RX 7700S) (2nd Gen)",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 499,
+    "status": "available",
+    "stock": 20,
+    "images": [
+      "/catalog/parts/frakmb0004-1.jpg",
+      "/catalog/parts/frakmb0004-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frakmb0004-small.jpg"
+  },
+  {
+    "slug": "laptop16-graphics-module-nvidia-geforce-rtx-5070-frakmq0001",
+    "sku": "FRAKMQ0001",
+    "group": "laptop16-graphics-module-nvidia-geforce-rtx-5070",
+    "title": "Framework Laptop 16 Graphics Module (NVIDIA® GeForce RTX™ 5070) - 8GB",
+    "brand": "nvidia",
+    "categories": [
+      "parts"
+    ],
+    "price": 779,
+    "status": "available",
+    "stock": 37,
+    "images": [
+      "/catalog/parts/frakmq0001-1.jpg",
+      "/catalog/parts/frakmq0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frakmq0001-small.jpg"
+  },
+  {
+    "slug": "16-graphics-module-cover",
+    "sku": "FRAKKW0001",
+    "group": "16-graphics-module-cover",
+    "title": "Framework Laptop 16 Graphics Module Cover (2nd Gen)",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 55,
+    "status": "available",
+    "stock": 18,
+    "images": [
+      "/catalog/parts/frakkw0001-1.jpg",
+      "/catalog/parts/frakkw0001-2.jpg",
+      "/catalog/parts/16-graphics-module-cover-view-0.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frakkw0001-small.jpg"
+  },
+  {
+    "slug": "16-heatsink-amd-ryzen-7040-series",
+    "sku": "FRAKKQ0001",
+    "group": "16-heatsink-amd-ryzen-7040-series",
+    "title": "Framework Laptop 16 Heatsink (AMD Ryzen™ AI 300 Series)",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 65,
+    "status": "available",
+    "stock": 35,
+    "images": [
+      "/catalog/parts/frakkq0001-1.jpg",
+      "/catalog/parts/frakkq0001-2.jpg",
+      "/catalog/parts/frakmf0001-1.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frakkq0001-small.jpg"
+  },
+  {
+    "slug": "16-top-cover-kit",
+    "sku": "FRAKKG0001",
+    "group": "16-top-cover-kit",
+    "title": "Framework Laptop 16 Top Cover Kit (2nd Gen)",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 155,
+    "status": "available",
+    "stock": 16,
+    "images": [
+      "/catalog/parts/frakkg0001-1.jpg",
+      "/catalog/parts/frakkg0001-2.jpg",
+      "/catalog/parts/frakmj0001-1.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frakkg0001-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "ptm7958-thermal-pad",
+    "sku": "FRAKJC0001",
+    "group": "ptm7958-thermal-pad",
+    "title": "PTM7958 Thermal Pad - Size C",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 4,
+    "status": "available",
+    "stock": 33,
+    "images": [
+      "/catalog/parts/frakjc0001-1.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frakjc0001-small.jpg"
+  },
+  {
+    "slug": "ptm7958-thermal-pad-frantg0001",
+    "sku": "FRANTG0001",
+    "group": "ptm7958-thermal-pad",
+    "title": "PTM7958 Thermal Pad - Size D",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 6,
+    "status": "available",
+    "stock": 14,
+    "images": [
+      "/catalog/parts/frantg0001-1.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frantg0001-small.jpg"
+  },
+  {
+    "slug": "16-graphics-module-fan",
+    "sku": "FRAKKT0001",
+    "group": "16-graphics-module-fan",
+    "title": "Framework Laptop 16 Graphics Module Left Fan (2nd Gen)",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 32,
+    "status": "available",
+    "stock": 31,
+    "images": [
+      "/catalog/parts/frakkt0001-1.jpg",
+      "/catalog/parts/frakkt0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ]
+  },
+  {
+    "slug": "16-graphics-module-fan-frakkr0001",
+    "sku": "FRAKKR0001",
+    "group": "16-graphics-module-fan",
+    "title": "Framework Laptop 16 Graphics Module Right Fan (2nd Gen)",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 32,
+    "status": "available",
+    "stock": 12,
+    "images": [
+      "/catalog/parts/frakkr0001-1.jpg",
+      "/catalog/parts/frakkt0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ]
+  },
+  {
+    "slug": "framework-desktop-heatsink",
+    "sku": "FRAMBQ0001",
+    "group": "framework-desktop-heatsink",
+    "title": "Framework Desktop Heatsink",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 65,
+    "status": "available",
+    "stock": 29,
+    "images": [
+      "/catalog/parts/frambq0001-1.jpg",
+      "/catalog/parts/frambq0001-2.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/frambq0001-small.jpg"
+  },
+  {
+    "slug": "laptop12-antenna-kit",
+    "sku": "FRAPBQ0001",
+    "group": "laptop12-antenna-kit",
+    "title": "Framework Laptop 12 Antenna Kit",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 18,
+    "status": "available",
+    "stock": 10,
+    "images": [
+      "/catalog/parts/frapbq0001-1.jpg",
+      "/catalog/parts/frapbq0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapbq0001-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "laptop12-audio-board",
+    "sku": "FRAPBP0001",
+    "group": "laptop12-audio-board",
+    "title": "Framework Laptop 12 Audio Board",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 15,
+    "status": "available",
+    "stock": 27,
+    "images": [
+      "/catalog/parts/frapbp0001-1.jpg",
+      "/catalog/parts/frapbp0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapbp0001-small.jpg"
+  },
+  {
+    "slug": "laptop12-battery-50wh",
+    "sku": "FRANDZGT01",
+    "group": "laptop12-battery-50wh",
+    "title": "Framework Laptop 12 Battery - 50Wh",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 55,
+    "status": "available",
+    "stock": 8,
+    "images": [
+      "/catalog/parts/frandzgt01-1.jpg",
+      "/catalog/parts/frandzgt01-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frandzgt01-small.jpg"
+  },
+  {
+    "slug": "laptop12-fastener-kit",
+    "sku": "FRAPBJ0001",
+    "group": "laptop12-fastener-kit",
+    "title": "Framework Laptop 12 Fastener Kit",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 10,
+    "status": "available",
+    "stock": 25,
+    "images": [
+      "/catalog/parts/frapbj0001-1.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapbj0001-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "laptop12-power-button-board",
+    "sku": "FRAPBF0001",
+    "group": "laptop12-power-button-board",
+    "title": "Framework Laptop 12 Power Button Board",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 15,
+    "status": "available",
+    "stock": 6,
+    "images": [
+      "/catalog/parts/frapbf0001-1.jpg",
+      "/catalog/parts/frapbf0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapbf0001-small.jpg"
+  },
+  {
+    "slug": "laptop12-ssd-clip",
+    "sku": "FRAPAT0001",
+    "group": "laptop12-ssd-clip",
+    "title": "Framework Laptop 12 SSD Clip",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 6,
+    "status": "available",
+    "stock": 23,
+    "images": [
+      "/catalog/parts/frapat0001-1.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapat0001-small.jpg"
+  },
+  {
+    "slug": "laptop12-speaker-kit",
+    "sku": "FRAPBB0001",
+    "group": "laptop12-speaker-kit",
+    "title": "Framework Laptop 12 Speaker Kit",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 20,
+    "status": "available",
+    "stock": 4,
+    "images": [
+      "/catalog/parts/frapbb0001-1.jpg",
+      "/catalog/parts/frapbb0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapbb0001-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "laptop12-stylus-tip-pack",
+    "sku": "FRAPBW0001",
+    "group": "laptop12-stylus-tip-pack",
+    "title": "Framework Laptop 12 Stylus Tip Pack",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 14,
+    "status": "available",
+    "stock": 21,
+    "images": [
+      "/catalog/parts/frapbw0001-1.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapbw0001-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "laptop12-top-cover-kit",
+    "sku": "FRAPBE0001",
+    "group": "laptop12-top-cover-kit",
+    "title": "Framework Laptop 12 Top Cover Kit - Black",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 55,
+    "status": "available",
+    "stock": 38,
+    "images": [
+      "/catalog/parts/frapbe0001-1.jpg",
+      "/catalog/parts/frapbe0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapbe0001-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "laptop12-webcam-cable",
+    "sku": "FRAPAM0001",
+    "group": "laptop12-webcam-cable",
+    "title": "Framework Laptop 12 Webcam Cable",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 18,
+    "status": "available",
+    "stock": 19,
+    "images": [
+      "/catalog/parts/frapam0001-1.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapam0001-small.jpg"
+  },
+  {
+    "slug": "laptop12-edp-cable",
+    "sku": "FRAPAP0001",
+    "group": "laptop12-edp-cable",
+    "title": "Framework Laptop 12 eDP Cable",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 20,
+    "status": "available",
+    "stock": 36,
+    "images": [
+      "/catalog/parts/frapap0001-1.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapap0001-small.jpg"
+  },
+  {
+    "slug": "laptop12-bottom-cover-kit",
+    "sku": "FRAPBD000F",
+    "group": "laptop12-bottom-cover-kit",
+    "title": "Framework Laptop 12 Bottom Cover Kit - Sage",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 55,
+    "status": "available",
+    "stock": 17,
+    "images": [
+      "/catalog/parts/frapbd000f-1.jpg",
+      "/catalog/parts/frapbd000f-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapbd000f-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "laptop12-display-cover",
+    "sku": "FRAPBT0001",
+    "group": "laptop12-display-cover",
+    "title": "Framework Laptop 12 Display Cover - Black",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 15,
+    "status": "available",
+    "stock": 34,
+    "images": [
+      "/catalog/parts/frapbt0001-1.jpg",
+      "/catalog/parts/frapbt0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapbt0001-small.jpg"
+  },
+  {
+    "slug": "laptop12-display-kit",
+    "sku": "FRAPBA0001",
+    "group": "laptop12-display-kit",
+    "title": "Framework Laptop 12 Display Kit",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 169,
+    "status": "available",
+    "stock": 15,
+    "images": [
+      "/catalog/parts/frapba0001-1.jpg",
+      "/catalog/parts/frapba0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapba0001-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "framework-laptop-12-fan",
+    "sku": "FRAPCB0001",
+    "group": "framework-laptop-12-fan",
+    "title": "Framework Laptop 12 Fan",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 20,
+    "status": "available",
+    "stock": 32,
+    "images": [
+      "/catalog/parts/frapcb0001-1.jpg",
+      "/catalog/parts/frapcb0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapcb0001-small.jpg"
+  },
+  {
+    "slug": "framework-laptop-12-heatsink",
+    "sku": "FRAPCA0001",
+    "group": "framework-laptop-12-heatsink",
+    "title": "Framework Laptop 12 Heatsink (13th Gen Intel® Core™)",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 20,
+    "status": "available",
+    "stock": 13,
+    "images": [
+      "/catalog/parts/frapca0001-1.jpg",
+      "/catalog/parts/frapca0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapca0001-small.jpg"
+  },
+  {
+    "slug": "laptop12-hinge-kit",
+    "sku": "FRAPBH0001",
+    "group": "laptop12-hinge-kit",
+    "title": "Framework Laptop 12 Hinge Kit - Black System",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 32,
+    "status": "available",
+    "stock": 30,
+    "images": [
+      "/catalog/parts/frapbh0001-1.jpg",
+      "/catalog/parts/frapbh0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapbh0001-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "laptop12-top-cover-kit-frapbe0006",
+    "sku": "FRAPBE0006",
+    "group": "laptop12-top-cover-kit",
+    "title": "Framework Laptop 12 Top Cover Kit - Lavender",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 55,
+    "status": "available",
+    "stock": 11,
+    "images": [
+      "/catalog/parts/frapbe0006-1.jpg",
+      "/catalog/parts/frapbe0006-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapbe0006-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "laptop12-touchpad-kit",
+    "sku": "FRAPBG0002",
+    "group": "laptop12-touchpad-kit",
+    "title": "Framework Laptop 12 Touchpad Kit - Gray (1st Gen)",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 32,
+    "status": "available",
+    "stock": 28,
+    "images": [
+      "/catalog/parts/frapbg0002-1.jpg",
+      "/catalog/parts/frapbg0002-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "previousPrice": 45,
+    "thumbnail": "/catalog/parts/frapbg0002-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "laptop12-bottom-cover-kit-frapbd0002",
+    "sku": "FRAPBD0002",
+    "group": "laptop12-bottom-cover-kit",
+    "title": "Framework Laptop 12 Bottom Cover Kit - Gray",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 55,
+    "status": "available",
+    "stock": 9,
+    "images": [
+      "/catalog/parts/frapbd0002-1.jpg",
+      "/catalog/parts/frapbd0002-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapbd0002-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "laptop12-display-cover-frapbt000g",
+    "sku": "FRAPBT000G",
+    "group": "laptop12-display-cover",
+    "title": "Framework Laptop 12 Display Cover - Bubblegum",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 15,
+    "status": "available",
+    "stock": 26,
+    "images": [
+      "/catalog/parts/frapbt000g-1.jpg",
+      "/catalog/parts/frapbt0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapbt000g-small.jpg"
+  },
+  {
+    "slug": "laptop12-hinge-kit-frapbh0006",
+    "sku": "FRAPBH0006",
+    "group": "laptop12-hinge-kit",
+    "title": "Framework Laptop 12 Hinge Kit - Lavender System",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 32,
+    "status": "available",
+    "stock": 7,
+    "images": [
+      "/catalog/parts/frapbh0006-1.jpg",
+      "/catalog/parts/frapbh0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapbh0006-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "laptop12-top-cover-kit-frapbe0002",
+    "sku": "FRAPBE0002",
+    "group": "laptop12-top-cover-kit",
+    "title": "Framework Laptop 12 Top Cover Kit - Gray",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 55,
+    "status": "available",
+    "stock": 24,
+    "images": [
+      "/catalog/parts/frapbe0002-1.jpg",
+      "/catalog/parts/frapbe0002-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapbe0002-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "laptop12-touchpad-kit-frapbg0006",
+    "sku": "FRAPBG0006",
+    "group": "laptop12-touchpad-kit",
+    "title": "Framework Laptop 12 Touchpad Kit - Lavender (1st Gen)",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 45,
+    "status": "available",
+    "stock": 5,
+    "images": [
+      "/catalog/parts/frapbg0006-1.jpg",
+      "/catalog/parts/frapbg0002-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapbg0006-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "ptm7958-thermal-pad-frapae0001",
+    "sku": "FRAPAE0001",
+    "group": "ptm7958-thermal-pad",
+    "title": "PTM7958 Thermal Pad - Size B",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 6,
+    "status": "available",
+    "stock": 22,
+    "images": [
+      "/catalog/parts/frapae0001-1.jpg"
+    ],
+    "compatibility": [
+      "laptop12",
+      "laptop13"
+    ],
+    "thumbnail": "/catalog/parts/frapae0001-small.jpg"
+  },
+  {
+    "slug": "laptop12-bottom-cover-kit-frapbd0001",
+    "sku": "FRAPBD0001",
+    "group": "laptop12-bottom-cover-kit",
+    "title": "Framework Laptop 12 Bottom Cover Kit - Black",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 55,
+    "status": "available",
+    "stock": 3,
+    "images": [
+      "/catalog/parts/frapbd0001-1.jpg",
+      "/catalog/parts/frapbd0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapbd0001-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "laptop12-display-cover-frapbt000f",
+    "sku": "FRAPBT000F",
+    "group": "laptop12-display-cover",
+    "title": "Framework Laptop 12 Display Cover - Sage",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 15,
+    "status": "available",
+    "stock": 20,
+    "images": [
+      "/catalog/parts/frapbt000f-1.jpg",
+      "/catalog/parts/frapbt0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapbt000f-small.jpg"
+  },
+  {
+    "slug": "laptop12-hinge-kit-frapbh000g",
+    "sku": "FRAPBH000G",
+    "group": "laptop12-hinge-kit",
+    "title": "Framework Laptop 12 Hinge Kit - Bubblegum System",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 32,
+    "status": "available",
+    "stock": 37,
+    "images": [
+      "/catalog/parts/frapbh000g-1.jpg",
+      "/catalog/parts/frapbh0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapbh000g-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "laptop12-top-cover-kit-frapbe000g",
+    "sku": "FRAPBE000G",
+    "group": "laptop12-top-cover-kit",
+    "title": "Framework Laptop 12 Top Cover Kit - Bubblegum",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 55,
+    "status": "available",
+    "stock": 18,
+    "images": [
+      "/catalog/parts/frapbe000g-1.jpg",
+      "/catalog/parts/frapbe000g-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapbe000g-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "laptop12-bottom-cover-kit-frapbd0006",
+    "sku": "FRAPBD0006",
+    "group": "laptop12-bottom-cover-kit",
+    "title": "Framework Laptop 12 Bottom Cover Kit - Lavender",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 55,
+    "status": "available",
+    "stock": 35,
+    "images": [
+      "/catalog/parts/frapbd0006-1.jpg",
+      "/catalog/parts/frapbd0006-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapbd0006-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "laptop12-display-cover-frapbt0002",
+    "sku": "FRAPBT0002",
+    "group": "laptop12-display-cover",
+    "title": "Framework Laptop 12 Display Cover - Gray",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 15,
+    "status": "available",
+    "stock": 16,
+    "images": [
+      "/catalog/parts/frapbt0002-1.jpg",
+      "/catalog/parts/frapbt0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapbt0002-small.jpg"
+  },
+  {
+    "slug": "laptop12-hinge-kit-frapbh000f",
+    "sku": "FRAPBH000F",
+    "group": "laptop12-hinge-kit",
+    "title": "Framework Laptop 12 Hinge Kit - Sage System",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 32,
+    "status": "available",
+    "stock": 33,
+    "images": [
+      "/catalog/parts/frapbh000f-1.jpg",
+      "/catalog/parts/frapbh0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapbh000f-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "laptop12-top-cover-kit-frapbe000f",
+    "sku": "FRAPBE000F",
+    "group": "laptop12-top-cover-kit",
+    "title": "Framework Laptop 12 Top Cover Kit - Sage",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 55,
+    "status": "available",
+    "stock": 14,
+    "images": [
+      "/catalog/parts/frapbe000f-1.jpg",
+      "/catalog/parts/frapbe000f-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapbe000f-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "webcam-module",
+    "sku": "FRAPAB0001",
+    "group": "webcam-module",
+    "title": "Framework Laptop 12 Webcam Module",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 45,
+    "status": "available",
+    "stock": 31,
+    "images": [
+      "/catalog/parts/frapab0001-1.jpg",
+      "/catalog/parts/frapab0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapab0001-small.jpg"
+  },
+  {
+    "slug": "laptop12-bottom-cover-kit-frapbd000g",
+    "sku": "FRAPBD000G",
+    "group": "laptop12-bottom-cover-kit",
+    "title": "Framework Laptop 12 Bottom Cover Kit - Bubblegum",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 55,
+    "status": "available",
+    "stock": 12,
+    "images": [
+      "/catalog/parts/frapbd000g-1.jpg",
+      "/catalog/parts/frapbd000g-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapbd000g-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "laptop12-display-cover-frapbt0006",
+    "sku": "FRAPBT0006",
+    "group": "laptop12-display-cover",
+    "title": "Framework Laptop 12 Display Cover - Lavender",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 15,
+    "status": "available",
+    "stock": 29,
+    "images": [
+      "/catalog/parts/frapbt0006-1.jpg",
+      "/catalog/parts/frapbt0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapbt0006-small.jpg"
+  },
+  {
+    "slug": "laptop12-hinge-kit-frapbh0002",
+    "sku": "FRAPBH0002",
+    "group": "laptop12-hinge-kit",
+    "title": "Framework Laptop 12 Hinge Kit - Gray System",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 32,
+    "status": "available",
+    "stock": 10,
+    "images": [
+      "/catalog/parts/frapbh0002-1.jpg",
+      "/catalog/parts/frapbh0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapbh0002-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "laptop12-stylus-battery",
+    "sku": "FRAPBY0002",
+    "group": "laptop12-stylus-battery",
+    "title": "Framework Laptop 12 Stylus Battery - Gray",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 20,
+    "status": "available",
+    "stock": 27,
+    "images": [
+      "/catalog/parts/frapby0002-1.jpg",
+      "/catalog/parts/frapby0002-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapby0002-small.jpg"
+  },
+  {
+    "slug": "16-mid-plate-kit",
+    "sku": "FRAKMK0001",
+    "group": "16-mid-plate-kit",
+    "title": "Framework Laptop 16 Mid Plate Kit",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 109,
+    "status": "available",
+    "stock": 8,
+    "images": [
+      "/catalog/parts/frakmk0001-1.jpg",
+      "/catalog/parts/frakmk0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frakmk0001-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "deskpi-rackmate-10-inch-2u-mini-itx-shelf",
+    "sku": "FRAMDC0001",
+    "group": "deskpi-rackmate-10-inch-2u-mini-itx-shelf",
+    "title": "DeskPi RackMate 10-inch 2U Mini-ITX Shelf",
+    "brand": "deskpi",
+    "categories": [
+      "parts"
+    ],
+    "price": 40,
+    "status": "available",
+    "stock": 25,
+    "images": [
+      "/catalog/parts/framdc0001-1.jpg",
+      "/catalog/parts/framdc0001-2.jpg",
+      "/catalog/parts/deskpi-rackmate-10-inch-2u-mini-itx-shelf-view-2.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/framdc0001-small.jpg"
+  },
+  {
+    "slug": "desktop-antenna-module",
+    "sku": "FRAMCW0001",
+    "group": "desktop-antenna-module",
+    "title": "Framework Desktop Antenna Module",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 20,
+    "status": "available",
+    "stock": 6,
+    "images": [
+      "/catalog/parts/framcw0001-1.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/framcw0001-small.jpg"
+  },
+  {
+    "slug": "desktop-case",
+    "sku": "FRAMBK0001",
+    "group": "desktop-case",
+    "title": "Framework Desktop Case",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 149,
+    "status": "available",
+    "stock": 23,
+    "images": [
+      "/catalog/parts/frambk0001-1.jpg",
+      "/catalog/parts/frambk0001-2.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/frambk0001-small.jpg"
+  },
+  {
+    "slug": "desktop-expansion-card-interface-kit",
+    "sku": "FRAMBN0001",
+    "group": "desktop-expansion-card-interface-kit",
+    "title": "Framework Desktop Expansion Card Interface Kit",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 55,
+    "status": "available",
+    "stock": 4,
+    "images": [
+      "/catalog/parts/frambn0001-1.jpg",
+      "/catalog/parts/frambn0001-2.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/frambn0001-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "desktop-fastener-kit",
+    "sku": "FRAMBP0001",
+    "group": "desktop-fastener-kit",
+    "title": "Framework Desktop Fastener Kit",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 32,
+    "status": "available",
+    "stock": 21,
+    "images": [
+      "/catalog/parts/frambp0001-1.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/frambp0001-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "desktop-front-panel-frame",
+    "sku": "FRAMCX0001",
+    "group": "desktop-front-panel-frame",
+    "title": "Framework Desktop Front Panel Frame",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 20,
+    "status": "available",
+    "stock": 38,
+    "images": [
+      "/catalog/parts/framcx0001-1.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/framcx0001-small.jpg"
+  },
+  {
+    "slug": "framework-desktop-power-button-board",
+    "sku": "FRAMEB0001",
+    "group": "framework-desktop-power-button-board",
+    "title": "Framework Desktop Power Button Board",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 18,
+    "status": "available",
+    "stock": 19,
+    "images": [
+      "/catalog/parts/frameb0001-1.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/frameb0001-small.jpg"
+  },
+  {
+    "slug": "desktop-power-supply-400w",
+    "sku": "FRAMBH0001",
+    "group": "desktop-power-supply-400w",
+    "title": "Framework Desktop Power Supply - 400W",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 149,
+    "status": "available",
+    "stock": 36,
+    "images": [
+      "/catalog/parts/frambh0001-1.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/frambh0001-small.jpg"
+  },
+  {
+    "slug": "desktop-right-panel-black",
+    "sku": "FRAMBW0001",
+    "group": "desktop-right-panel-black",
+    "title": "Framework Desktop Right Panel - Black",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 20,
+    "status": "available",
+    "stock": 17,
+    "images": [
+      "/catalog/parts/frambw0001-1.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/frambw0001-small.jpg"
+  },
+  {
+    "slug": "desktop-cooler-master-cpu-fan",
+    "sku": "FRAMCR0002",
+    "group": "desktop-cooler-master-cpu-fan",
+    "title": "Cooler Master - Mobius 120p ARGB",
+    "brand": "cooler-master",
+    "categories": [
+      "parts"
+    ],
+    "price": 45,
+    "status": "available",
+    "stock": 34,
+    "images": [
+      "/catalog/parts/framcr0002-1.jpg",
+      "/catalog/parts/framcr0002-2.jpg",
+      "/catalog/parts/desktop-cooler-master-cpu-fan-view-0.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/framcr0002-small.jpg"
+  },
+  {
+    "slug": "desktop-noctua-cpu-fan",
+    "sku": "FRAMBX0002",
+    "group": "desktop-noctua-cpu-fan",
+    "title": "Noctua - NF-A12x25 HS-PWM",
+    "brand": "noctua",
+    "categories": [
+      "parts"
+    ],
+    "price": 45,
+    "status": "available",
+    "stock": 15,
+    "images": [
+      "/catalog/parts/frambx0002-1.jpg",
+      "/catalog/parts/frambx0002-2.jpg",
+      "/catalog/parts/desktop-noctua-cpu-fan-view-0.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/frambx0002-small.jpg"
+  },
+  {
+    "slug": "desktop-120-fan-mounting-kit",
+    "sku": "FRAMCT0002",
+    "group": "desktop-120-fan-mounting-kit",
+    "title": "CPU Fan Mounting Kit - 120mm",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 12,
+    "status": "available",
+    "stock": 32,
+    "images": [
+      "/catalog/parts/framct0002-1.jpg",
+      "/catalog/systems/framework-desktop-mainboard-amd-ryzen-ai-max-pro-400-series-fan-view-2.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/framct0002-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "desktop-left-panel",
+    "sku": "FRAMBV0001",
+    "group": "desktop-left-panel",
+    "title": "Left Panel - Black",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 20,
+    "status": "available",
+    "stock": 13,
+    "images": [
+      "/catalog/parts/frambv0001-1.jpg",
+      "/catalog/parts/frambv0001-2.jpg",
+      "/catalog/parts/desktop-left-panel-view-0.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/frambv0001-small.jpg"
+  },
+  {
+    "slug": "ptm7958-thermal-pad-framcz0001",
+    "sku": "FRAMCZ0001",
+    "group": "ptm7958-thermal-pad",
+    "title": "PTM7958 Thermal Pad - Size A",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 10,
+    "status": "available",
+    "stock": 30,
+    "images": [
+      "/catalog/parts/framcz0001-1.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/framcz0001-small.jpg"
+  },
+  {
+    "slug": "desktop-cooler-master-cpu-fan-frambs0002",
+    "sku": "FRAMBS0002",
+    "group": "desktop-cooler-master-cpu-fan",
+    "title": "Cooler Master - Mobius 120",
+    "brand": "cooler-master",
+    "categories": [
+      "parts"
+    ],
+    "price": 32,
+    "status": "available",
+    "stock": 11,
+    "images": [
+      "/catalog/parts/frambs0002-1.jpg",
+      "/catalog/parts/frambs0002-2.jpg",
+      "/catalog/parts/desktop-cooler-master-cpu-fan-view-0.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/frambs0002-small.jpg"
+  },
+  {
+    "slug": "desktop-left-panel-frambv0004",
+    "sku": "FRAMBV0004",
+    "group": "desktop-left-panel",
+    "title": "Left Panel - Translucent",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 65,
+    "status": "available",
+    "stock": 28,
+    "images": [
+      "/catalog/parts/frambv0004-1.jpg",
+      "/catalog/parts/framcr0002-2.jpg",
+      "/catalog/parts/desktop-left-panel-view-0.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/frambv0004-small.jpg"
+  },
+  {
+    "slug": "camera-cable",
+    "sku": "FRANCW0001",
+    "group": "camera-cable",
+    "title": "Framework Laptop 13 Webcam Cable",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 18,
+    "status": "available",
+    "stock": 9,
+    "images": [
+      "/catalog/parts/francw0001-1.jpg"
+    ],
+    "compatibility": [
+      "laptop13"
+    ],
+    "thumbnail": "/catalog/parts/francw0001-small.jpg"
+  },
+  {
+    "slug": "amd-rz717-wi-fi-7",
+    "sku": "FRANTN0001",
+    "group": "amd-rz717-wi-fi-7",
+    "title": "AMD RZ717 Wi-Fi 7",
+    "brand": "amd",
+    "categories": [
+      "parts"
+    ],
+    "price": 32,
+    "status": "available",
+    "stock": 26,
+    "images": [
+      "/catalog/parts/frantn0001-1.jpg"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frantn0001-small.jpg"
+  },
+  {
+    "slug": "fingerprint-reader-kit",
+    "sku": "FRANTD0001",
+    "group": "fingerprint-reader-kit",
+    "title": "Framework Laptop 13 Fingerprint Reader Kit (2nd Gen)",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 32,
+    "status": "available",
+    "stock": 7,
+    "images": [
+      "/catalog/parts/frantd0001-1.jpg"
+    ],
+    "compatibility": [
+      "laptop13"
+    ],
+    "thumbnail": "/catalog/parts/frantd0001-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "heatsink-and-fan-kit",
+    "sku": "FRANTC0001",
+    "group": "heatsink-and-fan-kit",
+    "title": "Framework Laptop 13 Heatsink and Fan Kit (AMD Ryzen™ AI 300 Series)",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 50,
+    "status": "available",
+    "stock": 24,
+    "images": [
+      "/catalog/parts/frantc0001-1.jpg",
+      "/catalog/parts/frantc0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13"
+    ],
+    "thumbnail": "/catalog/parts/frantc0001-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "framework-laptop-13-chassis-p6100",
+    "sku": "FRANHX0001",
+    "group": "framework-laptop-13-chassis-p6100",
+    "title": "Framework Laptop 13 Chassis (2nd Gen) - US",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 479,
+    "status": "available",
+    "stock": 5,
+    "images": [
+      "/catalog/parts/franhx0001-1.jpg",
+      "/catalog/parts/franhx0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13"
+    ],
+    "thumbnail": "/catalog/parts/franhx0001-small.jpg"
+  },
+  {
+    "slug": "dual-m-2-adapter-bundle",
+    "sku": "FRAGMBKIT1",
+    "group": "dual-m-2-adapter-bundle",
+    "title": "Framework Laptop 16 Expansion Bay Shell Dual M.2 Adapter Bundle",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 45,
+    "status": "available",
+    "stock": 22,
+    "images": [
+      "/catalog/parts/fragmbkit1-1.jpg",
+      "/catalog/parts/fragmbkit1-2.jpg",
+      "/catalog/parts/dual-m-2-adapter-bundle-view-2.jpg",
+      "/catalog/parts/fragmb0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/fragmbkit1-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "framework-laptop-16-expansion-bay-shell-dual-m-2-adapter-parent",
+    "sku": "FRAGMB0001",
+    "group": "framework-laptop-16-expansion-bay-shell-dual-m-2-adapter-parent",
+    "title": "Framework Laptop 16 Expansion Bay Shell Dual M.2 Adapter",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 45,
+    "status": "available",
+    "stock": 3,
+    "images": [
+      "/catalog/parts/fragmbkit1-2.jpg",
+      "/catalog/parts/fragmb0001-2.jpg",
+      "/catalog/parts/dual-m-2-adapter-bundle-view-2.jpg",
+      "/catalog/parts/framework-laptop-16-expansion-bay-shell-dual-m-2-adapter-parent-view-3.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/fragmb0001-small.jpg"
+  },
+  {
+    "slug": "display-kit",
+    "sku": "FRANGX0001",
+    "group": "display-kit",
+    "title": "Framework Laptop 13 Display Kit - 2.2K",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 179,
+    "status": "available",
+    "stock": 20,
+    "images": [
+      "/catalog/parts/frangx0001-1.png",
+      "/catalog/parts/frangx0001-2.png"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "previousPrice": 195,
+    "thumbnail": "/catalog/parts/frangx0001-small.png",
+    "bundle": true
+  },
+  {
+    "slug": "display-kit-franjf0001",
+    "sku": "FRANJF0001",
+    "group": "display-kit",
+    "title": "Framework Laptop 13 Display Kit - 2.8K",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 279,
+    "status": "available",
+    "stock": 37,
+    "images": [
+      "/catalog/parts/franjf0001-1.jpg",
+      "/catalog/parts/franjf0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "previousPrice": 299,
+    "thumbnail": "/catalog/parts/franjf0001-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "framework-laptop-16-fastener-kit",
+    "sku": "FRANHK0001",
+    "group": "framework-laptop-16-fastener-kit",
+    "title": "Framework Laptop 16 Fastener Kit",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 10,
+    "status": "available",
+    "stock": 18,
+    "images": [
+      "/catalog/parts/franhk0001-1.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/franhk0001-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "16-antenna-module-kit",
+    "sku": "FRAKMP0001",
+    "group": "16-antenna-module-kit",
+    "title": "Framework Laptop 16 Antenna Module Kit",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 20,
+    "status": "available",
+    "stock": 35,
+    "images": [
+      "/catalog/parts/frakmp0001-1.jpg",
+      "/catalog/parts/frakmp0001-2.jpg",
+      "/catalog/parts/16-antenna-module-kit-view-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frakmp0001-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "16-bottom-cover-kit",
+    "sku": "FRAKMM0001",
+    "group": "16-bottom-cover-kit",
+    "title": "Framework Laptop 16 Bottom Cover Kit",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 155,
+    "status": "available",
+    "stock": 16,
+    "images": [
+      "/catalog/parts/frakmm0001-1.jpg",
+      "/catalog/parts/frakmm0001-2.jpg",
+      "/catalog/parts/16-bottom-cover-kit-view-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frakmm0001-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "16-expansion-bay-shell-cover",
+    "sku": "FRAGCF0001",
+    "group": "16-expansion-bay-shell-cover",
+    "title": "Framework Laptop 16 Expansion Bay Shell Cover",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 29,
+    "status": "available",
+    "stock": 33,
+    "images": [
+      "/catalog/parts/fragcf0001-1.jpg",
+      "/catalog/parts/fragcf0001-2.jpg",
+      "/catalog/parts/16-expansion-bay-shell-cover-view-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/fragcf0001-small.jpg"
+  },
+  {
+    "slug": "16-expansion-bay-shell-fan-board",
+    "sku": "FRAKHM0001",
+    "group": "16-expansion-bay-shell-fan-board",
+    "title": "Framework Laptop 16 Expansion Bay Shell Fan Board",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 10,
+    "status": "available",
+    "stock": 14,
+    "images": [
+      "/catalog/parts/frakhm0001-1.jpg",
+      "/catalog/parts/frakhm0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frakhm0001-small.jpg"
+  },
+  {
+    "slug": "16-expansion-bay-shell-interposer",
+    "sku": "FRAKHN0001",
+    "group": "16-expansion-bay-shell-interposer",
+    "title": "Framework Laptop 16 Expansion Bay Shell Interposer",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 20,
+    "status": "available",
+    "stock": 31,
+    "images": [
+      "/catalog/parts/frakhn0001-1.jpg",
+      "/catalog/parts/frakhn0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frakhn0001-small.jpg"
+  },
+  {
+    "slug": "16-fingerprint-reader-kit",
+    "sku": "FRAKMD0001",
+    "group": "16-fingerprint-reader-kit",
+    "title": "Framework Laptop 16 Fingerprint Reader Kit",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 32,
+    "status": "available",
+    "stock": 12,
+    "images": [
+      "/catalog/parts/frakmd0001-1.jpg",
+      "/catalog/parts/frakmd0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frakmd0001-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "16-graphics-module-heatsink-amd-ryzen-7040-series",
+    "sku": "FRAKHB0001",
+    "group": "16-graphics-module-heatsink-amd-ryzen-7040-series",
+    "title": "Framework Laptop 16 Graphics Module Heatsink (AMD Radeon™ RX 7700S)",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 65,
+    "status": "available",
+    "stock": 29,
+    "images": [
+      "/catalog/parts/frakhb0001-1.jpg",
+      "/catalog/parts/frakhb0001-2.jpg",
+      "/catalog/parts/16-graphics-module-heatsink-amd-ryzen-7040-series-view-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frakhb0001-small.jpg"
+  },
+  {
+    "slug": "16-graphics-module-interposer",
+    "sku": "FRAGMK0001",
+    "group": "16-graphics-module-interposer",
+    "title": "Framework Laptop 16 Graphics Module Interposer",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 32,
+    "status": "available",
+    "stock": 10,
+    "images": [
+      "/catalog/parts/fragmk0001-1.jpg",
+      "/catalog/parts/fragmk0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/fragmk0001-small.jpg"
+  },
+  {
+    "slug": "16-hinge-kit",
+    "sku": "FRAKME0001",
+    "group": "16-hinge-kit",
+    "title": "Framework Laptop 16 Hinge Kit",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 25,
+    "status": "available",
+    "stock": 27,
+    "images": [
+      "/catalog/parts/frakme0001-1.jpg",
+      "/catalog/parts/frakme0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frakme0001-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "16-input-module-connector-board",
+    "sku": "FRAGBH0001",
+    "group": "16-input-module-connector-board",
+    "title": "Framework Laptop 16 Input Module Connector Board",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 45,
+    "status": "available",
+    "stock": 8,
+    "images": [
+      "/catalog/parts/fragbh0001-1.jpg",
+      "/catalog/parts/fragbh0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/fragbh0001-small.jpg"
+  },
+  {
+    "slug": "16-liquid-thermal-pad-amd-ryzen-7040-series",
+    "sku": "FRAKHF0001",
+    "group": "16-liquid-thermal-pad-amd-ryzen-7040-series",
+    "title": "Framework Laptop 16 Liquid Thermal Pad (AMD Ryzen™ 7040 Series)",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 10,
+    "status": "available",
+    "stock": 25,
+    "images": [
+      "/catalog/parts/frakhf0001-1.jpg",
+      "/catalog/parts/frakhf0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "outlet": true,
+    "thumbnail": "/catalog/parts/frakhf0001-small.jpg"
+  },
+  {
+    "slug": "16-mid-plate-cable",
+    "sku": "FRAGBK0001",
+    "group": "16-mid-plate-cable",
+    "title": "Framework Laptop 16 Mid Plate Cable",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 15,
+    "status": "available",
+    "stock": 6,
+    "images": [
+      "/catalog/parts/fragbk0001-1.jpg",
+      "/catalog/parts/fragbk0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/fragbk0001-small.jpg"
+  },
+  {
+    "slug": "16-speaker-kit",
+    "sku": "FRAGBX0001",
+    "group": "16-speaker-kit",
+    "title": "Framework Laptop 16 Speaker Kit",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 29,
+    "status": "available",
+    "stock": 23,
+    "images": [
+      "/catalog/parts/fragbx0001-1.jpg",
+      "/catalog/parts/fragbx0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/fragbx0001-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "16-edp-cable",
+    "sku": "FRAGBE0001",
+    "group": "16-edp-cable",
+    "title": "Framework Laptop 16 eDP Cable",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 20,
+    "status": "available",
+    "stock": 4,
+    "images": [
+      "/catalog/parts/fragbe0001-1.jpg",
+      "/catalog/parts/fragbe0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/fragbe0001-small.jpg"
+  },
+  {
+    "slug": "16-rtc-battery-cable",
+    "sku": "FRANHG0001",
+    "group": "16-rtc-battery-cable",
+    "title": "RTC Battery - Cable",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 10,
+    "status": "available",
+    "stock": 21,
+    "images": [
+      "/catalog/parts/franhg0001-1.jpg",
+      "/catalog/parts/franhg0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/franhg0001-small.jpg"
+  },
+  {
+    "slug": "usb-c-cable-epr",
+    "sku": "FRANCQ000Z",
+    "group": "usb-c-cable-epr",
+    "title": "USB-C Cable - EPR",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 14,
+    "status": "available",
+    "stock": 38,
+    "images": [
+      "/catalog/parts/francq000z-1.jpg",
+      "/catalog/parts/francq000z-2.jpg"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/francq000z-small.jpg"
+  },
+  {
+    "slug": "16-battery",
+    "sku": "FRANDBAT01",
+    "group": "16-battery",
+    "title": "Framework Laptop 16 Battery - 85Wh",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 109,
+    "status": "available",
+    "stock": 19,
+    "images": [
+      "/catalog/parts/frandbat01-1.png",
+      "/catalog/parts/frandbat01-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frandbat01-small.png"
+  },
+  {
+    "slug": "16-expansion-bay-shell",
+    "sku": "FRAKMC0001",
+    "group": "16-expansion-bay-shell",
+    "title": "Expansion Bay Shell",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 109,
+    "status": "available",
+    "stock": 36,
+    "images": [
+      "/catalog/parts/frakmc0001-1.jpg",
+      "/catalog/parts/frakmc0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frakmc0001-small.jpg"
+  },
+  {
+    "slug": "16-heatsink-amd-ryzen-7040-series-frakmf0001",
+    "sku": "FRAKMF0001",
+    "group": "16-heatsink-amd-ryzen-7040-series",
+    "title": "Framework Laptop 16 Heatsink (AMD Ryzen™ 7040 Series)",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 65,
+    "status": "available",
+    "stock": 17,
+    "images": [
+      "/catalog/parts/frakmf0001-1.jpg",
+      "/catalog/parts/frakmf0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frakmf0001-small.jpg"
+  },
+  {
+    "slug": "16-top-cover-kit-frakmj0001",
+    "sku": "FRAKMJ0001",
+    "group": "16-top-cover-kit",
+    "title": "Framework Laptop 16 Top Cover Kit (1st Gen)",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 120,
+    "status": "available",
+    "stock": 34,
+    "images": [
+      "/catalog/parts/frakmj0001-1.jpg",
+      "/catalog/parts/frakmj0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "previousPrice": 155,
+    "thumbnail": "/catalog/parts/frakmj0001-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "16-touchpad-module",
+    "sku": "FRAKDT0001",
+    "group": "16-touchpad-module",
+    "title": "Framework Laptop 16 Touchpad Module",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 55,
+    "status": "available",
+    "stock": 15,
+    "images": [
+      "/catalog/parts/frakdt0001-1.jpg",
+      "/catalog/parts/frakdt0001-2.jpg",
+      "/catalog/parts/16-touchpad-module-view-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frakdt0001-small.jpg"
+  },
+  {
+    "slug": "16-touchpad-spacer",
+    "sku": "FRAKDD0001",
+    "group": "16-touchpad-spacer",
+    "title": "Framework Laptop 16 Touchpad Spacer",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 18,
+    "status": "available",
+    "stock": 32,
+    "images": [
+      "/catalog/parts/frakdd0001-1.jpg",
+      "/catalog/parts/frakdd0001-2.jpg",
+      "/catalog/parts/16-touchpad-spacer-view-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frakdd0001-small.jpg"
+  },
+  {
+    "slug": "16-ventilation-plate",
+    "sku": "FRAGCE0001",
+    "group": "16-ventilation-plate",
+    "title": "Framework Laptop 16 Ventilation Plate",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 45,
+    "status": "available",
+    "stock": 13,
+    "images": [
+      "/catalog/parts/fragce0001-1.jpg",
+      "/catalog/parts/fragce0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/fragce0001-small.jpg"
+  },
+  {
+    "slug": "16-expansion-bay-shell-fan",
+    "sku": "FRAKHD0001",
+    "group": "16-expansion-bay-shell-fan",
+    "title": "Framework Laptop 16 Expansion Bay Shell Left Fan",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 32,
+    "status": "available",
+    "stock": 30,
+    "images": [
+      "/catalog/parts/frakhd0001-1.jpg",
+      "/catalog/parts/frakhd0001-2.jpg",
+      "/catalog/parts/16-expansion-bay-shell-fan-view-0.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frakhd0001-small.jpg"
+  },
+  {
+    "slug": "16-expansion-bay-shell-fan-frakhc0001",
+    "sku": "FRAKHC0001",
+    "group": "16-expansion-bay-shell-fan",
+    "title": "Framework Laptop 16 Expansion Bay Shell Right Fan",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 32,
+    "status": "available",
+    "stock": 11,
+    "images": [
+      "/catalog/parts/frakhc0001-1.jpg",
+      "/catalog/parts/frakhc0001-2.jpg",
+      "/catalog/parts/16-expansion-bay-shell-fan-view-0.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frakhc0001-small.jpg"
+  },
+  {
+    "slug": "amd-rz616-wi-fi-6e",
+    "sku": "FRANRFFX01",
+    "group": "amd-rz616-wi-fi-6e",
+    "title": "AMD RZ616 Wi-Fi 6E",
+    "brand": "amd",
+    "categories": [
+      "parts"
+    ],
+    "price": 20,
+    "status": "available",
+    "stock": 28,
+    "images": [
+      "/catalog/parts/franrffx01-1.png",
+      "/catalog/parts/franrffx01-2.jpg"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/franrffx01-small.png"
+  },
+  {
+    "slug": "edp-cable",
+    "sku": "FRANBE0001",
+    "group": "edp-cable",
+    "title": "Framework Laptop 13 eDP Cable",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 10,
+    "status": "available",
+    "stock": 9,
+    "images": [
+      "/catalog/parts/franbe0001-1.png"
+    ],
+    "compatibility": [
+      "laptop13"
+    ],
+    "thumbnail": "/catalog/parts/franbe0001-small.png"
+  },
+  {
+    "slug": "fastener-kit-bottom-cover-and-mainboard",
+    "sku": "FRANGZ0001",
+    "group": "fastener-kit-bottom-cover-and-mainboard",
+    "title": "Framework Laptop 13 Fastener Kit - Bottom Cover and Mainboard",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 6,
+    "status": "available",
+    "stock": 26,
+    "images": [
+      "/catalog/parts/frangz0001-1.jpg"
+    ],
+    "compatibility": [
+      "laptop13"
+    ],
+    "thumbnail": "/catalog/parts/frangz0001-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "fastener-kit-input-cover-and-keyboard",
+    "sku": "FRANHA0001",
+    "group": "fastener-kit-input-cover-and-keyboard",
+    "title": "Framework Laptop 13 Fastener Kit - Input Cover and Keyboard",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 6,
+    "status": "available",
+    "stock": 7,
+    "images": [
+      "/catalog/parts/franha0001-1.jpg"
+    ],
+    "compatibility": [
+      "laptop13"
+    ],
+    "thumbnail": "/catalog/parts/franha0001-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "fastener-kit-top-cover",
+    "sku": "FRANGY0001",
+    "group": "fastener-kit-top-cover",
+    "title": "Framework Laptop 13 Fastener Kit - Top Cover",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 6,
+    "status": "available",
+    "stock": 24,
+    "images": [
+      "/catalog/parts/frangy0001-1.jpg"
+    ],
+    "compatibility": [
+      "laptop13"
+    ],
+    "thumbnail": "/catalog/parts/frangy0001-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "cooler-master-mainboard-case",
+    "sku": "FRANHDCM01",
+    "group": "cooler-master-mainboard-case",
+    "title": "Framework Laptop 13 Cooler Master Mainboard Case",
+    "brand": "cooler-master",
+    "categories": [
+      "parts"
+    ],
+    "price": 45,
+    "status": "available",
+    "stock": 5,
+    "images": [
+      "/catalog/parts/franhdcm01-1.jpg",
+      "/catalog/parts/franhdcm01-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13"
+    ],
+    "thumbnail": "/catalog/parts/franhdcm01-small.jpg"
+  },
+  {
+    "slug": "display-hinge-kit",
+    "sku": "FRANFB0003",
+    "group": "display-hinge-kit",
+    "title": "Framework Laptop 13 Hinge Kit (2nd Gen) - 3.5kg",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 25,
+    "status": "available",
+    "stock": 22,
+    "images": [
+      "/catalog/parts/franfb0003-1.png",
+      "/catalog/parts/franfb0003-2.jpg",
+      "/catalog/parts/franfb0001-1.png"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "thumbnail": "/catalog/parts/franfb0003-small.png",
+    "bundle": true
+  },
+  {
+    "slug": "intel-wi-fi-6e-ax211-no-vpro",
+    "sku": "FRANBWNT08",
+    "group": "intel-wi-fi-6e-ax211-no-vpro",
+    "title": "Intel® Wi-Fi 6E AX211 No vPro®",
+    "brand": "intel",
+    "categories": [
+      "parts"
+    ],
+    "price": 20,
+    "status": "available",
+    "stock": 3,
+    "images": [
+      "/catalog/parts/franbwnt08-1.png",
+      "/catalog/parts/franbwnt08-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12",
+      "laptop13"
+    ],
+    "thumbnail": "/catalog/parts/franbwnt08-small.png"
+  },
+  {
+    "slug": "top-cover-cnc",
+    "sku": "FRANGKHA01",
+    "group": "top-cover-cnc",
+    "title": "Framework Laptop 13 Top Cover - CNC",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 99,
+    "status": "available",
+    "stock": 20,
+    "images": [
+      "/catalog/parts/frangkha01-1.png",
+      "/catalog/parts/frangkha01-2.png"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "thumbnail": "/catalog/parts/frangkha01-small.png"
+  },
+  {
+    "slug": "antenna-module",
+    "sku": "FRANCXAW01",
+    "group": "antenna-module",
+    "title": "Framework Laptop Chromebook Edition Antenna Module",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 15,
+    "status": "available",
+    "stock": 37,
+    "images": [
+      "/catalog/parts/francxaw01-1.png",
+      "/catalog/parts/francxaw01-2.png"
+    ],
+    "compatibility": [
+      "laptop13"
+    ],
+    "thumbnail": "/catalog/parts/francxaw01-small.png"
+  },
+  {
+    "slug": "display-hinge-kit-franfb0001",
+    "sku": "FRANFB0001",
+    "group": "display-hinge-kit",
+    "title": "Framework Laptop 13 Hinge Kit - 3.3kg",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 17,
+    "status": "available",
+    "stock": 18,
+    "images": [
+      "/catalog/parts/franfb0001-1.png",
+      "/catalog/parts/franfb0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "previousPrice": 25,
+    "outlet": true,
+    "thumbnail": "/catalog/parts/franfb0001-small.png",
+    "bundle": true
+  },
+  {
+    "slug": "audio-board-kit",
+    "sku": "FRANFY0001",
+    "group": "audio-board-kit",
+    "title": "Framework Laptop 13 Audio Board Kit",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 15,
+    "status": "available",
+    "stock": 35,
+    "images": [
+      "/catalog/parts/franfy0001-1.png",
+      "/catalog/parts/franfy0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13"
+    ],
+    "thumbnail": "/catalog/parts/franfy0001-small.png",
+    "bundle": true
+  },
+  {
+    "slug": "bottom-cover-kit",
+    "sku": "FRANFD0001",
+    "group": "bottom-cover-kit",
+    "title": "Framework Laptop 13 Bottom Cover Kit",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 109,
+    "status": "available",
+    "stock": 16,
+    "images": [
+      "/catalog/parts/franfd0001-1.png",
+      "/catalog/parts/franfd0001-2.png",
+      "/catalog/parts/bottom-cover-kit-view-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13"
+    ],
+    "thumbnail": "/catalog/parts/franfd0001-small.png",
+    "bundle": true
+  },
+  {
+    "slug": "display-hinge-kit-franfb0002",
+    "sku": "FRANFB0002",
+    "group": "display-hinge-kit",
+    "title": "Framework Laptop 13 Hinge Kit - 4.0kg",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 25,
+    "status": "available",
+    "stock": 33,
+    "images": [
+      "/catalog/parts/franfb0001-1.png",
+      "/catalog/parts/franfb0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "thumbnail": "/catalog/parts/franfb0001-small.png",
+    "bundle": true
+  },
+  {
+    "slug": "touchpad-cable",
+    "sku": "FRANCT0001",
+    "group": "touchpad-cable",
+    "title": "Framework Laptop 13 Touchpad Cable",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 15,
+    "status": "available",
+    "stock": 14,
+    "images": [
+      "/catalog/parts/franct0001-1.png",
+      "/catalog/parts/franct0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13"
+    ],
+    "thumbnail": "/catalog/parts/franct0001-small.png"
+  },
+  {
+    "slug": "webcam-module-franjb0001",
+    "sku": "FRANJB0001",
+    "group": "webcam-module",
+    "title": "Webcam Module (2nd Gen)",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 45,
+    "status": "available",
+    "stock": 31,
+    "images": [
+      "/catalog/parts/franjb0001-1.jpg",
+      "/catalog/parts/franjb0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/franjb0001-small.jpg"
+  },
+  {
+    "slug": "speaker-kit",
+    "sku": "FRANBX0001",
+    "group": "speaker-kit",
+    "title": "Framework Laptop 13 Speaker Kit",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 20,
+    "status": "available",
+    "stock": 12,
+    "images": [
+      "/catalog/parts/franbx0001-1.png",
+      "/catalog/parts/franbx0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13"
+    ],
+    "thumbnail": "/catalog/parts/franbx0001-small.png",
+    "bundle": true
+  },
+  {
+    "slug": "touchpad-kit",
+    "sku": "FRANFT0001",
+    "group": "touchpad-kit",
+    "title": "Framework Laptop 13 Touchpad Kit",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 45,
+    "status": "available",
+    "stock": 29,
+    "images": [
+      "/catalog/parts/franft0001-1.jpg",
+      "/catalog/parts/franft0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13"
+    ],
+    "thumbnail": "/catalog/parts/franft0001-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "speaker-kit-franbxfg03",
+    "sku": "FRANBXFG03",
+    "group": "speaker-kit",
+    "title": "Framework Laptop 13 Speaker Kit - 80dB",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 20,
+    "status": "available",
+    "stock": 10,
+    "images": [
+      "/catalog/parts/franbx0001-1.png",
+      "/catalog/parts/franbx0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13"
+    ],
+    "thumbnail": "/catalog/parts/franbx0001-small.png",
+    "bundle": true
+  },
+  {
+    "slug": "intel-wi-fi-6e-ax210",
+    "sku": "FRANBWNT04",
+    "group": "intel-wi-fi-6e-ax210",
+    "title": "Intel® Wi-Fi 6E AX210 No vPro®",
+    "brand": "intel",
+    "categories": [
+      "parts"
+    ],
+    "price": 20,
+    "status": "available",
+    "stock": 27,
+    "images": [
+      "/catalog/parts/franbwnt04-1.png",
+      "/catalog/parts/franbwnt04-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13"
+    ],
+    "thumbnail": "/catalog/parts/franbwnt04-small.png"
+  },
+  {
+    "slug": "power-adapter",
+    "sku": "FRANMYCH0F",
+    "group": "power-adapter",
+    "title": "Power Adapter - 60W - EU",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 49,
+    "status": "available",
+    "stock": 8,
+    "images": [
+      "/catalog/parts/franmych0f-1.jpg",
+      "/catalog/parts/franmych0f-2.png"
+    ],
+    "compatibility": [
+      "laptop12",
+      "laptop13"
+    ],
+    "thumbnail": "/catalog/parts/franmych0f-small.jpg"
+  },
+  {
+    "slug": "battery",
+    "sku": "FRANGWAT01",
+    "group": "battery",
+    "title": "Framework Laptop 13 Battery - 61Wh",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 79,
+    "status": "available",
+    "stock": 25,
+    "images": [
+      "/catalog/parts/frangwat01-1.png",
+      "/catalog/parts/frangwat01-2.jpg",
+      "/catalog/parts/battery-view-0.jpg"
+    ],
+    "compatibility": [
+      "laptop13"
+    ],
+    "thumbnail": "/catalog/parts/frangwat01-small.png"
+  },
+  {
+    "slug": "heatsink-and-fan-kit-franfv0001",
+    "sku": "FRANFV0001",
+    "group": "heatsink-and-fan-kit",
+    "title": "Framework Laptop 13 Heatsink and Fan Kit (11th/12th/13th Gen Intel® Core™)",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 45,
+    "status": "available",
+    "stock": 6,
+    "images": [
+      "/catalog/parts/franfv0001-1.png",
+      "/catalog/parts/franfv0001-2.png"
+    ],
+    "compatibility": [
+      "laptop13"
+    ],
+    "thumbnail": "/catalog/parts/franfv0001-small.png",
+    "bundle": true
+  },
+  {
+    "slug": "heatsink-and-fan-kit-frangs0001",
+    "sku": "FRANGS0001",
+    "group": "heatsink-and-fan-kit",
+    "title": "Framework Laptop 13 Heatsink and Fan Kit (AMD Ryzen™ 7040 Series)",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 45,
+    "status": "available",
+    "stock": 23,
+    "images": [
+      "/catalog/parts/franfv0001-1.png",
+      "/catalog/parts/frangs0001-2.png"
+    ],
+    "compatibility": [
+      "laptop13"
+    ],
+    "thumbnail": "/catalog/parts/franfv0001-small.png",
+    "bundle": true
+  },
+  {
+    "slug": "heatsink-and-fan-kit-franje0001",
+    "sku": "FRANJE0001",
+    "group": "heatsink-and-fan-kit",
+    "title": "Framework Laptop 13 Heatsink and Fan Kit (Intel® Core™ Ultra Series 1)",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 45,
+    "status": "available",
+    "stock": 4,
+    "images": [
+      "/catalog/parts/franje0001-1.jpg",
+      "/catalog/parts/franje0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13"
+    ],
+    "bundle": true
+  },
+  {
+    "slug": "framework-wireless-touchpad-keyboard-battery",
+    "sku": "FRAPCN0001",
+    "group": "framework-wireless-touchpad-keyboard-battery",
+    "title": "Framework Wireless Touchpad Keyboard Battery",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 0,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/frapcn0001-1.jpg"
+    ],
+    "compatibility": [
+      "keyboard"
+    ],
+    "thumbnail": "/catalog/parts/frapcn0001-small.jpg"
+  },
+  {
+    "slug": "framework-wireless-touchpad-keyboard-control-board",
+    "sku": "FRAPCW0001",
+    "group": "framework-wireless-touchpad-keyboard-control-board",
+    "title": "Framework Wireless Touchpad Keyboard Control Board",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 0,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/frapcw0001-1.jpg",
+      "/catalog/parts/frapcw0001-2.jpg"
+    ],
+    "compatibility": [
+      "keyboard"
+    ],
+    "thumbnail": "/catalog/parts/frapcw0001-small.jpg"
+  },
+  {
+    "slug": "framework-wireless-touchpad-keyboard-usb-a-dongle",
+    "sku": "FRAPCQ0001",
+    "group": "framework-wireless-touchpad-keyboard-usb-a-dongle",
+    "title": "Framework Wireless Touchpad Keyboard USB-A Dongle",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 0,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/frapcq0001-1.jpg",
+      "/catalog/parts/frapcq0001-2.jpg"
+    ],
+    "compatibility": [
+      "keyboard"
+    ],
+    "thumbnail": "/catalog/parts/frapcq0001-small.jpg"
+  },
+  {
+    "slug": "laptop12-fingerprint-reader-kit",
+    "sku": "FRAPCG000F",
+    "group": "laptop12-fingerprint-reader-kit",
+    "title": "Framework Laptop 12 Fingerprint Reader Kit - Sage",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 32,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/frapcg000f-1.jpg",
+      "/catalog/parts/frapcg000f-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapcg000f-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "framework-laptop-12-fan-frapcv0001",
+    "sku": "FRAPCV0001",
+    "group": "framework-laptop-12-fan",
+    "title": "Framework Laptop 12 Fan (2nd Gen)",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 20,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/frapcv0001-1.jpg",
+      "/catalog/parts/frapcv0001-2.jpg",
+      "/catalog/parts/frapcb0001-1.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapcv0001-small.jpg"
+  },
+  {
+    "slug": "laptop12-fingerprint-reader-kit-frapcg0002",
+    "sku": "FRAPCG0002",
+    "group": "laptop12-fingerprint-reader-kit",
+    "title": "Framework Laptop 12 Fingerprint Reader Kit - Gray",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 32,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/frapcg0002-1.jpg",
+      "/catalog/parts/frapcg0002-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapcg0002-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "intel-wifi-7-be213",
+    "sku": "FRANEJNT02",
+    "group": "intel-wifi-7-be213",
+    "title": "Intel® Wi-Fi 7 BE213 No vPro®",
+    "brand": "intel",
+    "categories": [
+      "parts"
+    ],
+    "price": 32,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/franejnt02-1.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/franejnt02-small.jpg"
+  },
+  {
+    "slug": "laptop12-touchpad-kit-frapcd0002",
+    "sku": "FRAPCD0002",
+    "group": "laptop12-touchpad-kit",
+    "title": "Framework Laptop 12 Touchpad Kit (2nd Gen) - Gray",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 45,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/frapbg0002-1.jpg",
+      "/catalog/parts/frapcd0002-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapcd0002-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "laptop12-touchpad-kit-frapcd0006",
+    "sku": "FRAPCD0006",
+    "group": "laptop12-touchpad-kit",
+    "title": "Framework Laptop 12 Touchpad Kit (2nd Gen) - Lavender",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 45,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/frapbg0006-1.jpg",
+      "/catalog/parts/frapcd0002-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapcd0006-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "laptop16-touchpad-module-haptic",
+    "sku": "FRAKKH0001",
+    "group": "laptop16-touchpad-module-haptic",
+    "title": "One Piece Haptic Touchpad",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 145,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/frakkh0001-1.jpg",
+      "/catalog/parts/frakkh0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frakkh0001-small.jpg"
+  },
+  {
+    "slug": "framework-oculink-dev-kit",
+    "sku": "PODEVKIT",
+    "group": "framework-oculink-dev-kit",
+    "title": "Framework OCuLink Dev Kit",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 0,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/podevkit-1.jpg",
+      "/catalog/parts/podevkit-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/podevkit-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "pro-battery-74wh",
+    "sku": "FRANEDAC01",
+    "group": "pro-battery-74wh",
+    "title": "Framework Laptop 13 Pro Battery - 74Wh",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 99,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/franedac01-1.jpg",
+      "/catalog/parts/franedac01-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13pro"
+    ],
+    "thumbnail": "/catalog/parts/franedac01-small.jpg"
+  },
+  {
+    "slug": "framework-laptop-13-pro-bottom-cover-upgrade-kit-graphite",
+    "sku": "FRANKNKITG",
+    "group": "framework-laptop-13-pro-bottom-cover-upgrade-kit-graphite",
+    "title": "Framework Laptop 13 Pro Bottom Cover Upgrade Kit - Graphite",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 0,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/franknkitg-1.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "thumbnail": "/catalog/parts/franknkitg-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "intel-wi-fi-7-be211-no-vpro",
+    "sku": "FRANKF0001",
+    "group": "intel-wi-fi-7-be211-no-vpro",
+    "title": "Intel® Wi-Fi 7 BE211 No vPro®",
+    "brand": "intel",
+    "categories": [
+      "parts"
+    ],
+    "price": 32,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/frankf0001-1.jpg"
+    ],
+    "compatibility": [
+      "laptop13pro"
+    ],
+    "thumbnail": "/catalog/parts/frankf0001-small.jpg"
+  },
+  {
+    "slug": "power-adapter-100w",
+    "sku": "FRANKDCH0G",
+    "group": "power-adapter-100w",
+    "title": "Power Adapter - 100W - UK/IE/HK/SG",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 65,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/frankdch0g-1.jpg",
+      "/catalog/parts/frakmx000g-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frankdch0g-small.jpg"
+  },
+  {
+    "slug": "laptop13pro-bottom-cover-kit",
+    "sku": "FRANKN000H",
+    "group": "laptop13pro-bottom-cover-kit",
+    "title": "Framework Laptop 13 Pro Bottom Cover Kit - Graphite",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 189,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/frankn000h-1.jpg"
+    ],
+    "compatibility": [
+      "laptop13pro"
+    ],
+    "thumbnail": "/catalog/parts/frankn000h-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "laptop13pro-input-cover-frame",
+    "sku": "FRANTW000H",
+    "group": "laptop13pro-input-cover-frame",
+    "title": "Framework Laptop 13 Pro Input Cover Frame - Graphite",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 179,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/frantw000h-1.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "thumbnail": "/catalog/parts/frantw000h-small.jpg"
+  },
+  {
+    "slug": "laptop13pro-bottom-cover-kit-frankn0001",
+    "sku": "FRANKN0001",
+    "group": "laptop13pro-bottom-cover-kit",
+    "title": "Framework Laptop 13 Pro Bottom Cover Kit - Silver",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 189,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/frankn0001-1.jpg"
+    ],
+    "compatibility": [
+      "laptop13pro"
+    ],
+    "thumbnail": "/catalog/parts/frankn0001-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "laptop13pro-input-cover-frame-frantw0001",
+    "sku": "FRANTW0001",
+    "group": "laptop13pro-input-cover-frame",
+    "title": "Framework Laptop 13 Pro Input Cover Frame - Silver",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 179,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/frantw0001-1.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "thumbnail": "/catalog/parts/frantw0001-small.jpg"
+  },
+  {
+    "slug": "power-adapter-100w-frankdch0f",
+    "sku": "FRANKDCH0F",
+    "group": "power-adapter-100w",
+    "title": "Power Adapter - 100W - EU/KR",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 65,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/frankdch0f-1.jpg",
+      "/catalog/parts/frakmx000f-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frankdch0g-small.jpg"
+  },
+  {
+    "slug": "desktop-ac-cable",
+    "sku": "FRAMBJ000G",
+    "group": "desktop-ac-cable",
+    "title": "AC Cable - C13 - UK/SG",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 6,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/frambj000g-1.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/frambj000g-small.jpg"
+  },
+  {
+    "slug": "desktop-ac-cable-frambj000f",
+    "sku": "FRAMBJ000F",
+    "group": "desktop-ac-cable",
+    "title": "AC Cable - C13 - EU",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 6,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/frambj000f-1.jpg",
+      "/catalog/parts/frambj000g-1.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/frambj000f-small.jpg"
+  },
+  {
+    "slug": "one-key-module",
+    "sku": "FRAKKJ0001",
+    "group": "one-key-module",
+    "title": "Framework Laptop 16 One Key Module - 9-Pack",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 0,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/frakkj0001-1.jpg",
+      "/catalog/parts/frakkj0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frakkj0001-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "16-display-kit-frakmn0001",
+    "sku": "FRAKMN0001",
+    "group": "16-display-kit",
+    "title": "Framework Laptop 16 Display Kit (1st Gen)",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 279,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/frakkm0001-1.jpg",
+      "/catalog/parts/frakkm0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "previousPrice": 309,
+    "outlet": true,
+    "thumbnail": "/catalog/parts/frakkm0001-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "16-graphics-module-amd-radeon-rx-7700s-frakmb0003",
+    "sku": "FRAKMB0003",
+    "group": "16-graphics-module-amd-radeon-rx-7700s",
+    "title": "Framework Laptop 16 Graphics Module (AMD Radeon™ RX 7700S) (1st Gen)",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 445,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/frakmb0003-1.jpg",
+      "/catalog/parts/frakmb0003-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "previousPrice": 559,
+    "outlet": true,
+    "thumbnail": "/catalog/parts/frakmb0003-small.jpg"
+  },
+  {
+    "slug": "16-graphics-module-cover-frakmg0001",
+    "sku": "FRAKMG0001",
+    "group": "16-graphics-module-cover",
+    "title": "Framework Laptop 16 Graphics Module Cover (1st Gen)",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 49,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/frakmg0001-1.jpg",
+      "/catalog/parts/frakmg0001-2.jpg",
+      "/catalog/parts/16-graphics-module-cover-view-0.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "previousPrice": 55,
+    "thumbnail": "/catalog/parts/frakmg0001-small.jpg"
+  },
+  {
+    "slug": "16-graphics-module-fan-frakhh0001",
+    "sku": "FRAKHH0001",
+    "group": "16-graphics-module-fan",
+    "title": "Framework Laptop 16 Graphics Module Left Fan (1st Gen)",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 25,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/frakhh0001-1.jpg",
+      "/catalog/parts/frakhh0001-2.jpg",
+      "/catalog/parts/frakkt0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "previousPrice": 32,
+    "thumbnail": "/catalog/parts/frakhh0001-small.jpg"
+  },
+  {
+    "slug": "16-graphics-module-fan-frakhg0001",
+    "sku": "FRAKHG0001",
+    "group": "16-graphics-module-fan",
+    "title": "Framework Laptop 16 Graphics Module Right Fan (1st Gen)",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 25,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/frakhg0001-1.jpg",
+      "/catalog/parts/frakhg0001-2.jpg",
+      "/catalog/parts/frakkt0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "previousPrice": 32,
+    "thumbnail": "/catalog/parts/frakhg0001-small.jpg"
+  },
+  {
+    "slug": "16-power-adapter",
+    "sku": "FRANCR000F",
+    "group": "16-power-adapter",
+    "title": "Power Adapter - 180W - EU/KR",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 109,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/francr000f-1.jpg",
+      "/catalog/parts/francr000f-2.jpg",
+      "/catalog/parts/16-power-adapter-view-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/francr000f-small.jpg"
+  },
+  {
+    "slug": "fingerprint-reader-kit-franff0001",
+    "sku": "FRANFF0001",
+    "group": "fingerprint-reader-kit",
+    "title": "Framework Laptop 13 Fingerprint Reader Kit (1st Gen)",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 25,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/franff0001-1.jpg",
+      "/catalog/parts/franff0001-2.jpg",
+      "/catalog/parts/frantd0001-1.jpg"
+    ],
+    "compatibility": [
+      "laptop13"
+    ],
+    "previousPrice": 30,
+    "thumbnail": "/catalog/parts/franff0001-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "intel-wi-fi-6e-ax210-franbwnt05",
+    "sku": "FRANBWNT05",
+    "group": "intel-wi-fi-6e-ax210",
+    "title": "Intel® Wi-Fi 6E AX210 vPro®",
+    "brand": "intel",
+    "categories": [
+      "parts"
+    ],
+    "price": 30,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/franbwnt05-1.png",
+      "/catalog/parts/franbwnt05-2.jpg"
+    ],
+    "compatibility": [
+      "laptop13"
+    ],
+    "thumbnail": "/catalog/parts/franbwnt04-small.png"
+  },
+  {
+    "slug": "power-adapter-franchph0g",
+    "sku": "FRANCHPH0G",
+    "group": "power-adapter",
+    "title": "Power Adapter - 60W - UK/SG",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 49,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/franchph0g-1.jpg",
+      "/catalog/parts/franchph0g-2.png"
+    ],
+    "compatibility": [
+      "laptop12",
+      "laptop13"
+    ],
+    "thumbnail": "/catalog/parts/franchph0g-small.jpg"
+  },
+  {
+    "slug": "laptop13pro-bottom-cover-upgrade-kit",
+    "sku": "FRANKNKIT",
+    "group": "laptop13pro-bottom-cover-upgrade-kit",
+    "title": "Framework Laptop 13 Pro Bottom Cover Upgrade Kit - Silver",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 0,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/franknkit-1.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "thumbnail": "/catalog/parts/franknkit-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "laptop13pro-bottom-cover-upgrade-kit-us",
+    "sku": "FRANKNKIT-US",
+    "group": "laptop13pro-bottom-cover-upgrade-kit-us",
+    "title": "Framework Laptop 13 Pro Bottom Cover Upgrade Kit - Silver - US English",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 0,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/franknkit-us-1.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "thumbnail": "/catalog/parts/franknkit-us-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "framework-laptop-13-pro-chassis-kit-graphite",
+    "sku": "P6200KIT",
+    "group": "framework-laptop-13-pro-chassis-kit-graphite",
+    "title": "Framework Laptop 13 Pro Chassis Kit - Graphite",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 0,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/p6200kit-1.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "thumbnail": "/catalog/parts/p6200kit-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "framework-laptop-13-pro-chassis-kit-silver",
+    "sku": "P6200KIT2",
+    "group": "framework-laptop-13-pro-chassis-kit-silver",
+    "title": "Framework Laptop 13 Pro Chassis Kit - Silver",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 0,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/p6200kit2-1.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "bundle": true
+  },
+  {
+    "slug": "framework-laptop-13-pro-chassis-kit-silver-us",
+    "sku": "P6200KIT2-US",
+    "group": "framework-laptop-13-pro-chassis-kit-silver-us",
+    "title": "Framework Laptop 13 Pro Chassis Kit - Silver - US English",
+    "brand": "framework",
+    "categories": [
+      "parts"
+    ],
+    "price": 0,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/p6200kit2-us-1.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "bundle": true
+  },
+  {
+    "slug": "desktop-special-tiles",
+    "sku": "FRAMCY000H",
+    "group": "desktop-special-tiles",
+    "title": "Tile - Arch Linux",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 6,
+    "status": "available",
+    "stock": 38,
+    "images": [
+      "/catalog/parts/framcy000h-1.jpg",
+      "/catalog/parts/desktop-special-tiles-view-0.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/framcy000h-small.jpg",
+    "bestSeller": true,
+    "newProduct": true
+  },
+  {
+    "slug": "desktop-tile-pack",
+    "sku": "FRAMBT0006",
+    "group": "desktop-tile-pack",
+    "title": "Tile Pack - Vertical - Lavender",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 18,
+    "status": "available",
+    "stock": 19,
+    "images": [
+      "/catalog/parts/frambt0006-1.jpg",
+      "/catalog/parts/frambt0006-2.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/frambt0006-small.jpg",
+    "bestSeller": true,
+    "bundle": true,
+    "newProduct": true
+  },
+  {
+    "slug": "framework-desktop-handle",
+    "sku": "FRAMCJ0001",
+    "group": "framework-desktop-handle",
+    "title": "Framework Desktop Handle",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 20,
+    "status": "available",
+    "stock": 36,
+    "images": [
+      "/catalog/parts/framcj0001-1.jpg",
+      "/catalog/parts/framcj0001-2.jpg",
+      "/catalog/parts/framework-desktop-handle-view-0.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/framcj0001-small.jpg",
+    "newProduct": true
+  },
+  {
+    "slug": "desktop-special-tiles-framcy000x",
+    "sku": "FRAMCY000X",
+    "group": "desktop-special-tiles",
+    "title": "Tile - Linux Mint",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 6,
+    "status": "available",
+    "stock": 17,
+    "images": [
+      "/catalog/parts/framcy000x-1.jpg",
+      "/catalog/parts/desktop-special-tiles-view-0.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/framcy000x-small.jpg",
+    "newProduct": true
+  },
+  {
+    "slug": "desktop-tile-pack-frambz0006",
+    "sku": "FRAMBZ0006",
+    "group": "desktop-tile-pack",
+    "title": "Tile Pack - Diagonal - Lavender",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 18,
+    "status": "available",
+    "stock": 34,
+    "images": [
+      "/catalog/parts/frambz0006-1.jpg",
+      "/catalog/parts/frambz0006-2.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/frambz0006-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "desktop-special-tiles-framcy000a",
+    "sku": "FRAMCY000A",
+    "group": "desktop-special-tiles",
+    "title": "Tile - AMD",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 6,
+    "status": "available",
+    "stock": 15,
+    "images": [
+      "/catalog/parts/framcy000a-1.jpg",
+      "/catalog/parts/desktop-special-tiles-view-0.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/framcy000a-small.jpg"
+  },
+  {
+    "slug": "desktop-tile-pack-frambt0002",
+    "sku": "FRAMBT0002",
+    "group": "desktop-tile-pack",
+    "title": "Tile Pack - Vertical - Gray",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 18,
+    "status": "available",
+    "stock": 32,
+    "images": [
+      "/catalog/parts/frambt0002-1.jpg",
+      "/catalog/parts/frambt0002-2.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/frambt0002-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "desktop-special-tiles-framcy000f",
+    "sku": "FRAMCY000F",
+    "group": "desktop-special-tiles",
+    "title": "Tile - Framework",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 6,
+    "status": "available",
+    "stock": 13,
+    "images": [
+      "/catalog/parts/framcy000f-1.jpg",
+      "/catalog/parts/desktop-special-tiles-view-0.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/framcy000f-small.jpg"
+  },
+  {
+    "slug": "desktop-tile-pack-frambz0002",
+    "sku": "FRAMBZ0002",
+    "group": "desktop-tile-pack",
+    "title": "Tile Pack - Diagonal - Gray",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 18,
+    "status": "available",
+    "stock": 30,
+    "images": [
+      "/catalog/parts/frambz0002-1.jpg",
+      "/catalog/parts/frambz0002-2.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/frambz0002-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "desktop-special-tiles-framcy000t",
+    "sku": "FRAMCY000T",
+    "group": "desktop-special-tiles",
+    "title": "Tile - Tux",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 6,
+    "status": "available",
+    "stock": 11,
+    "images": [
+      "/catalog/parts/framcy000t-1.jpg",
+      "/catalog/parts/desktop-special-tiles-view-0.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/framcy000t-small.jpg"
+  },
+  {
+    "slug": "desktop-tile-pack-frambt0007",
+    "sku": "FRAMBT0007",
+    "group": "desktop-tile-pack",
+    "title": "Tile Pack - Vertical - Red",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 18,
+    "status": "available",
+    "stock": 28,
+    "images": [
+      "/catalog/parts/frambt0007-1.jpg",
+      "/catalog/parts/frambt0007-2.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/frambt0007-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "desktop-special-tiles-framcy000e",
+    "sku": "FRAMCY000E",
+    "group": "desktop-special-tiles",
+    "title": "Tile - Happy Earth",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 6,
+    "status": "available",
+    "stock": 9,
+    "images": [
+      "/catalog/parts/framcy000e-1.jpg",
+      "/catalog/parts/desktop-special-tiles-view-0.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/framcy000e-small.jpg"
+  },
+  {
+    "slug": "desktop-tile-pack-frambz0007",
+    "sku": "FRAMBZ0007",
+    "group": "desktop-tile-pack",
+    "title": "Tile Pack - Diagonal - Red",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 18,
+    "status": "available",
+    "stock": 26,
+    "images": [
+      "/catalog/parts/frambz0007-1.jpg",
+      "/catalog/parts/frambz0007-2.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/frambz0007-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "desktop-special-tiles-framcy000k",
+    "sku": "FRAMCY000K",
+    "group": "desktop-special-tiles",
+    "title": "Tile - Touch Grass",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 6,
+    "status": "available",
+    "stock": 7,
+    "images": [
+      "/catalog/parts/framcy000k-1.jpg",
+      "/catalog/parts/desktop-special-tiles-view-0.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/framcy000k-small.jpg"
+  },
+  {
+    "slug": "desktop-tile-pack-frambt0003",
+    "sku": "FRAMBT0003",
+    "group": "desktop-tile-pack",
+    "title": "Tile Pack - Vertical - Orange",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 18,
+    "status": "available",
+    "stock": 24,
+    "images": [
+      "/catalog/parts/frambt0003-1.jpg",
+      "/catalog/parts/frambt0003-2.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/frambt0003-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "desktop-special-tiles-framcy000r",
+    "sku": "FRAMCY000R",
+    "group": "desktop-special-tiles",
+    "title": "Tile - Rainbow Heart",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 6,
+    "status": "available",
+    "stock": 5,
+    "images": [
+      "/catalog/parts/framcy000r-1.jpg",
+      "/catalog/parts/desktop-special-tiles-view-0.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/framcy000r-small.jpg"
+  },
+  {
+    "slug": "desktop-tile-pack-frambz0003",
+    "sku": "FRAMBZ0003",
+    "group": "desktop-tile-pack",
+    "title": "Tile Pack - Diagonal - Orange",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 18,
+    "status": "available",
+    "stock": 22,
+    "images": [
+      "/catalog/parts/frambz0003-1.jpg",
+      "/catalog/parts/frambz0003-2.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/frambz0003-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "desktop-tile-pack-frambt0005",
+    "sku": "FRAMBT0005",
+    "group": "desktop-tile-pack",
+    "title": "Tile Pack - Vertical - Green",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 18,
+    "status": "available",
+    "stock": 3,
+    "images": [
+      "/catalog/parts/frambt0005-1.jpg",
+      "/catalog/parts/frambt0005-2.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/frambt0005-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "desktop-special-tiles-framcy000p",
+    "sku": "FRAMCY000P",
+    "group": "desktop-special-tiles",
+    "title": "Tile - Blank",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 4,
+    "status": "available",
+    "stock": 20,
+    "images": [
+      "/catalog/parts/framcy000p-1.jpg",
+      "/catalog/parts/desktop-special-tiles-view-0.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/framcy000p-small.jpg"
+  },
+  {
+    "slug": "desktop-tile-pack-frambz0005",
+    "sku": "FRAMBZ0005",
+    "group": "desktop-tile-pack",
+    "title": "Tile Pack - Diagonal - Green",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 18,
+    "status": "available",
+    "stock": 37,
+    "images": [
+      "/catalog/parts/frambz0005-1.jpg",
+      "/catalog/parts/frambz0005-2.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/frambz0005-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "desktop-tile-pack-frambt0001",
+    "sku": "FRAMBT0001",
+    "group": "desktop-tile-pack",
+    "title": "Tile Pack - Vertical - Black",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 12,
+    "status": "available",
+    "stock": 18,
+    "images": [
+      "/catalog/parts/frambt0001-1.jpg",
+      "/catalog/parts/frambt0001-2.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/frambt0001-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "desktop-tile-pack-frambz0001",
+    "sku": "FRAMBZ0001",
+    "group": "desktop-tile-pack",
+    "title": "Tile Pack - Diagonal - Black",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 12,
+    "status": "available",
+    "stock": 35,
+    "images": [
+      "/catalog/parts/frambz0001-1.jpg",
+      "/catalog/parts/frambz0001-2.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/frambz0001-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "bezel",
+    "sku": "FRANCB0014",
+    "group": "bezel",
+    "title": "Framework Laptop 13 Bezel - Translucent",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 45,
+    "status": "available",
+    "stock": 16,
+    "images": [
+      "/catalog/parts/francb0014-1.jpg",
+      "/catalog/parts/francb0014-2.jpg",
+      "/catalog/parts/bezel-view-0.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "thumbnail": "/catalog/parts/francb0014-small.jpg"
+  },
+  {
+    "slug": "bezel-francb000c",
+    "sku": "FRANCB000C",
+    "group": "bezel",
+    "title": "Framework Laptop 13 Bezel - Translucent Orange",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 55,
+    "status": "available",
+    "stock": 33,
+    "images": [
+      "/catalog/parts/francb000c-1.jpg",
+      "/catalog/parts/francb000c-2.jpg",
+      "/catalog/parts/bezel-view-0.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "thumbnail": "/catalog/parts/francb000c-small.jpg"
+  },
+  {
+    "slug": "bezel-francb0009",
+    "sku": "FRANCB0009",
+    "group": "bezel",
+    "title": "Framework Laptop 13 Bezel - Translucent Purple",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 55,
+    "status": "available",
+    "stock": 14,
+    "images": [
+      "/catalog/parts/francb0009-1.jpg",
+      "/catalog/parts/francb0009-2.jpg",
+      "/catalog/parts/bezel-view-0.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "thumbnail": "/catalog/parts/francb0009-small.jpg"
+  },
+  {
+    "slug": "bezel-francb000a",
+    "sku": "FRANCB000A",
+    "group": "bezel",
+    "title": "Framework Laptop 13 Bezel - Translucent Black",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 55,
+    "status": "available",
+    "stock": 31,
+    "images": [
+      "/catalog/parts/francb000a-1.jpg",
+      "/catalog/parts/francb000a-2.jpg",
+      "/catalog/parts/bezel-view-0.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "thumbnail": "/catalog/parts/francb000a-small.jpg"
+  },
+  {
+    "slug": "bezel-francb000d",
+    "sku": "FRANCB000D",
+    "group": "bezel",
+    "title": "Framework Laptop 13 Bezel - Translucent Green",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 55,
+    "status": "available",
+    "stock": 12,
+    "images": [
+      "/catalog/parts/francb000d-1.jpg",
+      "/catalog/parts/francb000d-2.jpg",
+      "/catalog/parts/bezel-view-0.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "thumbnail": "/catalog/parts/francb000d-small.jpg"
+  },
+  {
+    "slug": "16-bezel",
+    "sku": "FRAGCB0001",
+    "group": "16-bezel",
+    "title": "Framework Laptop 16 Bezel - Black",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 55,
+    "status": "available",
+    "stock": 29,
+    "images": [
+      "/catalog/parts/fragcb0001-1.jpg",
+      "/catalog/parts/fragcb0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/fragcb0001-small.jpg"
+  },
+  {
+    "slug": "16-spacer",
+    "sku": "FRAKDC0001",
+    "group": "16-spacer",
+    "title": "Framework Laptop 16 Spacer - Black",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 12,
+    "status": "available",
+    "stock": 10,
+    "images": [
+      "/catalog/parts/frakdc0001-1.jpg",
+      "/catalog/parts/frakdc0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frakdc0001-small.jpg"
+  },
+  {
+    "slug": "16-bezel-fragcb0003",
+    "sku": "FRAGCB0003",
+    "group": "16-bezel",
+    "title": "Framework Laptop 16 Bezel - Orange",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 79,
+    "status": "available",
+    "stock": 27,
+    "images": [
+      "/catalog/parts/fragcb0003-1.jpg",
+      "/catalog/parts/fragcb0003-2.jpg",
+      "/catalog/parts/fragcb0001-1.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/fragcb0003-small.jpg"
+  },
+  {
+    "slug": "16-led-matrix",
+    "sku": "FRAKDE0001",
+    "group": "16-led-matrix",
+    "title": "Framework Laptop 16 LED Matrix",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 55,
+    "status": "available",
+    "stock": 8,
+    "images": [
+      "/catalog/parts/frakde0001-1.jpg",
+      "/catalog/parts/frakde0001-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frakde0001-small.jpg"
+  },
+  {
+    "slug": "16-spacer-frakdc0002",
+    "sku": "FRAKDC0002",
+    "group": "16-spacer",
+    "title": "Framework Laptop 16 Spacer - Orange",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 18,
+    "status": "available",
+    "stock": 25,
+    "images": [
+      "/catalog/parts/frakdc0002-1.jpg",
+      "/catalog/parts/frakdc0002-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frakdc0002-small.jpg"
+  },
+  {
+    "slug": "16-bezel-fragcb0006",
+    "sku": "FRAGCB0006",
+    "group": "16-bezel",
+    "title": "Framework Laptop 16 Bezel - Lavender",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 79,
+    "status": "available",
+    "stock": 6,
+    "images": [
+      "/catalog/parts/fragcb0006-1.jpg",
+      "/catalog/parts/fragcb0006-2.jpg",
+      "/catalog/parts/fragcb0001-1.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/fragcb0006-small.jpg"
+  },
+  {
+    "slug": "16-spacer-frakdc0003",
+    "sku": "FRAKDC0003",
+    "group": "16-spacer",
+    "title": "Framework Laptop 16 Spacer - Gray",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 18,
+    "status": "available",
+    "stock": 23,
+    "images": [
+      "/catalog/parts/frakdc0003-1.jpg",
+      "/catalog/parts/frakdc0003-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frakdc0003-small.jpg"
+  },
+  {
+    "slug": "16-spacer-frakdc0006",
+    "sku": "FRAKDC0006",
+    "group": "16-spacer",
+    "title": "Framework Laptop 16 Spacer - Lavender",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 18,
+    "status": "available",
+    "stock": 4,
+    "images": [
+      "/catalog/parts/frakdc0006-1.jpg",
+      "/catalog/parts/frakdc0006-2.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frakdc0006-small.jpg"
+  },
+  {
+    "slug": "bezel-francb0012",
+    "sku": "FRANCB0012",
+    "group": "bezel",
+    "title": "Framework Laptop 13 Bezel - Gray",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 55,
+    "status": "available",
+    "stock": 21,
+    "images": [
+      "/catalog/parts/francb0012-1.png",
+      "/catalog/parts/francb0012-2.png",
+      "/catalog/parts/bezel-view-0.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "thumbnail": "/catalog/parts/francb0012-small.png"
+  },
+  {
+    "slug": "bezel-francb0013",
+    "sku": "FRANCB0013",
+    "group": "bezel",
+    "title": "Framework Laptop 13 Bezel - Orange",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 55,
+    "status": "available",
+    "stock": 38,
+    "images": [
+      "/catalog/parts/francb0013-1.png",
+      "/catalog/parts/francb0013-2.jpg",
+      "/catalog/parts/bezel-view-0.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "thumbnail": "/catalog/parts/francb0013-small.png"
+  },
+  {
+    "slug": "bezel-francbcp06",
+    "sku": "FRANCBCP06",
+    "group": "bezel",
+    "title": "Framework Laptop 13 Bezel - Lavender",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 55,
+    "status": "available",
+    "stock": 19,
+    "images": [
+      "/catalog/parts/francbcp06-1.png",
+      "/catalog/parts/francbcp06-2.jpg",
+      "/catalog/parts/bezel-view-0.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "thumbnail": "/catalog/parts/francbcp06-small.png"
+  },
+  {
+    "slug": "desktop-special-tiles-framcy000d",
+    "sku": "FRAMCY000D",
+    "group": "desktop-special-tiles",
+    "title": "Tile - Fedora",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 6,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/framcy000d-1.jpg",
+      "/catalog/parts/desktop-special-tiles-view-0.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/framcy000d-small.jpg"
+  },
+  {
+    "slug": "16-bezel-fragcb000a",
+    "sku": "FRAGCB000A",
+    "group": "16-bezel",
+    "title": "Framework Laptop 16 Bezel - Smoky Gray",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 79,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/fragcb000a-1.jpg",
+      "/catalog/parts/fragcb000a-2.jpg",
+      "/catalog/parts/fragcb0001-1.jpg"
+    ],
+    "compatibility": [
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/fragcb000a-small.jpg"
+  },
+  {
+    "slug": "bezel-francb0011",
+    "sku": "FRANCB0011",
+    "group": "bezel",
+    "title": "Framework Laptop 13 Bezel - Black",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 45,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/francb0011-1.png",
+      "/catalog/parts/francb0011-2.jpg",
+      "/catalog/parts/bezel-view-0.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "thumbnail": "/catalog/parts/francb0011-small.png"
+  },
+  {
+    "slug": "bezel-francbcp07",
+    "sku": "FRANCBCP07",
+    "group": "bezel",
+    "title": "Framework Laptop 13 Bezel - Red",
+    "brand": "framework",
+    "categories": [
+      "customization"
+    ],
+    "price": 45,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/francbcp07-1.png",
+      "/catalog/parts/francbcp07-2.png",
+      "/catalog/parts/bezel-view-0.jpg"
+    ],
+    "compatibility": [
+      "laptop13",
+      "laptop13pro"
+    ],
+    "previousPrice": 55,
+    "thumbnail": "/catalog/parts/francbcp07-small.png"
+  },
+  {
+    "slug": "laptop12-framework-screwdriver",
+    "sku": "FRAPBV0006",
+    "group": "laptop12-framework-screwdriver",
+    "title": "Framework Laptop 12 Screwdriver - Lavender",
+    "brand": "framework",
+    "categories": [
+      "tools"
+    ],
+    "price": 6,
+    "status": "available",
+    "stock": 32,
+    "images": [
+      "/catalog/parts/frapbv0006-1.jpg",
+      "/catalog/parts/frapbv0006-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapbv0006-small.jpg",
+    "bestSeller": true,
+    "newProduct": true
+  },
+  {
+    "slug": "laptop12-framework-screwdriver-frapbv000g",
+    "sku": "FRAPBV000G",
+    "group": "laptop12-framework-screwdriver",
+    "title": "Framework Laptop 12 Screwdriver - Bubblegum",
+    "brand": "framework",
+    "categories": [
+      "tools"
+    ],
+    "price": 6,
+    "status": "available",
+    "stock": 13,
+    "images": [
+      "/catalog/parts/frapbv000g-1.jpg",
+      "/catalog/parts/frapbv000g-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapbv000g-small.jpg",
+    "bestSeller": true,
+    "newProduct": true
+  },
+  {
+    "slug": "laptop12-framework-screwdriver-frapbv000f",
+    "sku": "FRAPBV000F",
+    "group": "laptop12-framework-screwdriver",
+    "title": "Framework Laptop 12 Screwdriver - Sage",
+    "brand": "framework",
+    "categories": [
+      "tools"
+    ],
+    "price": 6,
+    "status": "available",
+    "stock": 30,
+    "images": [
+      "/catalog/parts/frapbv000f-1.jpg",
+      "/catalog/parts/frapbv000f-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapbv000f-small.jpg",
+    "newProduct": true
+  },
+  {
+    "slug": "laptop12-framework-screwdriver-frapbv0002",
+    "sku": "FRAPBV0002",
+    "group": "laptop12-framework-screwdriver",
+    "title": "Framework Laptop 12 Screwdriver - Gray",
+    "brand": "framework",
+    "categories": [
+      "tools"
+    ],
+    "price": 6,
+    "status": "available",
+    "stock": 11,
+    "images": [
+      "/catalog/parts/frapbv0002-1.jpg",
+      "/catalog/parts/frapbv0002-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12"
+    ],
+    "thumbnail": "/catalog/parts/frapbv0002-small.jpg",
+    "newProduct": true
+  },
+  {
+    "slug": "framework-desktop-screwdriver",
+    "sku": "FRAMEA0001",
+    "group": "framework-desktop-screwdriver",
+    "title": "Framework Desktop Screwdriver",
+    "brand": "framework",
+    "categories": [
+      "tools"
+    ],
+    "price": 10,
+    "status": "available",
+    "stock": 28,
+    "images": [
+      "/catalog/parts/framea0001-1.jpg",
+      "/catalog/parts/framea0001-2.jpg"
+    ],
+    "compatibility": [
+      "desktop"
+    ],
+    "thumbnail": "/catalog/parts/framea0001-small.jpg"
+  },
+  {
+    "slug": "carbon-capture",
+    "sku": "FRANGQRT01",
+    "group": "carbon-capture",
+    "title": "Carbon Capture",
+    "brand": "framework",
+    "categories": [
+      "tools"
+    ],
+    "price": 93,
+    "status": "available",
+    "stock": 9,
+    "images": [
+      "/catalog/parts/frangqrt01-1.png",
+      "/catalog/parts/frangqrt01-2.jpg"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/frangqrt01-small.png"
+  },
+  {
+    "slug": "framework-screwdriver",
+    "sku": "FRANFWET01",
+    "group": "framework-screwdriver",
+    "title": "Framework Screwdriver",
+    "brand": "framework",
+    "categories": [
+      "tools"
+    ],
+    "price": 5,
+    "status": "available",
+    "stock": 26,
+    "images": [
+      "/catalog/parts/franfwet01-1.png",
+      "/catalog/parts/franfwet01-2.jpg"
+    ],
+    "compatibility": [
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/franfwet01-small.png"
+  },
+  {
+    "slug": "expansion-card-shell-pack-20-pack",
+    "sku": "FRACCYBZ01",
+    "group": "expansion-card-shell-pack-20-pack",
+    "title": "Expansion Card Shell Pack (20-pack)",
+    "brand": "framework",
+    "categories": [
+      "tools"
+    ],
+    "price": 55,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/fraccybz01-1.jpg"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop12",
+      "laptop13",
+      "laptop13pro",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/fraccybz01-small.jpg",
+    "bundle": true
+  },
+  {
+    "slug": "windows-11",
+    "sku": "FRANSEMS01",
+    "group": "windows-11",
+    "title": "Windows 11 Home (Download)",
+    "brand": "microsoft",
+    "categories": [
+      "software"
+    ],
+    "price": 145,
+    "status": "available",
+    "stock": 24,
+    "images": [
+      "/catalog/parts/fransems01-1.jpg"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop13",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/fransems01-small.jpg",
+    "bestSeller": true,
+    "newProduct": true
+  },
+  {
+    "slug": "windows-11-fransems02",
+    "sku": "FRANSEMS02",
+    "group": "windows-11",
+    "title": "Windows 11 Pro (Download)",
+    "brand": "microsoft",
+    "categories": [
+      "software"
+    ],
+    "price": 259,
+    "status": "available",
+    "stock": 5,
+    "images": [
+      "/catalog/parts/fransems01-1.jpg"
+    ],
+    "compatibility": [
+      "desktop",
+      "laptop13",
+      "laptop16"
+    ],
+    "thumbnail": "/catalog/parts/fransems01-small.jpg",
+    "bestSeller": true,
+    "newProduct": true
+  },
+  {
+    "slug": "framework-hat",
+    "sku": "FRANHN0001",
+    "group": "framework-hat",
+    "title": "Framework Hat - Olive",
+    "brand": "framework",
+    "categories": [
+      "merch"
+    ],
+    "price": 25,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/franhn0001-1.png",
+      "/catalog/parts/franhn0001-2.jpg"
+    ],
+    "compatibility": [],
+    "thumbnail": "/catalog/parts/franhn0001-small.png",
+    "newProduct": true
+  },
+  {
+    "slug": "framework-hat-franhn0002",
+    "sku": "FRANHN0002",
+    "group": "framework-hat",
+    "title": "Framework Hat - Beige",
+    "brand": "framework",
+    "categories": [
+      "merch"
+    ],
+    "price": 25,
+    "status": "coming-soon",
+    "stock": 0,
+    "images": [
+      "/catalog/parts/franhn0002-1.png",
+      "/catalog/parts/franhn0002-2.jpg"
+    ],
+    "compatibility": [],
+    "thumbnail": "/catalog/parts/franhn0002-small.png",
+    "newProduct": true
+  }
+]
