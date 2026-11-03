@@ -24,6 +24,7 @@ const { data, status, error, refresh } = await useAsyncData('banners', () => api
         <ModelShowcase v-for="banner in data" :key="banner.model" :banner="banner" />
       </DataStatus>
     </div>
+    <HomeCommunity />
   </main>
 </template>
 
