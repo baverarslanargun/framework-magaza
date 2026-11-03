@@ -21,7 +21,10 @@ export function parseQuery(values: Record<string, unknown>): ProductQuery | null
 }
 
 function normalize(text: string) {
-  return text.toLowerCase().replace(/[®™-]/g, ' ').replace(/\s+/g, ' ').trim()
+  return text.toLowerCase()
+    .replace(/\busb[- ]?([ac])\b/g, 'usb$1')
+    .replace(/[®™-]/g, ' ')
+    .replace(/\s+/g, ' ').trim()
 }
 
 export function searchText(product: Product, query: string) {
@@ -63,7 +66,7 @@ export function getProductList(products: Product[], filters: ProductQuery): Prod
     for (const key of product.categories) counts[key] = (counts[key] ?? 0) + 1
   }
   const results = category ? matching.filter(item => item.categories.includes(category)) : matching
-  if (sort === 'price-asc') results.sort((a, b) => a.price - b.price)
+  if (sort === 'price-asc') results.sort((a, b) => (a.price || Infinity) - (b.price || Infinity))
   if (sort === 'price-desc') results.sort((a, b) => b.price - a.price)
   if (sort === 'title') results.sort((a, b) => a.title.localeCompare(b.title, 'en'))
   if (sort === 'newest') results.sort((a, b) => Number(!!b.newProduct) - Number(!!a.newProduct))

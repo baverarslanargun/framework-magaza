@@ -57,6 +57,14 @@ test('Express istekleri', async (t) => {
     })
   }
 
+  await t.test('USB-C araması USB-A kartlarını getirmiyor', async () => {
+    const data: ProductList = await (await get('search?q=usb-c&category=expansion-cards')).json()
+    assert.ok(data.total > 0)
+    assert.ok(data.items.every(item => item.title.includes('USB-C')))
+    const sorted: ProductList = await (await get('products?category=expansion-cards&sort=price-asc')).json()
+    assert.ok(sorted.items[0].price > 0)
+  })
+
   await t.test('boş sonuç, hatalı sorgu ve eksik ürün ayrılıyor', async () => {
     assert.equal((await (await get('search?q=doesnotexist')).json()).total, 0)
     for (const query of ['page=0', 'min=30&max=20', 'limit=3000', 'sort=bad']) {
