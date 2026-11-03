@@ -11,7 +11,7 @@ export function parseQuery(values: Record<string, unknown>): ProductQuery | null
 
   const read = (key: string) => String(values[key] ?? '').trim()
   const sort = read('sort')
-  if (!['', 'featured', 'price-asc', 'price-desc', 'title'].includes(sort)) return null
+  if (!['', 'featured', 'price-asc', 'price-desc', 'title', 'newest'].includes(sort)) return null
 
   return {
     q: read('q'), brand: read('brand'), category: read('category'),
@@ -66,6 +66,7 @@ export function getProductList(products: Product[], filters: ProductQuery): Prod
   if (sort === 'price-asc') results.sort((a, b) => a.price - b.price)
   if (sort === 'price-desc') results.sort((a, b) => b.price - a.price)
   if (sort === 'title') results.sort((a, b) => a.title.localeCompare(b.title, 'en'))
+  if (sort === 'newest') results.sort((a, b) => Number(!!b.newProduct) - Number(!!a.newProduct))
 
   const start = (page - 1) * limit
   return {

@@ -40,3 +40,15 @@ export interface ProductList {
   pages: number
   limit: number
 }
+
+export type ListingKind = 'marketplace' | 'category' | 'brand' | 'campaign' | 'search'
+
+export interface ListingView {
+  kind: ListingKind
+  filters: ProductQuery
+  title: string
+  description: string
+  result?: ProductList | null
+  pending: boolean
+  failed: boolean
+}
