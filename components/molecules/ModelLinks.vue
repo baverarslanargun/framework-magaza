@@ -16,7 +16,7 @@ defineProps<{ model: ModelLink }>()
       <NuxtLink :to="'/' + model.slug + '?tab=downloads-and-guides'">Downloads and guides</NuxtLink>
       <NuxtLink
         class="btn"
-        :to="model.slug === 'keyboard' ? '/products/framework-wireless-touchpad-keyboard' : '/configure/' + model.slug"
+        :to="model.slug === 'keyboard' ? '/keyboard' : '/configure/' + model.slug"
       >
         {{ model.slug === 'keyboard' ? 'Shop now' : 'Configure now' }}
       </NuxtLink>
