@@ -5,6 +5,24 @@ import { existsSync } from 'node:fs'
 import { app } from '../server-api/app.ts'
 import { brands, categories, products } from '../server-api/catalog.ts'
 import type { ProductList } from '../types/api.ts'
+import { modelDetail, models } from '../server-api/models.ts'
+
+test('model sürümleri doğru ürün kodu ve galeriyle eşleşiyor', () => {
+  assert.equal(models.length, 6)
+  for (const model of models) {
+    const data = modelDetail(model)
+    assert.ok(data.versions.length)
+    for (const image of [model.image, model.mobile, model.feature, model.specImage, model.guideImage, model.upgrade, model.video, model.mobileVideo, model.film, model.gamingImage, model.modulesImage, model.badge]) {
+      if (image) assert.ok(existsSync('public' + image))
+    }
+    for (const version of data.versions) {
+      assert.equal(version.slug, version.product.slug)
+      assert.ok(version.fields.length >= 10)
+      assert.ok(version.gallery.length)
+      for (const image of version.gallery) assert.ok(existsSync('public' + image))
+    }
+  }
+})
 
 test('ürün kodları, kategori ve görsel yolları tutarlı', () => {
   assert.ok(products.length >= 100 && categories.length >= 10 && brands.length >= 8)
@@ -34,7 +52,7 @@ test('Express istekleri', async (t) => {
     for (const path of [
       'health', 'banners', 'brands', 'brands/intel', 'categories', 'categories/parts',
       'campaigns', 'campaigns/outlet', 'products/' + slug, 'products/' + slug + '/related',
-      'products/' + slug + '/variants', 'suggestions?q=Laptop',
+      'products/' + slug + '/variants', 'suggestions?q=Laptop', 'models', 'models/laptop13pro',
     ]) {
       const response = await get(path)
       assert.equal(response.status, 200, path)
@@ -72,5 +90,6 @@ test('Express istekleri', async (t) => {
       assert.equal((await get('products?' + query)).status, 400)
     }
     assert.equal((await get('products/missing')).status, 404)
+    assert.equal((await get('models/missing')).status, 404)
   })
 })

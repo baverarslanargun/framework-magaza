@@ -1,0 +1,189 @@
+[
+  {
+    "slug": "laptop13pro",
+    "name": "Framework Laptop 13 Pro",
+    "title": "The ultimate",
+    "accent": "developer laptop",
+    "description": "Framework Laptop 13 Pro delivers 20 hours of battery life ϟ, Intel Core Ultra Series 3 processors, LPCAMM2 memory, and a haptic touchpad in a refined CNC aluminum chassis. Still repairable, upgradeable, and customizable, with excellent Linux support. Now with nothing holding you back.",
+    "tabs": [
+      "overview",
+      "upgrade-to-pro",
+      "specs",
+      "linux",
+      "downloads-and-guides"
+    ],
+    "headline": "Built around your workflow",
+    "intro": "Swap the ports on either side of the laptop. Fit a new battery, upgrade the display, or move your storage to a faster mainboard when it’s time.",
+    "upgradeTitle": "An upgrade path from Laptop 13",
+    "upgradeText": "Keep your mainboard, storage and Expansion Cards from a compatible Laptop 13. Select a Pro upgrade kit to get the new chassis and haptic touchpad.",
+    "image": "/models/laptop13pro/hero.avif",
+    "mobile": "/models/laptop13pro/phone.avif",
+    "feature": "/models/laptop13pro/feature.avif",
+    "upgrade": "/models/laptop13pro/upgrade.avif",
+    "specImage": "/models/laptop13pro/specs.avif",
+    "guideImage": "/models/laptop13pro/guides.avif",
+    "film": "/models/laptop13pro/feature.mp4",
+    "editions": [
+      "laptop13pro-diy-intel-ultra-3",
+      "laptop13pro-intel-ultra-3",
+      "laptop13pro-diy-amd-ai300",
+      "laptop13pro-amd-ai300"
+    ]
+  },
+  {
+    "slug": "laptop12",
+    "name": "Framework Laptop 12",
+    "title": "Designed for joy.",
+    "accent": "Built for ownership.",
+    "description": "Framework Laptop 12 is a 12.2\" convertible with first-in-class Linux support. Now with Intel® Core™ Series 3 processors, Thunderbolt 4, and optional backlit keyboard and fingerprint reader.",
+    "tabs": [
+      "overview",
+      "whats-new",
+      "specs",
+      "linux",
+      "downloads-and-guides"
+    ],
+    "headline": "One laptop, every angle",
+    "intro": "Take notes with a stylus, fold back the screen for a film or turn it into a laptop at your desk. The same parts fit across all five colors.",
+    "upgradeTitle": "A new mainboard for Laptop 12",
+    "upgradeText": "Choose Intel Core Series 3 for two Thunderbolt 4 ports. The backlit keyboard and fingerprint reader are available separately, too.",
+    "image": "/models/laptop12/hero.avif",
+    "mobile": "/models/laptop12/phone.avif",
+    "feature": "/models/laptop12/feature.avif",
+    "upgrade": "/models/laptop12/upgrade.avif",
+    "specImage": "/models/laptop12/specs.avif",
+    "guideImage": "/models/laptop12/guides.avif",
+    "film": "/models/laptop12/feature.mp4",
+    "editions": [
+      "laptop12-diy-intel-series3",
+      "laptop12-intel-series3",
+      "laptop12-diy-intel-13gen",
+      "laptop12-intel-13gen"
+    ]
+  },
+  {
+    "slug": "laptop13",
+    "name": "Framework Laptop 13",
+    "title": "This isn’t our computer.",
+    "accent": "It’s yours.",
+    "description": "Updated for 2025 with AMD's latest Ryzen™ AI 300 Series processors, with up to 12 CPU cores.",
+    "tabs": [
+      "overview",
+      "upgrades",
+      "specs",
+      "linux",
+      "downloads-and-guides"
+    ],
+    "headline": "Designed for productivity.",
+    "intro": "The 13.5-inch display has a 3:2 aspect ratio, so you can see more of your code or document at once. Physical switches disconnect the camera and microphone.",
+    "upgradeTitle": "Keep the laptop you already own",
+    "upgradeText": "An original Laptop 13 can accept a newer Mainboard. Start with the guide for your generation, then check whether the new processor needs different memory.",
+    "image": "/models/laptop13/hero.avif",
+    "mobile": "/models/laptop13/phone.avif",
+    "feature": "/models/laptop13/feature.avif",
+    "upgrade": "/models/laptop13/upgrade.avif",
+    "specImage": "/models/laptop13/specs.avif",
+    "guideImage": "/models/laptop13/guides.avif",
+    "film": "/models/laptop13/feature.mp4",
+    "editions": [
+      "laptop13-diy-amd-ai300",
+      "laptop13-amd-ai300",
+      "laptop13-diy-intel-ultra-1",
+      "laptop13-intel-ultra-1"
+    ]
+  },
+  {
+    "slug": "laptop16",
+    "name": "Framework Laptop 16",
+    "title": "Configure once. Upgrade whenever",
+    "accent": "❤",
+    "description": "Framework Laptop 16 is an endlessly customizable laptop with upgradeable graphics, powered by NVIDIA® GeForce RTX™ 5070 and AMD's latest Ryzen™ AI 300 Series processors.",
+    "tabs": [
+      "overview",
+      "whats-new",
+      "specs",
+      "modules",
+      "linux",
+      "gaming",
+      "downloads-and-guides"
+    ],
+    "headline": "Upgradeable graphics",
+    "intro": "Remove the Expansion Bay Shell and slide in a Graphics Module for games, video editing and 3D rendering. Six Expansion Cards leave room to choose your own ports.",
+    "upgradeTitle": "A graphics upgrade that fits",
+    "upgradeText": "The GeForce RTX 5070 Graphics Module works with earlier Laptop 16 systems. Check your power adapter and install the latest firmware before swapping modules.",
+    "image": "/models/laptop16/hero.jpg",
+    "mobile": "/models/laptop16/phone.jpg",
+    "feature": "/models/laptop16/feature.avif",
+    "upgrade": "/models/laptop16/upgrade.avif",
+    "specImage": "/models/laptop16/specs.avif",
+    "guideImage": "/models/laptop16/guides.avif",
+    "video": "/models/laptop16/wide.mp4",
+    "mobileVideo": "/models/laptop16/narrow.mp4",
+    "badge": "/models/laptop16/updated.svg",
+    "gamingImage": "/models/laptop16/gaming.avif",
+    "modulesImage": "/models/laptop16/modules.jpg",
+    "editions": [
+      "laptop16-diy-amd-ai300",
+      "laptop16-amd-ai300",
+      "laptop16-diy-amd-7040",
+      "laptop16-amd-7040"
+    ]
+  },
+  {
+    "slug": "desktop",
+    "name": "Framework Desktop",
+    "title": "Seize the means of computation",
+    "accent": "",
+    "description": "Framework Desktop is a 4.5L workstation with up to 192GB of LPDDR5X memory and the AMD Ryzen™ AI Max+ PRO 495. Run large AI models on hardware you own.",
+    "tabs": [
+      "overview",
+      "specs",
+      "gaming",
+      "linux",
+      "downloads-and-guides"
+    ],
+    "headline": "A big GPU in a small case",
+    "intro": "Run a local model, compile a project or play a game. The processor and graphics share a single pool of high-bandwidth memory.",
+    "upgradeTitle": "Make a desktop your own",
+    "upgradeText": "Choose the side panel, fan and tiles on the front. Reuse an existing Mini-ITX case with the standalone mainboard.",
+    "image": "/models/desktop/hero.avif",
+    "mobile": "/models/desktop/phone.avif",
+    "feature": "/models/desktop/feature.avif",
+    "upgrade": "/models/desktop/upgrade.avif",
+    "specImage": "/models/desktop/specs.avif",
+    "guideImage": "/models/desktop/guides.avif",
+    "film": "/models/desktop/feature.mp4",
+    "gamingImage": "/models/desktop/gaming.avif",
+    "editions": [
+      "desktop-diy-amd-aimax400",
+      "desktop-amd-aimax400",
+      "desktop-diy-amd-aimax300"
+    ]
+  },
+  {
+    "slug": "keyboard",
+    "name": "Framework Wireless Touchpad Keyboard",
+    "title": "Finally, a couch keyboard that you want to use",
+    "accent": "",
+    "description": "Framework Wireless Touchpad Keyboard is a compact, sturdy keyboard for your media PC, Raspberry Pi, or any computer across the room. Connect up to four wireless devices over Bluetooth® wireless technology or the USB-A Dongle, or plug in with USB-C to type wired and recharge. Replaceable parts keep it running for years, and open-source ZMK firmware lets you make it your own.",
+    "tabs": [
+      "overview",
+      "specs",
+      "downloads-and-guides"
+    ],
+    "headline": "One keyboard, four devices",
+    "intro": "Switch between computers at the press of a key. When you need to charge, keep typing over USB-C and tuck the dongle into the case.",
+    "upgradeTitle": "Made to be opened",
+    "upgradeText": "Access the battery and controller with a screwdriver. You can also change the key map with open-source firmware.",
+    "image": "/models/keyboard/hero.jpg",
+    "mobile": "/models/keyboard/phone.avif",
+    "feature": "/models/keyboard/feature.avif",
+    "upgrade": "/models/keyboard/upgrade.avif",
+    "specImage": "/models/keyboard/specs.avif",
+    "guideImage": "/models/keyboard/guides.avif",
+    "film": "/models/keyboard/feature.mp4",
+    "editions": [
+      "framework-wireless-touchpad-keyboard"
+    ]
+  }
+]

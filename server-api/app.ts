@@ -4,6 +4,8 @@ import cors from 'cors'
 import type { ApiError, ProductDetail, ProductList, Suggestion } from '../types/api.ts'
 import { getProductList, parseQuery, searchText } from './query.ts'
 import { banners, brands, campaigns, categories, productDetail, products } from './catalog.ts'
+import { modelDetail, models } from './models.ts'
+import type { ModelDetail } from '../types/model.ts'
 
 export const app = express()
 app.disable('x-powered-by')
@@ -21,6 +23,12 @@ api.get('/banners', (_req, res) => res.json(banners))
 api.get('/categories', (_req, res) => res.json(categories))
 api.get('/brands', (_req, res) => res.json(brands))
 api.get('/campaigns', (_req, res) => res.json(campaigns))
+api.get('/models', (_req, res) => res.json(models))
+
+api.get('/models/:slug', (req, res: Response<ModelDetail | ApiError>) => {
+  const model = models.find(item => item.slug === req.params.slug)
+  return model ? res.json(modelDetail(model)) : missing(res)
+})
 
 api.get('/categories/:slug', (req, res) => {
   const category = categories.find(item => item.slug === req.params.slug)
