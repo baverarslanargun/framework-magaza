@@ -11,6 +11,7 @@ test('ürün kodları, kategori ve görsel yolları tutarlı', () => {
   assert.equal(new Set(products.map(product => product.sku)).size, products.length)
   assert.equal(new Set(products.map(product => product.slug)).size, products.length)
   for (const product of products) {
+    assert.equal(new Set(product.compatibility).size, product.compatibility.length)
     assert.ok(brands.some(item => item.slug === product.brand))
     assert.ok(product.categories.every(slug => categories.some(item => item.slug === slug)))
     assert.ok(product.images.length > 0)

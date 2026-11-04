@@ -15,6 +15,7 @@ onBeforeUnmount(() => clearTimeout(timer))
 
 <template>
   <MiniCart v-if="ui.panel === 'cart'" />
+  <QuickView v-if="ui.panel === 'preview'" />
   <div role="status" aria-live="polite">
     <div v-if="ui.message" class="toast">
       <span>{{ ui.message }}</span>

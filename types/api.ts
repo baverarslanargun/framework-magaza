@@ -1,4 +1,4 @@
-import type { Product } from './catalog'
+import type { Brand, Category, Product } from './catalog'
 
 export interface ApiError {
   code: string
@@ -7,6 +7,9 @@ export interface ApiError {
 
 export interface ProductDetail {
   product: Product
+  category: Category
+  brand: Brand
+  description: string
   variants: Product[]
   related: Product[]
 }

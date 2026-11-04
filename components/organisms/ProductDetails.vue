@@ -1,0 +1,108 @@
+<script setup lang="ts">
+import type { ProductDetail } from '~/types/api'
+import { useCartStore } from '~/stores/cart'
+import { useUiStore } from '~/stores/ui'
+
+const props = defineProps<{ detail: ProductDetail; compact?: boolean }>()
+const cart = useCartStore()
+const ui = useUiStore()
+const { region } = useRegion()
+const router = useRouter()
+const chosen = ref(props.detail.product.slug)
+const product = computed(() => props.detail.variants.find(item => item.slug === chosen.value) || props.detail.product)
+const title = computed(() => product.value.title.split(' - ')[0])
+const quantity = ref(1)
+const available = computed(() => cart.remaining(product.value.sku, product.value.stock))
+const choices = computed(() => props.detail.variants.map(item => ({
+  value: item.slug,
+  label: item.title.replace(title.value + ' - ', '') + (item.price ? ' ' + formatPrice(item.price, region.value, true) : ''),
+})))
+
+function choose(slug: string) {
+  quantity.value = 1
+  chosen.value = slug
+  if (!props.compact) router.replace('/products/' + slug)
+}
+
+function add() {
+  if (cart.add(product.value, quantity.value)) ui.open('cart')
+}
+</script>
+
+<template>
+  <div class="detail" :class="{ compact }">
+    <ProductGallery :key="product.sku" :images="product.images" :title="product.title" :compact="compact" />
+    <div class="info">
+      <component :is="compact ? 'h3' : 'h1'">{{ title }}</component>
+      <p class="description">{{ detail.description }}</p>
+      <ChoiceSelect
+        v-if="choices.length > 1"
+        label="Select Configuration"
+        :model-value="product.slug"
+        :options="choices"
+        @update:model-value="choose"
+      />
+      <div class="buy stack">
+        <div class="cost">
+          <QuantitySelector
+            v-if="!product.model && available"
+            v-model="quantity"
+            :max="available"
+            label="Quantity"
+          />
+          <StockBadge v-else :status="product.status" />
+          <div>
+            <span class="small">{{ product.model ? 'Starting at' : 'Est. total' }}</span>
+            <ProductPrice
+              :price="product.price * quantity"
+              :original="product.previousPrice && product.previousPrice * quantity"
+              :region="region"
+            />
+          </div>
+        </div>
+        <NuxtLink v-if="product.model" class="btn" :to="{ path: '/configure/' + product.model, query: { product: product.slug } }">
+          {{ product.stock ? 'Configure now' : 'See configurations' }}
+        </NuxtLink>
+        <AppButton v-else :disabled="!available || quantity > available" @click="add">
+          {{ available ? (product.status === 'preorder' ? 'Add pre-order to bag' : 'Add to bag') : product.stock ? 'All available units in bag' : 'Unavailable' }}
+        </AppButton>
+        <div class="delivery">
+          <AppIcon name="local_shipping" :size="19" />
+          <span>{{ product.stock ? 'Estimated shipping and delivery options appear at checkout.' : 'This option is currently unavailable. Try another configuration.' }}</span>
+        </div>
+      </div>
+      <NuxtLink v-if="compact" :to="'/products/' + product.slug" class="link">View product details</NuxtLink>
+      <div v-else class="links">
+        <NuxtLink to="/returns"><AppIcon name="inventory_2" />30-day return guarantee</NuxtLink>
+        <NuxtLink :to="'/brands/' + detail.brand.slug"><AppIcon name="storefront" />Shop {{ detail.brand.name }}</NuxtLink>
+        <NuxtLink to="/guides"><AppIcon name="build" />Setup and repair guides</NuxtLink>
+        <div v-if="product.compatibility.length">
+          <strong>Compatible with</strong>
+          <div class="row">
+            <NuxtLink v-for="slug in product.compatibility" :key="slug" :to="'/' + slug">{{ slug.replace('laptop', 'Laptop ').replace('pro', ' Pro') }}</NuxtLink>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<style scoped>
+.detail { display: grid; grid-template-columns: minmax(0, 59%) minmax(0, 1fr); align-items: start; gap: clamp(24px, 3vw, 52px); }
+.info { min-width: 0; }
+.description { margin: 8px 0 32px; line-height: 1.75; }
+.buy { background: white; padding: 24px; border-radius: 8px; margin-block: 40px 32px; }
+.cost { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.delivery { display: flex; align-items: center; gap: 12px; font-size: .8125rem; }
+.links { display: grid; gap: 16px; font-size: .875rem; }
+.links a { display: inline-flex; gap: 12px; align-items: center; }
+.links .row { margin-top: 8px; }
+.compact { grid-template-columns: minmax(0, 42%) 1fr; gap: 24px; }
+.compact .description { font-size: .875rem; margin-bottom: 12px; }
+.compact .buy { margin: 16px 0; background: var(--wash); padding: 16px; }
+@media (max-width: 767px) {
+  .detail { grid-template-columns: minmax(0, 1fr); }
+  h1 { font-size: 1.875rem; }
+  .buy { margin-block: 24px; padding: 16px; }
+}
+</style>

@@ -1073,16 +1073,10 @@
     ],
     "compatibility": [
       "desktop",
-      "desktop",
-      "laptop12",
       "laptop12",
       "laptop13",
-      "laptop13",
-      "laptop13pro",
       "laptop13pro",
       "laptop16",
-      "laptop16",
-      "keyboard",
       "keyboard"
     ],
     "thumbnail": "/catalog/systems/frapct00a1-small.jpg",
@@ -1109,10 +1103,7 @@
     ],
     "compatibility": [
       "laptop12",
-      "laptop12",
       "laptop13",
-      "laptop13",
-      "laptop13pro",
       "laptop13pro"
     ],
     "thumbnail": "/catalog/systems/franjy0001-small.jpg",
@@ -1139,10 +1130,7 @@
     ],
     "compatibility": [
       "laptop12",
-      "laptop12",
       "laptop13",
-      "laptop13",
-      "laptop13pro",
       "laptop13pro"
     ],
     "thumbnail": "/catalog/systems/franjy0002-small.jpg",
@@ -1166,7 +1154,6 @@
       "/catalog/systems/frapbr0001-2.jpg"
     ],
     "compatibility": [
-      "laptop12",
       "laptop12"
     ],
     "thumbnail": "/catalog/systems/frapbr0001-small.jpg",
@@ -1190,7 +1177,6 @@
       "/catalog/systems/frapbr0006-2.jpg"
     ],
     "compatibility": [
-      "laptop12",
       "laptop12"
     ],
     "thumbnail": "/catalog/systems/frapbr0006-small.jpg"
@@ -1213,7 +1199,6 @@
       "/catalog/systems/frapbr000g-2.jpg"
     ],
     "compatibility": [
-      "laptop12",
       "laptop12"
     ],
     "thumbnail": "/catalog/systems/frapbr000g-small.jpg"
@@ -1236,7 +1221,6 @@
       "/catalog/systems/frapbr000f-2.jpg"
     ],
     "compatibility": [
-      "laptop12",
       "laptop12"
     ],
     "thumbnail": "/catalog/systems/frapbr000f-small.jpg"
@@ -1259,7 +1243,6 @@
       "/catalog/systems/frapbr0002-2.jpg"
     ],
     "compatibility": [
-      "laptop12",
       "laptop12"
     ],
     "thumbnail": "/catalog/systems/frapbr0002-small.jpg"
