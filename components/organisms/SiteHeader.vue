@@ -2,8 +2,10 @@
 import { companyLinks, productMenus, supportLinks } from '~/data/navigation'
 import type { MenuGroup } from '~/types/navigation'
 import { useUiStore } from '~/stores/ui'
+import { useCartStore } from '~/stores/cart'
 
 const ui = useUiStore()
+const cart = useCartStore()
 const route = useRoute()
 const information: MenuGroup[] = [
   { title: 'Support', links: supportLinks },
@@ -59,7 +61,10 @@ watch(() => route.fullPath, close)
       </nav>
       <div class="tools" @mouseenter="close">
         <NuxtLink class="account" to="/account" aria-label="My account"><AppIcon name="account_circle" /></NuxtLink>
-        <NuxtLink class="bag" to="/cart" aria-label="Shopping bag"><AppIcon name="shopping_bag" /></NuxtLink>
+        <button class="bag" :aria-label="'Shopping bag (' + cart.count + ')'" @click="ui.open('cart')">
+          <AppIcon name="shopping_bag" />
+          <span v-if="cart.count" class="count">{{ cart.count }}</span>
+        </button>
         <RegionPicker />
       </div>
     </div>
@@ -89,7 +94,12 @@ nav + nav { margin-left: auto; }
   height: 100%; display: flex; align-items: center; gap: 0;
   border-left: 1px solid var(--line); padding-left: 32px;
 }
-.tools a { display: grid; width: 40px; height: 40px; place-items: center; }
+.tools a, .tools .bag { position: relative; display: grid; width: 40px; height: 40px; place-items: center; }
+.count {
+  position: absolute; top: 0; right: 0; display: grid; place-items: center;
+  min-width: 18px; height: 18px; color: black; background: var(--orange);
+  font-size: .6875rem; border-radius: 12px; padding-inline: 3px;
+}
 .dropdown { position: absolute; top: 100%; left: 0; width: 100%; padding: 40px 0; background: var(--paper); }
 .shade { position: fixed; inset: 0; background: rgb(0 0 0 / 35%); z-index: 39; }
 .bar .mobile { display: none; }
