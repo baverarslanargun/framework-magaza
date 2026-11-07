@@ -10,6 +10,11 @@ const { data, error, status, refresh } = await useAsyncData(
 if (error.value?.statusCode === 404) {
   throw createError({ statusCode: 404, statusMessage: 'Model not found', fatal: true })
 }
+const tab = computed(() => {
+  const name = String(route.query.tab || '')
+  return data.value?.model.tabs.includes(name) ? name : 'overview'
+})
+watch(tab, () => window.scrollTo(0, 0), { flush: 'post' })
 usePageMeta(
   () => data.value?.model.name || 'Framework models',
   () => data.value?.model.description || 'Explore Framework computers and accessories.',
@@ -21,8 +26,11 @@ usePageMeta(
   <main>
     <DataStatus :pending="status === 'pending'" :error="!!error" :empty="!data" @retry="refresh()">
       <template v-if="data">
-        <ModelHero :model="data.model" :product="data.versions[0].product" />
-        <ModelOverview :model="data.model" />
+        <ModelHero v-if="tab === 'overview'" :model="data.model" :product="data.versions[0].product" />
+        <ModelTabs :model="data.model" :active="tab" />
+        <ModelOverview v-if="tab === 'overview'" :model="data.model" />
+        <ModelSpecs v-else-if="tab === 'specs'" :detail="data" />
+        <ModelResources v-else :model="data.model" :tab="tab" />
       </template>
     </DataStatus>
   </main>
