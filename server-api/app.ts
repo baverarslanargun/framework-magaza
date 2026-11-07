@@ -6,6 +6,8 @@ import { getProductList, parseQuery, searchText } from './query.ts'
 import { banners, brands, campaigns, categories, productDetail, products } from './catalog.ts'
 import { modelDetail, models } from './models.ts'
 import type { ModelDetail } from '../types/model.ts'
+import { configurator } from './configurator.ts'
+import type { Configurator } from '../types/configurator.ts'
 
 export const app = express()
 app.disable('x-powered-by')
@@ -28,6 +30,11 @@ api.get('/models', (_req, res) => res.json(models))
 api.get('/models/:slug', (req, res: Response<ModelDetail | ApiError>) => {
   const model = models.find(item => item.slug === req.params.slug)
   return model ? res.json(modelDetail(model)) : missing(res)
+})
+
+api.get('/configurations/:slug', (req, res: Response<Configurator | ApiError>) => {
+  const model = models.find(item => item.slug === req.params.slug && item.slug !== 'keyboard')
+  return model ? res.json(configurator(model)) : missing(res)
 })
 
 api.get('/categories/:slug', (req, res) => {

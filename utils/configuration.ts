@@ -1,0 +1,47 @@
+import type { Configuration } from '../types/cart.ts'
+import type { Configurator, SavedBuild, Version } from '../types/configurator.ts'
+
+export function startingVersion(data: Configurator, slug?: string) {
+  return data.versions.find(item => item.slug === slug)
+    ?? data.versions.find(item => item.product.stock > 0)
+    ?? data.versions[0]
+}
+
+export function defaultBuild(version: Version): SavedBuild {
+  const choices: Record<string, string> = {}
+  for (const group of version.groups) {
+    const included = group.options.find(item => item.price === 0)
+    choices[group.name] = (included ?? group.options[0]).label
+  }
+  return { slug: version.slug, choices, extras: [] }
+}
+
+export function priceBuild(data: Configurator, build: SavedBuild): Configuration | null {
+  const version = data.versions.find(item => item.slug === build.slug)
+  if (!version) return null
+  let total = version.product.price
+  const labels: string[] = []
+  for (const group of version.groups) {
+    const option = group.options.find(item => item.label === build.choices[group.name])
+    if (!option) return null
+    labels.push(group.name + ': ' + option.label)
+    total += option.price
+  }
+
+  let cards = 0
+  for (const slug of new Set(build.extras)) {
+    const quantity = build.extras.filter(id => id === slug).length
+    const card = data.cards.find(item => item.slug === slug)
+    const product = card ?? data.accessories.find(item => item.slug === slug)
+    if (!product || quantity > product.stock || (!card && quantity > 1)) return null
+    if (card) cards += quantity
+    labels.push(quantity + ' × ' + product.title)
+    total += quantity * product.price
+  }
+  if (cards > data.slots) return null
+
+  return {
+    model: data.model.slug, choices: { ...build.choices },
+    extras: [...build.extras], labels, total,
+  }
+}

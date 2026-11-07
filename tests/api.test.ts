@@ -53,6 +53,7 @@ test('Express istekleri', async (t) => {
       'health', 'banners', 'brands', 'brands/intel', 'categories', 'categories/parts',
       'campaigns', 'campaigns/outlet', 'products/' + slug, 'products/' + slug + '/related',
       'products/' + slug + '/variants', 'suggestions?q=Laptop', 'models', 'models/laptop13pro',
+      'configurations/laptop16',
     ]) {
       const response = await get(path)
       assert.equal(response.status, 200, path)
@@ -91,5 +92,6 @@ test('Express istekleri', async (t) => {
     }
     assert.equal((await get('products/missing')).status, 404)
     assert.equal((await get('models/missing')).status, 404)
+    assert.equal((await get('configurations/keyboard')).status, 404)
   })
 })

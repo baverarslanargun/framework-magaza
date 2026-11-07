@@ -1,0 +1,31 @@
+import type { Product } from './catalog'
+import type { ComputerModel } from './model'
+
+export interface OptionGroup {
+  name: string
+  options: { label: string, price: number }[]
+}
+
+export interface HardwareOptions {
+  slug: string
+  groups: OptionGroup[]
+}
+
+export interface Version extends HardwareOptions {
+  product: Product
+  gallery: string[]
+}
+
+export interface Configurator {
+  model: ComputerModel
+  versions: Version[]
+  slots: number
+  cards: Product[]
+  accessories: Product[]
+}
+
+export interface SavedBuild {
+  slug: string
+  choices: Record<string, string>
+  extras: string[]
+}

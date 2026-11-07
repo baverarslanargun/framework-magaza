@@ -1,0 +1,2911 @@
+[
+  {
+    "slug": "laptop13pro-diy-intel-ultra-3",
+    "groups": [
+      {
+        "name": "System",
+        "options": [
+          {
+            "label": "Ultra 5 325",
+            "price": 0
+          },
+          {
+            "label": "Ultra X7 358H",
+            "price": 560
+          },
+          {
+            "label": "Ultra X9 388H",
+            "price": 790
+          }
+        ]
+      },
+      {
+        "name": "Memory",
+        "options": [
+          {
+            "label": "LPCAMM2 - LPDDR5X - 64GB",
+            "price": 1340
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Storage",
+        "options": [
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 500GB",
+            "price": 150
+          },
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 1TB",
+            "price": 265
+          },
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 2TB",
+            "price": 565
+          },
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 4TB",
+            "price": 979
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 1TB",
+            "price": 335
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 2TB",
+            "price": 699
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 4TB",
+            "price": 1325
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 8TB",
+            "price": 2535
+          },
+          {
+            "label": "ADATA MARS 970 PLUS PCIe® 5.0 M.2 2280 - 1TB",
+            "price": 335
+          },
+          {
+            "label": "ADATA MARS 970 PLUS PCIe® 5.0 M.2 2280 - 2TB",
+            "price": 735
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Operating System",
+        "options": [
+          {
+            "label": "Windows 11 Home (Download)",
+            "price": 145
+          },
+          {
+            "label": "Windows 11 Pro (Download)",
+            "price": 259
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Bezel",
+        "options": [
+          {
+            "label": "Black",
+            "price": 0
+          },
+          {
+            "label": "Red",
+            "price": 0
+          },
+          {
+            "label": "Translucent",
+            "price": 0
+          },
+          {
+            "label": "Orange",
+            "price": 10
+          },
+          {
+            "label": "Lavender",
+            "price": 10
+          },
+          {
+            "label": "Gray",
+            "price": 10
+          },
+          {
+            "label": "Translucent Orange",
+            "price": 10
+          },
+          {
+            "label": "Translucent Purple",
+            "price": 10
+          },
+          {
+            "label": "Translucent Green",
+            "price": 10
+          },
+          {
+            "label": "Translucent Black",
+            "price": 10
+          }
+        ]
+      },
+      {
+        "name": "Keyboard",
+        "options": [
+          {
+            "label": "French - Graphite",
+            "price": 0
+          },
+          {
+            "label": "US English - Graphite",
+            "price": 0
+          },
+          {
+            "label": "US English - Graphite - Gray/Black",
+            "price": 10
+          },
+          {
+            "label": "US English - Graphite - Lavender/Black",
+            "price": 10
+          },
+          {
+            "label": "International English - Graphite",
+            "price": 0
+          },
+          {
+            "label": "British English - Graphite",
+            "price": 0
+          },
+          {
+            "label": "German - Graphite",
+            "price": 0
+          },
+          {
+            "label": "Swedish/Finnish - Graphite",
+            "price": 0
+          },
+          {
+            "label": "Slovenian/Croatian - Graphite",
+            "price": 0
+          },
+          {
+            "label": "Belgian - Graphite",
+            "price": 0
+          },
+          {
+            "label": "Hungarian - Graphite",
+            "price": 0
+          },
+          {
+            "label": "Swiss - Graphite",
+            "price": 0
+          },
+          {
+            "label": "Japanese - Graphite",
+            "price": 0
+          },
+          {
+            "label": "Italian - Graphite",
+            "price": 0
+          },
+          {
+            "label": "Portuguese - Graphite",
+            "price": 0
+          },
+          {
+            "label": "Norwegian - Graphite",
+            "price": 0
+          },
+          {
+            "label": "Danish - Graphite",
+            "price": 0
+          },
+          {
+            "label": "Traditional Chinese - Graphite",
+            "price": 0
+          },
+          {
+            "label": "Czech/Slovak - Graphite",
+            "price": 0
+          },
+          {
+            "label": "Spanish (Spain) - Graphite",
+            "price": 0
+          },
+          {
+            "label": "French Canadian - Graphite",
+            "price": 0
+          },
+          {
+            "label": "Spanish (Latin American) - Graphite",
+            "price": 0
+          },
+          {
+            "label": "Blank ISO - Graphite",
+            "price": 10
+          },
+          {
+            "label": "Clear ISO - Graphite",
+            "price": 10
+          },
+          {
+            "label": "Blank ANSI - Graphite",
+            "price": 10
+          },
+          {
+            "label": "Clear ANSI - Graphite",
+            "price": 10
+          }
+        ]
+      },
+      {
+        "name": "Power Adapter",
+        "options": [
+          {
+            "label": "Power Adapter - 100W - EU/KR",
+            "price": 65
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "laptop13pro-intel-ultra-3",
+    "groups": [
+      {
+        "name": "System",
+        "options": [
+          {
+            "label": "Ultra 5 325",
+            "price": 0
+          },
+          {
+            "label": "Ultra X7 358H",
+            "price": 1250
+          }
+        ]
+      },
+      {
+        "name": "Operating System",
+        "options": [
+          {
+            "label": "Windows 11 Pro",
+            "price": 0
+          },
+          {
+            "label": "Ubuntu 24.04 LTS",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Keyboard",
+        "options": [
+          {
+            "label": "International English - Graphite",
+            "price": 0
+          },
+          {
+            "label": "US English - Graphite",
+            "price": 0
+          },
+          {
+            "label": "British English - Graphite",
+            "price": 0
+          },
+          {
+            "label": "German - Graphite",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Power Adapter",
+        "options": [
+          {
+            "label": "EU / KR",
+            "price": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "laptop13pro-diy-amd-ai300",
+    "groups": [
+      {
+        "name": "System",
+        "options": [
+          {
+            "label": "Ryzen™ AI 7 350",
+            "price": 0
+          },
+          {
+            "label": "Ryzen™ AI 9 HX 370",
+            "price": 280
+          }
+        ]
+      },
+      {
+        "name": "Memory",
+        "options": [
+          {
+            "label": "DDR5-5600 - 8GB (1 x 8GB)",
+            "price": 179
+          },
+          {
+            "label": "DDR5-5600 - 16GB (2 x 8GB)",
+            "price": 358
+          },
+          {
+            "label": "DDR5-5600 - 16GB (1 x 16GB)",
+            "price": 305
+          },
+          {
+            "label": "DDR5-5600 - 32GB (2 x 16GB)",
+            "price": 610
+          },
+          {
+            "label": "DDR5-5600 - 32GB (1 x 32GB)",
+            "price": 600
+          },
+          {
+            "label": "DDR5-5600 - 64GB (2 x 32GB)",
+            "price": 1200
+          },
+          {
+            "label": "DDR5-5600 - 48GB (1 x 48GB)",
+            "price": 1145
+          },
+          {
+            "label": "DDR5-5600 - 96GB (2 x 48GB)",
+            "price": 2290
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Storage",
+        "options": [
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 500GB",
+            "price": 150
+          },
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 1TB",
+            "price": 265
+          },
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 2TB",
+            "price": 565
+          },
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 4TB",
+            "price": 979
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 1TB",
+            "price": 335
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 2TB",
+            "price": 699
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 4TB",
+            "price": 1325
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 8TB",
+            "price": 2535
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Operating System",
+        "options": [
+          {
+            "label": "Windows 11 Home (Download)",
+            "price": 145
+          },
+          {
+            "label": "Windows 11 Pro (Download)",
+            "price": 259
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Bezel",
+        "options": [
+          {
+            "label": "Black",
+            "price": 0
+          },
+          {
+            "label": "Red",
+            "price": 0
+          },
+          {
+            "label": "Translucent",
+            "price": 0
+          },
+          {
+            "label": "Orange",
+            "price": 10
+          },
+          {
+            "label": "Lavender",
+            "price": 10
+          },
+          {
+            "label": "Gray",
+            "price": 10
+          },
+          {
+            "label": "Translucent Orange",
+            "price": 10
+          },
+          {
+            "label": "Translucent Purple",
+            "price": 10
+          },
+          {
+            "label": "Translucent Green",
+            "price": 10
+          },
+          {
+            "label": "Translucent Black",
+            "price": 10
+          }
+        ]
+      },
+      {
+        "name": "Keyboard",
+        "options": [
+          {
+            "label": "French - Graphite",
+            "price": 0
+          },
+          {
+            "label": "US English - Graphite",
+            "price": 0
+          },
+          {
+            "label": "US English - Graphite - Lavender/Black",
+            "price": 10
+          },
+          {
+            "label": "US English - Graphite - Gray/Black",
+            "price": 10
+          },
+          {
+            "label": "International English - Graphite",
+            "price": 0
+          },
+          {
+            "label": "British English - Graphite",
+            "price": 0
+          },
+          {
+            "label": "German - Graphite",
+            "price": 0
+          },
+          {
+            "label": "French Canadian - Graphite",
+            "price": 0
+          },
+          {
+            "label": "Spanish (Latin American) - Graphite",
+            "price": 0
+          },
+          {
+            "label": "Spanish (Spain) - Graphite",
+            "price": 0
+          },
+          {
+            "label": "Italian - Graphite",
+            "price": 0
+          },
+          {
+            "label": "Swedish/Finnish - Graphite",
+            "price": 0
+          },
+          {
+            "label": "Danish - Graphite",
+            "price": 0
+          },
+          {
+            "label": "Czech/Slovak - Graphite",
+            "price": 0
+          },
+          {
+            "label": "Belgian - Graphite",
+            "price": 0
+          },
+          {
+            "label": "Portuguese - Graphite",
+            "price": 0
+          },
+          {
+            "label": "Slovenian/Croatian - Graphite",
+            "price": 0
+          },
+          {
+            "label": "Hungarian - Graphite",
+            "price": 0
+          },
+          {
+            "label": "Norwegian - Graphite",
+            "price": 0
+          },
+          {
+            "label": "Swiss - Graphite",
+            "price": 0
+          },
+          {
+            "label": "Japanese - Graphite",
+            "price": 0
+          },
+          {
+            "label": "Traditional Chinese - Graphite",
+            "price": 0
+          },
+          {
+            "label": "Blank ANSI - Graphite",
+            "price": 10
+          },
+          {
+            "label": "Clear ANSI - Graphite",
+            "price": 10
+          },
+          {
+            "label": "Blank ISO - Graphite",
+            "price": 10
+          },
+          {
+            "label": "Clear ISO - Graphite",
+            "price": 10
+          }
+        ]
+      },
+      {
+        "name": "Power Adapter",
+        "options": [
+          {
+            "label": "Power Adapter - 100W - EU/KR",
+            "price": 65
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "laptop13pro-amd-ai300",
+    "groups": [
+      {
+        "name": "System",
+        "options": [
+          {
+            "label": "Ryzen™ AI 9 HX 370",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Keyboard",
+        "options": [
+          {
+            "label": "International English - Graphite",
+            "price": 0
+          },
+          {
+            "label": "British English - Graphite",
+            "price": 0
+          },
+          {
+            "label": "German - Graphite",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Power Adapter",
+        "options": [
+          {
+            "label": "EU / KR",
+            "price": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "laptop12-diy-intel-series3",
+    "groups": [
+      {
+        "name": "Color",
+        "options": [
+          {
+            "label": "Black",
+            "price": 0
+          },
+          {
+            "label": "Gray",
+            "price": 0
+          },
+          {
+            "label": "Lavender",
+            "price": 0
+          },
+          {
+            "label": "Bubblegum",
+            "price": 0
+          },
+          {
+            "label": "Sage",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "System",
+        "options": [
+          {
+            "label": "Core 3 304",
+            "price": 0
+          },
+          {
+            "label": "Core 5 320",
+            "price": 260
+          },
+          {
+            "label": "Core 7 350",
+            "price": 510
+          }
+        ]
+      },
+      {
+        "name": "Memory",
+        "options": [
+          {
+            "label": "DDR5-5600 - 8GB (1 x 8GB)",
+            "price": 179
+          },
+          {
+            "label": "DDR5-5600 - 16GB (1 x 16GB)",
+            "price": 305
+          },
+          {
+            "label": "DDR5-5600 - 32GB (1 x 32GB)",
+            "price": 600
+          },
+          {
+            "label": "DDR5-5600 - 48GB (1 x 48GB)",
+            "price": 1145
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Storage",
+        "options": [
+          {
+            "label": "SANDISK SN770M PCIe® 4.0 M.2 2230 - 1TB",
+            "price": 285
+          },
+          {
+            "label": "SANDISK SN770M PCIe® 4.0 M.2 2230 - 2TB",
+            "price": 552
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Operating System",
+        "options": [
+          {
+            "label": "Windows 11 Home (Download)",
+            "price": 145
+          },
+          {
+            "label": "Windows 11 Pro (Download)",
+            "price": 259
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Keyboard",
+        "options": [
+          {
+            "label": "French - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "US English - Gray - Backlit (2nd Gen)",
+            "price": 20
+          },
+          {
+            "label": "US English - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "US English - Lavender (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "British English - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "International English - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Belgian - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Czech/Slovak - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Danish - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "French Canadian - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "German - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Hungarian - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Italian - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Korean - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Portuguese - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Slovenian - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Spanish (Latin America) - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Spanish (Spain) - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Swedish/Finnish - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Swiss - Gray (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Traditional Chinese (Cangjie & Zhuyin) - Gray (1st Gen)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Power Adapter",
+        "options": [
+          {
+            "label": "Power Adapter - 60W - EU",
+            "price": 49
+          },
+          {
+            "label": "Power Adapter - 60W - UK/SG",
+            "price": 49
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "laptop12-intel-series3",
+    "groups": [
+      {
+        "name": "Color",
+        "options": [
+          {
+            "label": "Sage",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "System",
+        "options": [
+          {
+            "label": "Core 3 304 - US English",
+            "price": 0
+          },
+          {
+            "label": "Core 5 320 - US English",
+            "price": 340
+          },
+          {
+            "label": "Core 5 320 - German",
+            "price": 320
+          },
+          {
+            "label": "Core 5 320 - British English",
+            "price": 320
+          },
+          {
+            "label": "Core 7 350 - US English",
+            "price": 680
+          }
+        ]
+      },
+      {
+        "name": "Operating System",
+        "options": [
+          {
+            "label": "Fedora 44 KDE Plasma",
+            "price": 0
+          },
+          {
+            "label": "Windows 11 Home",
+            "price": 0
+          },
+          {
+            "label": "Windows 11 Pro",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Power Adapter",
+        "options": [
+          {
+            "label": "UK / IE / HK / SG",
+            "price": 0
+          },
+          {
+            "label": "EU / KR",
+            "price": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "laptop12-diy-intel-13gen",
+    "groups": [
+      {
+        "name": "Color",
+        "options": [
+          {
+            "label": "Black",
+            "price": 0
+          },
+          {
+            "label": "Gray",
+            "price": 0
+          },
+          {
+            "label": "Lavender",
+            "price": 0
+          },
+          {
+            "label": "Bubblegum",
+            "price": 0
+          },
+          {
+            "label": "Sage",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "System",
+        "options": [
+          {
+            "label": "i3-1315U",
+            "price": 0
+          },
+          {
+            "label": "i5-1334U",
+            "price": 120
+          }
+        ]
+      },
+      {
+        "name": "Memory",
+        "options": [
+          {
+            "label": "DDR5-5600 - 8GB (1 x 8GB)",
+            "price": 179
+          },
+          {
+            "label": "DDR5-5600 - 16GB (1 x 16GB)",
+            "price": 305
+          },
+          {
+            "label": "DDR5-5600 - 32GB (1 x 32GB)",
+            "price": 600
+          },
+          {
+            "label": "DDR5-5600 - 48GB (1 x 48GB)",
+            "price": 1145
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Storage",
+        "options": [
+          {
+            "label": "SANDISK SN770M PCIe® 4.0 M.2 2230 - 1TB",
+            "price": 285
+          },
+          {
+            "label": "SANDISK SN770M PCIe® 4.0 M.2 2230 - 2TB",
+            "price": 552
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Operating System",
+        "options": [
+          {
+            "label": "Windows 11 Home (Download)",
+            "price": 145
+          },
+          {
+            "label": "Windows 11 Pro (Download)",
+            "price": 259
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Keyboard",
+        "options": [
+          {
+            "label": "French - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "International English - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "British English - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "US English - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "US English - Lavender (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "French Canadian - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Spanish (Spain) - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Spanish (Latin America) - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "German - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Italian - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Belgian - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Korean - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Traditional Chinese (Cangjie & Zhuyin) - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Swedish/Finnish - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Danish - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Hungarian - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Slovenian - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Czech/Slovak - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Portuguese - Gray (1st Gen)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Power Adapter",
+        "options": [
+          {
+            "label": "Power Adapter - 60W - EU",
+            "price": 49
+          },
+          {
+            "label": "Power Adapter - 60W - UK/SG",
+            "price": 49
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "laptop12-intel-13gen",
+    "groups": [
+      {
+        "name": "Color",
+        "options": [
+          {
+            "label": "Black",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "System",
+        "options": [
+          {
+            "label": "Base",
+            "price": 0
+          },
+          {
+            "label": "Performance",
+            "price": 230
+          }
+        ]
+      },
+      {
+        "name": "Keyboard",
+        "options": [
+          {
+            "label": "German - Windows - Gray (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "International English - Windows - Gray (1st Gen)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Power Adapter",
+        "options": [
+          {
+            "label": "UK / IE / HK / SG",
+            "price": 0
+          },
+          {
+            "label": "EU / KR",
+            "price": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "laptop13-diy-amd-ai300",
+    "groups": [
+      {
+        "name": "System",
+        "options": [
+          {
+            "label": "Ryzen™ AI 5 340",
+            "price": 0
+          },
+          {
+            "label": "Ryzen™ AI 7 350",
+            "price": 310
+          },
+          {
+            "label": "Ryzen™ AI 9 HX 370",
+            "price": 720
+          }
+        ]
+      },
+      {
+        "name": "Display",
+        "options": [
+          {
+            "label": "2.2K Display",
+            "price": 0
+          },
+          {
+            "label": "2.8K Display",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Memory",
+        "options": [
+          {
+            "label": "DDR5-5600 - 8GB (1 x 8GB)",
+            "price": 179
+          },
+          {
+            "label": "DDR5-5600 - 16GB (2 x 8GB)",
+            "price": 358
+          },
+          {
+            "label": "DDR5-5600 - 16GB (1 x 16GB)",
+            "price": 305
+          },
+          {
+            "label": "DDR5-5600 - 32GB (2 x 16GB)",
+            "price": 610
+          },
+          {
+            "label": "DDR5-5600 - 32GB (1 x 32GB)",
+            "price": 600
+          },
+          {
+            "label": "DDR5-5600 - 64GB (2 x 32GB)",
+            "price": 1200
+          },
+          {
+            "label": "DDR5-5600 - 48GB (1 x 48GB)",
+            "price": 1145
+          },
+          {
+            "label": "DDR5-5600 - 96GB (2 x 48GB)",
+            "price": 2290
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Storage",
+        "options": [
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 500GB",
+            "price": 150
+          },
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 1TB",
+            "price": 265
+          },
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 2TB",
+            "price": 565
+          },
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 4TB",
+            "price": 979
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 1TB",
+            "price": 335
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 2TB",
+            "price": 699
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 4TB",
+            "price": 1325
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 8TB",
+            "price": 2535
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Operating System",
+        "options": [
+          {
+            "label": "Windows 11 Home (Download)",
+            "price": 145
+          },
+          {
+            "label": "Windows 11 Pro (Download)",
+            "price": 259
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Bezel",
+        "options": [
+          {
+            "label": "Black",
+            "price": 0
+          },
+          {
+            "label": "Red",
+            "price": 0
+          },
+          {
+            "label": "Translucent",
+            "price": 0
+          },
+          {
+            "label": "Orange",
+            "price": 10
+          },
+          {
+            "label": "Lavender",
+            "price": 10
+          },
+          {
+            "label": "Gray",
+            "price": 10
+          },
+          {
+            "label": "Translucent Purple",
+            "price": 10
+          },
+          {
+            "label": "Translucent Orange",
+            "price": 10
+          },
+          {
+            "label": "Translucent Green",
+            "price": 10
+          },
+          {
+            "label": "Translucent Black",
+            "price": 10
+          }
+        ]
+      },
+      {
+        "name": "Keyboard",
+        "options": [
+          {
+            "label": "French (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "US English (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "International English (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Blank ISO (2nd Gen)",
+            "price": 11
+          },
+          {
+            "label": "Clear ANSI (2nd Gen)",
+            "price": 11
+          },
+          {
+            "label": "Clear ISO (2nd Gen)",
+            "price": 11
+          },
+          {
+            "label": "British English (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Belgian (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Czech/Slovak (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Danish (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "French Canadian (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "German (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Hungarian (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Italian (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Korean (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Portuguese (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Slovenian/Croatian (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Spanish (Latin American) (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Spanish (Spain) (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Swedish/Finnish (2nd Gen)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Power Adapter",
+        "options": [
+          {
+            "label": "Power Adapter - 60W - EU",
+            "price": 49
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "laptop13-amd-ai300",
+    "groups": [
+      {
+        "name": "System",
+        "options": [
+          {
+            "label": "Extended Pro - DE",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Keyboard",
+        "options": [
+          {
+            "label": "International English - Windows (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "German - Windows (2nd Gen)",
+            "price": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "laptop13-diy-intel-ultra-1",
+    "groups": [
+      {
+        "name": "System",
+        "options": [
+          {
+            "label": "Ultra 5 125H",
+            "price": 0
+          },
+          {
+            "label": "Ultra 7 155H",
+            "price": 260
+          },
+          {
+            "label": "Ultra 7 165H",
+            "price": 630
+          }
+        ]
+      },
+      {
+        "name": "Display",
+        "options": [
+          {
+            "label": "2.2K Display",
+            "price": 0
+          },
+          {
+            "label": "2.8K Display",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Memory",
+        "options": [
+          {
+            "label": "DDR5-5600 - 8GB (1 x 8GB)",
+            "price": 179
+          },
+          {
+            "label": "DDR5-5600 - 16GB (2 x 8GB)",
+            "price": 358
+          },
+          {
+            "label": "DDR5-5600 - 16GB (1 x 16GB)",
+            "price": 305
+          },
+          {
+            "label": "DDR5-5600 - 32GB (2 x 16GB)",
+            "price": 610
+          },
+          {
+            "label": "DDR5-5600 - 32GB (1 x 32GB)",
+            "price": 600
+          },
+          {
+            "label": "DDR5-5600 - 64GB (2 x 32GB)",
+            "price": 1200
+          },
+          {
+            "label": "DDR5-5600 - 48GB (1 x 48GB)",
+            "price": 1145
+          },
+          {
+            "label": "DDR5-5600 - 96GB (2 x 48GB)",
+            "price": 2290
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Storage",
+        "options": [
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 500GB",
+            "price": 150
+          },
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 1TB",
+            "price": 265
+          },
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 2TB",
+            "price": 565
+          },
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 4TB",
+            "price": 979
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 1TB",
+            "price": 335
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 2TB",
+            "price": 699
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 4TB",
+            "price": 1325
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 8TB",
+            "price": 2535
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Operating System",
+        "options": [
+          {
+            "label": "Windows 11 Home (Download)",
+            "price": 145
+          },
+          {
+            "label": "Windows 11 Pro (Download)",
+            "price": 259
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Bezel",
+        "options": [
+          {
+            "label": "Black",
+            "price": 0
+          },
+          {
+            "label": "Red",
+            "price": 0
+          },
+          {
+            "label": "Translucent",
+            "price": 0
+          },
+          {
+            "label": "Gray",
+            "price": 10
+          },
+          {
+            "label": "Orange",
+            "price": 10
+          },
+          {
+            "label": "Lavender",
+            "price": 10
+          },
+          {
+            "label": "Translucent Purple",
+            "price": 10
+          },
+          {
+            "label": "Translucent Orange",
+            "price": 10
+          },
+          {
+            "label": "Translucent Green",
+            "price": 10
+          },
+          {
+            "label": "Translucent Black",
+            "price": 10
+          }
+        ]
+      },
+      {
+        "name": "Keyboard",
+        "options": [
+          {
+            "label": "French (2nd Gen)",
+            "price": 20
+          },
+          {
+            "label": "US English (2nd Gen)",
+            "price": 20
+          },
+          {
+            "label": "International English (2nd Gen)",
+            "price": 20
+          },
+          {
+            "label": "Blank ANSI (1st Gen)",
+            "price": 10
+          },
+          {
+            "label": "Blank ISO (1st Gen)",
+            "price": 10
+          },
+          {
+            "label": "Clear ANSI (1st Gen)",
+            "price": 10
+          },
+          {
+            "label": "British English (2nd Gen)",
+            "price": 20
+          },
+          {
+            "label": "Belgian (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "French Canadian (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "German (2nd Gen)",
+            "price": 20
+          },
+          {
+            "label": "Hungarian (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Italian (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Japanese (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Portuguese (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Slovenian/Croatian (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Spanish (Latin American) (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Spanish (Spain) (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Swedish/Finnish (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Traditional Chinese (Cangjie & Zhuyin) (1st Gen)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Power Adapter",
+        "options": [
+          {
+            "label": "Power Adapter - 60W - UK/SG",
+            "price": 49
+          },
+          {
+            "label": "Power Adapter - 60W - EU",
+            "price": 49
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "laptop13-intel-ultra-1",
+    "groups": [
+      {
+        "name": "System",
+        "options": [
+          {
+            "label": "Framework Laptop 13 (Intel® Core™ Ultra Series 1)",
+            "price": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "laptop16-diy-amd-ai300",
+    "groups": [
+      {
+        "name": "System",
+        "options": [
+          {
+            "label": "Ryzen™ AI 5 340",
+            "price": 0
+          },
+          {
+            "label": "Ryzen™ AI 7 350",
+            "price": 345
+          },
+          {
+            "label": "Ryzen™ AI 9 HX 370",
+            "price": 685
+          }
+        ]
+      },
+      {
+        "name": "Expansion Bay Module",
+        "options": [
+          {
+            "label": "Expansion Bay Shell",
+            "price": 0
+          },
+          {
+            "label": "Graphics Module (NVIDIA® GeForce RTX™ 5070) - 8GB",
+            "price": 699
+          },
+          {
+            "label": "Graphics Module (Nvidia GeForce RTX 5070) - 12GB",
+            "price": 699
+          },
+          {
+            "label": "Graphics Module (AMD Radeon™ RX 7700S) (2nd Gen)",
+            "price": 449
+          }
+        ]
+      },
+      {
+        "name": "Memory",
+        "options": [
+          {
+            "label": "DDR5-5600 - 8GB (1 x 8GB)",
+            "price": 179
+          },
+          {
+            "label": "DDR5-5600 - 16GB (1 x 16GB)",
+            "price": 305
+          },
+          {
+            "label": "DDR5-5600 - 16GB (2 x 8GB)",
+            "price": 358
+          },
+          {
+            "label": "DDR5-5600 - 32GB (1 x 32GB)",
+            "price": 600
+          },
+          {
+            "label": "DDR5-5600 - 32GB (2 x 16GB)",
+            "price": 610
+          },
+          {
+            "label": "DDR5-5600 - 48GB (1 x 48GB)",
+            "price": 1145
+          },
+          {
+            "label": "DDR5-5600 - 64GB (2 x 32GB)",
+            "price": 1200
+          },
+          {
+            "label": "DDR5-5600 - 96GB (2 x 48GB)",
+            "price": 2290
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Primary Storage",
+        "options": [
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 500GB",
+            "price": 150
+          },
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 1TB",
+            "price": 265
+          },
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 2TB",
+            "price": 565
+          },
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 4TB",
+            "price": 979
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 1TB",
+            "price": 335
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 2TB",
+            "price": 699
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 4TB",
+            "price": 1325
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 8TB",
+            "price": 2535
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Secondary Storage",
+        "options": [
+          {
+            "label": "SANDISK SN770M PCIe® 4.0 M.2 2230 - 1TB",
+            "price": 285
+          },
+          {
+            "label": "SANDISK SN770M PCIe® 4.0 M.2 2230 - 2TB",
+            "price": 552
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Operating System",
+        "options": [
+          {
+            "label": "Windows 11 Home (Download)",
+            "price": 145
+          },
+          {
+            "label": "Windows 11 Pro (Download)",
+            "price": 259
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Power Adapter",
+        "options": [
+          {
+            "label": "Power Adapter - 240W - EU/KR",
+            "price": 120
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          },
+          {
+            "label": "Power Adapter - 100W - EU/KR",
+            "price": 65
+          }
+        ]
+      },
+      {
+        "name": "Bezel",
+        "options": [
+          {
+            "label": "Black",
+            "price": 0
+          },
+          {
+            "label": "Orange",
+            "price": 24
+          },
+          {
+            "label": "Lavender",
+            "price": 24
+          }
+        ]
+      },
+      {
+        "name": "Touchpad",
+        "options": [
+          {
+            "label": "One Piece Haptic Touchpad",
+            "price": 80
+          },
+          {
+            "label": "Three Piece Touchpad",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Keyboard",
+        "options": [
+          {
+            "label": "One Piece Keyboard Module - US English",
+            "price": 24
+          },
+          {
+            "label": "French (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "US English (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "RGB Clear ANSI (2nd Gen)",
+            "price": 55
+          },
+          {
+            "label": "Blank ISO (2nd Gen)",
+            "price": 14
+          },
+          {
+            "label": "Blank ANSI (2nd Gen)",
+            "price": 14
+          },
+          {
+            "label": "British English (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "International English (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Belgian (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Czech/Slovak (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Danish (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "French Canadian (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "German (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Hungarian (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Italian (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Korean (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Portuguese (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Slovenian/Croatian (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Spanish (Latin American) (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Spanish (Spain) (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Swedish/Finnish (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Traditional Chinese (Cangjie & Zhuyin) (2nd Gen)",
+            "price": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "laptop16-amd-ai300",
+    "groups": [
+      {
+        "name": "System",
+        "options": [
+          {
+            "label": "Base",
+            "price": 0
+          },
+          {
+            "label": "Performance",
+            "price": 25
+          },
+          {
+            "label": "Performance Pro",
+            "price": 245
+          },
+          {
+            "label": "Overkill",
+            "price": 1485
+          }
+        ]
+      },
+      {
+        "name": "Expansion Bay Module",
+        "options": [
+          {
+            "label": "Expansion Bay Shell",
+            "price": 0
+          },
+          {
+            "label": "Graphics Module (NVIDIA® GeForce RTX™ 5070) - 8GB",
+            "price": 699
+          },
+          {
+            "label": "Graphics Module (Nvidia GeForce RTX 5070) - 12GB",
+            "price": 699
+          }
+        ]
+      },
+      {
+        "name": "Power Adapter Region",
+        "options": [
+          {
+            "label": "EU / KR",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Touchpad",
+        "options": [
+          {
+            "label": "Three Piece Touchpad",
+            "price": 0
+          },
+          {
+            "label": "One Piece Haptic Touchpad",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Keyboard",
+        "options": [
+          {
+            "label": "One Piece Keyboard Module - US English",
+            "price": 24
+          },
+          {
+            "label": "French (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "US English (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "US English - Copilot (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "RGB Clear ANSI (2nd Gen)",
+            "price": 55
+          },
+          {
+            "label": "Blank ISO (2nd Gen)",
+            "price": 14
+          },
+          {
+            "label": "Blank ANSI (2nd Gen)",
+            "price": 14
+          },
+          {
+            "label": "British English (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "International English (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Belgian (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Czech/Slovak (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Danish (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "French Canadian (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "German (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Hungarian (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Italian (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Korean (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Portuguese (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Slovenian/Croatian (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Spanish (Latin American) (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Spanish (Spain) (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Swedish/Finnish (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "Traditional Chinese (Cangjie & Zhuyin) (2nd Gen)",
+            "price": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "laptop16-diy-amd-7040",
+    "groups": [
+      {
+        "name": "System",
+        "options": [
+          {
+            "label": "Ryzen™ 7 7840HS",
+            "price": 0
+          },
+          {
+            "label": "Ryzen™ 9 7940HS",
+            "price": 230
+          }
+        ]
+      },
+      {
+        "name": "Memory",
+        "options": [
+          {
+            "label": "DDR5-5600 - 8GB (1 x 8GB)",
+            "price": 179
+          },
+          {
+            "label": "DDR5-5600 - 16GB (2 x 8GB)",
+            "price": 358
+          },
+          {
+            "label": "DDR5-5600 - 16GB (1 x 16GB)",
+            "price": 305
+          },
+          {
+            "label": "DDR5-5600 - 32GB (2 x 16GB)",
+            "price": 610
+          },
+          {
+            "label": "DDR5-5600 - 32GB (1 x 32GB)",
+            "price": 600
+          },
+          {
+            "label": "DDR5-5600 - 64GB (2 x 32GB)",
+            "price": 1200
+          },
+          {
+            "label": "DDR5-5600 - 48GB (1 x 48GB)",
+            "price": 1145
+          },
+          {
+            "label": "DDR5-5600 - 96GB (2 x 48GB)",
+            "price": 2290
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Primary Storage",
+        "options": [
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 500GB",
+            "price": 150
+          },
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 1TB",
+            "price": 265
+          },
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 2TB",
+            "price": 565
+          },
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 4TB",
+            "price": 979
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 1TB",
+            "price": 335
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 2TB",
+            "price": 699
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 4TB",
+            "price": 1325
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 8TB",
+            "price": 2535
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Secondary Storage",
+        "options": [
+          {
+            "label": "SANDISK SN770M PCIe® 4.0 M.2 2230 - 1TB",
+            "price": 285
+          },
+          {
+            "label": "SANDISK SN770M PCIe® 4.0 M.2 2230 - 2TB",
+            "price": 552
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Operating System",
+        "options": [
+          {
+            "label": "Windows 11 Home (Download)",
+            "price": 145
+          },
+          {
+            "label": "Windows 11 Pro (Download)",
+            "price": 259
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Expansion Bay Module",
+        "options": [
+          {
+            "label": "Expansion Bay Shell",
+            "price": 0
+          },
+          {
+            "label": "Graphics Module (AMD Radeon™ RX 7700S) (1st Gen)",
+            "price": 449
+          }
+        ]
+      },
+      {
+        "name": "Keyboard",
+        "options": [
+          {
+            "label": "French (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "US English (2nd Gen)",
+            "price": 0
+          },
+          {
+            "label": "International English - Linux (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "RGB US English (1st Gen)",
+            "price": 55
+          },
+          {
+            "label": "RGB Clear ANSI (1st Gen)",
+            "price": 55
+          },
+          {
+            "label": "Blank ANSI (1st Gen)",
+            "price": 14
+          },
+          {
+            "label": "Blank ISO (1st Gen)",
+            "price": 14
+          },
+          {
+            "label": "British English (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "International English (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Belgian (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Czech/Slovak (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Danish (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "French Canadian (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "German (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Hungarian (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Italian (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Korean (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Norwegian (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Slovenian/Croatian (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Spanish (Latin America) (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Spanish (Spain) (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Swedish/Finnish (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Swiss (1st Gen)",
+            "price": 0
+          },
+          {
+            "label": "Traditional Chinese (Cangjie & Zhuyin) (1st Gen)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Bezel",
+        "options": [
+          {
+            "label": "Black",
+            "price": 0
+          },
+          {
+            "label": "Orange",
+            "price": 24
+          },
+          {
+            "label": "Lavender",
+            "price": 24
+          }
+        ]
+      },
+      {
+        "name": "Power Adapter",
+        "options": [
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          },
+          {
+            "label": "180W Power Adapter",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Power Adapter Region",
+        "options": [
+          {
+            "label": "UK / IE / HK / SG",
+            "price": 0
+          },
+          {
+            "label": "EU / KR",
+            "price": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "laptop16-amd-7040",
+    "groups": [
+      {
+        "name": "System",
+        "options": [
+          {
+            "label": "Framework Laptop 16 (AMD Ryzen™ 7040 Series)",
+            "price": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "desktop-diy-amd-aimax400",
+    "groups": [
+      {
+        "name": "System",
+        "options": [
+          {
+            "label": "Max+ PRO 495 - 192GB",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Primary Storage (M.2 2280)",
+        "options": [
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 500GB",
+            "price": 150
+          },
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 1TB",
+            "price": 265
+          },
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 2TB",
+            "price": 565
+          },
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 4TB",
+            "price": 979
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 1TB",
+            "price": 335
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 2TB",
+            "price": 699
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 4TB",
+            "price": 1325
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 8TB",
+            "price": 2535
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Secondary Storage (M.2 2280)",
+        "options": [
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 500GB",
+            "price": 150
+          },
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 1TB",
+            "price": 265
+          },
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 2TB",
+            "price": 565
+          },
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 4TB",
+            "price": 979
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 1TB",
+            "price": 335
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 2TB",
+            "price": 699
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 4TB",
+            "price": 1325
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 8TB",
+            "price": 2535
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Power Cable",
+        "options": [
+          {
+            "label": "AC Cable - C13 - US/CA",
+            "price": 6
+          },
+          {
+            "label": "AC Cable - C13 - EU",
+            "price": 6
+          },
+          {
+            "label": "AC Cable - C13 - UK/SG",
+            "price": 6
+          },
+          {
+            "label": "AC Cable - C13 - AU/NZ",
+            "price": 6
+          },
+          {
+            "label": "AC Cable - C13 - TW",
+            "price": 6
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Side Panel",
+        "options": [
+          {
+            "label": "Black",
+            "price": 0
+          },
+          {
+            "label": "Translucent",
+            "price": 45
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "desktop-amd-aimax400",
+    "groups": [
+      {
+        "name": "System",
+        "options": [
+          {
+            "label": "Max+ PRO 495 - 192GB",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Power Cable",
+        "options": [
+          {
+            "label": "AC Cable - C13 - US/CA",
+            "price": 0
+          },
+          {
+            "label": "AC Cable - C13 - EU",
+            "price": 0
+          },
+          {
+            "label": "AC Cable - C13 - UK/SG",
+            "price": 0
+          },
+          {
+            "label": "AC Cable - C13 - AU/NZ",
+            "price": 0
+          },
+          {
+            "label": "AC Cable - C13 - TW",
+            "price": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "desktop-diy-amd-aimax300",
+    "groups": [
+      {
+        "name": "System",
+        "options": [
+          {
+            "label": "Max 385 - 32GB",
+            "price": 0
+          },
+          {
+            "label": "Max+ 395 - 64GB",
+            "price": 780
+          },
+          {
+            "label": "Max+ 395 - 128GB",
+            "price": 2460
+          }
+        ]
+      },
+      {
+        "name": "Primary Storage (M.2 2280)",
+        "options": [
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 500GB",
+            "price": 150
+          },
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 1TB",
+            "price": 265
+          },
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 2TB",
+            "price": 565
+          },
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 4TB",
+            "price": 979
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 1TB",
+            "price": 335
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 2TB",
+            "price": 699
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 4TB",
+            "price": 1325
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 8TB",
+            "price": 2535
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Secondary Storage (M.2 2280)",
+        "options": [
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 500GB",
+            "price": 150
+          },
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 1TB",
+            "price": 265
+          },
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 2TB",
+            "price": 565
+          },
+          {
+            "label": "SANDISK SN7100 PCIe® 4.0 M.2 2280 - 4TB",
+            "price": 979
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 1TB",
+            "price": 335
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 2TB",
+            "price": 699
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 4TB",
+            "price": 1325
+          },
+          {
+            "label": "SANDISK 850X PCIe® 4.0 M.2 2280 - 8TB",
+            "price": 2535
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Operating System",
+        "options": [
+          {
+            "label": "Windows 11 Home (Download)",
+            "price": 145
+          },
+          {
+            "label": "Windows 11 Pro (Download)",
+            "price": 259
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "CPU Fan",
+        "options": [
+          {
+            "label": "Cooler Master - Mobius 120",
+            "price": 20
+          },
+          {
+            "label": "Cooler Master - Mobius 120p ARGB",
+            "price": 33
+          },
+          {
+            "label": "Noctua - NF-A12x25 HS-PWM",
+            "price": 33
+          },
+          {
+            "label": "CPU Fan Mounting Kit - 120mm",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Power Cable",
+        "options": [
+          {
+            "label": "AC Cable - C13 - EU",
+            "price": 6
+          },
+          {
+            "label": "AC Cable - C13 - US/CA",
+            "price": 6
+          },
+          {
+            "label": "AC Cable - C13 - AU/NZ",
+            "price": 6
+          },
+          {
+            "label": "AC Cable - C13 - UK/SG",
+            "price": 6
+          },
+          {
+            "label": "AC Cable - C13 - TW",
+            "price": 6
+          },
+          {
+            "label": "None (bring your own)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Side Panel",
+        "options": [
+          {
+            "label": "Black",
+            "price": 0
+          },
+          {
+            "label": "Translucent",
+            "price": 45
+          }
+        ]
+      }
+    ]
+  }
+]
