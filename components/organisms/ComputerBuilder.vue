@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { Configurator, Version } from '~/types/configurator'
+import type { Configurator, SavedBuild, Version } from '~/types/configurator'
 import { useCartStore } from '~/stores/cart'
 import { useUiStore } from '~/stores/ui'
 
@@ -15,8 +15,12 @@ const version = computed(() => startingVersion(props.data, build.value.slug))
 const product = computed(() => version.value.product)
 const result = computed(() => priceBuild(props.data, build.value))
 const total = computed(() => result.value?.total ?? product.value.price)
-const available = computed(() => cart.remaining(product.value.sku, product.value.stock))
+const editId = computed(() => String(route.query.edit || ''))
+const editing = computed(() => cart.items.find(item => item.id === editId.value && item.configuration?.model === props.data.model.slug))
+const available = computed(() => cart.remaining(product.value.sku, product.value.stock, editing.value?.id))
+const canAdd = computed(() => !editId.value ? available.value > 0 : !!editing.value && available.value >= editing.value.quantity)
 const showInfo = ref(false)
+const panel = ref<'save' | 'compare'>()
 const custom = ['Bezel', 'Keyboard', 'Touchpad', 'Side Panel', 'Color']
 const sections = computed(() => [
   { title: 'Configuration', groups: version.value.groups.filter(group => !custom.includes(group.name)) },
@@ -25,10 +29,23 @@ const sections = computed(() => [
 
 function select(version: Version) {
   build.value = defaultBuild(version)
+  panel.value = undefined
 }
 
+function restore(saved: SavedBuild) {
+  build.value = { slug: saved.slug, choices: { ...saved.choices }, extras: [...saved.extras] }
+  panel.value = undefined
+}
+
+watch(editing, (line) => {
+  if (!line?.configuration) return
+  const saved = { slug: line.slug, choices: line.configuration.choices, extras: line.configuration.extras }
+  if (priceBuild(props.data, saved)) restore(saved)
+}, { immediate: true })
+
 function add() {
-  if (result.value && cart.add(product.value, 1, result.value)) {
+  const line = editing.value
+  if (canAdd.value && result.value && cart.add(product.value, line?.quantity ?? 1, result.value, line?.id)) {
     ui.open('cart')
   } else {
     toast('This configuration is unavailable. Check your options and bag.')
@@ -39,21 +56,29 @@ function add() {
 <template>
   <div>
     <BuildBar
-      :product="product" :model="data.model.slug" :total="total" :disabled="!result || !available"
+      :product="product" :model="data.model.slug" :total="total" :disabled="!result || !canAdd" :editing="!!editing"
       @add="add" @show-info="showInfo = true"
-    />
+    >
+      <button class="save" aria-label="Save configuration" @click="panel = 'save'">
+        <AppIcon name="save" :size="20" />Save<span> configuration</span>
+      </button>
+    </BuildBar>
     <main id="content" tabindex="-1">
       <ConfigurationGallery :images="version.gallery" :title="data.model.name" />
       <div class="options">
         <h1>{{ data.model.name }}</h1>
         <p>{{ product.title }}</p>
+        <p v-if="editId && !editing" role="alert">This item isn't in your bag. <NuxtLink to="/cart">Check your bag</NuxtLink></p>
         <EditionSelector :data="data" :version="version" :region="region" @select="select" />
         <div class="row links">
           <NuxtLink class="link" :to="'/' + data.model.slug">View product details <AppIcon name="open_in_new" :size="18" /></NuxtLink>
           <button class="link" @click="showInfo = true">Ordering more than 1 computer? <AppIcon name="info" :size="18" /></button>
         </div>
         <section v-for="section in sections" :key="section.title">
-          <h2>{{ section.title }}</h2>
+          <div class="row heading">
+            <h2>{{ section.title }}</h2>
+            <AppButton v-if="section.title === 'Configuration'" variant="outline" @click="panel = 'compare'">Compare</AppButton>
+          </div>
           <HardwarePicker
             v-for="group in section.groups" :key="version.slug + group.name"
             v-model="build.choices[group.name]" :group="group" :region="region"
@@ -68,6 +93,7 @@ function add() {
         </section>
       </div>
     </main>
+    <BuildOptions v-if="panel" :mode="panel" :build="build" :data="data" @close="panel = undefined" @restore="restore" @select="select" />
     <PanelShell v-if="showInfo" title="Ordering a computer" @close="showInfo = false">
       <div class="stack">
         <p>The estimate includes your selected components and VAT. Shipping is calculated during checkout.</p>
@@ -86,11 +112,18 @@ function add() {
 h1 { font-size: 1.5rem; }
 section:not(:first-child) { margin-top: 56px; }
 h2 { margin-bottom: 24px; font-size: 1.625rem; }
+.heading { justify-content: space-between; margin-bottom: 24px; }
+.heading h2 { margin: 0; }
+.save { display: flex; align-items: center; padding: 6px 12px; font-weight: 500; border: 1px solid; border-radius: 20px; font-size: .875rem; }
+.save :deep(.icon) { margin-right: 4px; }
+.save span:last-child { display: none; }
 ul { padding-left: 20px; }
 @media (min-width: 1024px) {
   main { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .options { padding-block: 60px 100px; width: min(100% - 80px, 512px); }
   h1 { font-size: 2.25rem; }
   h2 { font-size: 1.875rem; }
+  .save { border: 0; border-radius: 0; font-size: 1rem; text-decoration: underline; text-underline-offset: 6px; }
+  .save span:last-child { display: inline; white-space: pre; }
 }
 </style>
