@@ -3,7 +3,13 @@ export default defineNuxtConfig({
   devtools: { enabled: false },
   telemetry: false,
   runtimeConfig: {
-    public: { apiBase: 'http://127.0.0.1:3001/api' },
+    public: {
+      apiBase: 'http://127.0.0.1:3001/api',
+      firebaseMode: 'emulator',
+      firebaseKey: 'demo-local',
+      firebaseId: 'demo-framework',
+      firebaseApp: 'demo-local',
+    },
   },
   modules: ['@pinia/nuxt'],
   css: ['~/assets/css/main.css'],

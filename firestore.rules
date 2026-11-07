@@ -1,0 +1,16 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{bucket}/{uid} {
+      function owner() {
+        return request.auth != null && request.auth.uid == uid
+          && bucket in ['users','addresses','favorites','orders','reviews','carts'];
+      }
+      allow get, delete: if owner();
+      allow create, update: if owner()
+        && request.resource.data.keys().hasOnly(['items'])
+        && request.resource.data.items is list
+        && request.resource.data.items.size() <= 500;
+    }
+  }
+}
