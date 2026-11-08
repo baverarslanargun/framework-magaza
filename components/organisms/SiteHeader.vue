@@ -3,9 +3,11 @@ import { companyLinks, productMenus, supportLinks } from '~/data/navigation'
 import type { MenuGroup } from '~/types/navigation'
 import { useUiStore } from '~/stores/ui'
 import { useCartStore } from '~/stores/cart'
+import { useAuthStore } from '~/stores/auth'
 
 const ui = useUiStore()
 const cart = useCartStore()
+const auth = useAuthStore()
 const route = useRoute()
 const information: MenuGroup[] = [
   { title: 'Support', links: supportLinks },
@@ -60,7 +62,8 @@ watch(() => route.fullPath, close)
         </div>
       </nav>
       <div class="tools" @mouseenter="close">
-        <NuxtLink class="account" to="/account" aria-label="My account"><AppIcon name="account_circle" /></NuxtLink>
+        <NuxtLink v-if="auth.signedIn" class="account" to="/account" aria-label="My account"><AppIcon name="account_circle" /></NuxtLink>
+        <button v-else class="account" aria-label="Sign in" @click="ui.open('login')"><AppIcon name="account_circle" /></button>
         <button class="bag" :aria-label="'Shopping bag (' + cart.count + ')'" @click="ui.open('cart')">
           <AppIcon name="shopping_bag" />
           <span v-if="cart.count" class="count">{{ cart.count }}</span>
@@ -96,7 +99,7 @@ nav + nav { margin-left: auto; }
   height: 100%; display: flex; align-items: center; gap: 0;
   border-left: 1px solid var(--line); padding-left: 32px;
 }
-.tools a, .tools .bag { position: relative; display: grid; width: 40px; height: 40px; place-items: center; }
+.tools .account, .tools .bag { position: relative; display: grid; width: 40px; height: 40px; place-items: center; }
 .count {
   position: absolute; top: 0; right: 0; display: grid; place-items: center;
   min-width: 18px; height: 18px; color: black; background: var(--orange);

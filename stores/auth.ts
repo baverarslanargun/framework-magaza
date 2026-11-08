@@ -1,0 +1,53 @@
+import { defineStore } from 'pinia'
+import type { Account } from '~/types/account'
+import type { LoginForm, RegisterForm } from '~/types/forms'
+
+export const useAuthStore = defineStore('auth', () => {
+  const { $firebase } = useNuxtApp()
+  const user = ref<Account | null>(null)
+  const ready = ref(false)
+  const signedIn = computed(() => !!user.value)
+  let loading: Promise<void> | undefined
+
+  async function loadUser() {
+    const client = await $firebase()
+    const active = await client.current()
+    if (active) {
+      const [profile] = await client.read('users')
+      user.value = { ...active, name: profile?.name ?? active.email.split('@')[0] }
+      localStorage.setItem('signed-in', 'yes')
+    } else {
+      user.value = null
+      localStorage.removeItem('signed-in')
+    }
+    ready.value = true
+  }
+
+  async function restore() {
+    if (ready.value) return
+    loading ??= loadUser().finally(() => { loading = undefined })
+    await loading
+  }
+
+  async function login(form: LoginForm) {
+    await (await $firebase()).login(form.email.trim(), form.password)
+    await loadUser()
+  }
+
+  async function register(form: RegisterForm) {
+    await (await $firebase()).register(form.email.trim(), form.password, form.name.trim())
+    await loadUser()
+  }
+
+  async function reset(email: string) {
+    await (await $firebase()).reset(email.trim())
+  }
+
+  async function logout() {
+    await (await $firebase()).logout()
+    user.value = null
+    localStorage.removeItem('signed-in')
+  }
+
+  return { user, ready, signedIn, restore, login, register, reset, logout }
+})
