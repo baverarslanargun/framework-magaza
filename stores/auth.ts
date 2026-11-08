@@ -47,6 +47,13 @@ export const useAuthStore = defineStore('auth', () => {
     await (await $firebase()).reset(email.trim())
   }
 
+  async function rename(name: string) {
+    if (!user.value) return
+    const client = await $firebase()
+    await client.save('users', [{ name }])
+    user.value.name = name
+  }
+
   async function logout() {
     await cart.waitForSave()
     await (await $firebase()).logout()
@@ -55,5 +62,5 @@ export const useAuthStore = defineStore('auth', () => {
     localStorage.removeItem('signed-in')
   }
 
-  return { user, ready, signedIn, restore, login, register, reset, logout }
+  return { user, ready, signedIn, restore, login, register, reset, rename, logout }
 })
