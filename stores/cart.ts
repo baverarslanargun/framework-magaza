@@ -1,10 +1,16 @@
 import { defineStore } from 'pinia'
-import { computed, ref } from 'vue'
+import { computed, ref, watch } from 'vue'
+import { mergeBag, readGuestBag } from '../utils/bag.ts'
+import type { FirebaseClient } from '../services/firebase.ts'
 import type { Product } from '../types/catalog.ts'
 import type { CartItem, Configuration } from '../types/cart.ts'
 
 export const useCartStore = defineStore('cart', () => {
   const items = ref<CartItem[]>([])
+  const ready = ref(false)
+  const failed = ref(false)
+  let queue = Promise.resolve()
+  let remote: FirebaseClient | undefined
   const count = computed(() => items.value.reduce((sum, item) => sum + item.quantity, 0))
   const subtotal = computed(() => items.value.reduce((sum, item) => sum + item.quantity * item.price, 0))
 
@@ -61,5 +67,57 @@ export const useCartStore = defineStore('cart', () => {
     items.value = []
   }
 
-  return { items, count, subtotal, add, remaining, remove, update, clear }
+  function loadGuest() {
+    ready.value = false
+    remote = undefined
+    items.value = readGuestBag()
+    failed.value = false
+    ready.value = true
+  }
+
+  async function loadAccount(client: FirebaseClient) {
+    const saved = await client.read('carts')
+    const guest = readGuestBag()
+    const merged = mergeBag(saved, guest)
+    if (guest.length) {
+      await client.save('carts', merged)
+      localStorage.removeItem('guest-bag')
+    }
+    ready.value = false
+    remote = client
+    items.value = merged
+    failed.value = false
+    ready.value = true
+  }
+
+  function persist() {
+    if (!ready.value) return
+    const client = remote
+    const snapshot = JSON.stringify(items.value)
+    if (!client) {
+      try {
+        localStorage.setItem('guest-bag', snapshot)
+        failed.value = false
+      } catch {
+        failed.value = true
+      }
+      return
+    }
+    // Hızlı adet değişimlerinde eski kayıt son seçimin üzerine yazmasın.
+    queue = queue.then(async () => {
+      if (client !== remote) return
+      try {
+        await client.save('carts', JSON.parse(snapshot) as CartItem[])
+        failed.value = false
+      } catch {
+        failed.value = true
+      }
+    })
+  }
+
+  watch(items, persist, { deep: true, flush: 'sync' })
+  return {
+    items, count, subtotal, add, remaining, remove, update, clear, ready, failed,
+    loadGuest, loadAccount, persist, waitForSave: () => queue,
+  }
 })

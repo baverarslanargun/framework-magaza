@@ -1,9 +1,11 @@
 import { defineStore } from 'pinia'
+import { useCartStore } from '~/stores/cart'
 import type { Account } from '~/types/account'
 import type { LoginForm, RegisterForm } from '~/types/forms'
 
 export const useAuthStore = defineStore('auth', () => {
   const { $firebase } = useNuxtApp()
+  const cart = useCartStore()
   const user = ref<Account | null>(null)
   const ready = ref(false)
   const signedIn = computed(() => !!user.value)
@@ -14,10 +16,12 @@ export const useAuthStore = defineStore('auth', () => {
     const active = await client.current()
     if (active) {
       const [profile] = await client.read('users')
+      await cart.loadAccount(client)
       user.value = { ...active, name: profile?.name ?? active.email.split('@')[0] }
       localStorage.setItem('signed-in', 'yes')
     } else {
       user.value = null
+      cart.loadGuest()
       localStorage.removeItem('signed-in')
     }
     ready.value = true
@@ -44,7 +48,9 @@ export const useAuthStore = defineStore('auth', () => {
   }
 
   async function logout() {
+    await cart.waitForSave()
     await (await $firebase()).logout()
+    cart.loadGuest()
     user.value = null
     localStorage.removeItem('signed-in')
   }

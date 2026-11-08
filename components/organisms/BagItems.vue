@@ -7,6 +7,11 @@ const { region } = useRegion()
 
 <template>
   <div>
+    <LoadingBlock v-if="!cart.ready" label="Loading your bag" />
+    <p v-if="cart.failed" role="alert">
+      Your bag couldn’t be saved. Check your connection.
+      <button class="link" @click="cart.persist">Try again</button>
+    </p>
     <article v-for="item in cart.items" :key="item.id">
       <CartProduct :item="item" :region="region" />
       <div class="actions">
@@ -19,7 +24,7 @@ const { region } = useRegion()
         <button class="link small" :aria-label="'Remove ' + item.title" @click="cart.remove(item.id)">Remove</button>
       </div>
     </article>
-    <div v-if="!cart.count" class="empty">
+    <div v-if="cart.ready && !cart.count" class="empty">
       <AppIcon name="shopping_bag" :size="52" />
       <h2>Your bag is empty</h2>
       <NuxtLink class="btn" to="/marketplace">Shop all products</NuxtLink>
