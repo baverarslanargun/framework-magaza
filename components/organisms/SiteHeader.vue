@@ -38,7 +38,7 @@ watch(() => route.fullPath, close)
 </script>
 
 <template>
-  <header ref="header" :class="{ gold: route.path === '/laptop16', sage: route.path === '/laptop12' }" @mouseleave="close" @keydown.esc="escape" @focusout="leave">
+  <header ref="header" :class="{ gold: route.path === '/laptop16', sage: route.path === '/laptop12', green: route.path === '/sustainability' }" @mouseleave="close" @keydown.esc="escape" @focusout="leave">
     <div class="bar">
       <IconButton class="mobile" icon="menu" label="Open menu" @click="ui.open('menu')" />
       <NuxtLink to="/" class="logo" @mouseenter="close"><BrandLogo /></NuxtLink>
@@ -80,6 +80,9 @@ watch(() => route.fullPath, close)
 header { position: sticky; top: 0; z-index: 40; background: var(--paper); color: #141414; }
 .gold { background: #fcbe52; }
 .sage { background: #a9ba9e; }
+.green { background: #5e7656; color: white; }
+.green .dropdown { color: var(--ink); }
+.green :deep(.logo img) { filter: brightness(0) invert(1); }
 .bar {
   height: var(--nav-height);
   display: flex;

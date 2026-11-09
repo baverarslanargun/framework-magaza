@@ -29,7 +29,7 @@ function select(code: Currency) {
 </template>
 
 <style scoped>
-.locale { display: flex; align-items: center; gap: 8px; border-radius: 24px; background: var(--wash); padding: 8px 12px; margin-left: 10px; }
+.locale { display: flex; align-items: center; gap: 8px; color: var(--ink); border-radius: 24px; background: var(--wash); padding: 8px 12px; margin-left: 10px; }
 .region { display: flex; align-items: center; justify-content: space-between; padding-block: 12px; border-bottom: 1px solid #ddd; }
 @media (max-width: 1023px) { .locale { display: none; } }
 </style>

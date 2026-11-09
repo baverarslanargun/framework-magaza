@@ -1,0 +1,367 @@
+[
+  {
+    "name": "Nirav P",
+    "role": "Founder",
+    "image": "/info/about/team/9.jpg"
+  },
+  {
+    "name": "Kate C",
+    "role": "Technical Program Manager",
+    "image": "/info/about/team/10.jpg"
+  },
+  {
+    "name": "Mendy N",
+    "role": "Chief Operating Officer",
+    "image": "/info/about/team/11.png"
+  },
+  {
+    "name": "Adila L",
+    "role": "Senior Global Supply Manager",
+    "image": "/info/about/team/12.jpg"
+  },
+  {
+    "name": "Alfie L",
+    "role": "Senior Mechanical Engineer",
+    "image": "/info/about/team/13.jpg"
+  },
+  {
+    "name": "Alex L",
+    "role": "Chief Financial Officer",
+    "image": "/info/about/team/14.png"
+  },
+  {
+    "name": "Amanda M",
+    "role": "Reverse Logistics and Repair Operations Manager",
+    "image": "/info/about/team/15.jpg"
+  },
+  {
+    "name": "Kasim C",
+    "role": "Senior Electrical Engineer",
+    "image": "/info/about/team/16.jpg"
+  },
+  {
+    "name": "Rick K",
+    "role": "Senior Technical Program Manager",
+    "image": "/info/about/team/17.jpg"
+  },
+  {
+    "name": "Travis L",
+    "role": "Senior Mechanical Architect",
+    "image": "/info/about/team/18.jpg"
+  },
+  {
+    "name": "Jimmy Y",
+    "role": "Senior Manager, Operations Program Management",
+    "image": "/info/about/team/19.jpg"
+  },
+  {
+    "name": "Olivia Z",
+    "role": "Senior FP&A Analyst",
+    "image": "/info/about/team/20.jpg"
+  },
+  {
+    "name": "Louise L",
+    "role": "Senior Product Growth and Analytics Manager",
+    "image": "/info/about/team/21.jpg"
+  },
+  {
+    "name": "Sandy Q",
+    "role": "Head of Customer Experience",
+    "image": "/info/about/team/22.jpg"
+  },
+  {
+    "name": "Esther Y",
+    "role": "Staff Industrial Designer",
+    "image": "/info/about/team/23.jpg"
+  },
+  {
+    "name": "Marissa B",
+    "role": "Chief Marketing Officer",
+    "image": "/info/about/team/24.jpg"
+  },
+  {
+    "name": "Derrick L",
+    "role": "Product Quality",
+    "image": "/info/about/team/25.jpg"
+  },
+  {
+    "name": "Ross J",
+    "role": "Senior Frontend Developer",
+    "image": "/info/about/team/26.jpg"
+  },
+  {
+    "name": "Jessica V",
+    "role": "Head of People",
+    "image": "/info/about/team/27.jpg"
+  },
+  {
+    "name": "Daniel S",
+    "role": "Senior System Software Engineer",
+    "image": "/info/about/team/28.jpg"
+  },
+  {
+    "name": "Angela L",
+    "role": "Senior Global Supply Manager",
+    "image": "/info/about/team/29.jpg"
+  },
+  {
+    "name": "Matt H",
+    "role": "Linux Support Lead mastodon",
+    "image": "/info/about/team/30.jpg"
+  },
+  {
+    "name": "Pinky C",
+    "role": "Senior TPM",
+    "image": "/info/about/team/31.jpg"
+  },
+  {
+    "name": "JingWei X",
+    "role": "Manager, Planning and Procurement",
+    "image": "/info/about/team/32.jpg"
+  },
+  {
+    "name": "Robert T",
+    "role": "Senior Electrical Engineer",
+    "image": "/info/about/team/33.jpg"
+  },
+  {
+    "name": "Anthony Y",
+    "role": "Senior Electrical Engineer",
+    "image": "/info/about/team/34.jpg"
+  },
+  {
+    "name": "Max D",
+    "role": "Lead Product Designer",
+    "image": "/info/about/team/35.jpg"
+  },
+  {
+    "name": "Eason C",
+    "role": "Senior Manager, Electrical Engineering",
+    "image": "/info/about/team/36.png"
+  },
+  {
+    "name": "Justine H",
+    "role": "People Operations Generalist",
+    "image": "/info/about/team/37.jpg"
+  },
+  {
+    "name": "Des T",
+    "role": "Product Marketing Manager",
+    "image": "/info/about/team/38.png"
+  },
+  {
+    "name": "Steve H",
+    "role": "Senior Global Supply Manager",
+    "image": "/info/about/team/39.jpg"
+  },
+  {
+    "name": "Valmiki \"Nick\" N",
+    "role": "Enterprise Sales Manager",
+    "image": "/info/about/team/40.jpg"
+  },
+  {
+    "name": "Matt C",
+    "role": "Escalations Support Specialist",
+    "image": "/info/about/team/41.jpg"
+  },
+  {
+    "name": "Melody L",
+    "role": "Lead Product Manager",
+    "image": "/info/about/team/42.jpg"
+  },
+  {
+    "name": "Yuli F",
+    "role": "Technical Program Manager",
+    "image": "/info/about/team/43.jpg"
+  },
+  {
+    "name": "Gwendolyn C",
+    "role": "Senior Manager, Technical Program Management",
+    "image": "/info/about/team/44.jpg"
+  },
+  {
+    "name": "Greg B",
+    "role": "Senior QA Engineer",
+    "image": "/info/about/team/45.png"
+  },
+  {
+    "name": "Grace P",
+    "role": "Senior Global Sourcing Manager",
+    "image": "/info/about/team/46.png"
+  },
+  {
+    "name": "Maya H",
+    "role": "E-Commerce Merchandiser",
+    "image": "/info/about/team/47.png"
+  },
+  {
+    "name": "Jes L",
+    "role": "Creative Director",
+    "image": "/info/about/team/48.png"
+  },
+  {
+    "name": "Ari H",
+    "role": "Supplier Quality Manager",
+    "image": "/info/about/team/49.png"
+  },
+  {
+    "name": "Reden L",
+    "role": "Senior Electrical Engineer",
+    "image": "/info/about/team/50.png"
+  },
+  {
+    "name": "Jamila W",
+    "role": "Senior Event Marketing Manager",
+    "image": "/info/about/team/51.png"
+  },
+  {
+    "name": "Kevin S",
+    "role": "B2B Account Manager",
+    "image": "/info/about/team/52.png"
+  },
+  {
+    "name": "Ray C",
+    "role": "Device Quality Assurance Engineer",
+    "image": "/info/about/team/53.png"
+  },
+  {
+    "name": "Carly T",
+    "role": "People Operations Coordinator",
+    "image": "/info/about/team/54.png"
+  },
+  {
+    "name": "Quin C",
+    "role": "Senior System Software Engineer",
+    "image": "/info/about/team/55.png"
+  },
+  {
+    "name": "Jesse D",
+    "role": "Linux Support Specialist",
+    "image": "/info/about/team/56.png"
+  },
+  {
+    "name": "Oat A",
+    "role": "NetSuite Engineer",
+    "image": "/info/about/team/57.png"
+  },
+  {
+    "name": "Gabi C",
+    "role": "Project Manager",
+    "image": "/info/about/team/58.png"
+  },
+  {
+    "name": "Stewart J",
+    "role": "B2B Support Specialist",
+    "image": "/info/about/team/59.png"
+  },
+  {
+    "name": "Razzly",
+    "role": "Community Marketing Manager",
+    "image": "/info/about/team/60.png"
+  },
+  {
+    "name": "Steven N",
+    "role": "Senior Digital Product Manager",
+    "image": "/info/about/team/61.png"
+  },
+  {
+    "name": "Eagle",
+    "role": "Community Escalations Specialist",
+    "image": "/info/about/team/62.png"
+  },
+  {
+    "name": "Michael T",
+    "role": "Sr. Marketing Manager - Linux mastodon",
+    "image": "/info/about/team/63.png"
+  },
+  {
+    "name": "Tina A",
+    "role": "Controller",
+    "image": "/info/about/team/64.png"
+  },
+  {
+    "name": "Aqua C",
+    "role": "Materials Program Manager",
+    "image": "/info/about/team/65.png"
+  },
+  {
+    "name": "Gina K",
+    "role": "Social Media Manager",
+    "image": "/info/about/team/66.png"
+  },
+  {
+    "name": "Izzie C",
+    "role": "Associate Product Manager, Hardware",
+    "image": "/info/about/team/67.png"
+  },
+  {
+    "name": "Andrew D",
+    "role": "Director, Strategic Supplier Partnerships",
+    "image": "/info/about/team/68.png"
+  },
+  {
+    "name": "Sophie Y",
+    "role": "Device Quality Assurance Technician",
+    "image": "/info/about/team/69.png"
+  },
+  {
+    "name": "Erin C",
+    "role": "Logistics Specialist",
+    "image": "/info/about/team/70.png"
+  },
+  {
+    "name": "Izzie A",
+    "role": "Director, Global Logistics and Fulfillment",
+    "image": "/info/about/team/71.png"
+  },
+  {
+    "name": "Eddie C",
+    "role": "Senior Manager, Software Engineering",
+    "image": "/info/about/team/72.png"
+  },
+  {
+    "name": "Tap",
+    "role": "Senior System Software Engineer",
+    "image": "/info/about/team/73.png"
+  },
+  {
+    "name": "Ben B",
+    "role": "Head of Sales",
+    "image": "/info/about/team/74.png"
+  },
+  {
+    "name": "Jojo Y",
+    "role": "Supply and Demand Planner",
+    "image": "/info/about/team/75.png"
+  },
+  {
+    "name": "Janice G",
+    "role": "Supply and Demand Planner",
+    "image": "/info/about/team/76.png"
+  },
+  {
+    "name": "Tammy Ma",
+    "role": "RMA & Logs Ops Specialist",
+    "image": "/info/about/team/77.png"
+  },
+  {
+    "name": "Chris Cataland",
+    "role": "Sales Development Representative",
+    "image": "/info/about/team/78.png"
+  },
+  {
+    "name": "Jie L.",
+    "role": "Industrial Designer",
+    "image": "/info/about/team/79.png"
+  },
+  {
+    "name": "Vanessa I.",
+    "role": "Senior Product Manager",
+    "image": "/info/about/team/80.png"
+  },
+  {
+    "name": "Pearl Y.",
+    "role": "Senior Manager, Consumer & B2B Marketing",
+    "image": "/info/about/team/81.png"
+  }
+]
