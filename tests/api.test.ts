@@ -6,6 +6,15 @@ import { app } from '../server-api/app.ts'
 import { brands, categories, products } from '../server-api/catalog.ts'
 import type { ProductList } from '../types/api.ts'
 import { modelDetail, models } from '../server-api/models.ts'
+import { posts, blogPage } from '../server-api/blog.ts'
+
+test('blog sayfalandırması, kategoriler ve kapak görselleri tutarlı', () => {
+  assert.equal(new Set(posts.map(post => post.slug)).size, posts.length)
+  assert.equal(blogPage('all', 1).pages, 17)
+  assert.equal(blogPage('all', 18).items.length, 0)
+  assert.ok(blogPage('reviews', 1).items.every(post => post.category === 'Reviews'))
+  for (const post of posts) assert.ok(existsSync('public' + post.image))
+})
 
 test('model sürümleri doğru ürün kodu ve galeriyle eşleşiyor', () => {
   assert.equal(models.length, 6)

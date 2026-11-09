@@ -8,6 +8,7 @@ import { modelDetail, models } from './models.ts'
 import type { ModelDetail } from '../types/model.ts'
 import { configurator } from './configurator.ts'
 import type { Configurator } from '../types/configurator.ts'
+import { blogPage, posts } from './blog.ts'
 
 export const app = express()
 app.disable('x-powered-by')
@@ -26,6 +27,19 @@ api.get('/categories', (_req, res) => res.json(categories))
 api.get('/brands', (_req, res) => res.json(brands))
 api.get('/campaigns', (_req, res) => res.json(campaigns))
 api.get('/models', (_req, res) => res.json(models))
+
+api.get('/blog', (req, res) => {
+  const page = Number(req.query.page ?? 1)
+  if (!Number.isSafeInteger(page) || page < 1) {
+    return res.status(400).json({ code: 'invalid_page', message: 'Choose a positive page number.' })
+  }
+  return res.json(blogPage(String(req.query.category ?? 'all'), page))
+})
+
+api.get('/blog/:slug', (req, res) => {
+  const article = posts.find(post => post.slug === req.params.slug)
+  return article ? res.json(article) : missing(res)
+})
 
 api.get('/selection', (req, res) => {
   const ids = String(req.query.sku || '').split(',').slice(0, 50)

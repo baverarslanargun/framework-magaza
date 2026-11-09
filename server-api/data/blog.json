@@ -1,0 +1,1199 @@
+[
+  {
+    "slug": "updates-on-memory-pricing-and-navigating-the-volatile-memory-market",
+    "title": "Navigating the volatile silicon market: updates on memory and storage pricing",
+    "category": "News",
+    "date": "2026-12-04",
+    "image": "/info/blog/0.avif",
+    "description": "Updates on memory and storage pricing and navigating the volatile silicon market",
+    "excerpt": "We have a smaller set of updates for this month. We’ve depleted more of our earlier 32GB DDR5 modules along with 1TB 7100 SSDs, and have adjusted the pricing based on the new weighted average cost of inventory. We’ve been able to keep all other module and system pricing stable since last month. We do anticipate more substantial price increases spanning LPDDR5X, LPCAMM2, and DDR5 early next year though based on indications from our suppliers."
+  },
+  {
+    "slug": "pre-orders-open-for-framework-wireless-touchpad-keyboard",
+    "title": "Pre-orders open for Framework Wireless Touchpad Keyboard",
+    "category": "News",
+    "date": "2026-11-17",
+    "image": "/info/blog/1.avif",
+    "description": "Pre-orders are now open for the Framework Wireless Touchpad Keyboard, our most-waitlisted product ever.",
+    "excerpt": "It’s time! Pre-orders are now open for Framework Wireless Touchpad Keyboard. We know a lot of you have been waiting for this (by far the largest email waitlist we’ve had on any product), and we’re excited to get it into your hands. A fully refundable $50 deposit is all you need to place your pre-order. The first batches ship in Q1 2027 to every region we serve, and we’re cranking up manufacturing capacity to get as many out as we can in that window."
+  },
+  {
+    "slug": "reviews-of-the-new-framework-laptop-12-are-live",
+    "title": "Reviews of the new Framework Laptop 12 are live",
+    "category": "Reviews",
+    "date": "2026-10-13",
+    "image": "/info/blog/2.avif",
+    "description": "Reviews are live on the new Framework Laptop 12 powered by Intel Core Series 3!",
+    "excerpt": "Reviews are live on the new Framework Laptop 12 powered by Intel Core Series 3! We designed Framework Laptop 12 from the start to be a fun, colorful, portable, Linux-ready 2-in-1. With this generation, we focused on power efficiency, CPU performance, and improvements to quality of life with options for fingerprint reader and backlit keyboard. Reviewers confirmed we maintained what makes this form factor great while leveling up the overall experience:"
+  },
+  {
+    "slug": "192gb-framework-desktop-open-for-pre-order",
+    "title": "192GB Framework Desktop open for pre-order",
+    "category": "News",
+    "date": "2026-09-30",
+    "image": "/info/blog/3.avif",
+    "description": "Today, we opened pre-orders for the new 192GB configuration of Framework Desktop with AMD’s new Ryzen AI Max+ PRO 495 processor, enabling much larger and more capable AI models to run locally, entirely under your control.",
+    "excerpt": "Today, we opened pre-orders for the new 192GB configuration of Framework Desktop with AMD’s new Ryzen AI Max+ PRO 495 processor, enabling much larger and more capable AI models to run locally, entirely under your control. This config has both slightly higher clock speeds on the CPU and GPU and runs the LPDDR5X memory at slightly faster 8,533MT/s speeds, both of which enable an increase in AI inference speed over the original Framework Desktop."
+  },
+  {
+    "slug": "what-192gb-changes-for-local-ai-on-the-framework-desktop",
+    "title": "What 192GB Changes for Local AI on the Framework Desktop",
+    "category": "News",
+    "date": "2026-09-30",
+    "image": "/info/blog/4.avif",
+    "description": "A guide to the larger models and new workflows the 192GB Framework Desktop unlocks for local AI.",
+    "excerpt": "The 192GB Framework Desktop is built around AMD's Ryzen AI Max+ PRO 495, codenamed Gorgon Halo. The important change for local AI is the extra unified memory. Compared with the top Strix Halo configuration, the additional 64GB lets you keep larger models loaded in memory on one machine instead of streaming weights from an SSD or clustering multiple machines. Alternatively, this also allows you to keep two smaller models loaded at the same time."
+  },
+  {
+    "slug": "one-key-module-developer-program-recap",
+    "title": "One Key Module Developer Program Recap",
+    "category": "News",
+    "date": "2026-09-10",
+    "image": "/info/blog/5.avif",
+    "description": "Updates on the One Key Module.",
+    "excerpt": "Last year, we announced the One Key Module to enable development of custom ultra-low-profile keyboards and Input Modules for Framework Laptop 16. After around three years of design and prototyping along with an extensive Developer Program that we launched earlier this year, we’ve come to the conclusion that unfortunately we won’t be able to turn this into a sellable product. As a general rule, we avoid announcing products before we have full confidence we can ship them."
+  },
+  {
+    "slug": "choosing-a-framwork-desktop-for-local-ai",
+    "title": "Choosing a Framework Desktop for Local AI: 32GB, 64GB, and 128GB",
+    "category": "News",
+    "date": "2026-09-02",
+    "image": "/info/blog/6.avif",
+    "description": "A guide on what models you can run on all three configurations of the Framework Desktop.",
+    "excerpt": "The Framework Desktop comes with three memory configurations built around AMD's Ryzen AI Max APU, codenamed Strix Halo: 32GB, 64GB, and 128GB. When Framework Desktop launched in 2025, much of the local AI community naturally focused on the 128GB version. It's easy to see why: Ryzen AI Max brought 128GB of memory shared between the CPU and integrated GPU to a desktop system, making it possible to run local models that would not fit into the memory on most consumer graphics cards."
+  },
+  {
+    "slug": "framework-laptop-12-now-with-core-series-3",
+    "title": "Framework Laptop 12, now with Core Series 3",
+    "category": "News",
+    "date": "2026-08-18",
+    "image": "/info/blog/7.avif",
+    "description": "We’re excited to announce the new Framework Laptop 12 with Intel’s latest Core Series 3 processors, Thunderbolt 4, Wi-Fi 7, options for fingerprint reader and backlit keyboard, and for the first time, a pre-built version with Fedora Linux preloaded.",
+    "excerpt": "Today, we’re excited to announce the new Framework Laptop 12 with Intel’s latest Core Series 3 processors, Thunderbolt 4, Wi-Fi 7, options for fingerprint reader and backlit keyboard, and for the first time, a pre-built version with Fedora Linux preloaded. Pre-orders are open today, with Batch 1 shipping in October."
+  },
+  {
+    "slug": "framework-laptop-13-pro-press-reviews-and-previewing-a-192gb-framework-desktop",
+    "title": "Framework Laptop 13 Pro press reviews and previewing a 192GB Framework Desktop",
+    "category": "Reviews",
+    "date": "2026-07-27",
+    "image": "/info/blog/04be76c842.avif",
+    "description": "Our goal with this generation was to build the “MacBook Pro for Linux users”, a robust, refined, high-performance notebook with great battery life that deeply respects your rights through software choice, longevity, and upgradeability.  It’s awesome to see that reviewers agree we landed that!",
+    "excerpt": "Reviews of Framework Laptop 13 Pro are now live, with shipments of Batch 1 pre-orders starting this week. Our goal with this generation was to build the “MacBook Pro for Linux users”, a robust, refined, high-performance notebook with great battery life that deeply respects your rights through software choice, longevity, and upgradeability."
+  },
+  {
+    "slug": "framework-laptop-13-pro-deep-dive-lpcamm2",
+    "title": "Framework Laptop 13 Pro Deep Dive - LPCAMM2",
+    "category": "News",
+    "date": "2026-06-02",
+    "image": "/info/blog/926679f6db.avif",
+    "description": "The first in a series of deep dive posts that we’ll be sharing around the design and architecture decisions that we made on Framework Laptop 13 Pro.",
+    "excerpt": "This is the first in a series of deep dive posts that we’ll be sharing around the design and architecture decisions that we made on Framework Laptop 13 Pro. Today, we’ll dig into LPCAMM2, which is the new memory module format we adopted that enables large increases in efficiency and bandwidth through LPDDR5x memory while still maintaining easy upgradeability. This is our third memory platform, since we started with DDR4 with 11th Gen Intel Core and moved to DDR5 with AMD Ryzen 7040 Series."
+  },
+  {
+    "slug": "framework-laptop-16-now-with-rtx-5070-12gb-and-launch-event-re-cap",
+    "title": "Framework Laptop 16 now with RTX 5070 12GB and launch event re-cap",
+    "category": "News",
+    "date": "2026-04-27",
+    "image": "/info/blog/964c2d7635.avif",
+    "description": "Check out the new RTX 5070 12GB for Framework Laptop 16, a recap of our [Next Gen] event, and more.",
+    "excerpt": "The response to our Framework Laptop 13 Pro launch last week was bigger than we ever could have imagined. Far more of you pre-ordered than we had originally forecast, and we’re already into Batch 10. We’re just wrapping up validation and final software and firmware for the Pro now, and our operations team is getting ready to ramp into manufacturing."
+  },
+  {
+    "slug": "previewing-the-framework-wireless-touchpad-keyboard",
+    "title": "Previewing the Framework Wireless Touchpad Keyboard",
+    "category": "News",
+    "date": "2026-04-21",
+    "image": "/info/blog/a6c21bf6b9.avif",
+    "description": "Introducing the Framework Wireless Touchpad Keyboard, a compact keyboard with integrated touchpad.",
+    "excerpt": "We’re excited to preview the Framework Wireless Touchpad Keyboard, a compact keyboard with integrated touchpad that is excellent for living room use, setting up computers, and mounting into sim rigs. As we were developing Framework Desktop and using it in these scenarios, we found that there was just one popular keyboard in this segment, and it was one that neither we nor the broader community particularly liked."
+  },
+  {
+    "slug": "framework-laptop-13-pro-and-highlights-from-the-framework-next-gen-event",
+    "title": "Framework Laptop 13 Pro and highlights from the Framework [Next Gen] Event",
+    "category": "News",
+    "date": "2026-04-21",
+    "image": "/info/blog/951f32bd7f.avif",
+    "description": "Highlights from the launch of our newest products at the Framework [Next Gen] Event.",
+    "excerpt": "Earlier today, we hosted our Framework [Next Gen] Event, where we announced Framework Laptop 13 Pro, updates to Framework Laptop 16, and previews of the OCuLink Dev Kit and the Framework Wireless Touchpad Keyboard. You can watch a recording of the full event livestream on the Framework YouTube channel. Six years into our existence as a company, these new products represent a step change in our capabilities."
+  },
+  {
+    "slug": "introducing-framework-laptop-13-pro",
+    "title": "Introducing Framework Laptop 13 Pro",
+    "category": "News",
+    "date": "2026-04-21",
+    "image": "/info/blog/d9b5296abc.jpg",
+    "description": "We’re happy to introduce Framework Laptop 13 Pro, a complete ground up redesign with Intel’s Core Ultra Series 3 Processors.",
+    "excerpt": "Today, we’re happy to introduce Framework Laptop 13 Pro, a complete ground up redesign that brings a massive leap in battery life with Intel’s Core Ultra Series 3 Processors, a 74Wh battery, and LPCAMM2 memory, a new full CNC aluminum chassis, our first purpose-built power-optimized display with touch support, an excellent feeling haptic touchpad, an option for pre-loaded Ubuntu, and much more. In many ways, this product has been six years in the making."
+  },
+  {
+    "slug": "framework-laptop-16-upgrades-and-oculink-dev-kit",
+    "title": "Framework Laptop 16 upgrades and a preview of the OCuLink Dev Kit",
+    "category": "News",
+    "date": "2026-04-21",
+    "image": "/info/blog/cb91b177e7.avif",
+    "description": "Introducing the latest updates to the Framework Laptop 16 and a preview of the OcuLink Dev Kit.",
+    "excerpt": "We’re introducing the latest updates to Framework Laptop 16 today, bringing one piece haptic touchpad and one piece keyboard options, along with a new Bezel color and a Ryzen 5 processor configuration. We’re also previewing a new OCuLink Dev Kit that enables extremely high throughput peripherals like eGPUs. Framework Laptop 16 is truly the ultimate portable workstation platform, with the flexibility of a desktop PC in a thin, robust magnesium and aluminum 16” chassis."
+  },
+  {
+    "slug": "framework-next-gen-event-is-live-on-april-21",
+    "title": "Framework [Next Gen] Event is live on April 21",
+    "category": "News",
+    "date": "2026-04-09",
+    "image": "/info/blog/d21428691e.avif",
+    "description": "We can’t wait for you to see what we’ve been working on.",
+    "excerpt": "We’ve spent the last six years in Framework proving that it’s possible to build high-performance, thin, light computers that last longer and respect your rights through repairability, upgradeability, and customization. We’re happy to see repair rapidly becoming the norm rather than the exception, with even Apple of all companies embracing it on their latest notebook. I built this company specifically to reset and fix a broken industry. So, mission accomplished? Not quite."
+  },
+  {
+    "slug": "framework-sponsorships",
+    "title": "Framework sponsorships",
+    "category": "News",
+    "date": "2026-03-25",
+    "image": "/info/blog/789ef0c6e1.avif",
+    "description": "We make a number of sponsorships each year in the form of both monetary donations and product donations. We're sharing a list of our sponsorships since the start of 2025, and will continue to keep this up to date over time.",
+    "excerpt": "Updated at 3:30pm PT March 25th, 2026In October, we shared the open source organization sponsorships we made to date. We’re now happy to share the latest batch of donations, bringing our total commitment to over $260,000. We focus on supporting projects that create the open source software that makes our products work, and the latest group includes a number of incredible distros."
+  },
+  {
+    "slug": "gaming-on-linux",
+    "title": "Linux Gaming with Framework",
+    "category": "News",
+    "date": "2026-02-26",
+    "image": "/info/blog/e25a238af0.avif",
+    "description": "What you need to know to game on Linux with your Framework computer",
+    "excerpt": "One of the most common questions we see about Linux is, “Can I game on Linux?“ The answer today is simple: Yes, absolutely! It’s not just possible, for many gamers it’s preferred."
+  },
+  {
+    "slug": "updates-and-livestream",
+    "title": "Updates and livestream",
+    "category": "News",
+    "date": "2026-02-26",
+    "image": "/info/blog/1d38d9b9e6.avif",
+    "description": "A roundup of assorted announcements and updates across every part of Framework.",
+    "excerpt": "We have a roundup of assorted announcements and updates for you today across every part of Framework. First, we’ve seen incredible progress over the last year in gaming on Linux. That spans ease of setup improvements, title compatibility, and also performance, where some titles at this point perform better than on Windows. We’ve published a deep dive blog post that goes into the current state of gaming on Linux and what distros we recommend checking out."
+  },
+  {
+    "slug": "in-stock-on-framework-desktop-and-updates-on-the-industry-wide-silicon-crunch",
+    "title": "In stock on Framework Desktop and updates on the industry-wide silicon crunch",
+    "category": "News",
+    "date": "2025-12-22",
+    "image": "/info/blog/0cfd4f779f.avif",
+    "description": "Updates on memory and storage pricing and navigating the volatile silicon market",
+    "excerpt": "We have a few last updates for you as we reach the end of the year. First, we’re happy to share that we’re now in stock on all Framework Desktop system configurations, including the top end 128GB version that has been extremely popular for machine learning. We’re just wrapping up the last batch of 128GB Mainboards as well, and will be in stock early next year on those."
+  },
+  {
+    "slug": "press-reviews-for-the-new-framework-laptop-16-are-live",
+    "title": "Press reviews for the new Framework Laptop 16 are live!",
+    "category": "Reviews",
+    "date": "2025-11-12",
+    "image": "/info/blog/dc407607ce.avif",
+    "description": "The first press reviews for the new Framework Laptop 16 are live, and we’re starting to ship the first batch of pre-orders next week. Pre-orders are still open, with the current open batch shipping in December.",
+    "excerpt": "We’ve just hit an exciting milestone: the first press reviews for the new Framework Laptop 16 are live, and we’re starting to ship the first batch of pre-orders next week. Pre-orders are still open, with the current open batch shipping in December."
+  },
+  {
+    "slug": "extending-on-framework-desktop-stylus-availability-and-a-roundup-of-gaming-performance",
+    "title": "Extending on Framework Desktop, Stylus availability, and a roundup of gaming performance",
+    "category": "Hardware",
+    "date": "2025-09-29",
+    "image": "/info/blog/c8052f5ce9.avif",
+    "description": "We built Framework Desktop to be a tiny, use-case-flexible powerhouse. It’s a small form factor PC that is easy to set up, repair, and modify, while also carrying an immensely powerful AMD Ryzen AI Max processor inside. While we’ve talked a lot about the Framework Desktop's gaming potential, it’s",
+    "excerpt": "We built Framework Desktop to be a tiny, use-case-flexible powerhouse. It’s a small form factor PC that is easy to set up, repair, and modify, while also carrying an immensely powerful AMD Ryzen AI Max processor inside."
+  },
+  {
+    "slug": "introducing-the-new-framework-laptop-16-with-nvidia",
+    "title": "Introducing the new Framework Laptop 16 with NVIDIA® GeForce RTX™ 5070",
+    "category": "News",
+    "date": "2025-08-26",
+    "image": "/info/blog/ad8e41af82.avif",
+    "description": "We’re excited to announce the new Framework Laptop 16, now with AMD Ryzen™ AI 300 Series processors and a graphics upgrade to NVIDIA® GeForce RTX™ 5070 Laptop GPU!",
+    "excerpt": "We made a lot of major product announcements throughout the year, and we have one more big one for you today. We’re excited to announce the new Framework Laptop 16, now with AMD Ryzen™ AI 300 Series processors and a graphics upgrade to NVIDIA® GeForce RTX™ 5070 Laptop GPU! Pre-orders are open now starting at $1,499 USD, with first shipments this November."
+  },
+  {
+    "slug": "we-have-something-big-coming",
+    "title": "We have something big coming",
+    "category": "News",
+    "date": "2025-08-19",
+    "image": "/info/blog/a87f3a9130.avif",
+    "description": "Tune into our YouTube channel on August 26th to see what it is.",
+    "excerpt": "It’s been a very busy year at Framework, and we’re not done yet! We launched a new Framework Laptop 13 and two new product categories with Framework Laptop 12 and Framework Desktop. We’ve got one more big update for you, and you can tune into our YouTube channel August 26th at 8am PT to see what it is!"
+  },
+  {
+    "slug": "framework-desktop-press-reviews-are-live",
+    "title": "Framework Desktop press reviews are live!",
+    "category": "Reviews",
+    "date": "2025-08-07",
+    "image": "/info/blog/cb3b817b35.avif",
+    "description": "See a list of upcoming events where you can get a hands-on experience with the Framework Desktop.",
+    "excerpt": "Press reviews of Framework Desktop are now live, and we’re starting shipments of Batch 1 pre-orders next week! This was the largest set of press units we’ve ever sent out for a product launch, both because so many reviewers wanted to try it out and because we wanted to show just how incredibly capable Ryzen AI Max is across a range of use cases. The reviews and videos posted today cover gaming, DIY PC building, machine learning, homelab, Linux workstation, and general PC productivity scenarios."
+  },
+  {
+    "slug": "using-a-framework-desktop-for-local-ai",
+    "title": "Using a Framework Desktop for local AI",
+    "category": "Hardware",
+    "date": "2025-07-07",
+    "image": "/info/blog/1aaddca13a.avif",
+    "description": "How to get started with running machine learning and local AI inference workloads on a Framework Desktop.",
+    "excerpt": "We know a lot of you are exploring Framework Desktop to crunch machine learning and local AI inference workloads right on your desk. This is a topic that goes deep, and we’re going to build out a series of guides and videos to help you get started. In this first one, we’ll go through the basics of getting started in the easiest way possible with local Large Language Models (LLMs) on Windows."
+  },
+  {
+    "slug": "framework-laptop-12-press-reviews-are-live-and-framework-laptop-13-in-stock",
+    "title": "Framework Laptop 12 press reviews are live and Framework Laptop 13 in-stock",
+    "category": "Reviews",
+    "date": "2025-06-18",
+    "image": "/info/blog/0ab9017180.avif",
+    "description": "",
+    "excerpt": "We have a lot of updates to share with you today: Framework Laptop 12 press reviews are live and shipments are starting, Framework Laptop 13 (AMD Ryzen 300 Series) is now in stock, and we have a number of events coming up!"
+  },
+  {
+    "slug": "framework-desktop-deep-dive-power-supply",
+    "title": "Framework Desktop Deep Dive: Power Supply",
+    "category": "Hardware",
+    "date": "2025-05-21",
+    "image": "/info/blog/c64742c228.avif",
+    "description": "In this Deep Dive, we're digging into the semi-custom 400W Power Supply we integrated into the Framework Desktop.",
+    "excerpt": "We’re close to the finish line on Framework Desktop development. We’re now at the end of the DVT2 phase where we complete validation and finalize firmware and drivers. With that, we’re continuing our deep dive series, this time digging into the semi-custom 400W Power Supply we integrated into the product. This may sound mundane, but it’s one of the more complex parts of the product. To align to our product philosophy, we used a standard FlexATX form factor."
+  },
+  {
+    "slug": "reviews-on-the-new-framework-laptop-13-are-live",
+    "title": "Reviews on the new Framework Laptop 13 are live!",
+    "category": "Reviews",
+    "date": "2025-04-17",
+    "image": "/info/blog/6d26c83ea7.avif",
+    "description": "The first reviews of the new Framework Laptop 13 (AMD Ryzen AI 300 Series) are now live, and the first Batch 1 customer systems start shipping tomorrow!",
+    "excerpt": "The first reviews of the new Framework Laptop 13 (AMD Ryzen AI 300 Series) are now live, and the first Batch 1 customer systems start shipping tomorrow! This is our 7th version of Framework Laptop 13, and the refinement that comes from iteration really comes through in the reviews. With the Ryzen 9 option, this is by far the highest-performance Framework Laptop 13 too, across both multi-threaded CPU compute and graphics. Reviewers also really enjoyed the new translucent Bezel color options."
+  },
+  {
+    "slug": "tariff-driven-price-and-availability-changes-for-us-customers",
+    "title": "Tariff-driven price and availability changes for US customers",
+    "category": "News",
+    "date": "2025-04-09",
+    "image": "/info/blog/a98b1e495e.avif",
+    "description": "As a result of the new tariffs that were announced, we have a series of unfortunate price and availability adjustments we need to make for US customers.",
+    "excerpt": "Although the tariff landscape has been relatively stable over the last few months, we’ve run into one new impact that also relates to memory shortages. In this instance, we aren’t changing pricing or timing, but we have needed to modify US orders of Framework Laptop 13 Pro that include LPCAMM2 to make the memory pre-installed."
+  },
+  {
+    "slug": "framework-laptop-12-pre-orders-are-now-open",
+    "title": "Framework Laptop 12 pre-orders are now open!",
+    "category": "News",
+    "date": "2025-04-09",
+    "image": "/info/blog/b189c71bda.avif",
+    "description": "Framework Laptop 12 pre-orders are now open, with first shipments in June! We’re pricing Framework Laptop 12 as low as we can to bring the Framework mission to as many people as possible.",
+    "excerpt": "We’re opening US pre-orders of Framework Laptop 12 on April 10th at 9am PT. DIY Edition starts at $549 USD and is available in five colorways: Black, Gray, Lavender, Bubblegum, and Sage. If you prefer not to assemble your laptop, we also have pre-built options in Black, starting at $799 USD. We reserved manufacturing capacity to be able to ship US pre-orders alongside existing pre-order batches, which means first shipments are in June."
+  },
+  {
+    "slug": "framework-laptop-12-pre-orders-open-next-week",
+    "title": "Framework Laptop 12 pre-orders open next week",
+    "category": "News",
+    "date": "2025-04-02",
+    "image": "/info/blog/f51b568e06.avif",
+    "description": "We received a ton of interest around this product, and we have a lot more to share on Framework Laptop 12 soon! We’re opening pre-orders on April 9th. That’s also when we’ll share the full specifications, pricing, and shipment timing.",
+    "excerpt": "At the end of our launch livestream last month, we teased Framework Laptop 12, a colorful little laptop that is the ultimate expression of our product philosophy. We received a ton of interest around this product, and we have a lot more to share on Framework Laptop 12… in exactly a week! We’re opening pre-orders on April 9th at 8am Pacific. That’s also when we’ll share the full specifications, pricing, and shipment timing."
+  },
+  {
+    "slug": "framework-desktop-deep-dive-ryzen-ai-max",
+    "title": "Framework Desktop Deep Dive: Ryzen AI Max",
+    "category": "Hardware",
+    "date": "2025-03-12",
+    "image": "/info/blog/2598cd3b95.avif",
+    "description": "What makes Ryzen AI Max a killer processor for gaming, workstation, and AI workloads.",
+    "excerpt": "We dedicated a lot of our launch presentation of Framework Desktop to the Ryzen AI Max processor it uses, and for a good reason. These truly unique, ultra-high-performance parts are the culmination of decades of technology and architecture investments that AMD has made, going all the way back to their acquisition of ATI in 2006."
+  },
+  {
+    "slug": "introducing-the-framework-desktop",
+    "title": "Introducing the Framework Desktop",
+    "category": "Hardware",
+    "date": "2025-02-25",
+    "image": "/info/blog/65bb8d0347.avif",
+    "description": "The Framework Desktop, a tiny 4.5L Mini-ITX desktop powered by AMD’s massive new Ryzen AI Max processors.",
+    "excerpt": "Today, we introduced the Framework Desktop, a tiny 4.5L Mini-ITX desktop powered by AMD’s massive new Ryzen AI Max processors. Pre-orders are open now, with first shipments in early Q3 2025. When AMD shared the Ryzen AI Max with us, we immediately knew we had to use it. It has up to 16 CPU cores at 5.1GHz boost clock, discrete-level Radeon 8060S graphics, and support for up to an insane 128GB of unified LPDDR5x."
+  },
+  {
+    "slug": "introducing-the-framework-laptop-12",
+    "title": "Introducing the Framework Laptop 12",
+    "category": "Hardware",
+    "date": "2025-02-25",
+    "image": "/info/blog/7d71ab5f91.avif",
+    "description": "An early preview of the new Framework Laptop 12, a durable, repairable, upgradeable, 12.2” touchscreen convertible notebook.",
+    "excerpt": "Today, we shared an early preview of the new Framework Laptop 12, a durable, repairable, upgradeable, 12.2” touchscreen convertible notebook. This computer is the purest manifestation of our vision and product philosophy at Framework, and is in many ways the product I started the company to create. We build products to fix what we see as a broken industry, and few categories are as emblematic of the problems with consumer electronics as entry-level laptops."
+  },
+  {
+    "slug": "highlights-from-the-framework-2nd-gen-event",
+    "title": "Highlights from the Framework (2nd Gen) Event",
+    "category": "News",
+    "date": "2025-02-25",
+    "image": "/info/blog/99ee291243.avif",
+    "description": "We went live this morning at the Framework (2nd Gen) Event with our biggest set of announcements yet. Here are the highlights.",
+    "excerpt": "We went live this morning at the Framework (2nd Gen) Event with our biggest set of announcements yet: Framework Desktop, Framework Laptop 12, and the new Ryzen AI 300 Series Framework Laptop 13. You can watch a recording of the livestream on our YouTube channel."
+  },
+  {
+    "slug": "introducing-the-framework-laptop-13-powered-by-amd-ryzen-ai-300-series",
+    "title": "Introducing the Framework Laptop 13 powered by AMD Ryzen AI 300 Series",
+    "category": "Hardware",
+    "date": "2025-02-25",
+    "image": "/info/blog/d5722e9eef.avif",
+    "description": "We’re excited to announce the new AMD Ryzen AI 300 Series-powered Framework Laptop 13, available for pre-order today with first shipments in April.",
+    "excerpt": "We’re excited to announce the new AMD Ryzen AI 300 Series-powered Framework Laptop 13, available for pre-order today with first shipments in April. These bring new processors, Wi-Fi 7, a revamped thermal system, a next-generation keyboard, and new Bezel and Expansion Card color options."
+  },
+  {
+    "slug": "framework-2nd-gen-event-is-live-on-february-25th",
+    "title": "Framework (2nd Gen) Event is live on February 25th",
+    "category": "News",
+    "date": "2025-02-11",
+    "image": "/info/blog/11a5092c99.avif",
+    "description": "We're holding a launch event in San Francisco to share what we've been working on!",
+    "excerpt": "We’ve been hinting that this year is going to be huge, and we’re ready to share why… in two weeks on Feb 25th, at our Framework (2nd Gen) Event! We’re holding this launch event live in San Francisco and streaming to our YouTube channel at 10:30am Pacific that day. You can sign up now to get notified when the stream starts. The last time we held a live launch event was in March 2023, when we unveiled Framework Laptop 16 and two new versions of Framework Laptop 13."
+  },
+  {
+    "slug": "risc-v-mainboard-for-framework-laptop-13-is-now-available",
+    "title": "RISC-V Mainboard for Framework Laptop 13 is now available",
+    "category": "News",
+    "date": "2025-02-04",
+    "image": "/info/blog/69703dbe32.avif",
+    "description": "",
+    "excerpt": "We’re happy to share that DeepComputing’s DC-ROMA RISC-V Mainboard for Framework Laptop 13 is now in stock and shipping in the Framework Marketplace. This is very much a developer-focused board to help accelerate maturing the software ecosystem around RISC-V, so we recommend waiting for future RISC-V products if you’re looking for a consumer-ready experience."
+  },
+  {
+    "slug": "five-years-of-framework",
+    "title": "Five years of Framework",
+    "category": "News",
+    "date": "2025-01-09",
+    "image": "/info/blog/e4a8529cec.avif",
+    "description": "Framework turned five years old this week! We are sharing what we've achieved in the last five years as well as the original manifesto and game plan written in 2019 by Nirav Patel, founder and CEO of Framework.",
+    "excerpt": "Framework turned five years old this week! It feels both like an eternity ago and no time at all since we kicked off our mission to remake Consumer Electronics. In that period of time, we’ve:"
+  },
+  {
+    "slug": "our-first-new-framework-laptop-16-expansion-bay-module",
+    "title": "Our first new Framework Laptop 16 Expansion Bay module!",
+    "category": "Hardware",
+    "date": "2024-12-16",
+    "image": "/info/blog/8076fd0061.avif",
+    "description": "Today we’re launching the first new module for the Expansion Bay system in Framework Laptop 16: the Dual M.2 Adapter, enabling you to add additional storage drives or other high speed devices.",
+    "excerpt": "Today we’re launching the first new module for the Expansion Bay system in Framework Laptop 16: the Dual M.2 Adapter, enabling you to add additional storage drives or other high speed devices. When we first announced Framework Laptop 16, we shared that one of the core design goals was unlocking desktop-like modularity within a slim notebook form factor with high performance PCIe-interfaced modules."
+  },
+  {
+    "slug": "how-to-buy-a-laptop-without-breaking-the-bank-or-the-planet",
+    "title": "How to buy a laptop without breaking the bank or the planet",
+    "category": "Environment",
+    "date": "2024-11-26",
+    "image": "/info/blog/4782f83c45.avif",
+    "description": "We build consumer electronics that are better for you and the planet. At Framework, are building great, high-performance laptops that last, by making them simple to repair, upgrade, and customize.",
+    "excerpt": "Most companies want you to buy their products as often as possible. We don’t. We want you to use Framework products for as long as possible. Our philosophy is to build great, high-performance laptops that last, by making them simple to repair, upgrade, and customize. Replacing products less often is the single best way to reduce their environmental impact. As the Founder of Framework, I recently appeared on the Netflix documentary Buy Now to go deeper on this."
+  },
+  {
+    "slug": "framework-laptop-13-in-stock-and-upcoming-events-and-country-launches",
+    "title": "Framework Laptop 13 in stock and upcoming events and country launches",
+    "category": "News",
+    "date": "2024-10-01",
+    "image": "/info/blog/8a213a113a.avif",
+    "description": "We’re happy to share that both Framework Laptop 13 (Intel Core Ultra Series 1) and the new configurations of Framework Laptop 13 (AMD Ryzen 7040 Series) with the 2.8k display are now in stock.",
+    "excerpt": "We’re happy to share that both Framework Laptop 13 (Intel Core Ultra Series 1) and the new configurations of Framework Laptop 13 (AMD Ryzen 7040 Series) with the 2.8k display are now in stock. The new modules we introduced this generation are mostly in stock too (2.8k Display Kit and USB-C Expansion Cards in a range of colors are in stock, while we keep selling out of 2nd Gen Webcam each time we stock it)."
+  },
+  {
+    "slug": "reviews-are-live-of-intel-core-ultra-series-1-and-the-new-2-8k-display",
+    "title": "Reviews are live of Intel Core Ultra Series 1 and the new 2.8k Display",
+    "category": "Reviews",
+    "date": "2024-08-13",
+    "image": "/info/blog/1ad88c9a47.avif",
+    "description": "The first reviews are now live for Framework Laptop 13 (Intel Core Ultra Series 1), along with the new modules we’ve launched like the 2.8k Display. Reviewers enjoyed the major improvements in graphics performance delivered by the new processors.",
+    "excerpt": "The first reviews are now live for Framework Laptop 13 (Intel Core Ultra Series 1), along with the new modules we’ve launched like the 2.8k Display. We’re also starting shipments of pre-orders for these products this week. Since we’ve built up manufacturing capacity substantially over the last year, we’ll be able to move through pre-order batches faster than ever before."
+  },
+  {
+    "slug": "framework-laptop-13-deep-dive---a-laptop-webcam-with-smartphone-technology",
+    "title": "Framework Laptop 13 Deep Dive - A laptop webcam with smartphone technology",
+    "category": "Hardware",
+    "date": "2024-07-09",
+    "image": "/info/blog/899afcadc9.avif",
+    "description": "Sharing more about the new second generation Webcam Module we developed alongside Framework Laptop 13 (Intel Core Ultra Series 1).",
+    "excerpt": "Today we’re sharing more about the new second generation Webcam Module we developed alongside Framework Laptop 13 (Intel Core Ultra Series 1). Webcams in laptops often have poor image quality because laptop makers prioritize making the top bezel as narrow as possible, limiting the size of image sensors that can fit to tiny optical formats like ⅛” or even smaller (that’s smaller than a grain of rice)."
+  },
+  {
+    "slug": "introducing-a-new-risc-v-mainboard-from-deepcomputing",
+    "title": "Introducing a new RISC-V Mainboard from DeepComputing",
+    "category": "Hardware",
+    "date": "2024-06-18",
+    "image": "/info/blog/8d90c22189.avif",
+    "description": "We’re excited to share a preview of a Framework Laptop 13 Mainboard with a new CPU architecture.",
+    "excerpt": "We’re excited to share a preview of a Framework Laptop 13 Mainboard with a new CPU architecture today, and it’s probably not the one you think it is. The team at DeepComputing has built the first ever partner-developed Mainboard, and it uses a RISC-V processor! This is a huge milestone both for expanding the breadth of the Framework ecosystem and for making RISC-V more accessible than ever."
+  },
+  {
+    "slug": "framework-laptop-16-in-stock-and-more-open-source-releases",
+    "title": "Framework Laptop 16 in stock and more open source releases",
+    "category": "News",
+    "date": "2024-06-12",
+    "image": "/info/blog/88a14bca7d.avif",
+    "description": "Framework Laptop 16 is now in stock and shipping from inventory. We also have software updates and open source releases to share.",
+    "excerpt": "We’re happy (and relieved) to share that after working our way through our largest set of pre-orders ever, Framework Laptop 16 is now in stock and shipping from inventory. This means that orders placed now ship within 1-2 weeks, and soon within 5 business days to all 14 countries we currently deliver to. We’ll be adding Denmark, Sweden, and Finland later this month as well."
+  },
+  {
+    "slug": "framework-laptop-13-deep-dive-creating-a-custom-high-resolution",
+    "title": "Framework Laptop 13 Deep Dive - Creating a custom high-resolution display",
+    "category": "Hardware",
+    "date": "2024-06-06",
+    "image": "/info/blog/d0a89fd9b1.avif",
+    "description": "How and why we repurposed and customized a panel that was originally designed for another company.",
+    "excerpt": "Along with the launch of our latest generation Framework Laptop 13, we announced a new higher-resolution 13.5” display option available on both AMD and Intel-powered DIY Edition configurations. We custom developed this display with our panel partner BOE to improve over our already-great default version. Resolution is increased from 2256x1504 to 2880x1920, which is an amazing 256 PPI."
+  },
+  {
+    "slug": "introducing-the-new-framework-laptop-13-with-intel-core-ultra-series-1-processors",
+    "title": "Introducing the new Framework Laptop 13 with Intel Core Ultra Series 1 processors",
+    "category": "News",
+    "date": "2024-05-29",
+    "image": "/info/blog/34db616840.avif",
+    "description": "Today we’re excited to announce the newest version of Framework Laptop 13 with the latest Intel® Core™ Ultra Series 1 processors, an optional 13.5” 2880x1920 120 Hz display on both Intel and AMD systems, a new webcam with 9.2MP image sensor, and configurations designed for businesses and",
+    "excerpt": "Today we’re excited to announce the newest version of Framework Laptop 13 with the latest Intel® Core™ Ultra Series 1 processors, an optional 13.5” 2880x1920 120 Hz display on both Intel and AMD systems, a new webcam with 9.2MP image sensor, and configurations designed for businesses and professionals with a 3-year warranty. Pre-orders are open now, with shipments starting this August."
+  },
+  {
+    "slug": "frameworks-series-a-1-and-community-participation",
+    "title": "Framework’s Series A-1 and Community Participation",
+    "category": "News",
+    "date": "2024-04-23",
+    "image": "/info/blog/72a60113b8.svg",
+    "description": "Today we’re announcing $18M in new funding from an incredible set of investors, with a $17M Series A-1 round led by Spark Capital, with Buckley Ventures, Anzu Partners, Cooler Master, and Pathbreaker Ventures participating. It’s ultimately your belief in our mission and products that drives our",
+    "excerpt": "Today we’re announcing $18M in new funding from an incredible set of investors, with a $17M Series A-1 round led by Spark Capital, with Buckley Ventures, Anzu Partners, Cooler Master, and Pathbreaker Ventures participating. We started just over four years ago with a vision to remake consumer electronics to respect people and the planet."
+  },
+  {
+    "slug": "enabling-software-longevity",
+    "title": "Enabling software longevity",
+    "category": "News",
+    "date": "2024-04-16",
+    "image": "/info/blog/ae066f1972.avif",
+    "description": "When building products to last, it’s not enough to design the hardware to be repairable, upgradeable, and customizable. The overall longevity of devices as complex as modern notebooks also depends on how long the software and firmware continues to be useful.",
+    "excerpt": "When building products to last, it’s not enough to design the hardware to be repairable, upgradeable, and customizable. The overall longevity of devices as complex as modern notebooks also depends on how long the software and firmware continues to be useful. That includes compatibility updates to support newer generations hardware modules, fixes for bugs or compatibility issues found by end users, and especially patches for security vulnerabilities."
+  },
+  {
+    "slug": "first-framework-laptop-16-shipments-and-a-499-framework",
+    "title": "First Framework Laptop 16 shipments and a $499 Framework Laptop",
+    "category": "News",
+    "date": "2024-02-21",
+    "image": "/info/blog/55d5ce6001.avif",
+    "description": "Framework Laptop 16’s are now in customer hands! We've also added more products to the Marketplace, including our 180W Power Adapter, Refurbished Framework Laptop 13 with 13th Gen Intel Core Processors, and a Framework Laptop 13 barebones configuration available for under $500.",
+    "excerpt": "We’re happy to share that Framework Laptop 16’s are now in customer hands. It’s been an excellent journey over the last two years designing and building an ultra-upgradeable, high-performance machine, and we’re excited to see the early feedback. As always with Framework products, the first shipment is just the beginning, and we’re looking forward to continuing to deliver on longevity, upgradeability, and repairability as we go."
+  },
+  {
+    "slug": "framework-laptop-16-reviews-are-live",
+    "title": "Framework Laptop 16 reviews are live!",
+    "category": "Reviews",
+    "date": "2024-01-23",
+    "image": "/info/blog/9a392fa661.avif",
+    "description": "The first press reviews of Framework Laptop 16 are now live! We’ve also launched a centralized resources page that has setup guides and documentation around this product.",
+    "excerpt": "The first press reviews of Framework Laptop 16 are now live. Check out some of the early feedback:"
+  },
+  {
+    "slug": "framework-laptop-16-deep-dive---liquid-metal",
+    "title": "Framework Laptop 16 Deep Dive - Liquid Metal with modifications for Phase Change",
+    "category": "Hardware",
+    "date": "2023-12-13",
+    "image": "/info/blog/fdc24dafed.avif",
+    "description": "In this Deep Dive, we're providing detail on the liquid metal thermal interface we’re using to maximize CPU performance.",
+    "excerpt": "When we first shipped Framework Laptop 16, we leveraged a fairly complex liquid metal thermal interface for the CPU to maximize performance. After long term usage, we found that some systems in the field faced performance degradation. After root causing this issue as the liquid metal formulation gradually pumping out of the CPU area over hundreds of thermal cycles on some units, we started investigating thermal solutions with more consistent long term performance reliability."
+  },
+  {
+    "slug": "framework-laptop-16-deep-dive---connectors",
+    "title": "Framework Laptop 16 Deep Dive - Connectors",
+    "category": "Hardware",
+    "date": "2023-12-06",
+    "image": "/info/blog/03306af9ce.avif",
+    "description": "Connectors are surprisingly among the most complex and critical parts of building a product that is slim, durable, high performance, and easy to repair. With Framework Laptop 16, we customized our own to enable our new module ecosystems.",
+    "excerpt": "This is likely our last Framework Laptop 16 Deep Dive before we start shipping, and those of you who ordered one can dive deep on your own. We began mass production of Mainboards last week, which we’ll hold onto as we resolve the last few remaining open items to begin full system manufacturing."
+  },
+  {
+    "slug": "announcing-framework-outlet",
+    "title": "Announcing Framework Outlet",
+    "category": "News",
+    "date": "2023-11-15",
+    "image": "/info/blog/00133acf77.avif",
+    "description": "We’re using Framework Outlet to enable new ways to reduce both cost and waste by offering unique one-off products. Today we’re announcing the first of these: new inventory of Framework Laptop 13 (11th Gen Intel® Core™) Factory Seconds.",
+    "excerpt": "We’ve shared our philosophy around price promotions before, but to summarize it, we believe in keeping pricing consistent and predictable. Instead of running time-based promotions like Black Friday sales to entice you to buy a product when you may or may not need it, we keep pricing stable so that when you do need a product, it’s at the lowest price to date. At the same time, we’re always looking for ways to make our product pricing more accessible."
+  },
+  {
+    "slug": "how-to-build-your-own-customizable-upgradeable-laptop",
+    "title": "How to build your own customizable, upgradeable laptop",
+    "category": "Hardware",
+    "date": "2023-11-01",
+    "image": "/info/blog/325fdadcf8.avif",
+    "description": "An in-depth guide on how to build your own laptop, from knowing what is customizable and how to choose the right parts, to understanding the advantages of a customizable laptop you can build yourself.",
+    "excerpt": "Since the earliest days of home computing, desktop PCs have been systems you could build on your own and upgrade when needed. Even the first Apple computer came as a motherboard kit without a case. Notebooks though have followed a different path, becoming locked-down, one-size-fits-all items with limited or no opportunity for upgradeability."
+  },
+  {
+    "slug": "updates-and-an-award-for-framework-laptop-16",
+    "title": "Updates and an award for Framework Laptop 16",
+    "category": "News",
+    "date": "2023-10-24",
+    "image": "/info/blog/ca77a661ea.avif",
+    "description": "We’re excited to share that Framework Laptop 16 made it into TIME’s Best Inventions of 2023! This is our second product winning this award, with the original Framework Laptop making it onto the cover in 2021.",
+    "excerpt": "We’re excited to share that Framework Laptop 16 made it into TIME’s Best Inventions of 2023! This is our second product winning this award, with the original Framework Laptop making it onto the cover in 2021. Dave2D also got an early hands on with a DVT2 engineering sample over the weekend and was surprised by the refinement of the design. This was a random development unit, and the final product has further improvement on mechanical fit and finish."
+  },
+  {
+    "slug": "reviews-of-framework-laptop-13-amd-ryzen-7040-series-are-live",
+    "title": "Reviews of Framework Laptop 13 (AMD Ryzen 7040 Series) are live",
+    "category": "Reviews",
+    "date": "2023-10-03",
+    "image": "/info/blog/c8a6929cb8.avif",
+    "description": "The first reviews of Framework Laptop 13 (AMD Ryzen 7040 Series) are live, and the results are everything we hoped for when we kicked off the product.",
+    "excerpt": "The first reviews of Framework Laptop 13 (AMD Ryzen 7040 Series) are live, and the results are everything we hoped for when we kicked off the product. Reviewers called out the massive jump in graphics performance, increases in battery life, and improvements in multi-core workloads. The integrated graphics capabilities are especially astounding, putting a wide range of recent game titles within reach in a thin, light, portable system. Check out some of what reviewers have to say:"
+  },
+  {
+    "slug": "we-are-not-sustainable",
+    "title": "We are not sustainable",
+    "category": "Environment",
+    "date": "2023-09-20",
+    "image": "/info/blog/18ddf97b89.avif",
+    "description": "",
+    "excerpt": "And neither is any other device maker. This industry is full of \"feel good\" messaging, but generates 50 million metric tons of e-waste each year. We believe the best way to reduce environmental impact is to create products that last longer, meaning fewer new ones need to be made. Instead of operating on feels, we operate on data and actions."
+  },
+  {
+    "slug": "now-available-in-taiwan",
+    "title": "Now available in Taiwan",
+    "category": "News",
+    "date": "2023-09-12",
+    "image": "/info/blog/e6219d6b50.avif",
+    "description": "We’re happy to share that ordering is now available in Taiwan! As always, we’re continuing to build out infrastructure to reach more of you across the world.",
+    "excerpt": "We’re happy to share that ordering is now available in Taiwan! That includes the in-stock Framework Laptop 13 (13th Gen Intel Core) with Traditional Chinese keyboard, pre-orders for AMD Ryzen 7040 Series and Framework Laptop 16, and the modules in the Framework Marketplace. This is an especially important launch for us because our manufacturing site for laptops, our main warehouse, and about a third of the Framework team itself are all in Taiwan."
+  },
+  {
+    "slug": "pre-announcing-the-sd-expansion-card-and-a-new-youtube-series",
+    "title": "Pre-announcing the SD Expansion Card and a new YouTube series",
+    "category": "Hardware",
+    "date": "2023-09-07",
+    "image": "/info/blog/a21ab53eb0.avif",
+    "description": "We’re pre-announcing that we’re creating an SD Expansion Card so that you can follow the development of the product in real-time. Take a look at the first video and let us know what you think as we complete (or don't complete) the product.",
+    "excerpt": "Today, we’re pre-announcing that we’re developing an SD Expansion Card. Normally we don’t announce a product until we’ve fully locked the feature-set, brought up the necessary suppliers and manufacturing environment, completed most of the engineering and a substantial level of testing and validation, and are on a high confidence path to a specific release date at a specific price. This is because development of brand new products requires charting a course into the unknown."
+  },
+  {
+    "slug": "expanding-to-italy-spain-and-belgium-and-13th-gen-intel-core-now-in-stock",
+    "title": "Expanding to Italy, Spain, and Belgium, and 13th Gen Intel Core now in stock",
+    "category": "News",
+    "date": "2023-08-14",
+    "image": "/info/blog/12f89b71fc.avif",
+    "description": "Framework Laptops are now available in 12 countries, and we’re on track to open ordering in Taiwan later this year.",
+    "excerpt": "Framework products are now available to order in three more countries: Italy, Spain, and Belgium! That includes Framework Laptop 13, Framework Laptop 16 pre-orders, and the range of modules and parts in the Framework Marketplace. We have Italian, Spanish, and Belgian keyboard layouts available as well."
+  },
+  {
+    "slug": "framework-laptop-16-at-ltx-expo",
+    "title": "Framework Laptop 16 feedback and announcing Framework for Business",
+    "category": "News",
+    "date": "2023-07-26",
+    "image": "/info/blog/7e2a197ae7.avif",
+    "description": "We’re extreme optimists by the nature of our mission, but the response to the Framework Laptop 16 pre-order launch last week was beyond anything we could have imagined. We expected to sell the first five batches over the course of a few months. Instead, we sold through them in 12 hours.",
+    "excerpt": "We’re extreme optimists by the nature of our mission, but the response to the Framework Laptop 16 pre-order launch last week was beyond anything we could have imagined. We expected to sell the first five batches over the course of a few months. Instead, we sold through them in 12 hours. The currently open pre-order batch will ship in Q1 2024, and we’re working with our suppliers to ensure we have the production capacity to avoid pre-order timing going deeper into 2024."
+  },
+  {
+    "slug": "framework-laptop-16-pre-orders-are-now-open",
+    "title": "Framework Laptop 16 pre-orders are now open",
+    "category": "News",
+    "date": "2023-07-18",
+    "image": "/info/blog/51cf80053f.avif",
+    "description": "We’re excited to share that Framework Laptop 16 pre-orders are now open, with configurations powered by the latest AMD Ryzen™ CPUs and AMD Radeon™ GPUs.",
+    "excerpt": "We’re excited to share that Framework Laptop 16 pre-orders are now open, with configurations powered by the latest AMD Ryzen™ CPUs and AMD Radeon™ GPUs. This is truly a notebook like no other: thin and refined, while empowering you with desktop PC-level customization, repairability, and upgradability, including a fully reconfigurable input deck and modular discrete graphics."
+  },
+  {
+    "slug": "framework-laptop-16-deep-dive---battery-and-speakers",
+    "title": "Framework Laptop 16 Deep Dive - Battery and Speakers",
+    "category": "Hardware",
+    "date": "2023-07-13",
+    "image": "/info/blog/47dcfc72d9.avif",
+    "description": "Some of the most frequent asks on the Framework Laptop 13 were around improving speaker loudness and extending battery life, both of which we’ve delivered on this year. With the increased space we have inside the Framework Laptop 16, we advanced these areas even further, with a new high capacity",
+    "excerpt": "We know that out of our Framework Laptop 16 Deep Dive series, this is some of the information you’re most eager to hear. We read every Framework Laptop review, browse the Community and subreddit, and run regular post-purchase feedback surveys to learn what you want, and we use that to inform how we build products. Some of the most frequent asks on the Framework Laptop 13 were around improving speaker loudness and extending battery life, both of which we’ve delivered on this year."
+  },
+  {
+    "slug": "framework-laptop-16-deep-dive---memory-and-storage",
+    "title": "Framework Laptop 16 Deep Dive - Memory and Storage",
+    "category": "Hardware",
+    "date": "2023-06-28",
+    "image": "/info/blog/afd1622aac.avif",
+    "description": "We’ve taken both memory and storage to the next level on Framework Laptop 16. As always, we want to empower you to choose what you want your computer to be, from minimal, functional configurations all the way to extreme overkill!",
+    "excerpt": "In keeping with Framework’s philosophy, the Framework Laptop 16 has socketed memory and storage, making it easy for you to choose what you need on day one and upgrade to more any time later. Our pre-built configurations have set combinations of memory and storage, while on DIY Edition, you can choose any of the modules we offer in the Marketplace or bring your own if you prefer. We’ve taken both memory and storage to the next level on Framework Laptop 16."
+  },
+  {
+    "slug": "framework-laptop-16-deep-dive---enclosure",
+    "title": "Framework Laptop 16 Deep Dive - Enclosure",
+    "category": "Hardware",
+    "date": "2023-06-22",
+    "image": "/info/blog/8aa367c3c2.avif",
+    "description": "The Framework Laptop 16 is extremely rigid and durable, while also being surprisingly light and thin through use of a combination of magnesium alloy and machined aluminum parts for the enclosure.",
+    "excerpt": "The Framework Laptop 16 is extremely rigid and durable, while also being surprisingly light and thin through use of a combination of magnesium alloy and machined aluminum parts for the enclosure. The laptop is under 18mm thick, which is unusually slim for a 16” high-performance, upgradeable system. If you choose to add discrete graphics using a Graphics Module, the back section of the laptop extends to just under 21mm thick, enabling much higher thermal capacity for the GPU."
+  },
+  {
+    "slug": "testing-the-battery-life-of-framework-laptop-13-13th-gen-intel-core",
+    "title": "Testing the battery life of Framework Laptop 13 (13th Gen Intel Core)",
+    "category": "Hardware",
+    "date": "2023-06-14",
+    "image": "/info/blog/2c93b5ff77.avif",
+    "description": "We’ve made some serious claims around Framework Laptop 13 battery life improvements with the new 13th Gen Intel Core version, and now it’s time to put the product to the test!",
+    "excerpt": "We’ve made some serious claims around Framework Laptop 13 battery life improvements with the new 13th Gen Intel Core version, so we put the product to the test! We hosted a livestream to test the battery life of the Framework Laptop 13 (13th Gen Intel Core) against the Framework Laptop 13 (12th Gen Intel Core), with Q&As with members of the Framework team happening during the stream as well."
+  },
+  {
+    "slug": "framework-laptop-16-deep-dive---180w-power-adapter",
+    "title": "Framework Laptop 16 Deep Dive - 180W Power Adapter",
+    "category": "Hardware",
+    "date": "2023-06-07",
+    "image": "/info/blog/a64bc50cc2.avif",
+    "description": "We built a brand new custom high-efficiency 180W USB-C power adapter in partnership with power adapter manufacturer extraordinaire Chicony.",
+    "excerpt": "Continuing on our series of Framework Laptop 16 deep dives, today we’re sharing more about power. We built a brand new custom high-efficiency 180W USB-C power adapter in partnership with power adapter manufacturer extraordinaire Chicony. This is a jump over the 60W power adapter in the Framework Laptop 13, enabling substantially higher performance. The adapter body is just 116.6 x 58.2 x 27mm, and the enclosure is made of 30% post-consumer-recycled plastic."
+  },
+  {
+    "slug": "the-best-framework-laptops-at-every-price-point",
+    "title": "The best Framework Laptops at every price point",
+    "category": "Hardware",
+    "date": "2023-05-31",
+    "image": "/info/blog/f90a702378.avif",
+    "description": "We’re sharing some configuration combinations to help you maximize performance on a Framework Laptop at each price point.",
+    "excerpt": "Our sales philosophy at Framework is to never run time-based promotions. We want to make sure that our product pricing is stable and predictable, so that you can pick up a laptop, desktop, or module when you need it, knowing that it will always be at the best price available, rather than having to wait for it to come back into a discount. We see this as a healthier and less wasteful approach to e-commerce. You can see all of the new systems we have available in the Framework Marketplace."
+  },
+  {
+    "slug": "framework-laptop-16-deep-dive---display",
+    "title": "Framework Laptop 16 Deep Dive - Display",
+    "category": "Hardware",
+    "date": "2023-05-24",
+    "image": "/info/blog/1a59cf2761.avif",
+    "description": "we’re kicking off a series to share more detail about Framework Laptop 16 and how we designed each of the subsystems.",
+    "excerpt": "We know you’re excited to hear more about the Framework Laptop 16. In the lead-up to opening pre-orders, we’re kicking off a series to share more detail about how we designed each of the subsystems. If you’ve been following our progress since 2021, this matches what we did when first introducing the Framework Laptop 13."
+  },
+  {
+    "slug": "13th-gen-intel-core-press-reviews-are-live",
+    "title": "13th Gen Intel Core press reviews are live!",
+    "category": "Reviews",
+    "date": "2023-05-16",
+    "image": "/info/blog/6e785c9731.avif",
+    "description": "We’re excited to share the feedback on the latest generation of Framework Laptop 13, featuring not just the latest 13th Gen Intel Core processors, but also improvements across battery life, speaker loudness, display quality, and more.",
+    "excerpt": "We’re excited to share the feedback on the latest generation of Framework Laptop 13, featuring not just the latest 13th Gen Intel Core processors, but also improvements across battery life, speaker loudness, display quality, and more. We know that battery life is what you’ve been asking for more than anything else, and the reviews show just how much we’ve been able to improve it."
+  },
+  {
+    "slug": "getting-ready-to-ship-13th-gen-and-announcing-power-saving-expansion-cards",
+    "title": "Getting ready to ship 13th Gen and announcing power saving Expansion Cards",
+    "category": "News",
+    "date": "2023-05-09",
+    "image": "/info/blog/389d54eb4e.avif",
+    "description": "The first pallets of Framework Laptop (13th Gen Intel Core) systems and Mainboards have left our factory in Taiwan and are in our warehouse, getting prepared for shipment.",
+    "excerpt": "We’re excited to share that the first pallets of Framework Laptop (13th Gen Intel Core) systems and Mainboards have left our factory in Taiwan and are in our warehouse, getting prepared for shipment. If you’re in Batch 1, you’ll be receiving an email today with more detail on the next steps. If you order a 13th Gen system or Mainboard now, you can receive it in June as part of Batch 2."
+  },
+  {
+    "slug": "announcing-the-framework-laptop-13-powered-by-amd-ryzen",
+    "title": "Framework Laptop 13 powered by AMD Ryzen™ 7040 Series Processors: Ryzen 7 7840U and Ryzen 5 7640U",
+    "category": "News",
+    "date": "2023-05-03",
+    "image": "/info/blog/fc4b02f25d.avif",
+    "description": "Available with Ryzen 5 7640U and Ryzen 7 7840U processors, both of which offer incredible CPU and GPU performance. These are both pre-orderable now.",
+    "excerpt": "When we announced the Framework Laptop 13 (AMD Ryzen™ 7040 Series) at the Framework Next Level Event in March, we were only able to share a very limited set of information on what is powering it. With the processors now officially unveiled by AMD, we're able to share much more detail. We're using Ryzen 5 7640U and Ryzen 7 7840U processors, both of which offer incredible CPU and GPU performance. These are both pre-orderable today, with batches shipping as early as Q3 this year."
+  },
+  {
+    "slug": "reduce-reuse-repair-recycle",
+    "title": "Reduce, Reuse, Repair, Recycle",
+    "category": "Environment",
+    "date": "2023-04-21",
+    "image": "/info/blog/6cb1ac4476.svg",
+    "description": "“Reduce, Reuse, Recycle” is a philosophy we believe in deeply, but there is a variant we like even more: “Reduce, Reuse, Repair, Recycle.”",
+    "excerpt": "“Reduce, Reuse, Recycle” is a philosophy we believe in deeply, but there is a variant we like even more: “Reduce, Reuse, Repair, Recycle.” The sequence within this is critical: “Reduce” is the most impactful action, and each subsequent step is a fallback. Reuse what you can’t reduce, repair what you can’t reuse, and recycle what you can’t repair. Recycling should only be the last resort after we’ve failed to find a way to enable longevity."
+  },
+  {
+    "slug": "whats-new-in-this-years-framework-laptop-13-part2",
+    "title": "What’s new in this year’s Framework Laptop 13: Part 2 (refinements)",
+    "category": "Hardware",
+    "date": "2023-04-12",
+    "image": "/info/blog/81d567d57d.avif",
+    "description": "We've made changes to improve the overall user experience and ease of repair on the Framework Laptop 13.",
+    "excerpt": "In the last blog post, we went through the biggest changes we’ve made this year on the Framework Laptop 13: the new display, hinges, and battery. There are also a range of smaller changes we've made to improve the overall user experience of the Framework Laptop 13, especially when it comes to ease of repair."
+  },
+  {
+    "slug": "whats-new-in-this-years-framework-laptop-13-part1",
+    "title": "What’s new in this year’s Framework Laptop 13: Part 1 (upgrades)",
+    "category": "Hardware",
+    "date": "2023-04-06",
+    "image": "/info/blog/1011a39f2b.avif",
+    "description": "We're releasing a range of new upgrades for the Framework Laptop 13: a matte display, improved 3.5kg hinges, and a higher capacity 61Wh battery.",
+    "excerpt": "At the Framework Next Level Event, we shared a range of new upgrades for the Framework Laptop 13: a matte display, improved 3.5kg hinges, and a higher capacity 61Wh battery. Each of these is a result of listening to the feedback from the Framework Community, running research surveys with subscribers to the Framework Newsletter, and generally thinking through how we can continue to make the Framework Laptop as excellent as possible."
+  },
+  {
+    "slug": "highlights-from-the-framework-next-level-event",
+    "title": "Highlights from the Framework Next Level Event",
+    "category": "News",
+    "date": "2023-03-30",
+    "image": "/info/blog/04202cf6a5.avif",
+    "description": "We’ve seen an incredible response to our launch announcements. Here are some compelling videos and articles we saw.",
+    "excerpt": "It’s hard to believe it’s only been a week since the Framework Next Level Event! On March 23, we announced the Framework Laptop 13, now with both AMD Ryzen 7040 Series and 13th Gen Intel Core options, shared a range of new upgrades like the 61Wh battery, matte display, and improved hinges, and previewed the Framework Laptop 16, a totally modular 16” high performance notebook with upgradeable graphics and customizable input."
+  },
+  {
+    "slug": "introducing-the-framework-laptop-16-and-both-intel-and-amd-powered-framework-laptop-13",
+    "title": "Introducing the Framework Laptop 16 and both Intel and AMD-powered Framework Laptop 13",
+    "category": "News",
+    "date": "2023-03-23",
+    "image": "/info/blog/b995db0e7d.avif",
+    "description": "We announced a colossal set of new products and upgrades at our Next Level Event on March 23, 2023.",
+    "excerpt": "At our Next Level Event today, we launched such a colossal set of new products and upgrades that it’s hard to summarize it all in one blog post. You should check out the recording of the live stream to hear it all, but at the highest level:"
+  },
+  {
+    "slug": "introducing-the-framework-laptop-16",
+    "title": "Introducing the Framework Laptop 16",
+    "category": "News",
+    "date": "2023-03-23",
+    "image": "/info/blog/dca94794b6.avif",
+    "description": "We’re excited to share our next major product category, a high-performance 16” notebook, the Framework Laptop 16.",
+    "excerpt": "We’re excited to share our next major product category, a high-performance 16” notebook, the Framework Laptop 16. Not only does the Framework Laptop 16 carry forward all of the same design philosophy around upgrade, repair, and customization from the Framework Laptop 13 at a substantially higher performance point, but it also brings in two new module ecosystems: a fully reconfigurable input deck and modular, upgradeable graphics."
+  },
+  {
+    "slug": "framework-laptop-13-with-13th-gen-intel-core-and-amd-ryzen-7040-series",
+    "title": "13th Gen Intel® Core™ and AMD Ryzen™ 7040 Series join the Framework Laptop 13 family",
+    "category": "News",
+    "date": "2023-03-23",
+    "image": "/info/blog/5190113b85.avif",
+    "description": "The Framework Laptop 13 (13th Gen Intel® Core™) and Framework Laptop 13 (AMD Ryzen™ 7040 Series) are now available for pre-order.",
+    "excerpt": "Today, we’re introducing a major set of upgrades to the Framework Laptop spanning two new models - the Framework Laptop 13 (13th Gen Intel® Core™) and the Framework Laptop 13 (AMD Ryzen™ 7040 Series). We’ve not only scaled up performance and enabled an AMD-powered version for the first time, but we’ve also delivered refinements to the day-to-day user experience with a higher capacity battery, matte display, louder speakers, and more ridgid hinges."
+  },
+  {
+    "slug": "framework-next-level-event",
+    "title": "Framework Next Level Event",
+    "category": "News",
+    "date": "2023-03-09",
+    "image": "/info/blog/3df622d278.avif",
+    "description": "Join us on March 23, 2023 at 9:30am PT for a live launch event to see what we're working on to remake consumer electronics.",
+    "excerpt": "In 2021, we launched the Framework Laptop. In 2022, we delivered on the promise of upgradeability. Now, we are so very excited to share what's next! Join us on March 23, 2023 at 9:30am PT for a live launch event to see what we're working on to remake consumer electronics."
+  },
+  {
+    "slug": "expanding-the-framework-refurbished-program",
+    "title": "Expanding the Framework refurbished program",
+    "category": "News",
+    "date": "2023-02-15",
+    "image": "/info/blog/7ee471ab7d.avif",
+    "description": "Now available: Refurbished Framework Laptop (11th Gen Intel® Core™) in the EU, Refurbished Framework Laptop (12th Gen Intel® Core™) in the US & Canada.",
+    "excerpt": "In October 2022, we launched the Framework refurbished program in the US and Canada as a sustainable and affordable way to join the Framework community. We received positive feedback from both the community and the media, excited by the opportunity to give a second life to excellent-quality refurbished products."
+  },
+  {
+    "slug": "now-offering-2tb-ssds-for-steam-deck-in-the-framework",
+    "title": "Now offering 2TB SSDs for Steam Deck in the Framework Marketplace",
+    "category": "Hardware",
+    "date": "2023-02-09",
+    "image": "/info/blog/de9bdd7983.avif",
+    "description": "2TB SN740 2230 SSD is available in the US and Canada for those looking to upgrade their Steam Deck storage drive.",
+    "excerpt": "You may be thinking “what?” but we spotted an interesting opportunity to enable upgrades on another popular consumer electronics product: the Steam Deck. We have the first batch of these available in the Marketplace today in the US and Canada, and are exploring stocking them for Europe and Australia as well. Unlike the 2280-sized M.2 SSDs that the Framework Laptop uses, the handheld Steam Deck relies on the physically smaller but less common 2230 format."
+  },
+  {
+    "slug": "framework-in-2022-year-in-review",
+    "title": "Framework in 2022: Year-in-review",
+    "category": "News",
+    "date": "2022-12-20",
+    "image": "/info/blog/dfe11d4853.avif",
+    "description": "We fulfilled promises, extended our reach into new regions and categories, and created infrastructure to help us grow. Here are the major milestones.",
+    "excerpt": "Every year at Framework is exciting but 2022 was especially important. We took major steps towards our mission of remaking consumer electronics to respect people and the planet. We fulfilled promises, extended our reach into new regions and categories, and created infrastructure to help us grow. On top of this, we watched our community expand and create some amazing things! We couldn’t do any of this without you. Here is a list of major milestones from the past year."
+  },
+  {
+    "slug": "spotlight-on-manjaro-linux-interview-with-the-team",
+    "title": "Spotlight on Manjaro Linux: Interview with the team",
+    "category": "Hardware",
+    "date": "2022-12-01",
+    "image": "/info/blog/d66f2deaf6.avif",
+    "description": "We interviewed the Manjaro team to get their recommended Manjaro Editions for Windows and MacOS users who are looking to transition into Linux.",
+    "excerpt": "The Framework Laptop is about choice, whether that is customizing your ports, deciding when and how to upgrade parts, or picking your preferred Operating System. The Framework Laptop DIY Edition comes without an OS pre-installed, making it easy to bring your favorite Linux distribution if you’d like. We’ve seen a large number of users choose Linux, and we’re continuing to focus on making Linux support as seamless as possible."
+  },
+  {
+    "slug": "framework-laptop-chromebook-edition-reviews-are-live",
+    "title": "Framework Laptop Chromebook Edition reviews are live!",
+    "category": "News",
+    "date": "2022-11-23",
+    "image": "/info/blog/83e41e0b94.avif",
+    "description": "“One of the few tech products that truly feels like a consumer-first gadget by a company that truly cares about the environment.” — ZDNet",
+    "excerpt": "You may be wondering, does a high-performance, upgradeable Chromebook make sense? The first reviews of the Framework Laptop Chromebook Edition are in, and so far the answer is yes!"
+  },
+  {
+    "slug": "now-in-stock-and-how-a-framework-laptop-gets-from-the-factory-to-you",
+    "title": "Now in stock and how a Framework Laptop gets from the factory to you",
+    "category": "News",
+    "date": "2022-11-16",
+    "image": "/info/blog/308ee5e112.avif",
+    "description": "Framework Laptops are now in stock and shipping within a week to US, Canada, Germany, UK, France, Ireland, Austria, Netherlands, and Australia.",
+    "excerpt": "We’ve shipped all pre-orders for the latest Framework Laptop (12th Gen Intel® Core™) and are now in stock for all configurations. This means if you order today, your Framework Laptop will typically ship out within a week, and in some cases, it’ll land on your doorstep inside that time too! We’ve streamlined our production and fulfillment processes substantially over the last year. As we detailed in an earlier blog post, laptop manufacturing takes place in our factory in Taoyuan, Taiwan."
+  },
+  {
+    "slug": "framework-laptops-are-now-thunderbolt-4-certified",
+    "title": "Framework Laptops are now Thunderbolt 4 certified",
+    "category": "Hardware",
+    "date": "2022-11-07",
+    "image": "/info/blog/4daff79c5a.avif",
+    "description": "With official Thunderbolt 4 certification, the Framework Laptop has the most Thunderbolt ports on the market!",
+    "excerpt": "Framework Laptops with 12th Gen Intel Core processors (including the Chromebook Edition) are now Thunderbolt 4 certified on all four Expansion Card bays when updated to our next firmware release. This makes it the laptop with the most Thunderbolt ports on the market."
+  },
+  {
+    "slug": "closing-the-loop-with-refurbished-framework-products",
+    "title": "Closing the loop with Refurbished Framework products",
+    "category": "News",
+    "date": "2022-10-13",
+    "image": "/info/blog/8a5dbdb290.avif",
+    "description": "Now available - Refurbished Framework Laptop DIY Edition with three options of 11th Gen Intel® Core™ processors, as well as the Refurbished Expansion Card Pack.",
+    "excerpt": "At Framework, we are committed to remaking consumer electronics to respect people and the planet. While this includes introducing new products designed for longevity, it also means extending the life of our current products. With the Framework refurbished program, you can now purchase excellent-quality refurbished products and contribute to a circular economy."
+  },
+  {
+    "slug": "introducing-the-framework-laptop-chromebook-edition",
+    "title": "Introducing the Framework Laptop Chromebook Edition",
+    "category": "News",
+    "date": "2022-09-21",
+    "image": "/info/blog/9056f56901.avif",
+    "description": "The Framework Laptop Chromebook Edition is now available for pre-ordering with shipments starting in early December.",
+    "excerpt": "Framework began with the goal to remake consumer electronics to respect people and do less harm to the planet. To enable this, we strive to expand our mission into new categories. Today, we are excited to announce that we have partnered with Google to create the Framework Laptop Chromebook Edition. We’ve taken the best parts of the Framework Laptop and merged those with the powerful simplicity of ChromeOS to create a high-performance, upgradeable, repairable, customizable Chromebook."
+  },
+  {
+    "slug": "spotlight-on-fedora-linux-interview-with-matthew-miller",
+    "title": "Spotlight on Fedora Linux: Interview with Matthew Miller",
+    "category": "Hardware",
+    "date": "2022-09-12",
+    "image": "/info/blog/80c7f6043c.avif",
+    "description": "What makes the Framework Laptop an optimal laptop for Linux? And what makes Fedora a great distro choice? Find out in this interview.",
+    "excerpt": "What do the Framework Laptop and Linux have in common? We believe one of the answers is that you have the power to make them yours. Much like the modular design of the Framework Laptop allows you to choose your own modules and operating system and replace any part whenever you’d like, installing Linux on your machine gives you the freedom to fully customize the look and feel and functionality from the UI down to the lowest levels."
+  },
+  {
+    "slug": "now-available-for-pre-order-in-australia",
+    "title": "Now available for pre-order in Australia",
+    "category": "News",
+    "date": "2022-09-01",
+    "image": "/info/blog/2b14e8cf92.avif",
+    "description": "The Framework Laptop is now available for pre-ordering in Australia, with shipments starting in October.",
+    "excerpt": "Today, the Framework Laptop is available for pre-ordering in Australia, with shipments starting in October. Launching in Australia continues our global expansion as we work to reach as much of the world as possible with our mission to remake consumer electronics. We now have ordering open in: Australia, US, Canada, Ireland, Austria, Netherlands, UK, Germany, and France."
+  },
+  {
+    "slug": "how-fast-is-12th-gen-intel-core",
+    "title": "How fast is 12th Gen Intel Core?",
+    "category": "Hardware",
+    "date": "2022-08-08",
+    "image": "/info/blog/8363e65b78.avif",
+    "description": "Does your laptop need an upgrade? We ran benchmarking tests to help you decide.",
+    "excerpt": "When we announced the new Framework Laptop with the latest 12th Gen Intel® Core™ processors, we provided a small peek at its performance: in Cinebench R23 multi-core — which measures overall CPU performance — 12th Gen posted results almost double those of 11th Gen! We’ve shared some excellent reviews about the upgrade in our last announcement, and will go into greater detail today by sharing benchmarking results that demonstrate how powerful the upgraded Framework..."
+  },
+  {
+    "slug": "12th-gen-and-upgrade-kit-reviews-are-live",
+    "title": "12th Gen and Upgrade Kit reviews are live!",
+    "category": "Reviews",
+    "date": "2022-07-21",
+    "image": "/info/blog/4cd8b819a3.avif",
+    "description": "We shipped the first Framework Laptop out with a promise of upgradeability. Now, we’re living up to that promise with an upgraded Framework Laptop, Mainboards and Upgrade Kits.",
+    "excerpt": "Almost exactly a year ago, we shipped the first Framework Laptop out with a promise of upgradeability. Today, we’re excited to live up to that promise by starting Batch 1 shipments of the Framework Laptop (12th Gen Intel® Core™) and opening ordering on Mainboards and Upgrade Kits!"
+  },
+  {
+    "slug": "how-much-recycled-material-is-in-a-framework-laptop",
+    "title": "How much recycled material is in a Framework Laptop?",
+    "category": "Environment",
+    "date": "2022-07-05",
+    "image": "/info/blog/9904ed7b67.avif",
+    "description": "Many components of the Framework Laptop are made from recycled aluminum and plastics. See what materials are used in Expansion Cards, Keyboards, and more.",
+    "excerpt": "At Framework, making consumer electronics less harmful for the environment has been part of our core mission since day one. This includes the use of recycled materials wherever possible to help reduce waste and the amount of carbon emitted in the manufacturing process. In advance of shipping the first batch of the latest Framework Laptop (12th Gen Intel® Core™), we are excited to share more details on how we maximized the use of recycled materials in various parts of the Framework Laptop."
+  },
+  {
+    "slug": "manufacturing-starts-on-the-new-framework-laptop-in-taiwan",
+    "title": "Manufacturing starts on the new Framework Laptop in Taiwan",
+    "category": "News",
+    "date": "2022-06-15",
+    "image": "/info/blog/9ba35ba8ef.avif",
+    "description": "How we’re preparing the manufacturing process for the new Framework Laptop with 12th Gen Intel Core processors.",
+    "excerpt": "We're happy to share that we're now in the final steps of setting up and testing our manufacturing site in Taiwan for the new Framework Laptop with 12th Gen Intel® Core™ processors. We started development of this product upgrade shortly after we launched the original Framework Laptop, and nearly a year later, it feels great to see systems moving down a production line."
+  },
+  {
+    "slug": "introducing-the-new-and-upgraded-framework-laptop",
+    "title": "Introducing the new and upgraded Framework Laptop",
+    "category": "News",
+    "date": "2022-05-19",
+    "image": "/info/blog/3dc044143f.avif",
+    "description": "Available for pre-order with 12th Gen Intel® Core™ processors.",
+    "excerpt": "When we launched the Framework Laptop a year ago, we shared a promise for a better kind of Consumer Electronics: one in which you have the power to upgrade, repair, and customize your products to make them last longer and fit your needs better. Today, we’re honored to deliver on that promise with a new generation of the Framework Laptop, bringing a massive performance upgrade with the latest 12th Gen Intel® Core™ processors, available for pre-order now."
+  },
+  {
+    "slug": "framework-laptop-wins-two-design-awards",
+    "title": "Framework Laptop Wins Two Design Awards",
+    "category": "Reviews",
+    "date": "2022-04-29",
+    "image": "/info/blog/869f6bd8ad.avif",
+    "description": "Framework wins the Red Dot Award and the iF Design Award 2022, two of the most prestigious design awards worldwide.",
+    "excerpt": "It’s hard to believe that barely a year has passed since we announced pre-orders for the Framework Laptop — an ultraportable 13.5” notebook that is upgradeable, customizable, repairable — and the first of its kind in the notebook industry."
+  },
+  {
+    "slug": "a-carbon-neutral-laptop-option",
+    "title": "A Carbon Neutral Laptop Option",
+    "category": "Environment",
+    "date": "2022-04-22",
+    "image": "/info/blog/16297f82b6.avif",
+    "description": "Framework's mission is to remake Consumer Electronics to respect people and the planet.",
+    "excerpt": "Our mission is to remake Consumer Electronics to respect people and the planet. We’re reducing environmental impact by designing products to last longer through easy repair and upgrade, maximizing use of recycled and recyclable materials, and finding ways to extend life through re-use, and we’re always looking for opportunities to do better. Today, we’re excited to introduce an option to make your Framework Laptop fully carbon neutral through carbon capture and sequestration."
+  },
+  {
+    "slug": "mainboard-availability-and-open-source-release",
+    "title": "Mainboard Availability and Open Source Release",
+    "category": "News",
+    "date": "2022-04-18",
+    "image": "/info/blog/9686ce9b62.avif",
+    "description": "The Framework Laptop Mainboard is now available in the Framework Marketplace!",
+    "excerpt": "The Framework Laptop Mainboard is now available in the Framework Marketplace. You can order one today in the US and Canada with newly reduced pricing. We’ll also be bringing it to the UK, Germany, France, Netherlands, Austria, and Ireland soon. We designed the Mainboard from the start as a standalone module to make upgrades easy in the Framework Laptop and to also work great as a high-performance single board computer using Intel’s i5-1135G7, i7-1165G7, and i7-1185G7 processors."
+  },
+  {
+    "slug": "bringing-the-framework-laptop-to-more-of-the-world",
+    "title": "Bringing the Framework Laptop to more of the world",
+    "category": "News",
+    "date": "2022-02-22",
+    "image": "/info/blog/42251d4991.avif",
+    "description": "Pre-ordering is now open in Ireland, Austria, and the Netherlands!",
+    "excerpt": "Today, we’re expanding availability of the Framework Laptop to a little more of the world. Pre-ordering is now open in Ireland, Austria, and the Netherlands. Last week we also started shipping laptops to pre-orderers in the UK, Germany, and France. Reviewers in each of the three have posted excellent deep dives and reviews recently: Golem.de, Frandroid, Les Numerique, Computer Bild, and AlexiBexi are a few worth checking out."
+  },
+  {
+    "slug": "frameworks-series-a-and-the-years-ahead",
+    "title": "Framework’s Series A and the Years Ahead",
+    "category": "Hardware",
+    "date": "2022-01-27",
+    "image": "/info/blog/ea9207a249.avif",
+    "description": "We’ve just raised an $18M Series A round to pull in the future of consumer electronics, with Spark Capital as our lead investor. We couldn’t have done it without you. We can’t wait to share what’s coming in 2022 and the years ahead.",
+    "excerpt": "We’ve just raised an $18M Series A round to pull in the future of consumer electronics, with Spark Capital as our lead investor. We couldn’t have done it without you. The immense and immediate interest from all of you in our mission and in the Framework Laptop made it clear that we’re on the right track. This industry is long overdue for deeply personal products that are designed to last."
+  },
+  {
+    "slug": "open-sourcing-our-firmware",
+    "title": "Open Sourcing our Firmware",
+    "category": "News",
+    "date": "2022-01-21",
+    "image": "/info/blog/f1c0759733.avif",
+    "description": "We want to empower you to participate directly in the creation of Framework product ecosystems. We have a couple of updates to share around expanding community access.",
+    "excerpt": "At Framework, the community is at the core of how we build products. At most consumer electronics companies, community members are a source of revenue or at best a channel for evangelism. We expect more than that. We want to empower you to participate directly in the creation of Framework product ecosystems. Modular products only get more capable and interesting as the communities around them grow, enabling a broader range of audiences and use cases."
+  },
+  {
+    "slug": "now-available-for-pre-order-in-uk-germany-and-france",
+    "title": "Now Available for Pre-order in UK, Germany, and France",
+    "category": "News",
+    "date": "2021-12-16",
+    "image": "/info/blog/faba4543e9.svg",
+    "description": "We're excited to announce that the Framework Laptop is now available for pre-orders in the UK, Germany, and France!",
+    "excerpt": "The Framework Laptop is now available for pre-order in the UK, Germany, and France! We aim to build upgradeable, customizable, repairable products for everyone in the world, and we’re taking the next steps to make that real. We’re using the same pre-order batch system that we launched with in the US and Canada; a fully refundable £100 or €100 deposit is all you need at pre-order time, with the balance collected when your order is ready to ship."
+  },
+  {
+    "slug": "finally-in-stock-with-expedited-and-carbon-offset",
+    "title": "Finally in Stock, with Expedited Carbon-offset Shipping",
+    "category": "News",
+    "date": "2021-12-03",
+    "image": "/info/blog/bf969dd2e6.avif",
+    "description": "Framework Laptops are finally in stock! We also wanted to share how we're making efforts to reduce the carbon impact of our operations.",
+    "excerpt": "We’re excited to share that the Framework Laptop is now in stock for shipping in the US and Canada! Over the months since launching in July, we’ve worked to improve supply throughput even as sales have increased. We brought the pre-order backlog down from two months to now being able to ship out new orders from inventory in under a week."
+  },
+  {
+    "slug": "scaling-up-infrastructure",
+    "title": "Scaling up Infrastructure",
+    "category": "News",
+    "date": "2021-11-12",
+    "image": "/info/blog/286e742aba.avif",
+    "description": "There's still lots to do as we scale up infrastructure and prepare to open up to other countries. In the meantime, check out some interesting news and projects around the Framework Laptop – including being featured on the cover of TIME's Best Inventions of 2021!",
+    "excerpt": "We continue to ramp up Framework Laptop production, and we are rapidly reaching a point where we’ll be able to ship out orders for most configurations in a few weeks instead of 1-2 months. Some units are currently even available for November shipment. With holidays coming up, we’ve gotten a lot of interest from folks who want to give a Framework Laptop as a gift. To make that easier, we’re introducing a holiday extension to the 30-day return window."
+  },
+  {
+    "slug": "solving-for-silicon-shortages",
+    "title": "Solving for Silicon Shortages",
+    "category": "Hardware",
+    "date": "2021-10-21",
+    "image": "/info/blog/78444d63eb.avif",
+    "description": "We’re not totally immune to the global silicon crunch. Luckily, we were able to find an alternative CODEC that lets us stay in production.",
+    "excerpt": "Building a fantastic team and choosing excellent partners let us ship the Framework Laptop in the most challenging time to launch a consumer electronics product in many years, but we’re not totally immune to the global silicon crunch. To keep ramping up production, we’ve switched to a different audio CODEC (the chip driving the speakers, headphones, and microphones) for Framework Laptops shipping starting late October."
+  },
+  {
+    "slug": "announcing-the-framework-marketplace",
+    "title": "Announcing the Framework Marketplace",
+    "category": "News",
+    "date": "2021-10-12",
+    "image": "/info/blog/101aa54bc7.avif",
+    "description": "Go to Framework Marketplace for new parts, upgrades, and accessories.",
+    "excerpt": "We’re excited to share that the Framework Marketplace is open today! Our philosophy is to make products that respect people and the planet by making them upgradeable, customizable, and repairable. A key part of that is ensuring that every part of each product is readily available when you need it. On the Marketplace, you can pre-order a Framework Laptop and pick up replacement parts, upgrades, and accessories."
+  },
+  {
+    "slug": "linux-on-the-framework-laptop",
+    "title": "Linux on the Framework Laptop",
+    "category": "Hardware",
+    "date": "2021-09-01",
+    "image": "/info/blog/4c97ce3a03.avif",
+    "description": "Learn more about out Linux on the Framework Laptop and how you can get instructions and support for yours.",
+    "excerpt": "We love Linux at Framework. We decided from the start of Framework Laptop development to offer the DIY Edition without an operating system pre-loaded to give you the option to bring your favorite Linux distribution. There has been immense interest in this configuration, with it outselling pre-configured systems with Windows 10 by a wide margin."
+  },
+  {
+    "slug": "the-framework-laptop-is-now-shipping-and-press-reviews",
+    "title": "The Framework Laptop is now shipping, and press reviews are up!",
+    "category": "Reviews",
+    "date": "2021-07-22",
+    "image": "/info/blog/10b7a986a0.avif",
+    "description": "The Framework Laptop is now shipping—and reviews are impressive. See why \"It's the ultimate Right to Repair Laptop,\" according to PCWorld.",
+    "excerpt": "We’re excited to see the first press reviews go live for the Framework Laptop and the first orders land on your doorsteps today! With the FTC unanimously voting to enforce the Right to Repair just yesterday, our timing couldn’t be better for delivering a great, high performance, easy to repair product. There is a ton of amazing material to read and watch, with more coming in the next weeks. Some of our favorite quotes so far are:"
+  },
+  {
+    "slug": "preparing-to-ship-and-respecting-your-right-to-repair",
+    "title": "Preparing to Ship and Respecting your Right to Repair",
+    "category": "News",
+    "date": "2021-07-09",
+    "image": "/info/blog/f7e55b5986.avif",
+    "description": "Our first shipments are underway! Learn about our timeline and how we're supporting the Right to Repair movement with the Framework Laptop's modular design.",
+    "excerpt": "It’s a big week at Framework! The first set of production Framework Laptops have just landed in the United States to be prepared for shipment later this month. We couldn’t be happier with the quality and the performance of the final product, and we can’t wait to get it out to you. We’ll be sending a notification email out to pre-orderers about a week before shipping each order for final confirmation."
+  },
+  {
+    "slug": "framework-laptop-deep-divethe-touchpad-and-fingerprint",
+    "title": "Framework Laptop Deep Dive: The Touchpad and Fingerprint Reader",
+    "category": "Hardware",
+    "date": "2021-06-29",
+    "image": "/info/blog/6f79d62945.avif",
+    "description": "Easily upgrade and repair Framework Laptop's great touchpad and fingerprint reader.",
+    "excerpt": "With the Framework Laptop shipping just next month, we’re nearing the end of our series of deep dives of modules and features. So far, we’ve covered the 1080p webcam, the upgradeable mainboard, the great feeling keyboard, the high-speed storage Expansion Cards, the 3:2 display and bezels, the range of memory and storage options, the high-efficiency power adapter, and the DIY Edition. Today, we’re sharing more about the touchpad and fingerprint reader."
+  },
+  {
+    "slug": "expansion-card-developer-program--canada-launch",
+    "title": "Expansion Card Developer Program & Canada Launch",
+    "category": "News",
+    "date": "2021-06-10",
+    "image": "/info/blog/b8142b7303.avif",
+    "description": "Announcing the Expansion Card Developer program and opening preorder to Canada.",
+    "excerpt": "We have a few big announcements to share today, but first, a recap of the pre-order campaign. It’s been just a month since we launched Framework Laptop pre-orders, and we’ve been amazed by the incredible response and interest. Batch 1 is sold out for the Base and Performance versions, and there are just a few Professional units left available shipping in July. We’ve opened up Batch 2 pre-orders shipping in August, with only a fully refundable $100 deposit due today."
+  },
+  {
+    "slug": "the-evolution-of-the-framework-laptop-diy-edition",
+    "title": "The Evolution of the Framework Laptop DIY Edition",
+    "category": "News",
+    "date": "2021-06-03",
+    "image": "/info/blog/9f274da14a.avif",
+    "description": "See the evolution of the Framework Laptop DIY Edition, which allows you to choose from a broad array of modules and OS's for a gaming PC-like experience.",
+    "excerpt": "Like a Jedi assembles their own lightsaber, a PC enthusiast at some point needs the opportunity to build their own PC. Historically that has been limited to desktops. We knew with the modularity of the Framework Laptop that we could bring that experience to notebooks. We decided to create a gaming PC-like experience with the Framework Laptop DIY Edition where you can choose from a broader array of modules and operating systems and assemble them together yourself."
+  },
+  {
+    "slug": "framework-laptop-hands-on-previews",
+    "title": "Framework Laptop Hands-on Previews",
+    "category": "News",
+    "date": "2021-05-25",
+    "image": "/info/blog/6a168d3cff.avif",
+    "description": "Get an in-depth look at our notebook with Framework Laptop hands-on previews from Adam Savage's Tested and Tom's Guide.",
+    "excerpt": "It’s been an unbelievable week at Framework with pre-orders opening. We’re excited and humbled by the amount of interest and website traffic, and especially the number of people who have placed their pre-orders for the Framework Laptop and DIY Edition. We’ve sold out of Batch 1 pre-orders for the Base and Performance versions, with just a few Professional units left. This means we’ve opened up ordering on Batch 2 which ships this August, with the same $100 deposit."
+  },
+  {
+    "slug": "framework-laptop-starting-at-999-pre-orders-are",
+    "title": "Framework Laptop, Starting at $999, Pre-orders are Open!",
+    "category": "News",
+    "date": "2021-05-13",
+    "image": "/info/blog/a813bae4d9.avif",
+    "description": "Framework Laptop pre-orders are now open! It starts at a fantastic price point of $999. Don’t wait!",
+    "excerpt": "We’re excited to announce that pre-orders are now open for the Framework Laptop! Our company is founded on the vision of upgradeable, customizable, repairable consumer electronics products that last longer, without compromising quality, power, or style. The Framework Laptop is thin, light, and high-performance, and we’re happy to share that it starts at a fantastic price point too: $999."
+  },
+  {
+    "slug": "preparing-for-pre-orders",
+    "title": "Preparing for Pre-orders!",
+    "category": "News",
+    "date": "2021-05-05",
+    "image": "/info/blog/508fb0ef0c.avif",
+    "description": "Framework Laptop pre-orders are opening soon. You can get ready by creating a Framework Marketplace account ahead of time.",
+    "excerpt": "We’re excited to share that the final batch of pre-production Framework Laptop development units just came off of our manufacturing line in Taiwan! We feel great about the refinements and tweaks we’ve made to simplify upgrades and repairs and optimize performance. If you want to hear more about these, we share technical and design details each week on the Framework blog. With this milestone complete, we’re gearing up into mass production."
+  },
+  {
+    "slug": "power-adapter",
+    "title": "The Power Adapter",
+    "category": "Hardware",
+    "date": "2021-04-22",
+    "image": "/info/blog/5b8d8841eb.avif",
+    "description": "Framework's modular power adapter is designed in a way that minimizes environmental impact while still maximizing performance.",
+    "excerpt": "Happy Earth Day! Our focus for every part of the Framework Laptop is on how to minimize environmental impact while maximizing performance and usability. A great example of this is the 60W USB-C power adapter we custom-developed with Phihong, one of the top power supply makers in the world. This is a compact, high-efficiency 20V/3A adapter that supports the latest standards including USB-PD 3.0 and PPS. Its 58x58x27mm housing is made of 20% post-consumer-recycled plastic."
+  },
+  {
+    "slug": "storage-memory-and-wifi",
+    "title": "Storage, Memory, and WiFi",
+    "category": "Hardware",
+    "date": "2021-04-16",
+    "image": "/info/blog/f311f89d1d.avif",
+    "description": "Learn more about the Framework Laptop's storage, memory, and Wi-Fi—and how we designed the notebook to be as easy to upgrade as possible.",
+    "excerpt": "We designed the Framework Laptop to be as easy to upgrade as possible, letting you keep getting great performance out of your system for as long as you’d like. Some of the most common PC upgrades are around the storage, memory, and WiFi. While these modules are increasingly permanently soldered down on recent notebooks, we’ve designed each to be end-user replaceable."
+  },
+  {
+    "slug": "display-and-customizable-bezels",
+    "title": "3:2 Display and Customizable Bezels",
+    "category": "Hardware",
+    "date": "2021-04-07",
+    "image": "/info/blog/795b0b0bf8.avif",
+    "description": "The Framework Laptop's 3:2 display makes it ideal for productivity and you won't have to miss out on visual quality with our high pixel density panel.",
+    "excerpt": "The display is the defining module of the Framework Laptop. The system is built around the form factor of it. We decided from the outset to prioritize both portability and an aspect ratio ideal for productivity. After exploring a number of different options, BOE’s 13.5” 2256x1504 LCD stood out as clearly the best choice. The panel lets us deliver a compact and light system while providing a lot of useful screen real estate."
+  },
+  {
+    "slug": "framework-community",
+    "title": "Announcing the Framework Community",
+    "category": "News",
+    "date": "2021-04-02",
+    "image": "/info/blog/9ab7b31e4b.avif",
+    "description": "",
+    "excerpt": "It’s been just over a month since we announced the Framework Laptop, and we feel energized by the massive positive response. We started Framework knowing there is demand for well-designed, long-lived, sustainable consumer electronics products, but the level of interest is beyond what we expected."
+  },
+  {
+    "slug": "storage-expansion-cards",
+    "title": "Storage Expansion Cards",
+    "category": "Hardware",
+    "date": "2021-03-25",
+    "image": "/info/blog/3bda4c8129.avif",
+    "description": "Customize the capabilities and performance of your Framework Laptop with our Storage Expansion Cards. These cards let you add 250GB or 1TB of removable external storage that approaches the performance of internal storage.",
+    "excerpt": "Continuing our series of technical deep dives on the Framework Laptop, today we’re sharing more about Storage Expansion Cards. The Expansion Card system in the Framework Laptop lets you choose exactly the ports you want and which side you want them on. This lets you slot in any combination of USB-C, USB-A, HDMI, DisplayPort, MicroSD, and more seamlessly, rather than needing to carry around external adapters."
+  },
+  {
+    "slug": "the-keyboard",
+    "title": "The Keyboard",
+    "category": "Hardware",
+    "date": "2021-03-19",
+    "image": "/info/blog/50100ad082.avif",
+    "description": "With 1.5mm key travel, the Framework Laptop's keyboard delivers an excellent feel while keeping the system thin and light. Truly designed for the future of work, while still being easily repairable and uniquely customizable.",
+    "excerpt": "Continuing on our Framework Laptop Deep Dive series, today we’re sharing how we built a great feeling backlit keyboard that delivers on our mission of repairability and customization. In the pursuit of thinness over the last few years, the notebook industry has sacrificed keyboard quality. This has been through reducing key travel, which is the distance a key moves when pressed. Longer travel delivers better tactile feel, but takes up more physical space."
+  },
+  {
+    "slug": "the-upgradeable-mainboard",
+    "title": "The Upgradeable Mainboard",
+    "category": "Hardware",
+    "date": "2021-03-11",
+    "image": "/info/blog/512b212a7f.avif",
+    "description": "The Framework laptop mainboard can be removed and replaced with any of the compatible ones we’ll be building in the same form factor.",
+    "excerpt": "One of the core design principles of the Framework Laptop is performance upgradability. Not only are the memory and storage replaceable, but the entire mainboard can be removed and replaced with any of the compatible ones we’ll be building in the same form factor. Desktop PCs have been designed this way for decades, but until now the notebook industry has been stuck in a locked down mode requiring wasteful full device replacements."
+  },
+  {
+    "slug": "1080p-webcam",
+    "title": "The 1080p Webcam",
+    "category": "Hardware",
+    "date": "2021-03-05",
+    "image": "/info/blog/08dcdf51e5.avif",
+    "description": "A great camera built directly into a great laptop: how we developed and incorporated a custom 1080p 60fps camera with a privacy switch into the Framework Laptop",
+    "excerpt": "When we started designing the Framework Laptop in 2019, building in a great webcam was near the top of our list of priorities. Laptops have been stuck with low resolution cameras with tiny sensors delivering smudgy, grainy images for far too long. The huge increase in remote working and video conferencing in 2020 brought that problem into even clearer focus."
+  },
+  {
+    "slug": "introducing-the-framework-laptop",
+    "title": "Introducing the Framework Laptop",
+    "category": "News",
+    "date": "2021-02-25",
+    "image": "/info/blog/6020085bbb.avif",
+    "description": "The Framework Laptop, a thin, lightweight, high-performance 13.5” productivity notebook that can be upgraded, customized, and repaired.",
+    "excerpt": "At Framework, we believe the time has come for consumer electronics products that are designed to last. Founded in San Francisco in 2019, our mission is to empower you with great products you can easily customize, upgrade, and repair, increasing longevity and reducing e-waste in the process."
+  },
+  {
+    "slug": "frances-fantastic-repairability-index",
+    "title": "France’s Fantastic Repairability Index",
+    "category": "Hardware",
+    "date": "2020-12-01",
+    "image": "/info/blog/ccf966a7b4.avif",
+    "description": "In the background of a tough year, people around the world have driven significant advancements in the Right to Repair...",
+    "excerpt": "In the background of a tough year, people around the world have driven significant advancements in the Right to Repair. Voters in Massachusetts approved an initiative to open the data interfaces required to repair modern vehicles by an enormous margin. The greatest advancements though have been in Europe and especially France."
+  },
+  {
+    "slug": "in-defense-of-dumb-tvs",
+    "title": "In Defense of Dumb TVs",
+    "category": "Hardware",
+    "date": "2020-10-28",
+    "image": "/info/blog/b731589778.avif",
+    "description": "",
+    "excerpt": "Smart TV was once a term reserved for high end televisions with built-in streaming capabilities. The combination of massive reductions in panel costs, decreasing costs for embedded compute, and the ready availability of content platforms from Google, Roku, and others has made the term irrelevant. Almost every TV you can buy today has smarts built-in."
+  },
+  {
+    "slug": "how-much-e-waste-are-we-making",
+    "title": "How Much E-waste are We Making?",
+    "category": "Environment",
+    "date": "2020-08-20",
+    "image": "/info/blog/e6be58ae10.avif",
+    "description": "",
+    "excerpt": "A group of researchers across the UNU, UNITAR, ITU, and ISWA[0] recently released The Global E-waste Monitor 2020 report, giving us an up to date look at just how much electronic waste we’re generating around the world. The numbers are worrying. We’ve gone from 44.4 million metric tons per year in 2014 to 53.6 million metric tons in 2019."
+  },
+  {
+    "slug": "unplanned-obsolescence-in-consumer-electronics",
+    "title": "Unplanned Obsolescence in Consumer Electronics",
+    "category": "Hardware",
+    "date": "2020-08-03",
+    "image": "/info/blog/2b52f695ee.avif",
+    "description": "",
+    "excerpt": "Planned obsolescence is a source of a lot of frustration in consumer electronics. You might imagine there is a boardroom full of executives smoking cigars and deciding how to make products stop working right after warranties expire. The reality is a much more complex sequence of failures, with the outcome that obsolescence is usually unplanned."
+  },
+  {
+    "slug": "calculating-the-full-cost-of-a-hardware-product",
+    "title": "Calculating the Full Cost of a Hardware Product",
+    "category": "Hardware",
+    "date": "2020-07-01",
+    "image": "/info/blog/14a1efc98c.avif",
+    "description": "",
+    "excerpt": "Every now and then, articles get released stating how much higher the prices of products are than the cost of the parts that go into them. Most of these are based on woefully incorrect estimates, but they also ignore the full cost of bringing a product into market. As a consumer, it’s illuminating to dig in further."
+  }
+]
