@@ -67,6 +67,13 @@ export const useCartStore = defineStore('cart', () => {
     items.value = []
   }
 
+  function markOrdered() {
+    // Firestore işlemi sepeti zaten boşalttı. İkinci bir yazma gönderme.
+    ready.value = false
+    clear()
+    ready.value = true
+  }
+
   function loadGuest() {
     ready.value = false
     remote = undefined
@@ -118,6 +125,6 @@ export const useCartStore = defineStore('cart', () => {
   watch(items, persist, { deep: true, flush: 'sync' })
   return {
     items, count, subtotal, add, remaining, remove, update, clear, ready, failed,
-    loadGuest, loadAccount, persist, waitForSave: () => queue,
+    loadGuest, loadAccount, markOrdered, persist, waitForSave: () => queue,
   }
 })
