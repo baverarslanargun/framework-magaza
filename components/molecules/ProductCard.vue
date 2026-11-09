@@ -2,8 +2,8 @@
 import type { Product } from '~/types/catalog'
 import type { Region } from '~/types/region'
 
-defineProps<{ product: Product; region: Region }>()
-defineEmits<{ preview: [slug: string] }>()
+defineProps<{ product: Product; region: Region; saved?: boolean }>()
+defineEmits<{ preview: [slug: string]; favorite: [sku: string] }>()
 </script>
 
 <template>
@@ -24,6 +24,7 @@ defineEmits<{ preview: [slug: string] }>()
         <PriceText :amount="product.price" :region="region" />
       </p>
     </NuxtLink>
+    <FavoriteButton class="favorite" :title="product.title" :saved="!!saved" compact @toggle="$emit('favorite', product.sku)" />
     <button class="quick" :aria-label="'Quick view ' + product.title" @click="$emit('preview', product.slug)">
       <AppIcon name="visibility" :size="18" /><span>Quick view</span>
     </button>
@@ -37,11 +38,12 @@ a { display: block; text-decoration: none; }
 .photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .back { opacity: 0; transition: opacity .16s; }
 .stock { position: absolute; left: 12px; top: 12px; }
+.favorite { position: absolute; top: 8px; right: 8px; }
 h3 { font-size: .875rem; line-height: 1.45; margin-top: 16px; margin-bottom: 4px; }
 p { font-size: .875rem; }
 s { color: var(--error); margin-right: 6px; }
 .quick {
-  position: absolute; top: 8px; right: 8px;
+  position: absolute; top: 8px; right: 52px;
   min-height: 36px; min-width: 36px;
   display: flex; align-items: center; justify-content: center; gap: 6px;
   padding: 8px 12px;
@@ -49,13 +51,14 @@ s { color: var(--error); margin-right: 6px; }
   border-radius: 20px; font-size: .8125rem; font-weight: 500;
 }
 @media (hover: hover) {
-  .quick { opacity: 0; }
-  .card:hover .quick, .card:focus-within .quick, .card:hover .back { opacity: 1; }
+  .quick, .favorite[aria-pressed=false] { opacity: 0; }
+  .card:hover .quick, .card:focus-within .quick, .card:hover .back,
+  .card:hover .favorite, .card:focus-within .favorite { opacity: 1; }
   a:hover h3 { text-decoration: underline; }
 }
 @media (max-width: 767px) {
   .stock { top: 8px; left: 8px; }
-  .quick { padding: 7px; top: auto; bottom: calc(100% - min(45vw, 200px)); }
+  .quick { right: 8px; padding: 7px; top: auto; bottom: calc(100% - min(45vw, 200px)); }
   .quick span:last-child { display: none; }
   h3 { margin-top: 12px; margin-bottom: 2px; }
   h3, p { font-size: .75rem; }

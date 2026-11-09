@@ -2,10 +2,12 @@
 import type { ProductDetail } from '~/types/api'
 import { useCartStore } from '~/stores/cart'
 import { useUiStore } from '~/stores/ui'
+import { useFavoritesStore } from '~/stores/favorites'
 
 const props = defineProps<{ detail: ProductDetail; compact?: boolean }>()
 const cart = useCartStore()
 const ui = useUiStore()
+const favorites = useFavoritesStore()
 const { region } = useRegion()
 const router = useRouter()
 const chosen = ref(props.detail.product.slug)
@@ -66,6 +68,7 @@ function add() {
         <AppButton v-else :disabled="!available || quantity > available" @click="add">
           {{ available ? (product.status === 'preorder' ? 'Add pre-order to bag' : 'Add to bag') : product.stock ? 'All available units in bag' : 'Unavailable' }}
         </AppButton>
+        <FavoriteButton :title="product.title" :saved="favorites.skus.includes(product.sku)" @toggle="favorites.toggle(product.sku)" />
         <div class="delivery">
           <AppIcon name="local_shipping" :size="19" />
           <span>{{ product.stock ? 'Estimated shipping and delivery options appear at checkout.' : 'This option is currently unavailable. Try another configuration.' }}</span>

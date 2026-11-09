@@ -1,9 +1,11 @@
 <script setup lang="ts">
 import type { Product } from '~/types/catalog'
 import { useUiStore } from '~/stores/ui'
+import { useFavoritesStore } from '~/stores/favorites'
 
 defineProps<{ items: Product[] }>()
 const ui = useUiStore()
+const favorites = useFavoritesStore()
 const { region } = useRegion()
 </script>
 
@@ -14,6 +16,8 @@ const { region } = useRegion()
       :key="product.sku"
       :product="product"
       :region="region"
+      :saved="favorites.skus.includes(product.sku)"
+      @favorite="favorites.toggle"
       @preview="ui.preview"
     />
   </div>

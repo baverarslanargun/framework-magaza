@@ -27,6 +27,11 @@ api.get('/brands', (_req, res) => res.json(brands))
 api.get('/campaigns', (_req, res) => res.json(campaigns))
 api.get('/models', (_req, res) => res.json(models))
 
+api.get('/selection', (req, res) => {
+  const ids = String(req.query.sku || '').split(',').slice(0, 50)
+  res.json(ids.map(sku => products.find(item => item.sku === sku)).filter(Boolean))
+})
+
 api.get('/models/:slug', (req, res: Response<ModelDetail | ApiError>) => {
   const model = models.find(item => item.slug === req.params.slug)
   return model ? res.json(modelDetail(model)) : missing(res)

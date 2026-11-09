@@ -62,6 +62,13 @@ test('Express istekleri', async (t) => {
     }
   })
 
+  await t.test('favorilerde stok kodlarının sırası korunuyor', async () => {
+    const ids = [products[3].sku, products[0].sku]
+    const response = await get('selection?sku=' + ids.join(','))
+    const items: { sku: string }[] = await response.json()
+    assert.deepEqual(items.map(item => item.sku), ids)
+  })
+
   for (const endpoint of ['products', 'search']) {
     await t.test(endpoint + ' filtre, sıralama ve sayfalama', async () => {
       const url = endpoint + '?q=usb&category=expansion-cards&limit=3&sort=price-asc'
