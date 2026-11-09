@@ -2,10 +2,10 @@
 definePageMeta({ middleware: 'auth' })
 usePageMeta('Order confirmation', 'Check the details of your demo order.')
 const route = useRoute()
-const { regions } = useRegion()
+const { orderRegion } = useRegion()
 const { data, status, error, refresh } = await useOrders()
 const order = computed(() => data.value.find(item => item.id === route.params.id))
-const region = computed(() => regions.find(item => item.currency === order.value?.currency) ?? regions[0])
+const region = computed(() => orderRegion(order.value?.currency))
 </script>
 
 <template>

@@ -18,5 +18,11 @@ export function useRegion() {
     localStorage.setItem('region', code)
   }
 
-  return { regions, region, currency, change }
+  function orderRegion(code?: Currency): Region {
+    // İlk demo kaydındaki tutarlar zaten Türk lirası cinsinden.
+    if (!code) return { country: 'Türkiye', currency: 'TRY', rate: 1, flag: '🇹🇷' }
+    return regions.find(item => item.currency === code) ?? regions[0]
+  }
+
+  return { regions, region, currency, change, orderRegion }
 }
