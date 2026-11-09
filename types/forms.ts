@@ -3,6 +3,11 @@ export interface LoginForm {
   password: string
 }
 
+export interface ReviewForm {
+  rating: number
+  comment: string
+}
+
 export interface RegisterForm extends LoginForm {
   name: string
   repeat: string

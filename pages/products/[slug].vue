@@ -32,6 +32,7 @@ onMounted(() => {
             :current="data.product.title"
           />
           <ProductDetails :detail="data" />
+          <ProductReviews id="reviews" :product="data.product" />
           <section v-if="data.related.length">
             <h2>Similar products</h2>
             <ProductGrid :items="data.related.slice(0, 3)" />
