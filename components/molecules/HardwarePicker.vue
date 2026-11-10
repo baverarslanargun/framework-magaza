@@ -15,6 +15,7 @@ defineEmits<{ 'update:modelValue': [option: string]; help: [] }>()
       </summary>
       <fieldset class="stack">
         <legend class="sr-only">{{ group.name }}</legend>
+        <slot />
         <label v-for="item in group.options" :key="item.label">
           <input
             type="radio" :name="group.name" :checked="item.label === modelValue"

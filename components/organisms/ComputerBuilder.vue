@@ -2,6 +2,8 @@
 import type { Configurator, SavedBuild, Version } from '~/types/configurator'
 import { useCartStore } from '~/stores/cart'
 import { useUiStore } from '~/stores/ui'
+import guides from '~/data/partGuides.json'
+import { questionGroups } from '~/data/questionGroups'
 
 const props = defineProps<{ data: Configurator }>()
 const route = useRoute()
@@ -20,14 +22,26 @@ const editing = computed(() => cart.items.find(item => item.id === editId.value 
 const available = computed(() => cart.remaining(product.value.sku, product.value.stock, editing.value?.id))
 const canAdd = computed(() => !editId.value ? available.value > 0 : !!editing.value && available.value >= editing.value.quantity)
 const showInfo = ref(false)
-const panel = ref<'save' | 'compare'>()
-const help = ref('')
+const panel = ref<'save' | 'compare' | undefined>(route.query.compare === '1' ? 'compare' : undefined)
+const topic = Object.keys(questionGroups).find(name => questionGroups[name].includes(Number(route.query.faq)))
+const help = ref(topic && props.data.help[topic] ? topic : '')
+const details = ref(guides.find(item => item.ids.includes(Number(route.query.details))))
+const moduleGuide = computed(() => guides.find(item => build.value.choices['Input Modules']?.startsWith(item.match)))
 const custom = ['Bezel', 'Keyboard', 'Touchpad', 'Side Panel', 'Color', 'Tiles', 'Input Modules']
 const groups = computed(() => activeGroups(version.value, build.value.choices.Keyboard))
 const sections = computed(() => [
   { title: 'Configuration', groups: groups.value.filter(group => !custom.includes(group.name)) },
   { title: 'Customization', groups: groups.value.filter(group => custom.includes(group.name)) },
 ].filter(section => section.groups.length))
+
+function showCard(slug: string) {
+  const card = props.data.cards.find(item => item.slug === slug)
+  if (!card) return
+  details.value = guides.find(item => item.match === slug) ?? {
+    name: card.title, image: card.images[0], ids: [], match: slug,
+    description: 'This card fits one expansion slot on your ' + props.data.model.name + '. Select a quantity to add it to your system.',
+  }
+}
 
 function select(version: Version) {
   build.value = defaultBuild(version)
@@ -86,9 +100,13 @@ function add() {
             v-for="group in section.groups" :key="version.slug + group.name"
             v-model="build.choices[group.name]" :group="group" :region="region"
             :has-help="!!data.help[group.name]" @help="help = group.name"
-          />
+          >
+            <button v-if="group.name === 'Input Modules' && moduleGuide" class="link" aria-haspopup="dialog" @click="details = moduleGuide">
+              <AppIcon name="info" :size="18" /> {{ moduleGuide.name }} details
+            </button>
+          </HardwarePicker>
         </section>
-        <BuildExtras v-model="build.extras" :data="data" :region="region" @help="help = 'Expansion Cards'" />
+        <BuildExtras v-model="build.extras" :data="data" :region="region" @help="help = 'Expansion Cards'" @details="showCard" />
         <section class="stack">
           <h2>Your configuration</h2>
           <ul><li v-for="line in result?.labels" :key="line">{{ line }}</li></ul>
@@ -100,6 +118,10 @@ function add() {
     <BuildOptions v-if="panel" :mode="panel" :build="build" :data="data" @close="panel = undefined" @restore="restore" @select="select" />
     <PanelShell v-if="help" :title="help + ' FAQs'" wide @close="help = ''">
       <QuestionList :items="data.help[help]" />
+    </PanelShell>
+    <PanelShell v-if="details" :title="details.name" @close="details = undefined">
+      <img class="guide-photo" :src="details.image" :alt="details.name">
+      <p>{{ details.description }}</p>
     </PanelShell>
     <PanelShell v-if="showInfo" title="Ordering a computer" @close="showInfo = false">
       <div class="stack">
@@ -115,6 +137,7 @@ function add() {
 <style scoped>
 .options { width: min(100% - 40px, 512px); padding: 56px 0 80px; margin-inline: auto; }
 .options > p { margin: 4px 0 24px; }
+.guide-photo { width: 100%; height: min(32dvh, 300px); object-fit: contain; margin-bottom: 20px; }
 .links { justify-content: space-between; margin-block: 24px; }
 h1 { font-size: 1.5rem; }
 section:not(:first-child) { margin-top: 56px; }

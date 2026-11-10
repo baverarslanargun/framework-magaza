@@ -2,11 +2,13 @@
 import type { Product } from '~/types/catalog'
 import { useCartStore } from '~/stores/cart'
 import { useUiStore } from '~/stores/ui'
+import { useFavoritesStore } from '~/stores/favorites'
 
 const props = defineProps<{ product: Product }>()
 const { region } = useRegion()
 const cart = useCartStore()
 const ui = useUiStore()
+const favorites = useFavoritesStore()
 const quantity = ref(1)
 const help = ref(false)
 const remaining = computed(() => cart.remaining(props.product.sku, props.product.stock))
@@ -33,6 +35,7 @@ function reserve() {
       <AppButton :disabled="remaining < quantity" @click="reserve">
         {{ remaining ? 'Add pre-order to Bag' : 'All available units are in your bag' }}
       </AppButton>
+      <FavoriteButton :title="product.title" :saved="favorites.skus.includes(product.sku)" @toggle="favorites.toggle(product.sku)" />
       <div class="row small">
         <button class="link" @click="help = true">How do pre-orders work?</button>
         <span>Batch 16 • Ships Q2</span>

@@ -3,13 +3,18 @@ import { useCatalogStore } from '~/stores/catalog'
 import type { ProductDetail } from '~/types/api'
 
 const catalog = useCatalogStore()
-const slug = String(useRoute().params.slug)
+const route = useRoute()
+const slug = String(route.params.slug)
 const api = useCatalogApi()
 const { data, status, error, refresh } = await useAsyncData(
   'product:' + slug, () => api<ProductDetail>('/products/' + encodeURIComponent(slug)),
 )
 if (error.value?.statusCode === 404) {
   throw createError({ statusCode: 404, statusMessage: 'Product not found', fatal: true })
+}
+if (route.query.v && data.value) {
+  const variant = data.value.variants.find(item => item.sku === route.query.v)
+  await navigateTo('/products/' + (variant?.slug ?? slug), { replace: true })
 }
 usePageMeta(
   () => data.value?.product.title || 'Product details',

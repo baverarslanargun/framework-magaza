@@ -23,6 +23,46 @@
     "newProduct": true
   },
   {
+    "slug": "laptop12-intel-series3-edu",
+    "sku": "FRAPPK0013",
+    "group": "laptop12-intel-series3-edu",
+    "title": "Framework Laptop 12 EDU - Core 3 304 / Windows 11 Pro / US English",
+    "brand": "framework",
+    "categories": [
+      "laptops"
+    ],
+    "price": 969,
+    "status": "preorder",
+    "stock": 3,
+    "images": [
+      "/catalog/systems/plia-1.jpg"
+    ],
+    "thumbnail": "/catalog/systems/plia-small.jpg",
+    "compatibility": [
+      "laptop12"
+    ]
+  },
+  {
+    "slug": "laptop12-intel-series3-edu-frappk0015",
+    "sku": "FRAPPK0015",
+    "group": "laptop12-intel-series3-edu",
+    "title": "Framework Laptop 12 EDU - Core 5 320 / Windows 11 Pro / US English",
+    "brand": "framework",
+    "categories": [
+      "laptops"
+    ],
+    "price": 1309,
+    "status": "preorder",
+    "stock": 3,
+    "images": [
+      "/catalog/systems/plia-1.jpg"
+    ],
+    "thumbnail": "/catalog/systems/plia-small.jpg",
+    "compatibility": [
+      "laptop12"
+    ]
+  },
+  {
     "slug": "laptop12-diy-intel-series3",
     "sku": "PLIADIY",
     "group": "laptop12-diy-intel-series3",

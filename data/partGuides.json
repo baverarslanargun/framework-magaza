@@ -1,0 +1,143 @@
+[
+  {
+    "name": "SD Expansion Card",
+    "match": "sd-expansion-card",
+    "description": "Move photos and files from a full-size SD card to your computer.",
+    "image": "/guides/sd-expansion-card.jpg",
+    "ids": [
+      181,
+      553
+    ]
+  },
+  {
+    "name": "HDMI (3rd Gen) Expansion Card",
+    "match": "hdmi-expansion-card-3rd-gen",
+    "description": "Connect a monitor, TV or projector using an HDMI cable. Choose a slot that supports display output.",
+    "image": "/guides/hdmi-3rd-gen-expansion-card.png",
+    "ids": [
+      138,
+      442
+    ]
+  },
+  {
+    "name": "RGB Macropad",
+    "match": "RGB Macropad",
+    "description": "A programmable bank of backlit keys. Assign shortcuts and move the module to either side of your keyboard.",
+    "image": "/guides/rgb-macropad.png",
+    "ids": [
+      506,
+      1384
+    ]
+  },
+  {
+    "name": "LED Matrix Input Module",
+    "match": "2 × LED Matrix",
+    "description": "Use the two light panels beside a modular keyboard to show patterns or status lights.",
+    "image": "/guides/led-matrix-input-module.png",
+    "ids": [
+      508
+    ]
+  },
+  {
+    "name": "HDMI (4th Gen) Expansion Card",
+    "match": "hdmi-expansion-card-4th-gen",
+    "description": "Use HDMI for a display or projector. The fourth generation card detects when a display is attached.",
+    "image": "/guides/hdmi-4th-gen-expansion-card.jpg",
+    "ids": [
+      1844
+    ]
+  },
+  {
+    "name": "USB-A (2nd Gen) Expansion Card",
+    "match": "usb-a-2nd-gen-expansion-card",
+    "description": "Use a wired mouse, keyboard or flash drive with a rectangular USB-A connector.",
+    "image": "/guides/usb-a-2nd-gen-expansion-card.jpg",
+    "ids": [
+      401
+    ]
+  },
+  {
+    "name": "DisplayPort (2nd Gen) Expansion Card",
+    "match": "displayport-2nd-gen-expansion-card",
+    "description": "Add a full-size DisplayPort connector in a slot that supports video output.",
+    "image": "/guides/displayport-2nd-gen-expansion-card.jpg",
+    "ids": [
+      137,
+      441
+    ]
+  },
+  {
+    "name": "MicroSD Expansion Card",
+    "match": "microsd-2nd-gen-expansion-card",
+    "description": "Read a microSD card from a camera, handheld console or phone without an external reader.",
+    "image": "/guides/microsd-expansion-card.jpg",
+    "ids": [
+      339,
+      1008
+    ]
+  },
+  {
+    "name": "Numpad",
+    "match": "Numpad",
+    "description": "Add a dedicated number pad beside the keyboard for spreadsheets and data entry.",
+    "image": "/guides/numpad.png",
+    "ids": [
+      507,
+      1383
+    ]
+  },
+  {
+    "name": "Audio Expansion Card",
+    "match": "audio-expansion-card",
+    "description": "Add a 3.5 mm socket for wired headphones or a headset.",
+    "image": "/guides/audio-expansion-card.jpg",
+    "ids": [
+      374
+    ]
+  },
+  {
+    "name": "Orange spacer",
+    "match": "2 × Orange Spacer",
+    "description": "A pair of orange spacers fills the gaps next to a modular keyboard. You can move both to one side.",
+    "image": "/guides/orange-spacer.png",
+    "ids": [
+      502
+    ]
+  },
+  {
+    "name": "Lavender spacer",
+    "match": "2 × Lavender Spacer",
+    "description": "A pair of lavender spacers fills the gaps next to a modular keyboard. You can move both to one side.",
+    "image": "/guides/lavender-spacer.png",
+    "ids": [
+      504
+    ]
+  },
+  {
+    "name": "WisdPi 10G Ethernet Expansion Card",
+    "match": "wisdpi-10g-ethernet-expansion-card",
+    "description": "Use a wired network connection. Speed depends on the slot, cable and network equipment.",
+    "image": "/guides/wisdpi-10g-ethernet-expansion-card.jpg",
+    "ids": [
+      1439
+    ]
+  },
+  {
+    "name": "Gray spacer",
+    "match": "2 × Gray Spacer",
+    "description": "A pair of gray spacers fills the gaps next to a modular keyboard. You can move both to one side.",
+    "image": "/guides/gray-spacer.png",
+    "ids": [
+      503
+    ]
+  },
+  {
+    "name": "Black spacer",
+    "match": "2 × Black Spacer",
+    "description": "A pair of black spacers fills the gaps next to a modular keyboard. You can move both to one side.",
+    "image": "/guides/black-spacer.png",
+    "ids": [
+      501
+    ]
+  }
+]

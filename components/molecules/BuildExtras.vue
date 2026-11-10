@@ -3,7 +3,7 @@ import type { Configurator } from '~/types/configurator'
 import type { Region } from '~/types/region'
 
 const props = defineProps<{ data: Configurator; modelValue: string[]; region: Region }>()
-const emit = defineEmits<{ 'update:modelValue': [items: string[]]; help: [] }>()
+const emit = defineEmits<{ 'update:modelValue': [items: string[]]; help: []; details: [slug: string] }>()
 const count = (slug: string) => props.modelValue.filter(value => value === slug).length
 const free = computed(() => props.data.slots - props.data.cards.reduce((sum, item) => sum + count(item.slug), 0))
 
@@ -25,6 +25,9 @@ function setQuantity(slug: string, value: number) {
       <div>
         {{ card.title }}<br>
         +<PriceText :amount="card.price" :region="region" />
+        <button class="link small" :aria-label="'Details, ' + card.title" aria-haspopup="dialog" @click="emit('details', card.slug)">
+          <AppIcon name="info" :size="16" /> Details
+        </button>
       </div>
       <label>
         <span class="sr-only">{{ card.title }} quantity</span>
@@ -46,6 +49,7 @@ function setQuantity(slug: string, value: number) {
 .heading, section > h2 { margin-top: 40px; }
 .heading { justify-content: space-between; }
 .heading button { min-width: 44px; min-height: 44px; text-align: center; }
+.extra button { display: block; min-height: 32px; }
 .extra { display: grid; grid-template-columns: 64px 1fr auto; align-items: center; padding-bottom: 12px; border-bottom: 1px solid #ddd; gap: 16px; }
 img { width: 64px; height: 76px; object-fit: cover; border-radius: 4px; }
 select { min-width: 60px; padding: 8px; background: white; border: 1px solid #999; border-radius: 6px; }

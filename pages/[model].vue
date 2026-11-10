@@ -31,6 +31,10 @@ usePageMeta(
         <ModelOverview v-if="tab === 'overview'" :model="data.model" />
         <ModelSpecs v-else-if="tab === 'specs'" :detail="data" />
         <ModelResources v-else :model="data.model" :tab="tab" />
+        <ProductReviews
+          v-if="slug === 'keyboard' && tab === 'overview'"
+          id="reviews" class="wrap section" :product="data.versions[0].product"
+        />
       </template>
     </DataStatus>
   </main>

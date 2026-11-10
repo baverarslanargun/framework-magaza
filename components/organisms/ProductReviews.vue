@@ -33,12 +33,14 @@ async function save(item: Review) {
 <template>
   <section class="stack">
     <h2>Reviews</h2>
-    <DataStatus :pending="status === 'pending'" :error="!!error" @retry="refresh()">
+    <ReviewCard v-if="sample" author="Example review" :rating="4" :comment="sample" />
+    <p v-else-if="!review && !auth.signedIn">No reviews yet.</p>
+    <AppButton v-if="!auth.signedIn" variant="outline" @click="openEditor">Sign in to review</AppButton>
+    <DataStatus v-else :pending="status === 'pending'" :error="!!error" @retry="refresh()">
       <ReviewCard v-if="review" author="Your review" :rating="review.rating" :comment="review.comment" />
-      <ReviewCard v-if="sample" author="Example review" :rating="4" :comment="sample" />
-      <p v-else-if="!review">No reviews yet.</p>
+      <p v-else-if="!sample">No reviews yet.</p>
       <AppButton variant="outline" @click="openEditor">
-        {{ !auth.signedIn ? 'Sign in to review' : review ? 'Edit review' : 'Write a review' }}
+        {{ review ? 'Edit review' : 'Write a review' }}
       </AppButton>
     </DataStatus>
     <ReviewEditor v-if="editing" :product="product" :initial="review" :message="problem" :busy="busy" @save="save" @close="editing = false" />
