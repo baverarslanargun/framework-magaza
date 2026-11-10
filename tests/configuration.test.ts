@@ -41,3 +41,28 @@ test('uyumsuz donanım ve fazla kart reddediliyor', () => {
   assert.equal(priceBuild(pro, build), null)
   assert.equal(priceBuild(pro, defaultBuild(startingVersion(pro, 'laptop13pro-diy-amd-ai300')))?.total, 1579)
 })
+
+test('tek parça klavye seçildiğinde ek modül siparişe ve fiyata girmez', () => {
+  const data = configurator(models.find(model => model.slug === 'laptop16')!)
+  const version = startingVersion(data, 'laptop16-diy-amd-ai300')
+  const build = defaultBuild(version)
+  const price = version.product.price
+  build.choices['Input Modules'] = 'RGB Macropad (2nd Gen)'
+  assert.equal(priceBuild(data, build)?.total, price + 65)
+  build.choices.Keyboard = 'One Piece Keyboard Module - US English'
+  const result = priceBuild(data, build)
+  assert.equal(result?.total, price + 24)
+  assert.equal(result?.choices['Input Modules'], undefined)
+  build.choices.Keyboard = 'French (2nd Gen)'
+  assert.equal(priceBuild(data, build)?.total, price + 65)
+})
+
+test('masaüstünde ön panel seçimi ve modele ait yardım konuları gelir', () => {
+  const data = configurator(models.find(model => model.slug === 'desktop')!)
+  const version = startingVersion(data, 'desktop-diy-amd-aimax300')
+  const build = defaultBuild(version)
+  build.choices.Tiles = '3 × Pack of 7 - Orange Diagonal'
+  assert.equal(priceBuild(data, build)?.total, version.product.price + 18)
+  assert.ok(data.help.Tiles.length)
+  assert.equal(data.help.Keyboard, undefined)
+})

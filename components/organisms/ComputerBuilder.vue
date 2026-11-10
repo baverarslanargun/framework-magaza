@@ -21,10 +21,12 @@ const available = computed(() => cart.remaining(product.value.sku, product.value
 const canAdd = computed(() => !editId.value ? available.value > 0 : !!editing.value && available.value >= editing.value.quantity)
 const showInfo = ref(false)
 const panel = ref<'save' | 'compare'>()
-const custom = ['Bezel', 'Keyboard', 'Touchpad', 'Side Panel', 'Color']
+const help = ref('')
+const custom = ['Bezel', 'Keyboard', 'Touchpad', 'Side Panel', 'Color', 'Tiles', 'Input Modules']
+const groups = computed(() => activeGroups(version.value, build.value.choices.Keyboard))
 const sections = computed(() => [
-  { title: 'Configuration', groups: version.value.groups.filter(group => !custom.includes(group.name)) },
-  { title: 'Customization', groups: version.value.groups.filter(group => custom.includes(group.name)) },
+  { title: 'Configuration', groups: groups.value.filter(group => !custom.includes(group.name)) },
+  { title: 'Customization', groups: groups.value.filter(group => custom.includes(group.name)) },
 ].filter(section => section.groups.length))
 
 function select(version: Version) {
@@ -33,7 +35,8 @@ function select(version: Version) {
 }
 
 function restore(saved: SavedBuild) {
-  build.value = { slug: saved.slug, choices: { ...saved.choices }, extras: [...saved.extras] }
+  const defaults = defaultBuild(startingVersion(props.data, saved.slug))
+  build.value = { slug: saved.slug, choices: { ...defaults.choices, ...saved.choices }, extras: [...saved.extras] }
   panel.value = undefined
 }
 
@@ -82,9 +85,10 @@ function add() {
           <HardwarePicker
             v-for="group in section.groups" :key="version.slug + group.name"
             v-model="build.choices[group.name]" :group="group" :region="region"
+            :has-help="!!data.help[group.name]" @help="help = group.name"
           />
         </section>
-        <BuildExtras v-model="build.extras" :data="data" :region="region" />
+        <BuildExtras v-model="build.extras" :data="data" :region="region" @help="help = 'Expansion Cards'" />
         <section class="stack">
           <h2>Your configuration</h2>
           <ul><li v-for="line in result?.labels" :key="line">{{ line }}</li></ul>
@@ -94,6 +98,9 @@ function add() {
       </div>
     </main>
     <BuildOptions v-if="panel" :mode="panel" :build="build" :data="data" @close="panel = undefined" @restore="restore" @select="select" />
+    <PanelShell v-if="help" :title="help + ' FAQs'" wide @close="help = ''">
+      <QuestionList :items="data.help[help]" />
+    </PanelShell>
     <PanelShell v-if="showInfo" title="Ordering a computer" @close="showInfo = false">
       <div class="stack">
         <p>The estimate includes your selected components and VAT. Shipping is calculated during checkout.</p>

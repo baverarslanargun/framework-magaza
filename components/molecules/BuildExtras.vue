@@ -3,7 +3,7 @@ import type { Configurator } from '~/types/configurator'
 import type { Region } from '~/types/region'
 
 const props = defineProps<{ data: Configurator; modelValue: string[]; region: Region }>()
-const emit = defineEmits<{ 'update:modelValue': [items: string[]] }>()
+const emit = defineEmits<{ 'update:modelValue': [items: string[]]; help: [] }>()
 const count = (slug: string) => props.modelValue.filter(value => value === slug).length
 const free = computed(() => props.data.slots - props.data.cards.reduce((sum, item) => sum + count(item.slug), 0))
 
@@ -15,7 +15,10 @@ function setQuantity(slug: string, value: number) {
 
 <template>
   <section class="stack">
-    <h2>Expansion Cards</h2>
+    <div class="row heading">
+      <h2>Expansion Cards</h2>
+      <button class="link small" aria-label="FAQ, Expansion Cards" aria-haspopup="dialog" @click="$emit('help')">FAQ</button>
+    </div>
     <p aria-live="polite">Choose your ports. {{ free }} of {{ data.slots }} slots left.</p>
     <div v-for="card in data.cards" :key="card.sku" class="extra">
       <img :src="card.thumbnail || card.images[0]" alt="" loading="lazy">
@@ -40,7 +43,9 @@ function setQuantity(slug: string, value: number) {
 </template>
 
 <style scoped>
-h2 { margin-top: 40px; }
+.heading, section > h2 { margin-top: 40px; }
+.heading { justify-content: space-between; }
+.heading button { min-width: 44px; min-height: 44px; text-align: center; }
 .extra { display: grid; grid-template-columns: 64px 1fr auto; align-items: center; padding-bottom: 12px; border-bottom: 1px solid #ddd; gap: 16px; }
 img { width: 64px; height: 76px; object-fit: cover; border-radius: 4px; }
 select { min-width: 60px; padding: 8px; background: white; border: 1px solid #999; border-radius: 6px; }

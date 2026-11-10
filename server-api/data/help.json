@@ -1,0 +1,233 @@
+[
+  {
+    "groups": [
+      "System"
+    ],
+    "items": [
+      {
+        "question": "Which system should I choose?",
+        "answer": "Start with the included processor for everyday browsing and documents. Compare the other editions if you compile large projects, edit video or play games."
+      },
+      {
+        "question": "What does a batch number mean?",
+        "answer": "A batch groups pre-orders by their planned shipping window. This demo shows an estimate and never reserves stock."
+      },
+      {
+        "question": "Can I order for a team?",
+        "answer": "Open Framework for Business to see the available systems and the volume enquiry form.",
+        "to": "/framework-for-business",
+        "link": "Explore business options"
+      }
+    ]
+  },
+  {
+    "groups": [
+      "Memory"
+    ],
+    "items": [
+      {
+        "question": "Can I add memory later?",
+        "answer": "Check the memory type for your mainboard before you buy. The module format and number of slots vary by system."
+      },
+      {
+        "question": "What does “bring your own” mean?",
+        "answer": "The estimate leaves out that component. You will need a compatible part to complete the computer."
+      }
+    ]
+  },
+  {
+    "groups": [
+      "Storage",
+      "Primary Storage",
+      "Primary Storage (M.2 2280)"
+    ],
+    "items": [
+      {
+        "question": "How much storage do I need?",
+        "answer": "Allow room for the operating system, your apps and your files. Large games and video projects can fill a small SSD quickly."
+      },
+      {
+        "question": "Can I reuse an SSD?",
+        "answer": "Check its length and connector against the specifications for this edition. An M.2 2280 drive measures 22 by 80 mm."
+      }
+    ]
+  },
+  {
+    "groups": [
+      "Secondary Storage",
+      "Secondary Storage (M.2 2280)"
+    ],
+    "items": [
+      {
+        "question": "Do I need a second drive?",
+        "answer": "No. The second slot gives you room to add storage now or later. Check its size before reusing a drive."
+      }
+    ]
+  },
+  {
+    "groups": [
+      "Operating System"
+    ],
+    "items": [
+      {
+        "question": "Can I install Linux?",
+        "answer": "Yes. Check the distributions and drivers for your model before choosing an installation image.",
+        "to": "/linux",
+        "link": "Explore Linux support"
+      },
+      {
+        "question": "Does the DIY Edition include Windows?",
+        "answer": "Only if you select a Windows option. Choose your own operating system to use an existing license or install Linux."
+      }
+    ]
+  },
+  {
+    "groups": [
+      "Expansion Cards"
+    ],
+    "items": [
+      {
+        "question": "What is an Expansion Card?",
+        "answer": "A removable port that fits into a slot on your computer. You can swap cards when you need a different connection.",
+        "to": "/marketplace/expansion-cards",
+        "link": "Browse Expansion Cards"
+      },
+      {
+        "question": "Do I have to fill every slot?",
+        "answer": "You can leave slots free and add cards later. The counter shows how many slots are still available."
+      },
+      {
+        "question": "Can I use a card in every slot?",
+        "answer": "Display output, charging and transfer speeds depend on the mainboard and the position of the slot. Check the guide for your model.",
+        "to": "/guides",
+        "link": "Find a guide"
+      }
+    ]
+  },
+  {
+    "groups": [
+      "Keyboard"
+    ],
+    "items": [
+      {
+        "question": "Which keyboard layout should I pick?",
+        "answer": "Check the key shape, language and printed symbols. You can also change the input language in your operating system."
+      },
+      {
+        "question": "Can I replace the keyboard?",
+        "answer": "Replacement options vary by model and generation. Filter the Marketplace by your computer to check which parts fit.",
+        "to": "/marketplace/keyboards",
+        "link": "See keyboards"
+      }
+    ]
+  },
+  {
+    "groups": [
+      "Bezel"
+    ],
+    "items": [
+      {
+        "question": "Can I change the bezel later?",
+        "answer": "Choose a compatible bezel for your model and display. You can keep the same screen when you change the color.",
+        "to": "/marketplace/customization",
+        "link": "Browse colors"
+      }
+    ]
+  },
+  {
+    "groups": [
+      "Expansion Bay Module"
+    ],
+    "items": [
+      {
+        "question": "Do I need a Graphics Module?",
+        "answer": "The Expansion Bay Shell uses the system’s integrated graphics. A Graphics Module adds a dedicated GPU for more demanding games and creative apps."
+      },
+      {
+        "question": "Can I upgrade later?",
+        "answer": "The bay accepts replaceable modules. Check the module generation and power requirements for your configuration."
+      }
+    ]
+  },
+  {
+    "groups": [
+      "Power Adapter",
+      "Power Adapter Region"
+    ],
+    "items": [
+      {
+        "question": "Can I use my own adapter?",
+        "answer": "Check the required wattage, USB-C Power Delivery support and cable rating for this edition. Choose your own adapter only when that option is listed."
+      }
+    ]
+  },
+  {
+    "groups": [
+      "Touchpad"
+    ],
+    "items": [
+      {
+        "question": "What changes with the touchpad layout?",
+        "answer": "The three-piece option uses a touchpad with two side spacers. The one-piece module covers the lower row."
+      }
+    ]
+  },
+  {
+    "groups": [
+      "Input Modules"
+    ],
+    "items": [
+      {
+        "question": "How many modules fit beside the keyboard?",
+        "answer": "A modular keyboard leaves room for two spacers or one medium module. A one-piece keyboard fills the row."
+      },
+      {
+        "question": "What does a macropad do?",
+        "answer": "It gives you a separate set of programmable keys for shortcuts. Pick the numpad if you mainly enter numbers."
+      }
+    ]
+  },
+  {
+    "groups": [
+      "Power Cable"
+    ],
+    "items": [
+      {
+        "question": "Which power cable should I choose?",
+        "answer": "Match the plug to the outlets where you will use the desktop. An AC power cable connects the internal supply to the wall."
+      }
+    ]
+  },
+  {
+    "groups": [
+      "Tiles"
+    ],
+    "items": [
+      {
+        "question": "What are tiles?",
+        "answer": "The desktop front panel has 21 spaces. These presets fill the grid with three packs of seven tiles each."
+      },
+      {
+        "question": "Can I change the pattern later?",
+        "answer": "You can rearrange individual tiles and mix colors. Check the Marketplace for more designs.",
+        "to": "/marketplace/customization",
+        "link": "Explore customization"
+      }
+    ]
+  },
+  {
+    "groups": [
+      "CPU Fan"
+    ],
+    "items": [
+      {
+        "question": "Which fan should I choose?",
+        "answer": "Compare the sound, cooling and lighting options. If you have your own fan, check the size and connector against the desktop specifications."
+      },
+      {
+        "question": "What does ARGB mean?",
+        "answer": "Addressable RGB lets a controller set individual lights to different colors."
+      }
+    ]
+  }
+]

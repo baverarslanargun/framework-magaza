@@ -16,9 +16,22 @@ export interface Version extends HardwareOptions {
   gallery: string[]
 }
 
+export interface HelpItem {
+  question: string
+  answer: string
+  to?: string
+  link?: string
+}
+
+export interface HelpTopic {
+  groups: string[]
+  items: HelpItem[]
+}
+
 export interface Configurator {
   model: ComputerModel
   versions: Version[]
+  help: Record<string, HelpItem[]>
   slots: number
   cards: Product[]
   accessories: Product[]

@@ -16,14 +16,21 @@ export function defaultBuild(version: Version): SavedBuild {
   return { slug: version.slug, choices, extras: [] }
 }
 
+export function activeGroups(version: Version, keyboard?: string) {
+  if (!keyboard?.startsWith('One Piece')) return version.groups
+  return version.groups.filter(group => group.name !== 'Input Modules')
+}
+
 export function priceBuild(data: Configurator, build: SavedBuild): Configuration | null {
   const version = data.versions.find(item => item.slug === build.slug)
   if (!version) return null
   let total = version.product.price
   const labels: string[] = []
-  for (const group of version.groups) {
+  const choices: Record<string, string> = {}
+  for (const group of activeGroups(version, build.choices.Keyboard)) {
     const option = group.options.find(item => item.label === build.choices[group.name])
     if (!option) return null
+    choices[group.name] = option.label
     labels.push(group.name + ': ' + option.label)
     total += option.price
   }
@@ -41,7 +48,7 @@ export function priceBuild(data: Configurator, build: SavedBuild): Configuration
   if (cards > data.slots) return null
 
   return {
-    model: data.model.slug, choices: { ...build.choices },
+    model: data.model.slug, choices,
     extras: [...build.extras], labels, total,
   }
 }

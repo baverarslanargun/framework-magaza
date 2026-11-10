@@ -2077,6 +2077,39 @@
             "price": 0
           }
         ]
+      },
+      {
+        "name": "Input Modules",
+        "options": [
+          {
+            "label": "2 × Black Spacer",
+            "price": 0
+          },
+          {
+            "label": "2 × Orange Spacer",
+            "price": 12
+          },
+          {
+            "label": "2 × Gray Spacer",
+            "price": 12
+          },
+          {
+            "label": "2 × Lavender Spacer",
+            "price": 12
+          },
+          {
+            "label": "Numpad (2nd Gen)",
+            "price": 21
+          },
+          {
+            "label": "RGB Macropad (2nd Gen)",
+            "price": 65
+          },
+          {
+            "label": "2 × LED Matrix",
+            "price": 86
+          }
+        ]
       }
     ]
   },
@@ -2237,6 +2270,39 @@
           {
             "label": "Traditional Chinese (Cangjie & Zhuyin) (2nd Gen)",
             "price": 0
+          }
+        ]
+      },
+      {
+        "name": "Input Modules",
+        "options": [
+          {
+            "label": "2 × Black Spacer",
+            "price": 0
+          },
+          {
+            "label": "2 × Orange Spacer",
+            "price": 12
+          },
+          {
+            "label": "2 × Gray Spacer",
+            "price": 12
+          },
+          {
+            "label": "2 × Lavender Spacer",
+            "price": 12
+          },
+          {
+            "label": "Numpad (2nd Gen)",
+            "price": 21
+          },
+          {
+            "label": "RGB Macropad (2nd Gen)",
+            "price": 65
+          },
+          {
+            "label": "2 × LED Matrix",
+            "price": 86
           }
         ]
       }
@@ -2530,6 +2596,39 @@
             "price": 0
           }
         ]
+      },
+      {
+        "name": "Input Modules",
+        "options": [
+          {
+            "label": "2 × Black Spacer",
+            "price": 0
+          },
+          {
+            "label": "2 × Orange Spacer",
+            "price": 12
+          },
+          {
+            "label": "2 × Gray Spacer",
+            "price": 12
+          },
+          {
+            "label": "2 × Lavender Spacer",
+            "price": 12
+          },
+          {
+            "label": "Numpad (2nd Gen)",
+            "price": 21
+          },
+          {
+            "label": "RGB Macropad (2nd Gen)",
+            "price": 65
+          },
+          {
+            "label": "2 × LED Matrix",
+            "price": 86
+          }
+        ]
       }
     ]
   },
@@ -2680,6 +2779,59 @@
           {
             "label": "Translucent",
             "price": 45
+          }
+        ]
+      },
+      {
+        "name": "Tiles",
+        "options": [
+          {
+            "label": "3 × Pack of 7 - Black Straight",
+            "price": 0
+          },
+          {
+            "label": "3 × Pack of 7 - Black Diagonal",
+            "price": 0
+          },
+          {
+            "label": "3 × Pack of 7 - Orange Straight",
+            "price": 18
+          },
+          {
+            "label": "3 × Pack of 7 - Orange Diagonal",
+            "price": 18
+          },
+          {
+            "label": "3 × Pack of 7 - Lavender Straight",
+            "price": 18
+          },
+          {
+            "label": "3 × Pack of 7 - Lavender Diagonal",
+            "price": 18
+          },
+          {
+            "label": "3 × Pack of 7 - Green Straight",
+            "price": 18
+          },
+          {
+            "label": "3 × Pack of 7 - Green Diagonal",
+            "price": 18
+          },
+          {
+            "label": "3 × Pack of 7 - Gray Straight",
+            "price": 18
+          },
+          {
+            "label": "3 × Pack of 7 - Gray Diagonal",
+            "price": 18
+          },
+          {
+            "label": "3 × Pack of 7 - Red Straight",
+            "price": 18
+          },
+          {
+            "label": "3 × Pack of 7 - Red Diagonal",
+            "price": 18
           }
         ]
       }
@@ -2903,6 +3055,59 @@
           {
             "label": "Translucent",
             "price": 45
+          }
+        ]
+      },
+      {
+        "name": "Tiles",
+        "options": [
+          {
+            "label": "3 × Pack of 7 - Black Straight",
+            "price": 0
+          },
+          {
+            "label": "3 × Pack of 7 - Black Diagonal",
+            "price": 0
+          },
+          {
+            "label": "3 × Pack of 7 - Orange Straight",
+            "price": 18
+          },
+          {
+            "label": "3 × Pack of 7 - Orange Diagonal",
+            "price": 18
+          },
+          {
+            "label": "3 × Pack of 7 - Lavender Straight",
+            "price": 18
+          },
+          {
+            "label": "3 × Pack of 7 - Lavender Diagonal",
+            "price": 18
+          },
+          {
+            "label": "3 × Pack of 7 - Green Straight",
+            "price": 18
+          },
+          {
+            "label": "3 × Pack of 7 - Green Diagonal",
+            "price": 18
+          },
+          {
+            "label": "3 × Pack of 7 - Gray Straight",
+            "price": 18
+          },
+          {
+            "label": "3 × Pack of 7 - Gray Diagonal",
+            "price": 18
+          },
+          {
+            "label": "3 × Pack of 7 - Red Straight",
+            "price": 18
+          },
+          {
+            "label": "3 × Pack of 7 - Red Diagonal",
+            "price": 18
           }
         ]
       }

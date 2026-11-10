@@ -1,5 +1,7 @@
 <script setup lang="ts">
-defineProps<{ items: { question: string; answer: string; to?: string; link?: string }[] }>()
+import type { HelpItem } from '~/types/configurator'
+
+defineProps<{ items: HelpItem[] }>()
 </script>
 
 <template>
