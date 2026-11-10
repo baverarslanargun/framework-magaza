@@ -54,7 +54,7 @@ const socials = [
             <NuxtLink to="/terms">Terms of Service</NuxtLink>
             <NuxtLink to="/privacy">Privacy Policy</NuxtLink>
             <NuxtLink to="/warranty">Warranty</NuxtLink>
-            <NuxtLink to="/terms#sales">Terms of Sale</NuxtLink>
+            <NuxtLink to="/terms-of-sale">Terms of Sale</NuxtLink>
             <NuxtLink to="/privacy#cookies">Cookie Policy</NuxtLink>
           </div>
         </div>

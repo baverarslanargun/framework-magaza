@@ -39,6 +39,8 @@ export default defineNuxtConfig({
     '/privacy': { prerender: true },
     '/returns': { prerender: true },
     '/terms': { prerender: true },
+    '/terms-of-sale': { prerender: true },
+    '/your-europe-guarantee-rights': { prerender: true },
     '/sustainability': { prerender: true },
     '/framework-for-business': { prerender: true },
     '/linux': { prerender: true },
