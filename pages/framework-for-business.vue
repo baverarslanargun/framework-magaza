@@ -47,6 +47,7 @@ const useCases = [
           <h3>Framework {{ title }}</h3>
           <p>{{ copy }}</p>
           <NuxtLink class="link" :to="'/' + slug">Learn more</NuxtLink>
+          <NuxtLink v-if="slug === 'laptop12'" class="link" to="/products/laptop12-intel-series3-edu">Laptop 12 for schools</NuxtLink>
         </article>
       </div>
     </section>

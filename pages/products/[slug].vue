@@ -12,10 +12,13 @@ const { data, status, error, refresh } = await useAsyncData(
 if (error.value?.statusCode === 404) {
   throw createError({ statusCode: 404, statusMessage: 'Product not found', fatal: true })
 }
-if (route.query.v && data.value) {
+function openVariant() {
+  if (!route.query.v || !data.value) return
   const variant = data.value.variants.find(item => item.sku === route.query.v)
-  await navigateTo('/products/' + (variant?.slug ?? slug), { replace: true })
+  return navigateTo('/products/' + (variant?.slug ?? slug), { replace: true })
 }
+if (route.query.v) await openVariant()
+watch(() => route.query.v, openVariant)
 usePageMeta(
   () => data.value?.product.title || 'Product details',
   () => data.value?.description || 'Explore Framework products and spare parts.',

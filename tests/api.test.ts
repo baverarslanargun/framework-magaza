@@ -106,6 +106,16 @@ describe('Express istekleri', () => {
     assert.deepEqual(items.map(item => item.sku), ids)
   })
 
+  test('okul sürümleri aramadan ve doğrudan ürün adresinden açılır', async () => {
+    const listing: ProductList = await (await get('products')).json()
+    const education: ProductList = await (await get('search?q=Laptop%2012%20EDU')).json()
+    assert.equal(listing.total, products.filter(item => !item.educationOnly).length)
+    assert.ok(education.items.length && education.items.every(item => item.educationOnly))
+    for (const product of education.items) {
+      assert.equal((await get('products/' + product.slug)).status, 200)
+    }
+  })
+
   for (const endpoint of ['products', 'search']) {
     test(endpoint + ' filtre, sıralama ve sayfalama', async () => {
       const url = endpoint + '?q=usb&category=expansion-cards&limit=3&sort=price-asc'

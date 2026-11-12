@@ -33,7 +33,7 @@ export function productDetail(product: Product): ProductDetail {
   if (!category || !brand) throw new Error('Eksik katalog bilgisi')
   const variants = products.filter(item => item.group === product.group)
   const related = products.filter(item =>
-    item.group !== product.group && item.stock > 0 &&
+    !item.educationOnly && item.group !== product.group && item.stock > 0 &&
     item.categories.some(category => product.categories.includes(category)),
   )
   const description = descriptions[product.group] || category.description

@@ -2,7 +2,6 @@
 import { useAuthStore } from '~/stores/auth'
 import { useCartStore } from '~/stores/cart'
 
-const route = useRoute()
 const auth = useAuthStore()
 const cart = useCartStore()
 const toast = useToast()
@@ -26,7 +25,7 @@ onMounted(() => {
   <NuxtRouteAnnouncer />
   <NuxtLoadingIndicator color="#ff7747" />
   <NuxtLayout>
-    <NuxtPage :page-key="route.path" />
+    <NuxtPage />
   </NuxtLayout>
   <SiteFeedback />
 </template>

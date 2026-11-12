@@ -24,6 +24,7 @@
   },
   {
     "slug": "laptop12-intel-series3-edu",
+    "educationOnly": true,
     "sku": "FRAPPK0013",
     "group": "laptop12-intel-series3-edu",
     "title": "Framework Laptop 12 EDU - Core 3 304 / Windows 11 Pro / US English",
@@ -44,6 +45,7 @@
   },
   {
     "slug": "laptop12-intel-series3-edu-frappk0015",
+    "educationOnly": true,
     "sku": "FRAPPK0015",
     "group": "laptop12-intel-series3-edu",
     "title": "Framework Laptop 12 EDU - Core 5 320 / Windows 11 Pro / US English",

@@ -26,6 +26,7 @@ export interface Product {
   thumbnail?: string
   compatibility: string[]
   model?: string
+  educationOnly?: boolean
   bestSeller?: boolean
   newProduct?: boolean
   bundle?: boolean

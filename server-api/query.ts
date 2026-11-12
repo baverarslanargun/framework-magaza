@@ -46,6 +46,7 @@ function hasTag(item: Product, tag: string) {
 }
 
 function matches(item: Product, filters: ProductQuery) {
+  if (item.educationOnly && !filters.q) return false
   if (filters.q && !searchText(item, filters.q)) return false
   if (filters.brand && !filters.brand.split(',').includes(item.brand)) return false
   if (filters.status && !filters.status.split(',').includes(item.status)) return false

@@ -1,3 +1,5 @@
+import { catalogRoutes } from './scripts/catalog-routes'
+
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   devtools: { enabled: false },
@@ -15,6 +17,18 @@ export default defineNuxtConfig({
   css: ['~/assets/css/main.css'],
   typescript: { strict: true },
   components: [{ path: '~/components', pathPrefix: false }],
+  hooks: {
+    'nitro:config'(config) {
+      // Sayfalama ve varyant seçimleri HTML bağlantısı üretmediği için adresleri generate sırasında ekle.
+      if (!config.static || !config.prerender) return
+      config.prerender.routes = [...(config.prerender.routes || []), ...catalogRoutes()]
+    },
+  },
+  nitro: {
+    // Aynı sayfanın filtreleri Windows'ta tek önbellek dosyasına yazılmasın.
+    storage: { 'internal:nuxt:prerender': { driver: 'memory' } },
+    prerender: { concurrency: 4, ignore: [/\?/], failOnError: true },
+  },
   routeRules: {
     '/': { ssr: true },
     '/desktop': { ssr: true },

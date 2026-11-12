@@ -2,7 +2,10 @@
 import type { Configurator } from '~/types/configurator'
 
 definePageMeta({ layout: 'configuration' })
-const model = String(useRoute().params.model)
+const route = useRoute()
+const model = String(route.params.model)
+// Statik HTML'de sürüm ve panel parametreleri tarayıcı açıldıktan sonra gelir.
+const selection = computed(() => JSON.stringify(route.query))
 const api = useCatalogApi()
 const { data, status, error, refresh } = await useAsyncData(
   'config:' + model, () => api<Configurator>('/configurations/' + encodeURIComponent(model)),
@@ -19,6 +22,6 @@ usePageMeta(
 
 <template>
   <DataStatus :pending="status === 'pending'" :error="!!error" :empty="!data" @retry="refresh()">
-    <ComputerBuilder v-if="data" :data="data" />
+    <ComputerBuilder v-if="data" :key="selection" :data="data" />
   </DataStatus>
 </template>
