@@ -1,6 +1,12 @@
 <script setup lang="ts">
 defineProps<{ modelValue: string }>()
-defineEmits<{ 'update:modelValue': [value: string]; submit: [] }>()
+const emit = defineEmits<{ 'update:modelValue': [value: string]; submit: [] }>()
+
+function clear(event: MouseEvent) {
+  const button = event.currentTarget as HTMLButtonElement
+  button.form?.querySelector('input')?.focus()
+  emit('update:modelValue', '')
+}
 </script>
 
 <template>
@@ -13,7 +19,7 @@ defineEmits<{ 'update:modelValue': [value: string]; submit: [] }>()
       :model-value="modelValue"
       @update:model-value="$emit('update:modelValue', $event)"
     />
-    <button v-if="modelValue" type="button" aria-label="Clear" @click="$emit('update:modelValue', '')">
+    <button v-if="modelValue" type="button" aria-label="Clear" @click="clear">
       <AppIcon name="close" :size="18" />
     </button>
   </form>

@@ -12,9 +12,10 @@ const { region } = useRegion()
 <template>
   <div class="product-grid">
     <ProductCard
-      v-for="product in items"
+      v-for="(product, index) in items"
       :key="product.sku"
       :product="product"
+      :eager="index < 3"
       :region="region"
       :saved="favorites.skus.includes(product.sku)"
       @favorite="favorites.toggle"

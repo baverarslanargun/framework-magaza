@@ -50,6 +50,7 @@ h2 { margin-bottom: 8px; }
   .light .media img { aspect-ratio: 16 / 9; }
   .light h2, .showcase:nth-child(2) h2 { max-width: 325px; }
   .light { color: white; }
+  .light .media { background: black; }
   .copy { display: grid; grid-template-columns: repeat(12, 1fr); align-items: center; padding: 40px; z-index: 1; pointer-events: none; }
   .copy > div { grid-column: 1 / 6; pointer-events: auto; }
   .right .copy > div { grid-column: 8 / 13; }

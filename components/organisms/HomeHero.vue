@@ -31,7 +31,7 @@ img { width: 100%; }
 h1 { margin-bottom: 16px; }
 .btn { margin-top: 32px; }
 @media (min-width: 1024px) {
-  .hero { display: grid; margin-bottom: 80px; }
+  .hero { display: grid; margin-bottom: 80px; background: #211813; }
   picture, .copy { grid-area: 1 / 1; }
   picture img { height: 100%; object-fit: cover; }
   .copy {

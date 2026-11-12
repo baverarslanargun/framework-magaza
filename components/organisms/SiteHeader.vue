@@ -27,31 +27,44 @@ function escape() {
 }
 
 function leave(event: FocusEvent) {
-  if (!header.value?.contains(event.relatedTarget as Node)) close()
+  const entry = event.currentTarget as HTMLElement
+  if (!entry.contains(event.relatedTarget as Node)) close()
 }
 
 function hover(event: PointerEvent, group: MenuGroup) {
   if (event.pointerType === 'mouse') active.value = group.title
 }
 
+function toggle(event: MouseEvent, title: string) {
+  const mouse = event instanceof PointerEvent && event.pointerType === 'mouse'
+  active.value = !mouse && active.value === title ? '' : title
+}
+
+async function openLinks(event: KeyboardEvent, title: string) {
+  const button = event.currentTarget as HTMLButtonElement
+  active.value = title
+  await nextTick()
+  button.nextElementSibling?.querySelector('a')?.focus()
+}
+
 watch(() => route.fullPath, close)
 </script>
 
 <template>
-  <header ref="header" :class="{ gold: route.path === '/laptop16', sage: route.path === '/laptop12', green: route.path === '/sustainability' }" @mouseleave="close" @keydown.esc="escape" @focusout="leave">
+  <header ref="header" :class="{ gold: route.path === '/laptop16', sage: route.path === '/laptop12', green: route.path === '/sustainability' }" @mouseleave="close" @keydown.esc="escape">
     <div class="bar">
       <IconButton class="mobile" icon="menu" label="Open menu" @click="ui.open('menu')" />
       <NuxtLink to="/" class="logo" @mouseenter="close"><BrandLogo /></NuxtLink>
       <nav v-for="(groups, index) in [productMenus, information]" :key="index" :aria-label="index ? 'Information' : 'Products'">
-        <div v-for="group in groups" :key="group.title" class="entry">
+        <div v-for="group in groups" :key="group.title" class="entry" @focusout="leave">
           <NuxtLink v-if="!group.models && !group.links" to="/framework-for-business" @mouseenter="close">{{ group.title }}</NuxtLink>
           <template v-else>
             <button
               type="button"
               :aria-expanded="active === group.title"
               @pointerenter="hover($event, group)"
-              @click="active = active === group.title && $event.detail === 0 ? '' : group.title"
-              @keydown.down.prevent="active = group.title"
+              @click="toggle($event, group.title)"
+              @keydown.down.prevent="openLinks($event, group.title)"
             >
               {{ group.title }}
             </button>
@@ -108,7 +121,7 @@ nav + nav { margin-left: auto; }
   min-width: 18px; height: 18px; color: black; background: var(--orange);
   font-size: .6875rem; border-radius: 12px; padding-inline: 3px;
 }
-.dropdown { position: absolute; top: 100%; left: 0; width: 100%; padding: 40px 0; background: var(--paper); }
+.dropdown { position: absolute; top: 100%; left: 0; width: 100%; max-height: calc(100dvh - var(--nav-height)); overflow-y: auto; padding: 40px 0; background: var(--paper); }
 .shade { position: fixed; inset: 0; background: rgb(0 0 0 / 35%); z-index: 39; }
 .bar .mobile { display: none; }
 @media (min-width: 1024px) and (max-width: 1280px) {

@@ -26,7 +26,10 @@ const button = computed(() => {
         <strong><PriceText :amount="100" :region="region" cents /><AppIcon name="info" :size="18" /></strong>
       </button>
       <div v-if="preorder" class="batch"><span>{{ model === 'laptop13pro' ? 'Batch 26' : 'Pre-order' }}</span><strong>Ships Feb</strong></div>
-      <AppButton :disabled="disabled" @click="$emit('add')">{{ button }}</AppButton>
+      <AppButton :disabled="disabled" @click="$emit('add')">
+        <span class="long">{{ button }}</span>
+        <span class="short">{{ preorder && !editing && !disabled ? 'Add to Bag' : button }}</span>
+      </AppButton>
     </div>
     <slot />
     <NuxtLink :to="'/' + model" aria-label="Close configuration" class="close"><AppIcon name="close" /></NuxtLink>
@@ -39,7 +42,8 @@ header { height: var(--bar); position: sticky; top: 0; z-index: 20; padding-inli
 header > a:first-child { margin-right: auto; }
 .close { display: grid; width: 40px; height: 40px; place-items: center; }
 .summary { gap: 40px; }
-.summary > * > span { display: block; font-size: .75rem; }
+.short { display: none; }
+.summary > :not(.btn) > span { display: block; font-size: .75rem; }
 strong { display: flex; align-items: center; gap: 6px; font-size: 1.5rem; line-height: 1.35; }
 .batch strong { font-size: 1.125rem; }
 @media (min-width: 1024px) {
@@ -53,12 +57,14 @@ strong { display: flex; align-items: center; gap: 6px; font-size: 1.5rem; line-h
   header { padding-inline: 24px 16px; }
   .summary { position: fixed; inset: auto 0 0; background: var(--paper); border-top: 1px solid #ddd; padding: 8px 24px max(8px, env(safe-area-inset-bottom)); gap: 16px; }
   .summary > .btn { margin-left: auto; flex: 1; max-width: 230px; }
-  .summary > * > span { font-size: .6875rem; }
+  .summary > :not(.btn) > span { font-size: .6875rem; }
   strong { font-size: 1rem; gap: 4px; }
 }
 @media (max-width: 520px) {
-  .summary { gap: 8px; padding-inline: 14px; }
-  .summary > .btn { padding: 8px; font-size: .875rem; line-height: 1.2; }
+  .summary { gap: 12px; padding-inline: var(--gutter); justify-content: space-between; }
+  .summary > .btn { padding: 8px; font-size: 1rem; line-height: 1.2; max-width: 46%; }
+  .summary .long { display: none; }
+  .summary .short { display: inline; }
   strong { font-size: .875rem; }
   strong :deep(.icon) { display: none; }
 }

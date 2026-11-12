@@ -45,6 +45,12 @@ async function openSearch() {
   mobileBar.value?.querySelector('input')?.focus()
 }
 
+async function cancelSearch() {
+  searchOpen.value = false
+  await nextTick()
+  mobileBar.value?.querySelector<HTMLButtonElement>('.search-toggle')?.focus()
+}
+
 function search(q: string) {
   searchOpen.value = false
   apply({ ...props.view.filters, page: 1, q })
@@ -66,8 +72,8 @@ function search(q: string) {
 
       <div ref="mobileBar" class="mobile">
         <template v-if="searchOpen">
-          <ProductSearch :initial="view.filters.q" @search="search" />
-          <button class="link" @click="searchOpen = false">Cancel</button>
+          <ProductSearch :initial="view.filters.q" @search="search" @cancel="cancelSearch" />
+          <button class="link" @click="cancelSearch">Cancel</button>
         </template>
         <template v-else>
           <button class="filter-toggle" @click="showFilters">Filter <AppIcon name="filter_list" :size="18" /></button>

@@ -148,6 +148,9 @@ h2 { margin-bottom: 24px; font-size: 1.625rem; }
 .save :deep(.icon) { margin-right: 4px; }
 .save span:last-child { display: none; }
 ul { padding-left: 20px; }
+@media (max-width: 360px) {
+  .options { padding-bottom: 132px; }
+}
 @media (min-width: 1024px) {
   main { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .options { padding-block: 60px 100px; width: min(100% - 80px, 512px); }

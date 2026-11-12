@@ -5,6 +5,7 @@ import { useCatalogStore } from '~/stores/catalog'
 const props = defineProps<{ filters: ProductQuery; counts: Record<string, number> }>()
 const emit = defineEmits<{ apply: [value: ProductQuery] }>()
 const catalog = useCatalogStore()
+const sortGroup = useId()
 const categories = computed(() => [{ name: 'View all', slug: '' }, ...catalog.categories])
 const sortOptions = [
   ['', 'Featured'], ['price-asc', 'Price: low to high'], ['price-desc', 'Price: high to low'], ['newest', 'Newest'],
@@ -43,7 +44,7 @@ function toggle(key: 'brand' | 'compatibility' | 'status', value: string) {
       <RadioChoice
         v-for="[key, label] in sortOptions"
         :key="key"
-        name="sort"
+        :name="sortGroup"
         :label="label"
         :value="key"
         :model-value="filters.sort || ''"

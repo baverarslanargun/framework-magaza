@@ -2,7 +2,7 @@
 import type { Product } from '~/types/catalog'
 import type { Region } from '~/types/region'
 
-defineProps<{ product: Product; region: Region; saved?: boolean }>()
+defineProps<{ product: Product; region: Region; saved?: boolean; eager?: boolean }>()
 defineEmits<{ preview: [slug: string]; favorite: [sku: string] }>()
 </script>
 
@@ -12,7 +12,7 @@ defineEmits<{ preview: [slug: string]; favorite: [sku: string] }>()
       <div class="photo">
         <picture>
           <source v-if="product.thumbnail" media="(max-width: 500px) and (max-resolution: 1dppx)" :srcset="product.thumbnail">
-          <img :src="product.images[0]" width="1056" height="1290" loading="lazy" alt="">
+          <img :src="product.images[0]" width="1056" height="1290" :loading="eager ? 'eager' : 'lazy'" alt="">
         </picture>
         <img v-if="product.images[1]" class="back" :src="product.images[1]" alt="" loading="lazy">
         <StockBadge v-if="product.status !== 'available'" :status="product.status" class="stock" />
@@ -32,7 +32,7 @@ defineEmits<{ preview: [slug: string]; favorite: [sku: string] }>()
 </template>
 
 <style scoped>
-.card { min-width: 0; position: relative; margin-block: 8px; }
+.card { min-width: 0; position: relative; margin-block: 8px; container-type: inline-size; }
 a { display: block; text-decoration: none; }
 .photo { position: relative; width: 100%; aspect-ratio: 1056 / 1290; max-height: 384px; border-radius: 8px; overflow: hidden; background: white; }
 .photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
@@ -56,10 +56,18 @@ s { color: var(--error); margin-right: 6px; }
   .card:hover .favorite, .card:focus-within .favorite { opacity: 1; }
   a:hover h3 { text-decoration: underline; }
 }
-@media (max-width: 767px) {
+@container (max-width: 270px) {
   .stock { top: 8px; left: 8px; }
-  .quick { right: 8px; padding: 7px; top: auto; bottom: calc(100% - min(45vw, 200px)); }
+  .quick { right: 8px; padding: 7px; top: calc(122cqw - 48px); }
   .quick span:last-child { display: none; }
+}
+@container (max-width: 159px) {
+  .stock { max-width: calc(100% - 58px); font-size: .6875rem; }
+}
+@media (pointer: coarse) {
+  .quick, .favorite { min-width: 40px; min-height: 40px; }
+}
+@media (max-width: 767px) {
   h3 { margin-top: 12px; margin-bottom: 2px; }
   h3, p { font-size: .75rem; }
 }

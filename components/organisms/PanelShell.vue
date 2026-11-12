@@ -60,10 +60,15 @@ dialog.wide { width: min(880px, 100%); }
 .panel-top h2 { font-size: 1.375rem; }
 .panel-body { padding: 12px 24px 24px; overflow-y: auto; overscroll-behavior: contain; flex: 1 1 auto; }
 .panel-footer { border-top: 1px solid var(--line); padding: 20px 24px max(20px, env(safe-area-inset-bottom)); }
+@media (max-width: 640px) {
+  .center.wide { width: 100%; margin: auto 0 0; border-radius: 16px 16px 0 0; --from: 0; --rise: 40px; }
+  .panel-top { gap: 12px; }
+  .panel-top h2 { font-size: 1.25rem; }
+}
 @media (prefers-reduced-motion: no-preference) {
   dialog[open] { animation: enter .2s ease-out; }
   .left { --from: -40px; }
   .right { --from: 40px; }
-  @keyframes enter { from { opacity: 0; transform: translateX(var(--from, 0)); } }
+  @keyframes enter { from { opacity: 0; transform: translate(var(--from, 0), var(--rise, 0)); } }
 }
 </style>
