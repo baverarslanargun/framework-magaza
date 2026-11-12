@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" id="Layer_6" data-name="Layer 6" viewBox="0 0 713 181">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #f3744a;
+      }
+
+      .cls-1, .cls-2, .cls-3 {
+        stroke: #1f1f1f;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-4, .cls-3 {
+        fill: #1f1f1f;
+      }
+
+      .cls-2 {
+        fill: #565656;
+      }
+    </style>
+  </defs>
+  <path class="cls-4" d="M440.73,81v-20h20v20h-20ZM460.73,101v20h-20v-20h20ZM480.73,101h-20v-20h20v20ZM480.73,81v-20h20v20h-20ZM480.73,121v-20h20v20h-20Z"/>
+  <path class="cls-4" d="M520.73,61v-20h40v20h-40ZM580.73,121v20h-60v-40h20v20h40ZM560.73,81v20h-20v-20h20ZM580.73,81h-20v-20h20v20Z"/>
+  <g>
+    <rect class="cls-1" x="379" y="121.5" width="42" height="20"/>
+    <rect class="cls-1" x="379" y="80.5" width="42" height="20"/>
+    <rect class="cls-1" x="379" y="60.5" width="42" height="20"/>
+    <rect class="cls-1" x="379" y="40.5" width="42" height="20"/>
+    <polygon class="cls-3" points="1 20.5 1 80.5 21 80.5 21 100.5 1 100.5 1 160.5 401 160.5 401 20.5 1 20.5"/>
+    <rect class="cls-2" x="221" y="40.5" width="20" height="20"/>
+    <rect class="cls-2" x="201" y="60.5" width="20" height="20"/>
+    <rect class="cls-2" x="181" y="80.5" width="20" height="20"/>
+    <rect class="cls-2" x="161" y="100.5" width="20" height="20"/>
+    <rect class="cls-2" x="141" y="120.5" width="20" height="20"/>
+  </g>
+</svg>

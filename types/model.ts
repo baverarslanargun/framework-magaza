@@ -32,7 +32,39 @@ export interface Edition {
   gallery: string[]
 }
 
+export interface FeatureMedia {
+  image: string
+  alt: string
+  width: number
+  height: number
+  mobile?: string
+  video?: string
+  mobileVideo?: string
+}
+
+export interface FeatureCard {
+  title: string
+  body: string
+  media?: FeatureMedia
+  action?: string
+  href?: string
+}
+
+export interface ModelFeature extends FeatureCard {
+  format?: 'split' | 'reverse' | 'ports' | 'editions' | 'gallery' | 'uses' | 'numbers' | 'icons'
+  accent?: string
+  dark?: boolean
+  cards?: FeatureCard[]
+}
+
+export interface PortOption {
+  label: string
+  product: Product
+}
+
 export interface ModelDetail {
   model: ComputerModel
   versions: (Edition & { product: Product })[]
+  features: ModelFeature[]
+  ports: PortOption[]
 }

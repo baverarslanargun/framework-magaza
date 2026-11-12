@@ -33,6 +33,30 @@ test('model sürümleri doğru ürün kodu ve galeriyle eşleşiyor', () => {
   }
 })
 
+test('model tanıtımlarındaki medya, kartlar ve bağlantılar geçerli', () => {
+  for (const model of models) {
+    const { features, ports } = modelDetail(model)
+    assert.ok(features.length > 0)
+    for (const section of features) {
+      if (section.format === 'ports') assert.ok(ports.length)
+      for (const item of [section, ...section.cards ?? []]) {
+        const media = item.media
+        if (media) {
+          assert.ok(media.alt && media.width > 0 && media.height > 0)
+          for (const file of [media.image, media.video, media.mobileVideo, media.mobile]) {
+            if (file) assert.ok(existsSync('public' + file), file)
+          }
+        }
+        if (item.href?.startsWith('/products/')) {
+          assert.ok(products.some(p => '/products/' + p.slug === item.href))
+        }
+        if (item.href?.includes('?product=')) assert.ok(model.editions.includes(item.href.split('=')[1]))
+      }
+    }
+    for (const port of ports) assert.ok(port.product.compatibility.includes(model.slug))
+  }
+})
+
 test('ürün kodları, kategori ve görsel yolları tutarlı', () => {
   assert.ok(products.length >= 100 && categories.length >= 10 && brands.length >= 8)
   assert.equal(new Set(products.map(product => product.sku)).size, products.length)

@@ -1,42 +1,92 @@
 <script setup lang="ts">
-import type { ComputerModel } from '~/types/model'
-defineProps<{ model: ComputerModel }>()
+import type { ModelDetail } from '~/types/model'
+
+defineProps<{ detail: ModelDetail }>()
 </script>
 
 <template>
-  <section class="wrap section feature">
-    <img :src="model.feature" :alt="model.name" loading="lazy">
-    <div class="stack">
-      <h2>{{ model.headline }}</h2>
-      <p>{{ model.intro }}</p>
-      <NuxtLink class="link" :to="'/marketplace?compatibility=' + model.slug">Shop compatible parts</NuxtLink>
-    </div>
-  </section>
-  <section class="wrap section feature">
-    <div class="stack">
-      <h2>{{ model.upgradeTitle }}</h2>
-      <p>{{ model.upgradeText }}</p>
-      <NuxtLink class="link" :to="'/guides?model=' + model.slug">Browse guides</NuxtLink>
-    </div>
-    <ProductVideo v-if="model.film" :src="model.film" :poster="model.upgrade" :label="model.name + ' details'" />
-    <img v-else :src="model.upgrade" :alt="model.upgradeTitle" loading="lazy">
-  </section>
-  <div class="wrap section row">
-    <NuxtLink class="btn outline" to="/models">Explore all models</NuxtLink>
-    <NuxtLink v-if="model.slug !== 'keyboard'" class="btn" :to="'/configure/' + model.slug">Configure now</NuxtLink>
+  <div class="overview" :class="detail.model.slug">
+    <section
+      v-for="feature in detail.features" :key="feature.title"
+      class="section" :class="[feature.format, { dark: feature.dark }]"
+    >
+      <div class="wrap story">
+        <h2>{{ feature.title }} <span v-if="feature.accent">{{ feature.accent }}</span></h2>
+        <FeaturePicture v-if="feature.media" class="hero" :media="feature.media" />
+        <p v-if="feature.body">{{ feature.body }}</p>
+        <ExpansionPreview v-if="feature.format === 'ports'" :options="detail.ports" />
+        <div v-if="feature.cards" class="cards" :class="'count-' + feature.cards.length">
+          <article v-for="card in feature.cards" :key="card.title">
+            <FeaturePicture v-if="card.media" :media="card.media" />
+            <h3>{{ card.title }}</h3>
+            <p>{{ card.body }}</p>
+            <NuxtLink v-if="card.href" class="btn" :to="card.href">{{ card.action }}</NuxtLink>
+          </article>
+        </div>
+        <NuxtLink v-if="feature.href" class="btn outline" :to="feature.href">{{ feature.action }}</NuxtLink>
+      </div>
+    </section>
   </div>
 </template>
 
 <style scoped>
-.feature { display: grid; gap: 32px; align-items: center; }
-.feature + .feature { padding-top: 0; }
-.feature > img, .feature > .video { width: 100%; max-height: 620px; border-radius: 12px; overflow: hidden; object-fit: cover; }
-.video { aspect-ratio: 1; }
-.row { justify-content: center; border-top: 1px solid var(--line); }
-@media (min-width: 900px) {
-  .feature { grid-template-columns: 1fr 1fr; gap: 7%; }
-  h2 { font-size: clamp(2.25rem, 4vw, 4.5rem); line-height: 1.05; }
-  p { font-size: 1.25rem; }
+.overview { background: var(--wash); color: #141d2a; }
+.dark { background: #000; color: white; }
+.story { display: grid; justify-items: center; gap: 28px; text-align: center; }
+h2 { max-width: 20ch; font-size: clamp(2.25rem, 5.5vw, 5.75rem); line-height: 1.1; }
+h2 span { color: #bf441b; }
+.story > p { max-width: 68ch; line-height: 1.75; }
+.hero { width: 100%; max-width: 1140px; }
+.hero :deep(img) { max-height: 780px; object-fit: contain; }
+.hero.clip { max-width: 100%; }
+.cards { display: grid; gap: 36px 24px; width: 100%; text-align: left; }
+article { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; gap: 12px; }
+article p { color: var(--quiet); line-height: 1.6; }
+.dark article p { color: #d3d3d3; }
+article > picture, article > .clip { width: 100%; margin-bottom: 12px; border-radius: 12px; overflow: hidden; }
+article h3 { font-size: clamp(1.25rem, 1.6vw, 1.5rem); line-height: 1.15; }
+.gallery article :deep(img) { aspect-ratio: 1; object-fit: cover; }
+.editions .cards { max-width: 1040px; }
+.editions article { align-items: center; text-align: center; }
+.editions article p { margin-bottom: 12px; max-width: 42ch; }
+.editions article a { margin-top: auto; }
+.numbers .cards { text-align: center; }
+.numbers article { align-items: center; gap: 4px; }
+.numbers h3 { font-size: clamp(1.75rem, 3.2vw, 3rem); }
+.numbers.dark h3 { color: var(--orange); }
+.numbers .hero.clip { max-width: 320px; }
+.numbers .count-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.uses article { border-top: 1px solid var(--line); padding-top: 20px; }
+.uses h3 { font-size: 1rem; }
+.keyboard .wrap { max-width: 1140px; }
+.keyboard .story > h2, .laptop16 .story > h2 { font-size: 1.875rem; max-width: 100%; }
+.laptop16 section:not(.editions) .story { text-align: left; justify-items: start; }
+.laptop16 .hero { border-radius: 12px; overflow: hidden; max-width: none; }
+.laptop16 .story > p { max-width: 96ch; }
+.laptop13pro .story > h2 { max-width: 21ch; }
+.split .story, .reverse .story, .ports .story { text-align: left; justify-items: start; }
+.split h2, .reverse h2, .ports h2 { font-size: clamp(2rem, 4vw, 4rem); }
+.ports .hero, .split .hero, .reverse .hero { border-radius: 12px; overflow: hidden; }
+@media (min-width: 640px) {
+  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .count-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
-@media (max-width: 899px) { .feature > .stack { order: 1; } }
+@media (min-width: 900px) {
+  .story { gap: 44px; }
+  .count-6 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .numbers .count-4, .uses .cards { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .split .story, .reverse .story, .ports .story {
+    grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 6%; align-content: center;
+  }
+  .split .hero, .ports .hero, .reverse .hero { grid-area: 1 / 1 / 5; align-self: center; }
+  .reverse .hero { grid-column: 2; }
+  .split h2, .ports h2, .reverse h2 { align-self: end; }
+  .split .story > .btn, .reverse .story > .btn { align-self: start; }
+  .dark .story > p { max-width: 1120px; line-height: 1.75; }
+}
+@media (max-width: 460px) {
+  .numbers h3 { font-size: 1.5rem; }
+  .numbers .cards { gap: 24px 8px; }
+  .numbers p { font-size: .875rem; }
+}
 </style>

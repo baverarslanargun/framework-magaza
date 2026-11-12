@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 713 181">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #f3744a;
+      }
+
+      .cls-1, .cls-2, .cls-3 {
+        stroke: #1f1f1f;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-2 {
+        fill: #565656;
+      }
+
+      .cls-3 {
+        fill: #1f1f1f;
+      }
+    </style>
+  </defs>
+  <g id="fw16_overview_storage-2tb">
+    <g>
+      <rect class="cls-1" x="559.5" y="80.5" width="42" height="20"/>
+      <rect class="cls-1" x="559.5" y="60.5" width="42" height="20"/>
+      <rect class="cls-1" x="559.5" y="40.5" width="42" height="20"/>
+      <rect class="cls-1" x="559.5" y="121.5" width="42" height="20"/>
+      <polygon class="cls-3" points="441.5 20.5 441.5 80.5 461.5 80.5 461.5 100.5 441.5 100.5 441.5 160.5 581.5 160.5 581.5 20.5 441.5 20.5"/>
+      <rect class="cls-2" x="541.5" y="40.5" width="20" height="20"/>
+      <rect class="cls-2" x="521.5" y="60.5" width="20" height="20"/>
+      <rect class="cls-2" x="501.5" y="80.5" width="20" height="20"/>
+      <rect class="cls-2" x="481.5" y="100.5" width="20" height="20"/>
+      <rect class="cls-2" x="461.5" y="121.5" width="20" height="20"/>
+    </g>
+  </g>
+  <g id="fw16_overview_storage-8tb">
+    <g>
+      <rect class="cls-1" x="378.5" y="121.5" width="42" height="20"/>
+      <rect class="cls-1" x="378.5" y="80.5" width="42" height="20"/>
+      <rect class="cls-1" x="378.5" y="60.5" width="42" height="20"/>
+      <rect class="cls-1" x="378.5" y="40.5" width="42" height="20"/>
+      <polygon class="cls-3" points=".5 20.5 .5 80.5 20.5 80.5 20.5 100.5 .5 100.5 .5 160.5 400.5 160.5 400.5 20.5 .5 20.5"/>
+      <rect class="cls-2" x="220.5" y="40.5" width="20" height="20"/>
+      <rect class="cls-2" x="200.5" y="60.5" width="20" height="20"/>
+      <rect class="cls-2" x="180.5" y="80.5" width="20" height="20"/>
+      <rect class="cls-2" x="160.5" y="100.5" width="20" height="20"/>
+      <rect class="cls-2" x="140.5" y="120.5" width="20" height="20"/>
+    </g>
+  </g>
+</svg>

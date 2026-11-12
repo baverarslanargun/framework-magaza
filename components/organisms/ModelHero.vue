@@ -1,8 +1,7 @@
 <script setup lang="ts">
 import type { ComputerModel } from '~/types/model'
-import type { Product } from '~/types/catalog'
 
-defineProps<{ model: ComputerModel; product: Product }>()
+defineProps<{ model: ComputerModel }>()
 </script>
 
 <template>
@@ -25,7 +24,7 @@ defineProps<{ model: ComputerModel; product: Product }>()
         <img v-if="model.badge" :src="model.badge" alt="Updated" width="73" height="24">
         <h1>{{ model.title }} <span v-if="model.accent">{{ model.accent }}</span></h1>
         <p>{{ model.description }}</p>
-        <KeyboardOffer v-if="model.slug === 'keyboard'" :product="product" />
+        <slot v-if="model.slug === 'keyboard'" />
         <NuxtLink v-else class="btn" :to="'/configure/' + model.slug">Configure now</NuxtLink>
       </div>
     </div>

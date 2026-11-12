@@ -1,0 +1,1378 @@
+[
+  {
+    "slug": "laptop13pro",
+    "features": [
+      {
+        "title": "Finally, great battery life in a Framework Laptop",
+        "body": "Framework tested the Intel edition at 250 nits and 30% volume on Windows 11. Standby was measured with Wi-Fi on in Ubuntu. Your results will vary.",
+        "media": {
+          "image": "/stories/laptop13pro/battery.jpg",
+          "alt": "A pixel-art lightning bolt",
+          "width": 1440,
+          "height": 1440,
+          "video": "/models/laptop13pro/feature.mp4"
+        },
+        "cards": [
+          {
+            "title": "20 hours",
+            "body": "Netflix in 4K"
+          },
+          {
+            "title": "17 hours",
+            "body": "Web browsing"
+          },
+          {
+            "title": "11 hours",
+            "body": "Video calls"
+          },
+          {
+            "title": "7 days",
+            "body": "Standby"
+          }
+        ],
+        "format": "numbers",
+        "dark": true
+      },
+      {
+        "title": "Intel® Core™ Ultra Series 3 processors",
+        "body": "Run a build, start a virtual machine and keep your editor open. Pair an Intel processor with up to 64GB of LPCAMM2 and an 8TB PCIe Gen 5 SSD.",
+        "media": {
+          "image": "/models/laptop13pro/feature.avif",
+          "alt": "Laptop 13 Pro with the Framework gear on screen",
+          "width": 1280,
+          "height": 1075
+        },
+        "action": "See specs",
+        "href": "/laptop13pro?tab=specs",
+        "dark": true
+      },
+      {
+        "title": "Power-efficient memory, made upgradeable",
+        "body": "LPCAMM2 puts low-power memory on a removable module. Replace it separately from the mainboard when a project needs more RAM.",
+        "media": {
+          "image": "/stories/laptop13pro/memory.avif",
+          "alt": "A hand installing an LPCAMM2 module",
+          "width": 1280,
+          "height": 720
+        },
+        "action": "Shop memory",
+        "href": "/marketplace/memory-storage",
+        "dark": true
+      },
+      {
+        "title": "A laptop that you own",
+        "body": "Lift the input cover to reach the battery, mainboard and SSD. Each part can be replaced on its own. If you have an earlier Laptop 13, check what you can bring to the Pro.",
+        "media": {
+          "image": "/models/laptop13pro/upgrade.avif",
+          "alt": "Mainboard, SSD and battery inside Laptop 13 Pro",
+          "width": 1280,
+          "height": 1116
+        },
+        "action": "Upgrade to Pro",
+        "href": "/laptop13pro?tab=upgrade-to-pro",
+        "format": "split",
+        "dark": true
+      },
+      {
+        "title": "Pick your ports",
+        "body": "Slide a card into a slot on either side. Move a port to the other side or swap in a different one when you need it.",
+        "media": {
+          "image": "/stories/laptop13pro/ports.jpg",
+          "alt": "Moving Expansion Cards between slots on the underside of a Laptop 13 Pro",
+          "width": 1904,
+          "height": 1470,
+          "video": "/stories/laptop13pro/ports.mp4"
+        },
+        "format": "ports",
+        "dark": true
+      },
+      {
+        "title": "Runs Linux. Really well.",
+        "body": "Choose your distribution before you build. Check the kernel and firmware for your specific mainboard in the compatibility guide.",
+        "media": {
+          "image": "/stories/laptop13pro/linux.jpg",
+          "alt": "A pixel-art penguin",
+          "width": 1920,
+          "height": 770,
+          "video": "/stories/laptop13pro/linux.mp4"
+        },
+        "action": "Explore Linux",
+        "href": "/laptop13pro?tab=linux",
+        "dark": true
+      },
+      {
+        "title": "A sensory upgrade",
+        "body": "",
+        "cards": [
+          {
+            "title": "13.5-inch touchscreen",
+            "body": "A 2880 × 1920 panel with a 3:2 aspect ratio fits more lines of code on screen.",
+            "media": {
+              "image": "/stories/laptop13pro/touchscreen.jpg",
+              "alt": "Opening the touchscreen at an angle",
+              "width": 1984,
+              "height": 1116,
+              "video": "/stories/laptop13pro/touchscreen.mp4"
+            }
+          },
+          {
+            "title": "A haptic touchpad",
+            "body": "Four piezo actuators give you a click across the entire glass surface.",
+            "media": {
+              "image": "/stories/laptop13pro/touchpad.avif",
+              "alt": "Using the large glass touchpad",
+              "width": 1280,
+              "height": 640
+            }
+          },
+          {
+            "title": "A familiar keyboard",
+            "body": "Each key has 1.5mm of travel. Choose the language and layout that fit your desk.",
+            "media": {
+              "image": "/stories/laptop13pro/keyboard.jpg",
+              "alt": "Keyboard and function row seen from above",
+              "width": 1904,
+              "height": 1470,
+              "video": "/stories/laptop13pro/keyboard.mp4"
+            }
+          },
+          {
+            "title": "Dolby Atmos® audio",
+            "body": "Side-firing speakers direct sound out of the chassis. Plug in headphones with an Audio Expansion Card.",
+            "media": {
+              "image": "/stories/laptop13pro/speakers.avif",
+              "alt": "Side view of the aluminum chassis",
+              "width": 1280,
+              "height": 426,
+              "mobile": "/stories/laptop13pro/speakers-mobile.avif"
+            }
+          }
+        ],
+        "dark": true
+      },
+      {
+        "title": "Thin, light, and fully aluminum",
+        "body": "A CNC-machined chassis encloses replaceable parts.",
+        "media": {
+          "image": "/stories/laptop13pro/chassis.avif",
+          "alt": "Side and top views of the black aluminum body",
+          "width": 1280,
+          "height": 640
+        },
+        "cards": [
+          {
+            "title": "296.63mm",
+            "body": "Width"
+          },
+          {
+            "title": "228.98mm",
+            "body": "Depth"
+          },
+          {
+            "title": "15.85mm",
+            "body": "Thickness"
+          },
+          {
+            "title": "1.4kg",
+            "body": "Weight"
+          }
+        ],
+        "format": "numbers",
+        "dark": true
+      },
+      {
+        "title": "Open source ecosystems",
+        "body": "Start with an Expansion Card or build an enclosure for your old mainboard. Follow the repair guides to see how each part fits.",
+        "media": {
+          "image": "/stories/laptop13pro/open.jpg",
+          "alt": "A pixel-art illustration of two hands",
+          "width": 2000,
+          "height": 1000,
+          "video": "/stories/laptop13pro/open.mp4"
+        },
+        "action": "Browse guides",
+        "href": "/guides?model=laptop13pro",
+        "dark": true
+      },
+      {
+        "title": "Respecting your privacy",
+        "body": "Slide the switches on the bezel to disconnect the camera and microphone. You can see their position even when the laptop is off.",
+        "media": {
+          "image": "/stories/laptop13pro/privacy.avif",
+          "alt": "Switches on the top display bezel",
+          "width": 1280,
+          "height": 512,
+          "mobile": "/stories/laptop13pro/privacy-mobile.avif"
+        },
+        "dark": true
+      },
+      {
+        "title": "The choice is yours",
+        "body": "",
+        "cards": [
+          {
+            "title": "DIY Edition",
+            "body": "Pick your own storage and operating system. Follow the setup guide to finish the assembly at home.",
+            "media": {
+              "image": "/stories/laptop13pro/diy.avif",
+              "alt": "Preparing a DIY Edition for assembly",
+              "width": 1280,
+              "height": 1422
+            },
+            "action": "Configure DIY Edition",
+            "href": "/configure/laptop13pro?product=laptop13pro-diy-intel-ultra-3"
+          },
+          {
+            "title": "Pre-built",
+            "body": "Get a complete system with an operating system installed. Choose your configuration and start using it right out of the box.",
+            "media": {
+              "image": "/stories/laptop13pro/pre-built.avif",
+              "alt": "Assembled Framework Laptop 13 Pro",
+              "width": 1280,
+              "height": 1422
+            },
+            "action": "Configure pre-built",
+            "href": "/configure/laptop13pro?product=laptop13pro-intel-ultra-3"
+          }
+        ],
+        "format": "editions",
+        "dark": true
+      },
+      {
+        "title": "Planning a volume purchase?",
+        "body": "Compare models for a team and ask about fleet support.",
+        "media": {
+          "image": "/stories/laptop13pro/fleet.avif",
+          "alt": "A row of Laptop 13 Pro systems",
+          "width": 1280,
+          "height": 512,
+          "mobile": "/stories/laptop13pro/fleet-mobile.avif"
+        },
+        "action": "Framework for Business",
+        "href": "/framework-for-business",
+        "dark": true
+      },
+      {
+        "title": "Upgrade, customize, and repair",
+        "body": "Explore individual replacement parts and accessories for Laptop 13 Pro.",
+        "media": {
+          "image": "/stories/laptop13pro/parts.jpg",
+          "alt": "An exploded layout of the keyboard, mainboard and Expansion Cards",
+          "width": 1998,
+          "height": 666,
+          "video": "/stories/laptop13pro/parts.mp4"
+        },
+        "action": "Shop compatible parts",
+        "href": "/marketplace?compatibility=laptop13pro",
+        "dark": true
+      }
+    ]
+  },
+  {
+    "slug": "desktop",
+    "features": [
+      {
+        "title": "Now with Ryzen™ AI Max+ PRO 495",
+        "body": "16 Zen 5 cores, a 40-CU GPU and a 256-bit memory bus in a 4.5-liter system.",
+        "media": {
+          "image": "/stories/desktop/cpu.avif",
+          "alt": "Top of the Framework Desktop with an AMD tile",
+          "width": 4000,
+          "height": 1000,
+          "mobile": "/stories/desktop/cpu-mobile.avif"
+        },
+        "action": "See specs",
+        "href": "/desktop?tab=specs",
+        "dark": true
+      },
+      {
+        "title": "Grab the memory capacity you need",
+        "body": "Choose 32GB, 64GB, 128GB or 192GB on the mainboard. The processor and GPU use this memory together.",
+        "media": {
+          "image": "/stories/desktop/ram.avif",
+          "alt": "Binary digits on the front tiles",
+          "width": 4000,
+          "height": 1000,
+          "mobile": "/stories/desktop/ram-mobile.avif"
+        },
+        "dark": true
+      },
+      {
+        "title": "Linux-ready out of the box",
+        "body": "Choose a pre-built system with Fedora or install your own distribution on the DIY Edition.",
+        "media": {
+          "image": "/stories/desktop/linux.avif",
+          "alt": "Linux penguin and two Expansion Cards",
+          "width": 4000,
+          "height": 1000,
+          "mobile": "/stories/desktop/linux-mobile.avif"
+        },
+        "action": "Explore Linux",
+        "href": "/desktop?tab=linux",
+        "dark": true
+      },
+      {
+        "title": "Run a model on your desk",
+        "body": "Keep your prompts and project files on your own machine. Allow room in memory for the operating system and your model’s context window.",
+        "media": {
+          "image": "/stories/desktop/models.jpg",
+          "alt": "A butterfly moving through a wireframe room",
+          "width": 1920,
+          "height": 1072,
+          "video": "/models/desktop/feature.mp4"
+        },
+        "dark": true
+      },
+      {
+        "title": "It’s a workstation too!",
+        "body": "Compile code, edit a timeline, render scenes in Blender or connect a controller for a game.",
+        "media": {
+          "image": "/models/desktop/feature.avif",
+          "alt": "Desktop connected to a game display",
+          "width": 1280,
+          "height": 800,
+          "mobile": "/stories/desktop/workstation-mobile.avif"
+        },
+        "action": "Gaming on Desktop",
+        "href": "/desktop?tab=gaming",
+        "dark": true
+      },
+      {
+        "title": "Full set of",
+        "body": "Two USB4 ports, HDMI and DisplayPort sit at the rear. Put the ports you reach for most in the two front Expansion Card slots.",
+        "media": {
+          "image": "/stories/desktop/io.svg",
+          "alt": "Front and rear port diagram for the Framework Desktop",
+          "width": 2720,
+          "height": 1360
+        },
+        "action": "See specs",
+        "href": "/desktop?tab=specs",
+        "accent": "I/O"
+      },
+      {
+        "title": "PC parts, your pick",
+        "body": "Build with a Mini-ITX mainboard, a standard 120mm fan and M.2 storage. Choose the side panel and front tiles yourself.",
+        "media": {
+          "image": "/stories/desktop/build.avif",
+          "alt": "Fitting a fan to the mainboard",
+          "width": 1280,
+          "height": 720
+        },
+        "action": "Browse guides",
+        "href": "/guides?model=desktop",
+        "format": "split"
+      },
+      {
+        "title": "Cluster when you’re ready",
+        "body": "Start with one system. Add another unit to a shelf or fit multiple mainboards in a rack when a project grows.",
+        "media": {
+          "image": "/stories/desktop/rack.jpg",
+          "alt": "A rack of Framework Desktop mainboards",
+          "width": 1280,
+          "height": 1100,
+          "video": "/stories/desktop/rack.mp4"
+        },
+        "format": "reverse"
+      },
+      {
+        "title": "Fun-sized form factor",
+        "body": "Pick up a system by the optional handle or tuck it beside a monitor. The case takes up just 4.5 liters.",
+        "media": {
+          "image": "/stories/desktop/dimensions.svg",
+          "alt": "The Desktop beside a person and a monitor for scale",
+          "width": 2720,
+          "height": 1530
+        }
+      },
+      {
+        "title": "Community projects",
+        "body": "Swap the tiles, print a front panel or design a different case around the same board.",
+        "media": {
+          "image": "/models/desktop/upgrade.avif",
+          "alt": "Custom cases and front panel designs",
+          "width": 1280,
+          "height": 274,
+          "mobile": "/stories/desktop/community-mobile.avif"
+        }
+      },
+      {
+        "title": "The choice is yours",
+        "body": "",
+        "cards": [
+          {
+            "title": "DIY Edition",
+            "body": "Pick your own storage and operating system. Follow the setup guide to finish the assembly at home.",
+            "media": {
+              "image": "/stories/desktop/diy.avif",
+              "alt": "Preparing a DIY Edition for assembly",
+              "width": 1280,
+              "height": 1422
+            },
+            "action": "Configure DIY Edition",
+            "href": "/configure/desktop?product=desktop-diy-amd-aimax400"
+          },
+          {
+            "title": "Pre-built",
+            "body": "Get a complete system with Fedora installed. Choose your configuration and start using it right out of the box.",
+            "media": {
+              "image": "/stories/desktop/pre-built.avif",
+              "alt": "Assembled Framework Desktop",
+              "width": 1280,
+              "height": 1422
+            },
+            "action": "Configure pre-built",
+            "href": "/configure/desktop?product=desktop-amd-aimax400"
+          }
+        ],
+        "format": "editions"
+      },
+      {
+        "title": "Planning a volume purchase?",
+        "body": "Compare desktop configurations and request a quote for a team.",
+        "media": {
+          "image": "/stories/desktop/fleet.avif",
+          "alt": "Desktop towers with different tile colors",
+          "width": 1280,
+          "height": 427,
+          "mobile": "/stories/desktop/fleet-mobile.avif"
+        },
+        "action": "Framework for Business",
+        "href": "/framework-for-business"
+      },
+      {
+        "title": "Upgrade, customize, and repair",
+        "body": "Find replacement parts and accessories that fit your Framework Desktop. Check compatibility before placing your order.",
+        "media": {
+          "image": "/stories/desktop/repair.avif",
+          "alt": "Replaceable parts and accessories laid out on a table",
+          "width": 1280,
+          "height": 761
+        },
+        "action": "Shop compatible parts",
+        "href": "/marketplace?compatibility=desktop",
+        "format": "split"
+      }
+    ]
+  },
+  {
+    "slug": "laptop16",
+    "features": [
+      {
+        "title": "Customize it, like you own it",
+        "body": "Place the keyboard on the left, right or in the center. Fill the space beside it with a Numpad, RGB Macropad or spacers. Rearrange the modules as your desk changes.",
+        "media": {
+          "image": "/stories/laptop16/layout.jpg",
+          "alt": "Rearranging keyboard, touchpad and spacers",
+          "width": 1984,
+          "height": 1116,
+          "video": "/stories/laptop16/layout.mp4",
+          "mobileVideo": "/stories/laptop16/layout-mobile.mp4",
+          "mobile": "/stories/laptop16/layout-mobile.jpg"
+        },
+        "action": "Explore modules",
+        "href": "/laptop16?tab=modules"
+      },
+      {
+        "title": "Upgradeable graphics",
+        "body": "Remove the Expansion Bay Shell and slide in a Graphics Module for games, editing or 3D rendering. Leave the lighter shell in place when you travel.",
+        "media": {
+          "image": "/stories/laptop16/graphics.avif",
+          "alt": "Inserting a Graphics Module at the rear of the laptop",
+          "width": 1440,
+          "height": 1440
+        },
+        "action": "See upgrades",
+        "href": "/laptop16?tab=whats-new",
+        "format": "split"
+      },
+      {
+        "title": "Compatible by design",
+        "body": "The NVIDIA® GeForce RTX™ 5070 Graphics Module fits earlier Laptop 16 systems. Check your power adapter and firmware before upgrading.",
+        "media": {
+          "image": "/models/laptop16/feature.avif",
+          "alt": "Exploded view of a Graphics Module",
+          "width": 1280,
+          "height": 1280
+        },
+        "action": "Explore gaming",
+        "href": "/laptop16?tab=gaming",
+        "format": "reverse"
+      },
+      {
+        "title": "Performance & power ⚡",
+        "body": "",
+        "cards": [
+          {
+            "title": "Cooler. Quieter.",
+            "body": "Heat sinks and two fans move heat away from the processor and graphics module.",
+            "media": {
+              "image": "/stories/laptop16/cooling.jpg",
+              "alt": "Cooling fan in motion",
+              "width": 1684,
+              "height": 946,
+              "video": "/stories/laptop16/cooling.mp4"
+            }
+          },
+          {
+            "title": "Always be charging",
+            "body": "Connect a 240W USB-C adapter to supply power while charging the battery.",
+            "media": {
+              "image": "/stories/laptop16/charging.jpg",
+              "alt": "Power adapter and cable",
+              "width": 1684,
+              "height": 946,
+              "video": "/stories/laptop16/charging.mp4"
+            }
+          }
+        ]
+      },
+      {
+        "title": "All the space you need!",
+        "body": "",
+        "cards": [
+          {
+            "title": "Up to 10TB storage",
+            "body": "Fit two SSDs inside the laptop.",
+            "media": {
+              "image": "/stories/laptop16/storage.svg",
+              "alt": "M.2 drives in two sizes",
+              "width": 713,
+              "height": 181
+            }
+          },
+          {
+            "title": "Up to 96GB memory",
+            "body": "Replace the memory in either of the two DDR5 SO-DIMM slots.",
+            "media": {
+              "image": "/stories/laptop16/memory.svg",
+              "alt": "Two 48GB memory modules",
+              "width": 713,
+              "height": 181
+            }
+          },
+          {
+            "title": "16TB additional storage",
+            "body": "Fit two more M.2 drives in the Expansion Bay with the Dual M.2 Adapter.",
+            "media": {
+              "image": "/stories/laptop16/extra.svg",
+              "alt": "Two 8TB SSDs",
+              "width": 713,
+              "height": 181
+            }
+          }
+        ]
+      },
+      {
+        "title": "Upgrade at your pace",
+        "body": "Keep the screen, keyboard and chassis when you change the mainboard. Check the guide for the tools and modules you’ll need.",
+        "media": {
+          "image": "/models/laptop16/upgrade.avif",
+          "alt": "Lifting out the mainboard",
+          "width": 1280,
+          "height": 720,
+          "mobile": "/stories/laptop16/mainboard-mobile.avif"
+        },
+        "action": "Browse guides",
+        "href": "/guides?model=laptop16"
+      },
+      {
+        "title": "Modularity packaged for portability",
+        "body": "The graphics bay, Expansion Cards and input modules can all change independently.",
+        "media": {
+          "image": "/stories/laptop16/size.avif",
+          "alt": "Laptop 16 and removable modules shown to scale",
+          "width": 1280,
+          "height": 1280
+        },
+        "action": "See specs",
+        "href": "/laptop16?tab=specs",
+        "format": "split"
+      },
+      {
+        "title": "Features. Not fluff.",
+        "body": "",
+        "cards": [
+          {
+            "title": "Battery",
+            "body": "Replace the 85Wh battery separately when its capacity drops.",
+            "media": {
+              "image": "/stories/laptop16/battery.jpg",
+              "alt": "Pixel art battery",
+              "width": 1262,
+              "height": 1262,
+              "video": "/stories/laptop16/battery.mp4"
+            }
+          },
+          {
+            "title": "Display",
+            "body": "The 16-inch panel combines a 2560 × 1600 resolution with a 165Hz refresh rate.",
+            "media": {
+              "image": "/stories/laptop16/screen.jpg",
+              "alt": "Pixel art display",
+              "width": 1262,
+              "height": 1262,
+              "video": "/stories/laptop16/screen.mp4"
+            }
+          },
+          {
+            "title": "Keyboard",
+            "body": "Choose a layout and position it above the touchpad.",
+            "media": {
+              "image": "/stories/laptop16/keys.jpg",
+              "alt": "Keyboard with 1.5mm travel",
+              "width": 1262,
+              "height": 1262,
+              "video": "/stories/laptop16/keys.mp4"
+            }
+          },
+          {
+            "title": "Privacy",
+            "body": "Disconnect the webcam and microphone with separate switches.",
+            "media": {
+              "image": "/stories/laptop16/privacy.jpg",
+              "alt": "Webcam switch",
+              "width": 1262,
+              "height": 1262,
+              "video": "/stories/laptop16/privacy.mp4"
+            }
+          },
+          {
+            "title": "Charging",
+            "body": "Power the system with USB-C.",
+            "media": {
+              "image": "/stories/laptop16/power.jpg",
+              "alt": "USB-C power symbol",
+              "width": 1262,
+              "height": 1262,
+              "video": "/stories/laptop16/power.mp4"
+            }
+          },
+          {
+            "title": "Networking",
+            "body": "Change the wireless card separately from the mainboard.",
+            "media": {
+              "image": "/stories/laptop16/network.jpg",
+              "alt": "Wi-Fi signal",
+              "width": 1262,
+              "height": 1262,
+              "video": "/stories/laptop16/network.mp4"
+            }
+          }
+        ],
+        "format": "icons"
+      },
+      {
+        "title": "Open source ecosystems",
+        "body": "The input deck gives community projects room to experiment. See how other builders have used the space next to the keyboard.",
+        "cards": [
+          {
+            "title": "LED matrix",
+            "body": "Display a custom pattern beside your keys.",
+            "media": {
+              "image": "/stories/laptop16/matrix.avif",
+              "alt": "A backlit keyboard with LED modules",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          {
+            "title": "E-ink",
+            "body": "Put a custom display within reach.",
+            "media": {
+              "image": "/stories/laptop16/ink.avif",
+              "alt": "An e-ink display beside the keyboard",
+              "width": 1280,
+              "height": 1280
+            }
+          },
+          {
+            "title": "Printed parts",
+            "body": "Choose a spacer color or print one of your own.",
+            "media": {
+              "image": "/stories/laptop16/print.avif",
+              "alt": "A pink custom spacer",
+              "width": 1280,
+              "height": 1600
+            }
+          }
+        ],
+        "format": "gallery"
+      },
+      {
+        "title": "The choice is yours",
+        "body": "",
+        "cards": [
+          {
+            "title": "DIY Edition",
+            "body": "Pick your own storage and operating system. Follow the setup guide to finish the assembly at home.",
+            "media": {
+              "image": "/stories/laptop16/diy.avif",
+              "alt": "Preparing a DIY Edition for assembly",
+              "width": 1280,
+              "height": 1600
+            },
+            "action": "Configure DIY Edition",
+            "href": "/configure/laptop16?product=laptop16-diy-amd-ai300"
+          },
+          {
+            "title": "Pre-built",
+            "body": "Get a complete system with an operating system installed. Choose your configuration and start using it right out of the box.",
+            "media": {
+              "image": "/stories/laptop16/pre-built.avif",
+              "alt": "Assembled Framework Laptop 16",
+              "width": 1280,
+              "height": 1600
+            },
+            "action": "Configure pre-built",
+            "href": "/configure/laptop16?product=laptop16-amd-ai300"
+          }
+        ],
+        "format": "editions"
+      },
+      {
+        "title": "Planning a volume purchase?",
+        "body": "Compare hardware for your development, design or engineering team.",
+        "media": {
+          "image": "/stories/laptop16/fleet.avif",
+          "alt": "Silver Laptop 16 systems",
+          "width": 1280,
+          "height": 512,
+          "mobile": "/stories/laptop16/fleet-mobile.avif"
+        },
+        "action": "Framework for Business",
+        "href": "/framework-for-business"
+      },
+      {
+        "title": "Upgrade, customize, and repair",
+        "body": "Find an input module or an Expansion Card for your Laptop 16.",
+        "media": {
+          "image": "/stories/laptop16/parts.jpg",
+          "alt": "Input modules, spacers and keyboard",
+          "width": 1998,
+          "height": 666,
+          "video": "/stories/laptop16/parts.mp4"
+        },
+        "action": "Shop compatible parts",
+        "href": "/marketplace?compatibility=laptop16"
+      }
+    ]
+  },
+  {
+    "slug": "laptop12",
+    "features": [
+      {
+        "title": "It’s a real computer",
+        "body": "Use a full desktop operating system and your regular apps. Replace memory and storage independently of the processor.",
+        "action": "See specs",
+        "href": "/laptop12?tab=specs",
+        "cards": [
+          {
+            "title": "Processor",
+            "body": "Choose between Intel® Core™ Series 3 and 13th Gen Intel® Core™.",
+            "media": {
+              "image": "/stories/laptop12/chip.avif",
+              "alt": "Intel processor on a green mainboard",
+              "width": 1440,
+              "height": 1440
+            }
+          },
+          {
+            "title": "Touchscreen",
+            "body": "Write and draw on a 12.2-inch touchscreen.",
+            "media": {
+              "image": "/stories/laptop12/tent.avif",
+              "alt": "Lavender Laptop 12 in tent mode",
+              "width": 1440,
+              "height": 1440
+            }
+          },
+          {
+            "title": "Storage and memory",
+            "body": "Open the input cover to reach the SSD and memory module.",
+            "media": {
+              "image": "/stories/laptop12/memory.avif",
+              "alt": "Inside the Laptop 12",
+              "width": 1440,
+              "height": 1440
+            }
+          }
+        ]
+      },
+      {
+        "title": "Linux on Laptop 12",
+        "body": "Pick a distribution and check the kernel for your processor. Fold the screen back to try touch and pen input in tablet mode.",
+        "media": {
+          "image": "/models/laptop12/feature.avif",
+          "alt": "A Linux desktop running on a Sage Laptop 12",
+          "width": 2720,
+          "height": 2040
+        },
+        "action": "Explore Linux",
+        "href": "/laptop12?tab=linux",
+        "format": "split"
+      },
+      {
+        "title": "Our easiest-to-repair computer yet",
+        "body": "Lift the input cover to reach the mainboard and battery. Scan a part label or choose your model in the repair guide.",
+        "media": {
+          "image": "/stories/laptop12/repair-guide.svg",
+          "alt": "Illustrated view of replaceable Laptop 12 components",
+          "width": 1959,
+          "height": 1635
+        },
+        "action": "Browse guides",
+        "href": "/guides?model=laptop12"
+      },
+      {
+        "title": "Hard to break",
+        "body": "A soft outer layer wraps around a reinforced frame. Framework tested the case, buttons and screen for everyday wear.",
+        "cards": [
+          {
+            "title": "48 inches",
+            "body": "Test drop onto plywood"
+          },
+          {
+            "title": "20,000",
+            "body": "Power button presses"
+          },
+          {
+            "title": "1 million",
+            "body": "Touchscreen taps"
+          }
+        ],
+        "format": "numbers"
+      },
+      {
+        "title": "One laptop, every angle",
+        "body": "Fold the screen back to take notes with a stylus. Stand it in a tent to watch a film or turn it back into a laptop at your desk.",
+        "media": {
+          "image": "/stories/laptop12/hinge.jpg",
+          "alt": "A convertible screen rotating on its 360-degree hinge",
+          "width": 2000,
+          "height": 2000,
+          "video": "/models/laptop12/feature.mp4"
+        },
+        "action": "Explore the stylus",
+        "href": "/products/laptop12-stylus",
+        "format": "reverse"
+      },
+      {
+        "title": "Five colors, all portable",
+        "body": "Pick a color now and change individual parts later.",
+        "media": {
+          "image": "/models/laptop12/upgrade.avif",
+          "alt": "Five cases in lavender, gray, black, sage and pink",
+          "width": 2720,
+          "height": 1240
+        },
+        "cards": [
+          {
+            "title": "287mm",
+            "body": "Width"
+          },
+          {
+            "title": "213.88mm",
+            "body": "Depth"
+          },
+          {
+            "title": "18.45mm",
+            "body": "Thickness"
+          },
+          {
+            "title": "1.3kg",
+            "body": "Weight"
+          }
+        ],
+        "format": "numbers"
+      },
+      {
+        "title": "Pick your ports",
+        "body": "Slide a card into a slot on either side. Move a port to the other side or swap in a different one when you need it.",
+        "media": {
+          "image": "/stories/laptop12/ports.jpg",
+          "alt": "Choosing ports on either side of Laptop 12",
+          "width": 1600,
+          "height": 1600,
+          "video": "/stories/laptop12/ports.mp4"
+        },
+        "format": "ports"
+      },
+      {
+        "title": "Everyday details",
+        "body": "",
+        "cards": [
+          {
+            "title": "Privacy",
+            "body": "Disconnect the camera and microphone with physical switches.",
+            "media": {
+              "image": "/stories/laptop12/privacy.jpg",
+              "alt": "Top edge of the display with privacy switches",
+              "width": 1200,
+              "height": 1200,
+              "video": "/stories/laptop12/privacy.mp4"
+            }
+          },
+          {
+            "title": "Keyboard",
+            "body": "Choose a backlit keyboard for working in low light.",
+            "media": {
+              "image": "/stories/laptop12/keys.avif",
+              "alt": "Typing on a gray keyboard",
+              "width": 1280,
+              "height": 1280
+            }
+          },
+          {
+            "title": "Fingerprint reader",
+            "body": "The optional reader sits in the power button.",
+            "media": {
+              "image": "/stories/laptop12/reader.avif",
+              "alt": "A finger resting on the power button",
+              "width": 1280,
+              "height": 1280
+            }
+          }
+        ]
+      },
+      {
+        "title": "The choice is yours",
+        "body": "",
+        "cards": [
+          {
+            "title": "DIY Edition",
+            "body": "Pick your own storage and operating system. Follow the setup guide to finish the assembly at home.",
+            "media": {
+              "image": "/stories/laptop12/diy.avif",
+              "alt": "Preparing a DIY Edition for assembly",
+              "width": 1280,
+              "height": 1422
+            },
+            "action": "Configure DIY Edition",
+            "href": "/configure/laptop12?product=laptop12-diy-intel-series3"
+          },
+          {
+            "title": "Pre-built",
+            "body": "Get a complete system with an operating system installed. Choose your configuration and start using it right out of the box.",
+            "media": {
+              "image": "/stories/laptop12/pre-built.avif",
+              "alt": "Assembled Framework Laptop 12",
+              "width": 1280,
+              "height": 1422
+            },
+            "action": "Configure pre-built",
+            "href": "/configure/laptop12?product=laptop12-intel-series3"
+          }
+        ],
+        "format": "editions"
+      },
+      {
+        "title": "Planning a volume purchase?",
+        "body": "Explore systems for a classroom or a team.",
+        "media": {
+          "image": "/stories/laptop12/fleet.jpg",
+          "alt": "Laptop 12 systems in five different colors",
+          "width": 2000,
+          "height": 500,
+          "video": "/stories/laptop12/fleet.mp4"
+        },
+        "action": "Framework for Business",
+        "href": "/framework-for-business"
+      },
+      {
+        "title": "Upgrade, customize, and repair",
+        "body": "Find replacement parts and accessories that fit your laptop. Check compatibility before placing your order.",
+        "media": {
+          "image": "/stories/laptop12/repair.avif",
+          "alt": "Replaceable parts and accessories laid out on a table",
+          "width": 1280,
+          "height": 720
+        },
+        "action": "Shop compatible parts",
+        "href": "/marketplace?compatibility=laptop12",
+        "format": "split"
+      }
+    ]
+  },
+  {
+    "slug": "laptop13",
+    "features": [
+      {
+        "title": "A 13.5-inch notebook you can rebuild",
+        "body": "",
+        "action": "Browse guides",
+        "href": "/guides?model=laptop13",
+        "cards": [
+          {
+            "title": "Customize",
+            "body": "Pick the connections that work with your setup.",
+            "media": {
+              "image": "/stories/laptop13/customize.avif",
+              "alt": "Choosing Expansion Cards",
+              "width": 1440,
+              "height": 1440
+            }
+          },
+          {
+            "title": "Upgrade",
+            "body": "Swap in a compatible mainboard and keep your screen and keyboard.",
+            "media": {
+              "image": "/stories/laptop13/upgrade.avif",
+              "alt": "An owner replacing the mainboard",
+              "width": 1440,
+              "height": 1440
+            }
+          },
+          {
+            "title": "Repair",
+            "body": "Fit a replacement screen with a screwdriver and a step-by-step guide.",
+            "media": {
+              "image": "/stories/laptop13/display.avif",
+              "alt": "A replacement display above the chassis",
+              "width": 1440,
+              "height": 1440
+            }
+          }
+        ]
+      },
+      {
+        "title": "Storage and memory",
+        "body": "Use a standard M.2 SSD for up to 8TB of storage. The latest boards have two slots for up to 96GB of DDR5 memory.",
+        "media": {
+          "image": "/models/laptop13/feature.avif",
+          "alt": "The SSD and memory slots under the input cover",
+          "width": 2720,
+          "height": 1530
+        },
+        "action": "Shop storage and memory",
+        "href": "/marketplace/memory-storage"
+      },
+      {
+        "title": "Pick your ports",
+        "body": "Slide a card into a slot on either side. Move a port to the other side or swap in a different one when you need it.",
+        "media": {
+          "image": "/stories/laptop13/ports.jpg",
+          "alt": "Sliding in an Expansion Card and changing ports",
+          "width": 1920,
+          "height": 1080,
+          "video": "/models/laptop13/feature.mp4"
+        },
+        "format": "ports"
+      },
+      {
+        "title": "Designed for productivity.",
+        "body": "",
+        "cards": [
+          {
+            "title": "Battery",
+            "body": "Replace the battery when it wears out.",
+            "media": {
+              "image": "/stories/laptop13/battery.jpg",
+              "alt": "Animated battery level",
+              "width": 1440,
+              "height": 1440,
+              "video": "/stories/laptop13/battery.mp4"
+            }
+          },
+          {
+            "title": "Screen",
+            "body": "The 3:2 display fits more of a document on screen.",
+            "media": {
+              "image": "/stories/laptop13/screen.avif",
+              "alt": "The 3:2 display showing a landscape",
+              "width": 1280,
+              "height": 1280
+            }
+          },
+          {
+            "title": "Webcam",
+            "body": "Switch the camera on for a call and disconnect it afterward.",
+            "media": {
+              "image": "/stories/laptop13/webcam.jpg",
+              "alt": "Webcam field of view",
+              "width": 1320,
+              "height": 1320,
+              "video": "/stories/laptop13/webcam.mp4"
+            }
+          },
+          {
+            "title": "Keyboard",
+            "body": "The backlit keyboard has 1.5mm of travel.",
+            "media": {
+              "image": "/stories/laptop13/keys.jpg",
+              "alt": "A close view of the keyboard",
+              "width": 1920,
+              "height": 1920,
+              "video": "/stories/laptop13/keys.mp4"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Respects your privacy.",
+        "body": "",
+        "cards": [
+          {
+            "title": "Privacy switches",
+            "body": "Two physical switches control the camera and microphone separately.",
+            "media": {
+              "image": "/stories/laptop13/privacy.avif",
+              "alt": "A hand sliding a privacy switch",
+              "width": 1280,
+              "height": 1280
+            }
+          },
+          {
+            "title": "A clean install",
+            "body": "Choose your own operating system on the DIY Edition.",
+            "media": {
+              "image": "/stories/laptop13/software.jpg",
+              "alt": "Removing unwanted apps",
+              "width": 1440,
+              "height": 1440,
+              "video": "/stories/laptop13/software.mp4"
+            }
+          }
+        ]
+      },
+      {
+        "title": "A minimal and slim form factor.",
+        "body": "An aluminum enclosure built around swappable parts.",
+        "media": {
+          "image": "/stories/laptop13/chassis.avif",
+          "alt": "The aluminum body viewed from below",
+          "width": 1280,
+          "height": 720
+        },
+        "action": "See specs",
+        "href": "/laptop13?tab=specs",
+        "cards": [
+          {
+            "title": "296.63mm",
+            "body": "Width"
+          },
+          {
+            "title": "228.98mm",
+            "body": "Depth"
+          },
+          {
+            "title": "15.85mm",
+            "body": "Thickness"
+          },
+          {
+            "title": "1.3kg",
+            "body": "Weight"
+          }
+        ],
+        "format": "numbers"
+      },
+      {
+        "title": "The choice is yours",
+        "body": "",
+        "cards": [
+          {
+            "title": "Pre-built",
+            "body": "Get a complete system with an operating system installed. Choose your configuration and start using it right out of the box.",
+            "media": {
+              "image": "/stories/laptop13/pre-built.avif",
+              "alt": "Assembled Framework Laptop 13",
+              "width": 1280,
+              "height": 1422
+            },
+            "action": "Configure pre-built",
+            "href": "/configure/laptop13?product=laptop13-amd-ai300"
+          },
+          {
+            "title": "DIY Edition",
+            "body": "Pick your own storage and operating system. Follow the setup guide to finish the assembly at home.",
+            "media": {
+              "image": "/stories/laptop13/diy.avif",
+              "alt": "Preparing a DIY Edition for assembly",
+              "width": 1280,
+              "height": 1436
+            },
+            "action": "Configure DIY Edition",
+            "href": "/configure/laptop13?product=laptop13-diy-amd-ai300"
+          }
+        ],
+        "format": "editions"
+      },
+      {
+        "title": "Planning a volume purchase?",
+        "body": "Find the right model for your team.",
+        "media": {
+          "image": "/models/laptop13/upgrade.avif",
+          "alt": "Side view of three Laptop 13 systems",
+          "width": 1280,
+          "height": 512,
+          "mobile": "/stories/laptop13/fleet-mobile.avif"
+        },
+        "action": "Framework for Business",
+        "href": "/framework-for-business"
+      },
+      {
+        "title": "Upgrade, customize, and repair",
+        "body": "Find replacement parts and accessories that fit your laptop. Check compatibility before placing your order.",
+        "media": {
+          "image": "/stories/laptop13/repair.avif",
+          "alt": "Replaceable parts and accessories laid out on a table",
+          "width": 1280,
+          "height": 800
+        },
+        "action": "Shop compatible parts",
+        "href": "/marketplace?compatibility=laptop13",
+        "format": "split"
+      }
+    ]
+  },
+  {
+    "slug": "keyboard",
+    "features": [
+      {
+        "title": "Feels as good as your favorite laptop keyboard",
+        "body": "Type on laptop keys and move the pointer with the built-in glass touchpad. A rigid frame keeps both steady on your lap.",
+        "media": {
+          "image": "/models/keyboard/feature.avif",
+          "alt": "Using the keyboard and touchpad together",
+          "width": 2720,
+          "height": 1360
+        }
+      },
+      {
+        "title": "Works with (almost) everything you have",
+        "body": "Pair up to four wireless devices. Switch between Bluetooth and the USB-A Dongle, or keep typing over a USB-C cable as the battery charges.",
+        "media": {
+          "image": "/stories/keyboard/connections.avif",
+          "alt": "Keyboard with four wireless device shortcuts",
+          "width": 1280,
+          "height": 439
+        }
+      },
+      {
+        "title": "Built for where you use it",
+        "body": "",
+        "media": {
+          "image": "/stories/keyboard/couch.jpg",
+          "alt": "Controlling a media PC from the couch",
+          "width": 1920,
+          "height": 1280,
+          "video": "/models/keyboard/feature.mp4"
+        },
+        "cards": [
+          {
+            "title": "Living room",
+            "body": "Search a library, type a password or start a movie from the couch."
+          },
+          {
+            "title": "Workbench",
+            "body": "Connect to a mini PC or a Raspberry Pi with the USB-A Dongle."
+          },
+          {
+            "title": "Desk",
+            "body": "Switch between your laptop, tablet and desktop without moving cables."
+          },
+          {
+            "title": "Sim rig",
+            "body": "Use the touchpad to change settings from the driver’s seat."
+          }
+        ],
+        "format": "uses"
+      },
+      {
+        "title": "Sized for your setup",
+        "body": "A tapered front edge keeps the keys and touchpad within reach on a narrow shelf or lap tray.",
+        "media": {
+          "image": "/stories/keyboard/size.svg",
+          "alt": "Diagram showing keyboard and touchpad dimensions",
+          "width": 1035,
+          "height": 444
+        },
+        "action": "See specs",
+        "href": "/keyboard?tab=specs"
+      },
+      {
+        "title": "Made to last",
+        "body": "Access the battery and control board with a screwdriver. Charge with USB-C and replace the battery when it wears out.",
+        "media": {
+          "image": "/models/keyboard/upgrade.avif",
+          "alt": "A keyboard opened on a workbench",
+          "width": 1280,
+          "height": 849
+        },
+        "action": "Browse guides",
+        "href": "/guides?model=keyboard"
+      },
+      {
+        "title": "Made to be yours",
+        "body": "",
+        "cards": [
+          {
+            "title": "ZMK Firmware",
+            "body": "Remap a key or create a layer for shortcuts you use every day.",
+            "media": {
+              "image": "/stories/keyboard/firmware.svg",
+              "alt": "Pixel illustration of a keyboard",
+              "width": 668,
+              "height": 400
+            }
+          },
+          {
+            "title": "Control Board",
+            "body": "See how the replaceable controller connects to the keyboard and touchpad.",
+            "media": {
+              "image": "/stories/keyboard/controller.avif",
+              "alt": "The control board behind the keyboard",
+              "width": 1440,
+              "height": 1440
+            }
+          }
+        ]
+      },
+      {
+        "title": "USB-A Adapter Expansion Card",
+        "body": "Store the dongle flush with the side of your Framework computer. Check availability before adding the adapter to your order.",
+        "media": {
+          "image": "/stories/keyboard/adapter.avif",
+          "alt": "The USB-A dongle and adapter beside a keyboard",
+          "width": 1280,
+          "height": 1280
+        },
+        "action": "View adapter",
+        "href": "/products/framework-wireless-touchpad-keyboard-usb-a-adapter-expansion-card",
+        "format": "split"
+      },
+      {
+        "title": "Looking for a different language?",
+        "body": "The current edition uses a US English ANSI layout. Use the local contact form to try requesting another layout.",
+        "action": "Contact us",
+        "href": "/contact-us"
+      },
+      {
+        "title": "Meet the rest of the Framework lineup",
+        "body": "Find a laptop or desktop to pair with your keyboard.",
+        "media": {
+          "image": "/stories/keyboard/lineup.avif",
+          "alt": "Framework computers and Wireless Touchpad Keyboard",
+          "width": 1280,
+          "height": 640
+        },
+        "action": "Explore all models",
+        "href": "/models"
+      },
+      {
+        "title": "Make it yours",
+        "body": "Review the layout, quantity and pre-order details before adding the keyboard to your bag.",
+        "media": {
+          "image": "/stories/keyboard/chair.avif",
+          "alt": "Keyboard on a chair",
+          "width": 1280,
+          "height": 1919,
+          "mobile": "/stories/keyboard/chair-mobile.avif"
+        },
+        "action": "See pre-order options",
+        "href": "#keyboard-order",
+        "format": "reverse"
+      }
+    ]
+  }
+]

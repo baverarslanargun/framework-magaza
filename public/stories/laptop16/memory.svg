@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 713 181">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #f3744a;
+      }
+
+      .cls-1, .cls-2, .cls-3 {
+        stroke: #1f1f1f;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-4, .cls-3 {
+        fill: #1f1f1f;
+      }
+
+      .cls-2 {
+        fill: #565656;
+      }
+    </style>
+  </defs>
+  <g id="fw16_overview_memory-48gb">
+    <g>
+      <rect class="cls-1" x="1" y="100.5" width="20" height="60"/>
+      <rect class="cls-1" x="321" y="100.5" width="20" height="60"/>
+      <rect class="cls-1" x="301" y="100.5" width="20" height="60"/>
+      <rect class="cls-1" x="281" y="100.5" width="20" height="60"/>
+      <rect class="cls-1" x="381" y="100.5" width="20" height="60"/>
+      <rect class="cls-1" x="400" y="100.5" width="20" height="60"/>
+      <rect class="cls-1" x="361" y="100.5" width="20" height="60"/>
+      <rect class="cls-1" x="341" y="100.5" width="20" height="60"/>
+      <rect class="cls-1" x="261" y="100.5" width="20" height="60"/>
+      <rect class="cls-1" x="241" y="100.5" width="20" height="60"/>
+      <rect class="cls-1" x="221" y="100.5" width="20" height="60"/>
+      <rect class="cls-1" x="201" y="100.5" width="20" height="60"/>
+      <rect class="cls-1" x="161" y="100.5" width="20" height="60"/>
+      <rect class="cls-1" x="141" y="100.5" width="20" height="60"/>
+      <rect class="cls-1" x="121" y="100.5" width="20" height="60"/>
+      <rect class="cls-1" x="101" y="100.5" width="20" height="60"/>
+      <rect class="cls-1" x="81" y="100.5" width="20" height="60"/>
+      <rect class="cls-1" x="61" y="100.5" width="20" height="60"/>
+      <rect class="cls-1" x="41" y="100.5" width="20" height="60"/>
+      <rect class="cls-1" x="21" y="100.5" width="20" height="60"/>
+      <polygon class="cls-3" points="400 81.5 400 61.5 420 61.5 420 21.5 1 21.5 1 61.5 21 61.5 21 81.5 1 81.5 1 141.5 420 141.5 420 81.5 400 81.5"/>
+      <rect class="cls-2" x="82" y="41.5" width="40" height="40"/>
+      <rect class="cls-2" x="122" y="41.5" width="40" height="40"/>
+      <rect class="cls-2" x="82" y="81.5" width="40" height="40"/>
+      <rect class="cls-2" x="122" y="81.5" width="40" height="40"/>
+      <rect class="cls-2" x="262" y="41.5" width="40" height="40"/>
+      <rect class="cls-2" x="302" y="81.5" width="40" height="40"/>
+      <rect class="cls-2" x="302" y="41.5" width="40" height="40"/>
+      <rect class="cls-2" x="262" y="81.5" width="40" height="40"/>
+    </g>
+  </g>
+  <g id="Layer_6" data-name="Layer 6">
+    <path class="cls-4" d="M440.5,81v-20h20v20h-20ZM460.5,101v20h-20v-20h20ZM480.5,101h-20v-20h20v20ZM480.5,81v-20h20v20h-20ZM480.5,121v-20h20v20h-20Z"/>
+    <path class="cls-4" d="M520.5,61v-20h40v20h-40ZM580.5,121v20h-60v-40h20v20h40ZM560.5,81v20h-20v-20h20ZM580.5,81h-20v-20h20v20Z"/>
+  </g>
+</svg>
