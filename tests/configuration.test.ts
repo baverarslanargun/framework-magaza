@@ -1,4 +1,4 @@
-import { test } from 'node:test'
+import { test } from 'vitest'
 import assert from 'node:assert/strict'
 import { configurator } from '../server-api/configurator.ts'
 import { models } from '../server-api/models.ts'

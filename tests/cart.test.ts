@@ -1,9 +1,37 @@
-import test from 'node:test'
+import { afterEach, test, vi } from 'vitest'
 import assert from 'node:assert/strict'
 import { createPinia, setActivePinia } from 'pinia'
 import { products } from '../server-api/catalog.ts'
 import { useCartStore } from '../stores/cart.ts'
 import { mergeBag } from '../utils/bag.ts'
+
+afterEach(() => { vi.unstubAllGlobals() })
+
+test('bozuk yerel kayıttan sonra misafir yeniden sepete ekleyebilir', () => {
+  const setItem = vi.fn()
+  vi.stubGlobal('localStorage', { getItem: () => '{', setItem })
+  setActivePinia(createPinia())
+  const cart = useCartStore()
+  cart.loadGuest()
+  assert.equal(cart.count, 0)
+  cart.add(products[0], 1)
+  assert.equal(setItem.mock.lastCall?.[0], 'guest-bag')
+  assert.equal(JSON.parse(setItem.mock.lastCall?.[1])[0].sku, products[0].sku)
+})
+
+test('yazma hatası sepeti silmez ve yeniden kayıt yapılabilir', () => {
+  const setItem = vi.fn().mockImplementationOnce(() => { throw new Error('Dolu') })
+  vi.stubGlobal('localStorage', { getItem: () => '[]', setItem })
+  setActivePinia(createPinia())
+  const cart = useCartStore()
+  cart.loadGuest()
+  cart.add(products[0], 1)
+  assert.equal(cart.failed, true)
+  assert.equal(cart.count, 1)
+  cart.persist()
+  assert.equal(cart.failed, false)
+  assert.equal(setItem.mock.calls.length, 2)
+})
 
 test('oturum açarken misafir sepeti hesabın stok sınırını aşmıyor', () => {
   setActivePinia(createPinia())

@@ -1,4 +1,4 @@
-import { test } from 'node:test'
+import { beforeAll, afterAll, describe, test } from 'vitest'
 import assert from 'node:assert/strict'
 import { once } from 'node:events'
 import { existsSync } from 'node:fs'
@@ -47,16 +47,20 @@ test('ürün kodları, kategori ve görsel yolları tutarlı', () => {
   }
 })
 
-test('Express istekleri', async (t) => {
-  const server = app.listen(0, '127.0.0.1')
-  t.after(() => server.close())
-  await once(server, 'listening')
-  const address = server.address()
-  assert.ok(address && typeof address !== 'string')
-  const base = `http://127.0.0.1:${address.port}/api/`
+describe('Express istekleri', () => {
+  let server: ReturnType<typeof app.listen>
+  let base: string
+  beforeAll(async () => {
+    server = app.listen(0, '127.0.0.1')
+    await once(server, 'listening')
+    const address = server.address()
+    assert.ok(address && typeof address !== 'string')
+    base = `http://127.0.0.1:${address.port}/api/`
+  })
+  afterAll(() => { server.close() })
   const get = (path: string) => fetch(base + path, { headers: { Origin: 'http://localhost:3000' } })
 
-  await t.test('tüm katalog kaynakları okunuyor', async () => {
+  test('tüm katalog kaynakları okunuyor', async () => {
     const slug = 'laptop13pro-diy-intel-ultra-3'
     for (const path of [
       'health', 'banners', 'brands', 'brands/intel', 'categories', 'categories/parts',
@@ -71,7 +75,7 @@ test('Express istekleri', async (t) => {
     }
   })
 
-  await t.test('favorilerde stok kodlarının sırası korunuyor', async () => {
+  test('favorilerde stok kodlarının sırası korunuyor', async () => {
     const ids = [products[3].sku, products[0].sku]
     const response = await get('selection?sku=' + ids.join(','))
     const items: { sku: string }[] = await response.json()
@@ -79,7 +83,7 @@ test('Express istekleri', async (t) => {
   })
 
   for (const endpoint of ['products', 'search']) {
-    await t.test(endpoint + ' filtre, sıralama ve sayfalama', async () => {
+    test(endpoint + ' filtre, sıralama ve sayfalama', async () => {
       const url = endpoint + '?q=usb&category=expansion-cards&limit=3&sort=price-asc'
       const first: ProductList = await (await get(url)).json()
       const next: ProductList = await (await get(url + '&page=2')).json()
@@ -93,7 +97,7 @@ test('Express istekleri', async (t) => {
     })
   }
 
-  await t.test('USB-C araması USB-A kartlarını getirmiyor', async () => {
+  test('USB-C araması USB-A kartlarını getirmiyor', async () => {
     const data: ProductList = await (await get('search?q=usb-c&category=expansion-cards')).json()
     assert.ok(data.total > 0)
     assert.ok(data.items.every(item => item.title.includes('USB-C')))
@@ -101,7 +105,7 @@ test('Express istekleri', async (t) => {
     assert.ok(sorted.items[0].price > 0)
   })
 
-  await t.test('boş sonuç, hatalı sorgu ve eksik ürün ayrılıyor', async () => {
+  test('boş sonuç, hatalı sorgu ve eksik ürün ayrılıyor', async () => {
     assert.equal((await (await get('search?q=doesnotexist')).json()).total, 0)
     for (const query of ['page=0', 'min=30&max=20', 'limit=3000', 'sort=bad']) {
       assert.equal((await get('products?' + query)).status, 400)
