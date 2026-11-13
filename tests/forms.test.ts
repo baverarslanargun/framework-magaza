@@ -2,7 +2,7 @@ import { describe, expect, test } from 'vitest'
 import type { Address } from '../types/account'
 import { addressErrors } from '../utils/address'
 import { accountDestination, authMessage } from '../utils/authMessages'
-import { emailError, nameError, passwordError } from '../utils/validation'
+import { emailError, nameError, passwordError, paymentErrors } from '../utils/validation'
 import { formatPrice } from '../utils/price'
 
 describe('Hesap ve teslimat', () => {
@@ -41,6 +41,20 @@ describe('Hesap ve teslimat', () => {
   test('yanlış parola ve eksik kullanıcı aynı uyarıyı gösterir', () => {
     expect(authMessage({ code: 'auth/wrong-password' })).toBe(authMessage({ code: 'auth/user-not-found' }))
   })
+})
+
+test('ödeme seçimleri düzeltildikçe yalnızca eksik alanın uyarısı kalır', () => {
+  const form = { method: '', confirmed: false }
+  expect(paymentErrors(form).method).toBeTruthy()
+  form.method = 'decline'
+  expect(paymentErrors(form).method).toBe('')
+  expect(paymentErrors(form).confirmed).toBeTruthy()
+  form.confirmed = true
+  expect(paymentErrors(form)).toEqual({ method: '', confirmed: '' })
+  form.method = 'approve'
+  expect(paymentErrors(form)).toEqual({ method: '', confirmed: '' })
+  form.method = 'unknown'
+  expect(paymentErrors(form).method).toBeTruthy()
 })
 
 test('bölgeye göre fiyat yuvarlanır ve ödeme ekranında iki basamak gösterilir', () => {
