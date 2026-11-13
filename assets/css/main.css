@@ -72,7 +72,9 @@ p, h1, h2, h3, h4, a, button { overflow-wrap: anywhere; }
 .section { padding-block: 48px; }
 .store-form { width: min(100% - var(--gutter) * 2, 1134px); margin: 0 auto; padding-block: 64px; }
 .store-form > div { max-width: 448px; }
-@media (min-width: 768px) { .store-form { padding-block: 96px; } }
+@media (min-width: 768px) {
+  .store-form { width: min(1134px, (100% - 56px) * 5 / 6 - 24px); padding-block: 96px; }
+}
 .stack { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
 .row { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
 .muted { color: var(--quiet); }

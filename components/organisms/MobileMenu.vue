@@ -5,7 +5,7 @@ import { useAuthStore } from '~/stores/auth'
 
 const ui = useUiStore()
 const auth = useAuthStore()
-const { region } = useRegion()
+const { region, locationLink } = useRegion()
 const groups = [...productMenus, ...information]
 </script>
 
@@ -21,7 +21,9 @@ const groups = [...productMenus, ...information]
           <div class="submenu"><NavigationGroup :group="group" /></div>
         </details>
       </template>
-      <button class="item" @click="ui.open('region')">{{ region.flag }} {{ region.currency }}</button>
+      <NuxtLink class="item" :to="locationLink">
+        <img :src="region.flag" :alt="region.country" width="24" height="17"> {{ region.currency }}
+      </NuxtLink>
       <NuxtLink v-if="auth.signedIn" class="item" to="/account">My account</NuxtLink>
       <p v-else><NuxtLink class="btn dark" to="/login">Sign in</NuxtLink> or <NuxtLink to="/signup">Create account</NuxtLink></p>
     </nav>

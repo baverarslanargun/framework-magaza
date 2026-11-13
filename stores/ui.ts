@@ -1,12 +1,12 @@
 import { defineStore } from 'pinia'
-import type { Currency } from '~/types/region'
 
-type Panel = 'menu' | 'cart' | 'login' | 'region' | 'filters' | 'preview'
+type Panel = 'menu' | 'cart' | 'login' | 'filters' | 'preview'
 
 export const useUiStore = defineStore('ui', () => {
   const panel = ref<Panel | null>(null)
   const message = ref('')
-  const currency = ref<Currency>('EUR')
+  const country = ref('fr')
+  const language = ref('English')
   const previewSlug = ref('')
 
   function open(name: Panel) {
@@ -22,5 +22,5 @@ export const useUiStore = defineStore('ui', () => {
     open('preview')
   }
 
-  return { panel, message, currency, previewSlug, open, close, preview }
+  return { panel, message, country, language, previewSlug, open, close, preview }
 })

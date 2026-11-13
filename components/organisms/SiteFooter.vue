@@ -1,9 +1,7 @@
 <script setup lang="ts">
 import { companyLinks, shopLinks } from '~/data/navigation'
-import { useUiStore } from '~/stores/ui'
 
-const ui = useUiStore()
-const { region } = useRegion()
+const { region, locationLink } = useRegion()
 const socials = [
   ['X', 'https://x.com/FrameworkPuter'],
   ['YouTube', 'https://www.youtube.com/@FrameworkComputer'],
@@ -58,7 +56,9 @@ const socials = [
             <NuxtLink to="/privacy#cookies">Cookie Policy</NuxtLink>
           </div>
         </div>
-        <button class="row" @click="ui.open('region')">{{ region.flag }} {{ region.currency }}</button>
+        <NuxtLink class="country" :to="locationLink" :aria-label="region.currency + ', Change Location and Language settings'">
+          <img :src="region.flag" :alt="region.country" width="24" height="17"> {{ region.currency }}
+        </NuxtLink>
       </div>
       <p class="notice">Independent student project for a web programming course. Orders and payments are simulated.</p>
     </div>
@@ -66,16 +66,17 @@ const socials = [
 </template>
 
 <style scoped>
-footer { padding: 80px 0 48px; color: white; background: #101010; font-size: .875rem; }
+footer { padding: 80px 0 48px; color: white; background: #202020; font-size: 1rem; }
 nav { display: flex; justify-content: space-between; gap: 32px; }
-nav > div { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
+nav > div { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; min-width: 0; }
 h2 { font-size: 1rem; }
 a { text-decoration: none; }
 a:hover { text-decoration: underline; }
-.subscribe { max-width: min(384px, 30vw); }
+.subscribe { max-width: min(300px, 22vw); }
 .bottom { margin-top: 80px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .row { gap: 20px; margin-top: 10px; }
-button { min-height: 44px; }
+.country { display: inline-flex; gap: 8px; align-items: center; min-height: 44px; }
+.country img { height: 17px; object-fit: cover; }
 .notice { color: #bdbdbb; font-size: .8125rem; margin-top: 28px; }
 @media (max-width: 1023px) {
   nav { display: grid; grid-template-columns: repeat(2, 1fr); gap: 48px 24px; }
@@ -85,6 +86,5 @@ button { min-height: 44px; }
   footer { padding-block: 64px; }
   nav { grid-template-columns: 1fr; }
   .bottom, .row { flex-direction: column; align-items: start; gap: 12px; }
-  button.row { flex-direction: row; align-items: center; }
 }
 </style>

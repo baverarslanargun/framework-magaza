@@ -5,11 +5,10 @@ import { useCartStore } from '~/stores/cart'
 const auth = useAuthStore()
 const cart = useCartStore()
 const toast = useToast()
-const { regions, currency } = useRegion()
+const { change } = useRegion()
 
 onMounted(() => {
-  const saved = regions.find(item => item.currency === localStorage.getItem('region'))
-  if (saved) currency.value = saved.currency
+  change(localStorage.getItem('region') ?? 'fr', localStorage.getItem('language') ?? 'English')
   if (localStorage.getItem('signed-in')) {
     auth.restore().catch(error => {
       cart.loadGuest()

@@ -10,6 +10,7 @@ const ui = useUiStore()
 const toast = useToast()
 const local = useRuntimeConfig().public.firebaseMode === 'emulator'
 const { validate, errors } = useFormValidation<RegisterForm>()
+const formElement = ref<HTMLFormElement>()
 const form = ref<RegisterForm>({ email: '', password: '', name: '', repeat: '', newsletter: false })
 const busy = ref(false)
 const complete = ref(false)
@@ -51,7 +52,12 @@ async function googleLogin() {
 
 async function submit() {
   problem.value = ''
-  if (busy.value || !valid()) return
+  if (busy.value) return
+  if (!valid()) {
+    await nextTick()
+    formElement.value?.querySelector<HTMLInputElement>('input[aria-invalid="true"]')?.focus()
+    return
+  }
   busy.value = true
   try {
     if (props.mode === 'reset') {
@@ -82,7 +88,7 @@ async function submit() {
         <img src="/menu/google.svg" width="25" height="25" alt="">Continue with Google
       </button>
       <hr v-if="mode === 'login'">
-      <form novalidate @submit.prevent="submit">
+      <form ref="formElement" novalidate @submit.prevent="submit">
         <FormField v-if="registering" v-model="form.name" label="Full name" autocomplete="name" :error="errors.name" maxlength="80" required />
         <FormField v-model="form.email" label="Email" type="email" autocomplete="email" :error="errors.email" required />
         <FormField

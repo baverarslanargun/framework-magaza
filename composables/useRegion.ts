@@ -1,28 +1,29 @@
-import type { Currency, Region } from '~/types/region'
+import type { Currency } from '~/types/region'
 import { storeToRefs } from 'pinia'
 import { useUiStore } from '~/stores/ui'
 
-// Örnek fiyatlar avro cinsinden tutulur. Sunumda canlı kur servisi kullanılmaz.
-const regions: Region[] = [
-  { country: 'France', currency: 'EUR', rate: 1, flag: '🇫🇷' },
-  { country: 'Türkiye', currency: 'TRY', rate: 45, flag: '🇹🇷' },
-  { country: 'United States', currency: 'USD', rate: 1.1, flag: '🇺🇸' },
-]
-
 export function useRegion() {
-  const { currency } = storeToRefs(useUiStore())
-  const region = computed(() => regions.find(item => item.currency === currency.value) ?? regions[0])
+  const { country, language } = storeToRefs(useUiStore())
+  const region = computed(() => getLocation(country.value))
+  const currency = computed(() => region.value.currency)
+  const route = useRoute()
+  const locationLink = computed(() => ({
+    path: '/locale/edit',
+    query: route.path === '/' || route.path === '/locale/edit' ? {} : { from: route.fullPath },
+  }))
 
-  function change(code: Currency) {
-    currency.value = code
-    localStorage.setItem('region', code)
+  function change(code: string, preferred: string) {
+    country.value = getLocation(code).code
+    language.value = countryLanguages(country.value).includes(preferred) ? preferred : 'English'
+    localStorage.setItem('region', country.value)
+    localStorage.setItem('language', language.value)
   }
 
-  function orderRegion(code?: Currency): Region {
-    // İlk demo kaydındaki tutarlar zaten Türk lirası cinsinden.
-    if (!code) return { country: 'Türkiye', currency: 'TRY', rate: 1, flag: '🇹🇷' }
-    return regions.find(item => item.currency === code) ?? regions[0]
+  function orderRegion(code?: Currency) {
+    // Para birimi kaydedilmeyen ilk örnek sipariş zaten Türk lirası cinsinden.
+    if (!code) return { ...getLocation('tr'), rate: 1 }
+    return locations.find(item => item.currency === code) ?? getLocation('fr')
   }
 
-  return { regions, region, currency, change, orderRegion }
+  return { regions: locations, region, language, currency, locationLink, change, orderRegion }
 }
