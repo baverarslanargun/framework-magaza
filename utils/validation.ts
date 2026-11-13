@@ -11,6 +11,13 @@ export function passwordError(value: string) {
   return value.length < 6 ? 'Use at least 6 characters for your password.' : ''
 }
 
+export function newPasswordError(value: string) {
+  if (value.length < 8 || !/\d/.test(value) || !/[^\w\s]|_/.test(value)) {
+    return 'Use at least 8 characters, including a number and a symbol.'
+  }
+  return ''
+}
+
 export function nameError(value: string) {
   return value.trim().length < 2 ? 'Enter at least two characters for your name.' : ''
 }

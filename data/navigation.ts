@@ -1,8 +1,8 @@
 import type { MenuGroup, NavLink } from '~/types/navigation'
 
 export const shopLinks: NavLink[] = [
-  { title: 'View all', to: '/marketplace', image: '/menu/shop-0.png' },
-  { title: 'Outlet', to: '/campaigns/outlet', image: '/menu/shop-1.webp' },
+  { title: 'View All', to: '/marketplace', image: '/menu/shop-0.png' },
+  { title: 'Outlet', to: '/marketplace?campaign=outlet&status=available,coming-soon', image: '/menu/shop-1.webp' },
   { title: 'Framework Laptop', to: '/marketplace/laptops', image: '/menu/shop-2.png' },
   { title: 'Framework Desktop', to: '/marketplace/desktops', image: '/menu/shop-3.jpg' },
   { title: 'Mainboards', to: '/marketplace/mainboards', image: '/menu/shop-4.png' },
@@ -18,7 +18,7 @@ export const shopLinks: NavLink[] = [
 ]
 
 export const productMenus: MenuGroup[] = [
-  { title: 'Desktop', models: [{ slug: 'desktop', name: 'Framework Desktop' }] },
+  { title: 'Desktop', models: [{ slug: 'desktop', name: 'Desktop' }] },
   { title: 'Laptop 12', models: [{ slug: 'laptop12', name: 'Laptop 12' }] },
   {
     title: 'Laptop 13',
@@ -32,20 +32,35 @@ export const productMenus: MenuGroup[] = [
   { title: 'Shop all', links: shopLinks },
 ]
 
-export const supportLinks = [
-  { title: 'Support center', to: '/support' },
-  { title: 'Setup and repair guides', to: '/guides' },
-  { title: 'Linux on Framework', to: '/linux' },
+export const supportLinks: NavLink[] = [
+  { title: 'Framework Desktop', to: '/desktop-support' },
+  { title: 'Framework Laptop 12', to: '/laptop12-support' },
+  { title: 'Framework Laptop 13', to: '/laptop13-support' },
+  { title: 'Framework Laptop 16', to: '/laptop16-support' },
+  { title: 'Linux on the Framework Computer', to: '/linux' },
+  { title: 'Community Forum', to: 'https://community.frame.work' },
+  { title: 'Knowledge Base', to: 'https://knowledgebase.frame.work' },
   { title: 'Submit a support request', to: '/contact-us' },
-  { title: 'Returns and exchanges', to: '/returns' },
-  { title: 'Warranty', to: '/warranty' },
 ]
 
-export const companyLinks = [
-  { title: 'About', to: '/about' },
+export const aboutLinks: NavLink[] = [
+  { title: 'About Framework', to: '/about' },
   { title: 'Sustainability', to: '/sustainability' },
-  { title: 'Blog', to: '/blog' },
-  { title: 'Contact us', to: '/contact-us' },
-  { title: 'Accessibility', to: '/accessibility-statement' },
+  { title: 'Our Blog', to: '/blog' },
+  { title: "We're Hiring", to: 'https://jobs.frame.work' },
+]
+
+export const companyLinks: NavLink[] = [
+  { title: 'About Us', to: '/about' },
+  ...aboutLinks.slice(1),
+  { title: 'Contact Us', to: '/contact-us' },
+  { title: 'Accessibility Statement', to: '/accessibility-statement' },
+  { title: 'Your EU guarantee rights', to: '/your-europe-guarantee-rights' },
   { title: 'For Business', to: '/framework-for-business' },
+]
+
+export const information: MenuGroup[] = [
+  { title: 'Support', links: supportLinks },
+  { title: 'For Business' },
+  { title: 'About', links: aboutLinks },
 ]

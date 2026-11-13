@@ -1,7 +1,7 @@
 import { getApps, initializeApp } from 'firebase/app'
 import {
   connectAuthEmulator, createUserWithEmailAndPassword, getAuth, sendPasswordResetEmail,
-  signInWithEmailAndPassword, signOut,
+  GoogleAuthProvider, signInWithPopup, signInWithEmailAndPassword, signOut,
 } from 'firebase/auth'
 import {
   connectFirestoreEmulator, doc, getDoc, getFirestore, setDoc, writeBatch,
@@ -40,9 +40,9 @@ export function openFirebase(settings: FirebaseSettings) {
     return setDoc(reference(collection), { items })
   }
 
-  async function register(email: string, password: string, name: string) {
+  async function register(email: string, password: string, name: string, newsletter = false) {
     await createUserWithEmailAndPassword(auth, email, password)
-    await save('users', [{ name }])
+    await save('users', [{ name, newsletter }])
   }
 
   async function current() {
@@ -61,6 +61,9 @@ export function openFirebase(settings: FirebaseSettings) {
 
   return {
     current, read, save, register, placeOrder,
+    google: async () => {
+      await signInWithPopup(auth, new GoogleAuthProvider())
+    },
     login: async (email: string, password: string) => {
       await signInWithEmailAndPassword(auth, email, password)
     },

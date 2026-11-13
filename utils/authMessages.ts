@@ -1,6 +1,14 @@
 export function authMessage(error: unknown) {
   const code = (error as { code?: string }).code
   switch (code) {
+    case 'auth/popup-closed-by-user':
+    case 'auth/cancelled-popup-request':
+      return 'Google sign-in was cancelled. Try again or use your email.'
+    case 'auth/popup-blocked':
+      return 'Your browser blocked the window. Allow pop-ups or use your email.'
+    case 'auth/operation-not-allowed':
+    case 'auth/unauthorized-domain':
+      return 'Google sign-in is unavailable here. Use your email and password.'
     case 'auth/invalid-email':
       return 'Check the spelling of your email address.'
     case 'auth/weak-password':

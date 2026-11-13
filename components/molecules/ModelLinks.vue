@@ -15,7 +15,7 @@ defineProps<{ model: ModelLink }>()
       <NuxtLink :to="'/marketplace?compatibility=' + model.slug">Shop parts</NuxtLink>
       <NuxtLink :to="'/' + model.slug + '?tab=downloads-and-guides'">Downloads and guides</NuxtLink>
       <NuxtLink
-        class="btn"
+        class="action"
         :to="model.slug === 'keyboard' ? '/keyboard' : '/configure/' + model.slug"
       >
         {{ model.slug === 'keyboard' ? 'Shop now' : 'Configure now' }}
@@ -29,13 +29,16 @@ defineProps<{ model: ModelLink }>()
 .model-links img { position: absolute; top: 0; left: 0; width: 200px; aspect-ratio: 1; object-fit: cover; border-radius: 16px; }
 .links { display: grid; justify-items: start; gap: 12px; margin-top: 12px; }
 a { font-size: .875rem; text-decoration: none; }
-a:hover:not(.btn) { text-decoration: underline; }
+a:hover { text-decoration: underline; }
 .name { font-size: 1.25rem; font-weight: 600; }
-.btn { margin-top: 6px; font-size: 1rem; }
+.action { margin-top: 6px; font-size: 1rem; font-weight: 600; }
 @media (max-width: 1023px) {
   .model-links { padding: 0; }
   .model-links img { position: static; margin-bottom: 16px; }
   .links { gap: 0; }
+  .name { font-size: 1.125rem; }
+  .links a { font-size: 1rem; }
+  .action { margin: 0; }
   .links a { display: flex; align-items: center; min-height: 44px; }
 }
 </style>

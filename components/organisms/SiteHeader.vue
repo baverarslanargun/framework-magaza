@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { companyLinks, productMenus, supportLinks } from '~/data/navigation'
+import { information, productMenus } from '~/data/navigation'
 import type { MenuGroup } from '~/types/navigation'
 import { useUiStore } from '~/stores/ui'
 import { useCartStore } from '~/stores/cart'
@@ -9,20 +9,30 @@ const ui = useUiStore()
 const cart = useCartStore()
 const auth = useAuthStore()
 const route = useRoute()
-const information: MenuGroup[] = [
-  { title: 'Support', links: supportLinks },
-  { title: 'For Business' },
-  { title: 'About', links: companyLinks },
-]
 const active = ref('')
 const header = ref<HTMLElement>()
+function showAccount(event: PointerEvent) {
+  if (event.pointerType === 'mouse') active.value = 'profile'
+}
+
+function toggleAccount(event: MouseEvent) {
+  const closeOnClick = active.value === 'profile' && event.detail === 0
+  active.value = closeOnClick ? '' : 'profile'
+}
+
+function destination(group: MenuGroup) {
+  if (group.title === 'Shop all') return '/marketplace'
+  if (group.title === 'Laptop 13') return '/laptop13'
+  return '/' + (group.models?.[0]?.slug ?? group.title.toLowerCase())
+}
 
 function close() {
   active.value = ''
 }
 
 function escape() {
-  header.value?.querySelector<HTMLButtonElement>('[aria-expanded="true"]')?.focus()
+  const trigger = header.value?.querySelector<HTMLElement>('[aria-expanded="true"]')
+  trigger?.focus()
   close()
 }
 
@@ -35,13 +45,8 @@ function hover(event: PointerEvent, group: MenuGroup) {
   if (event.pointerType === 'mouse') active.value = group.title
 }
 
-function toggle(event: MouseEvent, title: string) {
-  const mouse = event instanceof PointerEvent && event.pointerType === 'mouse'
-  active.value = !mouse && active.value === title ? '' : title
-}
-
 async function openLinks(event: KeyboardEvent, title: string) {
-  const button = event.currentTarget as HTMLButtonElement
+  const button = event.currentTarget as HTMLElement
   active.value = title
   await nextTick()
   button.nextElementSibling?.querySelector('a')?.focus()
@@ -59,15 +64,15 @@ watch(() => route.fullPath, close)
         <div v-for="group in groups" :key="group.title" class="entry" @focusout="leave">
           <NuxtLink v-if="!group.models && !group.links" to="/framework-for-business" @mouseenter="close">{{ group.title }}</NuxtLink>
           <template v-else>
-            <button
-              type="button"
+            <NuxtLink
+              :to="destination(group)"
+              @focus="active = group.title"
               :aria-expanded="active === group.title"
               @pointerenter="hover($event, group)"
-              @click="toggle($event, group.title)"
               @keydown.down.prevent="openLinks($event, group.title)"
             >
               {{ group.title }}
-            </button>
+            </NuxtLink>
             <div v-if="active === group.title" class="dropdown" @click="($event.target as Element).closest('a') && close()">
               <div class="wrap"><NavigationGroup :group="group" /></div>
             </div>
@@ -76,17 +81,27 @@ watch(() => route.fullPath, close)
       </nav>
       <div class="tools" @mouseenter="close">
         <NuxtLink v-if="auth.signedIn" class="account" to="/account" aria-label="My account"><AppIcon name="account_circle" /></NuxtLink>
-        <button v-else class="account" aria-label="Sign in" @click="ui.open('login')"><AppIcon name="account_circle" /></button>
-        <button class="bag" :aria-label="'Shopping bag (' + cart.count + ')'" @click="ui.open('cart')">
-          <AppIcon name="shopping_bag" />
+        <div v-else class="profile" @pointerenter="showAccount" @mouseleave="close" @focusout="leave">
+          <button
+            class="account" aria-label="Account menu" aria-controls="profile-menu"
+            :aria-expanded="active === 'profile'" @click="toggleAccount"
+            @keydown.down.prevent="openLinks($event, 'profile')"
+          ><AppIcon name="account_circle" /></button>
+          <div v-show="active === 'profile'" id="profile-menu" class="account-menu" @click="close">
+            <NuxtLink class="btn" to="/login">Sign in</NuxtLink>
+            <p>Don't have an account?<br><NuxtLink to="/signup">Create your account</NuxtLink></p>
+          </div>
+        </div>
+        <NuxtLink class="bag" to="/cart" aria-label="View Cart and Checkout">
+          <AppIcon name="local_mall" />
           <span v-if="cart.count" class="count">{{ cart.count }}</span>
-        </button>
+        </NuxtLink>
         <RegionPicker />
       </div>
     </div>
     <MobileMenu v-if="ui.panel === 'menu'" />
   </header>
-  <div v-if="active" class="shade" @click="close" />
+  <div v-if="active && active !== 'profile'" class="shade" @click="close" />
 </template>
 
 <style scoped>
@@ -110,12 +125,23 @@ nav { display: flex; align-items: stretch; height: 100%; gap: 24px; }
 nav + nav { margin-left: auto; }
 .entry { display: flex; align-items: stretch; }
 .entry > a, .entry > button { display: flex; align-items: center; white-space: nowrap; text-decoration: none; }
-.entry > a:hover, .entry > button[aria-expanded="true"] { box-shadow: inset 0 -3px #ff7747; }
+.entry > a:hover, .entry > a[aria-expanded="true"] { box-shadow: inset 0 -3px #ff7747; }
 .tools {
   height: 100%; display: flex; align-items: center; gap: 0;
   border-left: 1px solid var(--line); padding-left: 32px;
 }
 .tools .account, .tools .bag { position: relative; display: grid; width: 40px; height: 40px; place-items: center; }
+.tools a { text-decoration: none; }
+.profile { height: 100%; display: flex; align-items: center; position: relative; }
+.account-menu {
+  background: #eaf4f5; color: var(--ink); width: 240px; padding: 28px 16px 48px;
+  position: absolute; top: 100%; left: 50%; transform: translateX(-50%);
+  text-align: center; box-shadow: 0 4px 8px #0002; font-size: .75rem; line-height: 16px;
+}
+.account-menu .btn { font-size: inherit; min-height: 32px; line-height: 16px; }
+.account-menu p { margin-top: 12px; font-weight: 400; }
+.account-menu p a { font-weight: 600; text-decoration: underline; }
+@media (max-width: 1279px) { .account-menu { left: auto; right: 0; transform: none; } }
 .count {
   position: absolute; top: 0; right: 0; display: grid; place-items: center;
   min-width: 18px; height: 18px; color: black; background: var(--orange);
@@ -132,7 +158,7 @@ nav + nav { margin-left: auto; }
 }
 @media (max-width: 1023px) {
   .bar { display: grid; grid-template-columns: 1fr auto 1fr; gap: 0; padding: 0 18px; }
-  nav, .tools .account, .shade { display: none; }
+  nav, .tools .account, .profile, .shade { display: none; }
   .bar .mobile { display: inline-grid; margin-left: -2px; }
   .logo { margin: 0; }
   .tools { justify-self: end; border: 0; padding: 0; }

@@ -2,8 +2,16 @@ import { describe, expect, test } from 'vitest'
 import type { Address } from '../types/account'
 import { addressErrors } from '../utils/address'
 import { accountDestination, authMessage } from '../utils/authMessages'
-import { emailError, nameError, passwordError, paymentErrors } from '../utils/validation'
+import { emailError, nameError, newPasswordError, passwordError, paymentErrors } from '../utils/validation'
 import { formatPrice } from '../utils/price'
+
+test('Kayıtta sayı ve simge gerekir, mevcut kısa parola ile giriş korunur', () => {
+  expect(newPasswordError('Giris12')).toBeTruthy()
+  expect(newPasswordError('Ornek123')).toBeTruthy()
+  expect(newPasswordError('Example!')).toBeTruthy()
+  expect(newPasswordError('Example1!')).toBe('')
+  expect(passwordError('ornek1')).toBe('')
+})
 
 describe('Hesap ve teslimat', () => {
   const valid: Address = {

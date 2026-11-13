@@ -41,8 +41,13 @@ export const useAuthStore = defineStore('auth', () => {
     await loadUser()
   }
 
+  async function google() {
+    await (await $firebase()).google()
+    await loadUser()
+  }
+
   async function register(form: RegisterForm) {
-    await (await $firebase()).register(form.email.trim(), form.password, form.name.trim())
+    await (await $firebase()).register(form.email.trim(), form.password, form.name.trim(), form.newsletter)
     await loadUser()
   }
 
@@ -53,7 +58,8 @@ export const useAuthStore = defineStore('auth', () => {
   async function rename(name: string) {
     if (!user.value) return
     const client = await $firebase()
-    await client.save('users', [{ name }])
+    const [profile] = await client.read('users')
+    await client.save('users', [{ ...profile, name }])
     user.value.name = name
   }
 
@@ -66,5 +72,5 @@ export const useAuthStore = defineStore('auth', () => {
     localStorage.removeItem('signed-in')
   }
 
-  return { user, ready, signedIn, restore, login, register, reset, rename, logout }
+  return { user, ready, signedIn, restore, login, google, register, reset, rename, logout }
 })

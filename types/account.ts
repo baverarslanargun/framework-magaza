@@ -56,7 +56,7 @@ export interface Order {
 }
 
 export interface Collections {
-  users: { name: string }
+  users: { name: string; newsletter?: boolean }
   addresses: Address
   carts: CartItem
   favorites: string

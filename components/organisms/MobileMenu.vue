@@ -1,43 +1,44 @@
 <script setup lang="ts">
-import { companyLinks, productMenus, supportLinks } from '~/data/navigation'
+import { information, productMenus } from '~/data/navigation'
 import { useUiStore } from '~/stores/ui'
+import { useAuthStore } from '~/stores/auth'
 
 const ui = useUiStore()
-const groups = [
-  ...productMenus,
-  { title: 'Support', links: supportLinks },
-  { title: 'About', links: companyLinks },
-]
+const auth = useAuthStore()
+const { region } = useRegion()
+const groups = [...productMenus, ...information]
 </script>
 
 <template>
   <PanelShell side="left" title="Menu" @close="ui.close">
     <nav aria-label="Mobile menu" @click="($event.target as Element).closest('a') && ui.close()">
-      <details v-for="group in groups" :key="group.title" name="menu">
-        <summary>{{ group.title }} <AppIcon name="keyboard_arrow_down" /></summary>
-        <div class="submenu"><NavigationGroup :group="group" /></div>
-      </details>
-      <NuxtLink to="/framework-for-business">For Business</NuxtLink>
-      <NuxtLink to="/account"><AppIcon name="account_circle" />My account</NuxtLink>
-      <button type="button" @click="ui.open('region')"><AppIcon name="language" />Choose region</button>
+      <template v-for="group in groups" :key="group.title">
+        <NuxtLink v-if="!group.models && !group.links" class="item" to="/framework-for-business">For Business</NuxtLink>
+        <details v-else>
+          <summary class="item">{{ group.models && group.title !== 'Keyboard' ? 'Framework ' : '' }}{{ group.title }}
+            <AppIcon name="keyboard_arrow_down" :size="20" />
+          </summary>
+          <div class="submenu"><NavigationGroup :group="group" /></div>
+        </details>
+      </template>
+      <button class="item" @click="ui.open('region')">{{ region.flag }} {{ region.currency }}</button>
+      <NuxtLink v-if="auth.signedIn" class="item" to="/account">My account</NuxtLink>
+      <p v-else><NuxtLink class="btn dark" to="/login">Sign in</NuxtLink> or <NuxtLink to="/signup">Create account</NuxtLink></p>
     </nav>
   </PanelShell>
 </template>
 
 <style scoped>
-summary, nav > a, button {
-  display: flex;
-  align-items: center;
-  font-size: 1.125rem;
-  font-weight: 500;
-  gap: 12px;
-  min-height: 56px;
-  text-decoration: none;
-  width: 100%;
-  border-bottom: 1px solid #dedede;
+nav { border-top: 1px solid #e3e3e3; }
+.item {
+  display: flex; align-items: center; font-weight: 500; gap: 12px;
+  min-height: 54px; text-decoration: none; width: 100%; border-bottom: 1px solid #e3e3e3;
 }
 summary { list-style: none; justify-content: space-between; }
 summary::-webkit-details-marker { display: none; }
 details[open] summary span { transform: rotate(180deg); }
-.submenu { padding: 18px 8px 26px; }
+.submenu { padding: 20px 8px 26px; }
+p { display: flex; flex-direction: column; align-items: flex-start; padding-top: 20px; }
+p a { font-weight: 600; text-decoration: none; }
+p .btn { margin-bottom: 12px; }
 </style>

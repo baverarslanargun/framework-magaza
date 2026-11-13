@@ -6,7 +6,7 @@ export default defineNuxtRouteMiddleware(async (to) => {
   try {
     await auth.restore()
   } catch {
-    return navigateTo({ path: '/sign-in', query: { next: to.fullPath, retry: '1' } })
+    return navigateTo({ path: '/login', query: { next: to.fullPath, retry: '1' } })
   }
-  if (!auth.signedIn) return navigateTo({ path: '/sign-in', query: { next: to.fullPath } })
+  if (!auth.signedIn) return navigateTo({ path: '/login', query: { next: to.fullPath } })
 })

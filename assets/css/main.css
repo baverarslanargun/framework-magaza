@@ -23,7 +23,7 @@
   --paper: #fafaf9;
   --wash: #f1f1f1;
   --line: #bdbdbb;
-  --orange: #ff7747;
+  --orange: #ff7447;
   --blue: #1168dd;
   --error: #ae2213;
   --nav-height: 48px;
@@ -70,6 +70,9 @@ p, h1, h2, h3, h4, a, button { overflow-wrap: anywhere; }
 }
 .wrap { width: min(100% - var(--gutter) * 2, 1360px); margin-inline: auto; }
 .section { padding-block: 48px; }
+.store-form { width: min(100% - var(--gutter) * 2, 1134px); margin: 0 auto; padding-block: 64px; }
+.store-form > div { max-width: 448px; }
+@media (min-width: 768px) { .store-form { padding-block: 96px; } }
 .stack { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
 .row { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
 .muted { color: var(--quiet); }

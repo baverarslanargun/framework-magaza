@@ -53,6 +53,10 @@ dialog.wide { width: min(880px, 100%); }
 .center.wide { width: min(880px, 100% - 32px); }
 .left { margin: 0 auto 0 0; }
 .right { margin: 0 0 0 auto; }
+.left { width: min(460px, 80vw); }
+.left .panel-top { justify-content: flex-start; padding: 12px 24px; }
+.left .panel-top h2 { position: absolute; clip-path: inset(50%); height: 1px; width: 1px; overflow: hidden; }
+.left .panel-body { padding: 16px 32px 32px; }
 .left, .right { height: 100dvh; }
 .sheet { display: flex; flex-direction: column; height: 100%; max-height: 100dvh; }
 .center .sheet { height: auto; max-height: min(92dvh, 100dvh - 32px); }

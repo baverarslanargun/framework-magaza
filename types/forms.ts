@@ -11,6 +11,7 @@ export interface ReviewForm {
 export interface RegisterForm extends LoginForm {
   name: string
   repeat: string
+  newsletter: boolean
 }
 
 export interface ContactForm {
