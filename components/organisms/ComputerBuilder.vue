@@ -24,7 +24,8 @@ const canAdd = computed(() => !editId.value ? available.value > 0 : !!editing.va
 const showInfo = ref(false)
 const panel = ref<'save' | 'compare' | undefined>(route.query.compare === '1' ? 'compare' : undefined)
 const topic = Object.keys(questionGroups).find(name => questionGroups[name].includes(Number(route.query.faq)))
-const help = ref(topic && props.data.help[topic] ? topic : '')
+const help = ref(topic ?? '')
+const questions = computed(() => version.value.questions?.[help.value] ?? props.data.help[help.value] ?? [])
 const details = ref(guides.find(item => item.ids.includes(Number(route.query.details))))
 const moduleGuide = computed(() => guides.find(item => build.value.choices['Input Modules']?.startsWith(item.match)))
 const custom = ['Bezel', 'Keyboard', 'Touchpad', 'Side Panel', 'Color', 'Tiles', 'Input Modules']
@@ -41,6 +42,11 @@ function showCard(slug: string) {
     name: card.title, image: card.images[0], ids: [], match: slug,
     description: 'This card fits one expansion slot on your ' + props.data.model.name + '. Select a quantity to add it to your system.',
   }
+}
+
+function chooseSystem(name: string) {
+  build.value.choices.System = name
+  panel.value = undefined
 }
 
 function select(version: Version) {
@@ -81,7 +87,7 @@ function add() {
       </button>
     </BuildBar>
     <main id="content" tabindex="-1">
-      <ConfigurationGallery :images="version.gallery" :title="data.model.name" />
+      <ConfigurationGallery :key="version.slug" :images="version.gallery" :title="data.model.name" />
       <div class="options">
         <h1>{{ data.model.name }}</h1>
         <p>{{ product.title }}</p>
@@ -99,7 +105,7 @@ function add() {
           <HardwarePicker
             v-for="group in section.groups" :key="version.slug + group.name"
             v-model="build.choices[group.name]" :group="group" :region="region"
-            :has-help="!!data.help[group.name]" @help="help = group.name"
+            :has-help="!!version.questions?.[group.name] || !!data.help[group.name]" @help="help = group.name"
           >
             <button v-if="group.name === 'Input Modules' && moduleGuide" class="link" aria-haspopup="dialog" @click="details = moduleGuide">
               <AppIcon name="info" :size="18" /> {{ moduleGuide.name }} details
@@ -115,11 +121,12 @@ function add() {
         </section>
       </div>
     </main>
-    <BuildOptions v-if="panel" :mode="panel" :build="build" :data="data" @close="panel = undefined" @restore="restore" @select="select" />
-    <PanelShell v-if="help" :title="help + ' FAQs'" wide @close="help = ''">
-      <QuestionList :items="data.help[help]" />
+    <BuildOptions v-if="panel" :mode="panel" :build="build" :data="data" @close="panel = undefined" @restore="restore" @select="select" @choose-system="chooseSystem" />
+    <PanelShell v-if="help" title="FAQs" class="questions" wide @close="help = ''">
+      <QuestionList :items="questions" />
+      <template #footer><AppButton @click="help = ''">Close</AppButton></template>
     </PanelShell>
-    <PanelShell v-if="details" :title="details.name" @close="details = undefined">
+    <PanelShell v-if="details" :title="details.name" class="guide" wide @close="details = undefined">
       <img class="guide-photo" :src="details.image" :alt="details.name">
       <p>{{ details.description }}</p>
     </PanelShell>
@@ -135,11 +142,12 @@ function add() {
 </template>
 
 <style scoped>
+.questions, .guide { --panel-width: 760px; }
 .options { width: min(100% - 40px, 512px); padding: 56px 0 80px; margin-inline: auto; }
 .options > p { margin: 4px 0 24px; }
 .guide-photo { width: 100%; height: min(32dvh, 300px); object-fit: contain; margin-bottom: 20px; }
 .links { justify-content: space-between; margin-block: 24px; }
-h1 { font-size: 1.5rem; }
+h1 { font-size: 1.5rem; line-height: 32px; }
 section:not(:first-child) { margin-top: 56px; }
 h2 { margin-bottom: 24px; font-size: 1.625rem; }
 .heading { justify-content: space-between; margin-bottom: 24px; }
@@ -153,9 +161,11 @@ ul { padding-left: 20px; }
 }
 @media (min-width: 1024px) {
   main { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .options { padding-block: 60px 100px; width: min(100% - 80px, 512px); }
-  h1 { font-size: 2.25rem; }
+  .options { padding-block: 64px 100px; width: min(100% - 80px, 512px); }
+  h1 { font-size: 2.25rem; line-height: 40px; }
   h2 { font-size: 1.875rem; }
+  section:not(:first-child) { margin-top: 68px; }
+  .links { margin-top: 32px; }
   .save { border: 0; border-radius: 0; font-size: 1rem; text-decoration: underline; text-underline-offset: 6px; }
   .save span:last-child { display: inline; white-space: pre; }
 }

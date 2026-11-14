@@ -2,10 +2,32 @@ import { test } from 'vitest'
 import assert from 'node:assert/strict'
 import { configurator } from '../server-api/configurator.ts'
 import { models } from '../server-api/models.ts'
+import { readData } from '../server-api/catalog.ts'
+import { questionGroups } from '../data/questionGroups.ts'
+import type { HelpItem } from '../types/configurator.ts'
 import { defaultBuild, priceBuild, startingVersion } from '../utils/configuration.ts'
 
 const pro = configurator(models.find(item => item.slug === 'laptop13pro')!)
 const intel = startingVersion(pro, 'laptop13pro-diy-intel-ultra-3')
+
+test('karşılaştırma sütunları ve SSS ilgili sistemle eşleşiyor', () => {
+  const versions = models.filter(m => m.slug !== 'keyboard').flatMap(m => configurator(m).versions)
+  const tables = versions.filter(v => v.comparison)
+  assert.equal(tables.length, 14)
+  const sections = readData<{ slug: string; id: number; items: HelpItem[] }>('frequent')
+  assert.equal(sections.length, 94)
+  for (const section of sections) {
+    const version = versions.find(v => v.slug === section.slug)!
+    const name = Object.keys(questionGroups).find(key => questionGroups[key].includes(section.id))!
+    assert.deepEqual(version.questions[name], section.items)
+  }
+  for (const v of tables) {
+    const table = v.comparison!
+    const options = v.groups.find(g => g.name === 'System')!.options
+    assert.deepEqual(table.options, options.map(option => option.label))
+    for (const row of table.rows) assert.equal(row.values.length, table.options.length)
+  }
+})
 
 test('her bilgisayarın başlangıç fiyatı ürün kartıyla eşleşiyor', () => {
   for (const model of models.filter(item => item.slug !== 'keyboard')) {

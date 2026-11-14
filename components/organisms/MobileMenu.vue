@@ -10,7 +10,7 @@ const groups = [...productMenus, ...information]
 </script>
 
 <template>
-  <PanelShell side="left" title="Menu" @close="ui.close">
+  <PanelShell class="mobile-nav" side="left" title="Menu" @close="ui.close">
     <nav aria-label="Mobile menu" @click="($event.target as Element).closest('a') && ui.close()">
       <template v-for="group in groups" :key="group.title">
         <NuxtLink v-if="!group.models && !group.links" class="item" to="/framework-for-business">For Business</NuxtLink>

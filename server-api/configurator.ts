@@ -1,8 +1,12 @@
 import type { ComputerModel } from '../types/model.ts'
-import type { Configurator, HardwareOptions, HelpTopic } from '../types/configurator.ts'
-import { products, readData } from './catalog.ts'
+import type { Configurator, HardwareOptions, HelpTopic, HelpItem, SystemComparison } from '../types/configurator.ts'
+import { products, readData, readRecord } from './catalog.ts'
 import { modelDetail } from './models.ts'
 
+import { questionGroups } from '../data/questionGroups.ts'
+
+const comparisons = readRecord<SystemComparison>('comparisons')
+const questions = readData<{ slug: string; id: number; items: HelpItem[] }>('frequent')
 const hardware = readData<HardwareOptions>('options')
 const topics = readData<HelpTopic>('help')
 const addOns = ['framework-laptop-sleeve', 'laptop12-stylus', 'framework-screwdriver', 'framework-wireless-touchpad-keyboard']
@@ -11,7 +15,12 @@ export function configurator(model: ComputerModel): Configurator {
   const versions = modelDetail(model).versions.map(({ slug, product, gallery }) => {
     const groups = hardware.find(item => item.slug === slug)?.groups
     if (!groups) throw new Error('Eksik sistem seçenekleri')
-    return { slug, product, gallery, groups }
+    const help: Record<string, HelpItem[]> = {}
+    for (const section of questions.filter(item => item.slug === slug)) {
+      const name = Object.keys(questionGroups).find(key => questionGroups[key].includes(section.id))
+      if (name) help[name] = section.items
+    }
+    return { slug, product, gallery, groups, comparison: comparisons[slug], questions: help }
   })
 
   const compatible = products.filter(item =>

@@ -11,7 +11,15 @@ export interface HardwareOptions {
   groups: OptionGroup[]
 }
 
+export interface SystemComparison {
+  title: string
+  options: string[]
+  rows: { label: string; values: string[] }[]
+}
+
 export interface Version extends HardwareOptions {
+  comparison?: SystemComparison
+  questions: Record<string, HelpItem[]>
   product: Product
   gallery: string[]
 }

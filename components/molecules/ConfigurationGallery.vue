@@ -42,17 +42,22 @@ watch(() => props.images, () => { current.value = 0 })
 </template>
 
 <style scoped>
-section { position: relative; display: grid; place-items: center; height: min(44vw, 325px); touch-action: pan-y; }
+section { position: relative; display: grid; place-items: center; height: min(44vw, 325px); touch-action: pan-y; background: white; overflow: hidden; }
 img { height: 100%; width: 100%; position: absolute; object-fit: contain; }
 .prev, .next { position: absolute; display: grid; place-items: center; border-radius: 50%; height: 40px; width: 40px; background: rgb(255 255 255 / 70%); }
 .prev { left: 4px; }
+@media (max-width: 767px) {
+  section { height: 38vw; }
+  img { top: -12vw; height: 50vw; }
+  .prev, .next { top: 8vw; }
+}
 .next { right: 4px; }
 div { display: none; }
 @media (min-width: 1024px) {
   section { position: sticky; top: var(--bar); height: calc(100dvh - var(--bar)); overflow: hidden; background: var(--wash); }
   img { object-fit: cover; }
-  div { position: absolute; bottom: 40px; display: flex; padding: 0 8px; border-radius: 24px; background: var(--paper); }
-  .dots button { width: 27px; height: 40px; display: grid; place-items: center; }
+  div { position: absolute; bottom: 16px; display: flex; padding: 0 8px; border-radius: 24px; background: var(--paper); }
+  .dots button { width: 30px; height: 40px; display: grid; place-items: center; }
   .dots button::after { content: ''; width: 8px; height: 8px; border-radius: 50%; border: 1px solid #555; }
   .dots button[aria-pressed=true]::after { background: black; }
   .prev:hover, .next:hover { background: white; }

@@ -52,7 +52,7 @@ function processor(item: Version) {
 </template>
 
 <style scoped>
-.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px; }
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .pair > * { background: white; border-radius: 8px; border: 1px solid #bbb; padding: 17px; display: flex; flex-direction: column; justify-content: flex-start; text-decoration: none; }
 .family a { font-weight: 600; }
 .pair:not(.systems) > :first-child { border-radius: 8px 0 0 8px; }
@@ -60,11 +60,17 @@ function processor(item: Version) {
 .pair > :is([aria-pressed=true], .active) { box-shadow: inset 0 0 0 2px var(--blue); border-color: var(--blue); background: var(--paper); }
 .pair > :hover { border-color: var(--blue); }
 .systems { gap: 8px; }
-.systems button { padding: 10px 8px 18px; text-align: center; align-items: center; gap: 8px; }
+.systems button { min-height: 252px; padding: 10px 8px 18px; text-align: center; align-items: center; gap: 8px; }
 .systems img { height: 100px; object-fit: cover; }
 .systems :deep(.preorder) { background: #426866; color: white; }
 .systems strong + span { font-size: .75rem; }
 @media (max-width: 767px) {
+  .systems {
+    grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: min(252px, 86%);
+    overflow-x: auto; overscroll-behavior-inline: contain; scroll-snap-type: x mandatory;
+    padding-block: 2px 8px;
+  }
+  .systems button { scroll-snap-align: start; }
   .family { grid-template-columns: auto; gap: 0; }
   .pair.family > :first-child { border-radius: 8px 8px 0 0; }
   .pair.family > :last-child { border-radius: 0 0 8px 8px; }

@@ -50,6 +50,7 @@ strong { display: flex; align-items: center; gap: 6px; font-size: 1.5rem; line-h
   .summary { display: contents; }
   .summary > button:not(.btn), .batch { margin-right: 32px; }
   .summary > .btn { order: 2; }
+  .batch { margin-right: clamp(40px, 5.5vw, 100px); }
   .close { order: 3; }
 }
 @media (max-width: 1200px) { strong { font-size: 1.125rem; } .batch { display: none; } }
@@ -66,9 +67,10 @@ strong { display: flex; align-items: center; gap: 6px; font-size: 1.5rem; line-h
   .summary .long { display: none; }
   .summary .short { display: inline; }
   strong { font-size: .875rem; }
-  strong :deep(.icon) { display: none; }
+  strong :deep(.icon) { font-size: 14px !important; }
 }
-@media (max-width: 360px) {
+@media (max-width: 380px) {
+  strong :deep(.icon) { display: none; }
   .summary { flex-wrap: wrap; }
   .summary > .btn { flex-basis: 100%; max-width: none; }
   header > a:first-child { width: 120px; }

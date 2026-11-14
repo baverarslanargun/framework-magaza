@@ -1,0 +1,1754 @@
+[
+  {
+    "id": 346,
+    "slug": "desktop-amd-aimax400",
+    "items": [
+      {
+        "question": "What is LPDDR5X?",
+        "answer": "LPDDR5x is a memory standard that enables high memory bandwidth with low power consumption. AMD's Ryzen™ AI Max 300 Series processors use LPDDR5x memory to enable 256GB/s of throughput. One limitation of this memory with Ryzen™ AI Max 300 Series though is that it must be soldered, which makes it non-upgradeable."
+      },
+      {
+        "question": "Which system should I choose?",
+        "answer": "For moderate workloads and gaming, choose Max 385 - 32GB. For more demanding tasks, choose Max+ 395 - 64GB, which offers better graphics and multi-threaded CPU performance along with more memory to run AI workloads. If you are planning to run larger AI workloads like 100B+ parameter open weights models, we recommend Max+ 395 - 128GB. If you need to run even larger models or want more memory for context length and caching, choose Max+ PRO 495 - 192GB."
+      }
+    ]
+  },
+  {
+    "id": 347,
+    "slug": "desktop-amd-aimax400",
+    "items": [
+      {
+        "question": "Can I use the AC cable from the Framework Laptop 13 or 16?",
+        "answer": "Framework Laptop 13 and Framework Laptop 16 have IEC C5 AC cables. You need a IEC C13 AC cable for this product."
+      },
+      {
+        "question": "Can I use my own AC cable?",
+        "answer": "Yes, you can use any IEC C13 AC power cable."
+      }
+    ]
+  },
+  {
+    "id": 348,
+    "slug": "desktop-amd-aimax400",
+    "items": [
+      {
+        "question": "What is the slot compatibility for the Ethernet Expansion Card?",
+        "answer": "Ethernet Expansion Cards will work in any Expansion Card slot, but speeds will depend on the Ethernet Expansion Card you use and which slot you connect it to.You can check which USB speeds the Expansion Card slots on your Framework product support in this article."
+      },
+      {
+        "question": "What are the dedicated ports for Framework Desktop?",
+        "answer": "Framework Desktop has these ports in the back:1x HDMI - HDMI 2.1 with CEC support2x DisplayPort - DP 2.1 up to 10G2x USB-C - USB41x RJ45 - 5Gbit Ethernet2x USB-A - USB 3.21x 3.5mm Combo"
+      },
+      {
+        "question": "What is an Expansion Card?",
+        "answer": "Framework Expansion Cards allow you to customize the front ports and functionality of the Framework Desktop. You can select the ones you want at order time and change them whenever you’d like. The Framework Desktop supports two Expansion Cards. Expansion Cards are hot swappable; simply unlatch, slide, and click them into your Framework Desktop with no tools needed."
+      },
+      {
+        "question": "Which Expansion Cards can I use with the Framework Desktop?",
+        "answer": "Framework Desktop Expansion Card slots support all available Expansion Cards, except HDMI and DisplayPort. You can use the Ethernet Expansion Card and the Audio Expansion Card but we have dedicated ports in the back for those as well. If you're unsure, we suggest utilizing the front slots for additional USB-C and USB-A Expansion Cards."
+      },
+      {
+        "question": "Will you be adding additional Expansion Card types?",
+        "answer": "Yes! We'll be adding new Expansion Cards over time, and we've also opened up the design to enable third parties and community members to create their own versions. We'll be making these available in the Framework Marketplace over time."
+      }
+    ]
+  },
+  {
+    "id": 161,
+    "slug": "desktop-diy-amd-aimax300",
+    "items": [
+      {
+        "question": "Can I use a different Operating System?",
+        "answer": "Framework Desktop is compatible with Windows 11. You can also load your own operating system, like a Linux distribution."
+      },
+      {
+        "question": "Which Linux Distros are supported?",
+        "answer": "Ubuntu, Fedora, and Bazzite work out of the box. Arch Linux and NixOS are community supported. You can learn more from our Linux on the Framework Desktop page."
+      }
+    ]
+  },
+  {
+    "id": 162,
+    "slug": "desktop-diy-amd-aimax300",
+    "items": [
+      {
+        "question": "What are these tiles?",
+        "answer": "Framework Desktop has a front panel where you can decorate with resin tiles. You can get the tile packs and individual tiles with logos to decorate the front panel of your Framework Desktop. You can also 3D print your own tiles."
+      },
+      {
+        "question": "Are there going to be more tiles in the Marketplace in the future?",
+        "answer": "We are planning to bring more tiles to the Marketplace in the future."
+      }
+    ]
+  },
+  {
+    "id": 163,
+    "slug": "desktop-diy-amd-aimax300",
+    "items": [
+      {
+        "question": "What is an APU?",
+        "answer": "An APU (Accelerated Processing Unit) is a processor that integrates a CPU (Central Processing Unit), a GPU (Graphics Processing Unit), and an NPU (Neural Processing Unit) in a single package."
+      },
+      {
+        "question": "Can I upgrade the memory?",
+        "answer": "Memory is soldered to the Mainboard in these models, which makes it impossible to upgrade it afterwards. Soldered memory is a limitation of the Ryzen™ AI Max platform, but it brings substantially increased memory throughput for higher gaming and AI performance."
+      },
+      {
+        "question": "What is LPDDR5X?",
+        "answer": "LPDDR5x is a memory standard that enables high memory bandwidth with low power consumption. AMD's Ryzen™ AI Max 300 Series processors use LPDDR5x memory to enable 256GB/s of throughput. One limitation of this memory with Ryzen™ AI Max 300 Series though is that it must be soldered, which makes it non-upgradeable."
+      },
+      {
+        "question": "Which system should I choose?",
+        "answer": "For moderate workloads and gaming, choose Max 385 - 32GB. For more demanding tasks, choose Max+ 395 - 64GB, which offers better graphics and multi-threaded CPU performance along with more memory to run AI workloads. If you are planning to run larger AI workloads like 100B+ parameter open weights models, we recommend Max+ 395 - 128GB. If you need to run even larger models or want more memory for context length and caching, choose Max+ PRO 495 - 192GB."
+      }
+    ]
+  },
+  {
+    "id": 164,
+    "slug": "desktop-diy-amd-aimax300",
+    "items": [
+      {
+        "question": "How much storage is right for me?",
+        "answer": "The amount of storage space you need depends on your use case, but 1TB is the most popular selection. If you ever need more space in the future, you can add a secondary storage drive or upgrade your primary storage drive."
+      },
+      {
+        "question": "What storage drives are compatible?",
+        "answer": "You can use M.2 2280-sized NVMe SSDs. We have drives from 250GB up to 8TB available in the Framework Marketplace. Either single-sided or double-sided 2280 SSDs can fit."
+      },
+      {
+        "question": "What's the difference between all the different SSDs (SN7100, SN850X, etc)?",
+        "answer": "SN850X is Western Digital's top-end SSD, using NVMe Gen4 to support an incredible 7,300MB/s maximum read throughput. SN7100 is a DRAM-less SSD that uses NVMe Gen4 for up to 4,000MB/s with great power efficiency. SN8000S is an OEM (non-retail) drive similar in capability to SN850X."
+      },
+      {
+        "question": "Do I need to pick both primary and secondary storage?",
+        "answer": "Your Framework Desktop can operate with a single storage drive. This can be inserted into either location. If you want more storage, you can add a secondary drive."
+      }
+    ]
+  },
+  {
+    "id": 165,
+    "slug": "desktop-diy-amd-aimax300",
+    "items": [
+      {
+        "question": "What is an Expansion Card?",
+        "answer": "Framework Expansion Cards allow you to customize the front ports and functionality of the Framework Desktop. You can select the ones you want at order time and change them whenever you’d like. The Framework Desktop supports two Expansion Cards. Expansion Cards are hot swappable; simply unlatch, slide, and click them into your Framework Desktop with no tools needed."
+      },
+      {
+        "question": "What are the dedicated ports for Framework Desktop?",
+        "answer": "Framework Desktop has these ports in the back:1x HDMI - HDMI 2.1 with CEC support2x DisplayPort - DP 2.1 up to 10G2x USB-C - USB41x RJ45 - 5Gbit Ethernet2x USB-A - USB 3.21x 3.5mm Combo"
+      },
+      {
+        "question": "Which Expansion Cards can I use with the Framework Desktop?",
+        "answer": "Framework Desktop Expansion Card slots support all available Expansion Cards, except HDMI and DisplayPort. You can use the Ethernet Expansion Card and the Audio Expansion Card but we have dedicated ports in the back for those as well. If you're unsure, we suggest utilizing the front slots for additional USB-C and USB-A Expansion Cards."
+      },
+      {
+        "question": "Why are the Storage Expansion Cards different generations?",
+        "answer": "1st Gen was slightly faster than 2nd Gen, but we switched due to the original flash chip being discontinued. Now that 2nd Gen's flash parts are also nearing end of life, our supplier has secured more of the original 1st Gen chips, allowing us to resume its production."
+      },
+      {
+        "question": "Will you be adding additional Expansion Card types?",
+        "answer": "Yes! We'll be adding new Expansion Cards over time, and we've also opened up the design to enable third parties and community members to create their own versions. We'll be making these available in the Framework Marketplace over time."
+      },
+      {
+        "question": "What is the slot compatibility for the Ethernet Expansion Card?",
+        "answer": "Ethernet Expansion Cards will work in any Expansion Card slot, but speeds will depend on the Ethernet Expansion Card you use and which slot you connect it to.You can check which USB speeds the Expansion Card slots on your Framework product support in this article."
+      }
+    ]
+  },
+  {
+    "id": 166,
+    "slug": "desktop-diy-amd-aimax300",
+    "items": [
+      {
+        "question": "Can I use my own AC cable?",
+        "answer": "Yes, you can use any IEC C13 AC power cable."
+      },
+      {
+        "question": "Can I use the AC cable from the Framework Laptop 13 or 16?",
+        "answer": "Framework Laptop 13 and Framework Laptop 16 have IEC C5 AC cables. You need a IEC C13 AC cable for this product."
+      }
+    ]
+  },
+  {
+    "id": 167,
+    "slug": "desktop-diy-amd-aimax300",
+    "items": [
+      {
+        "question": "Do I need to order storage for both the primary and secondary storage?",
+        "answer": "Framework Desktop can boot off of either storage socket, so both are optional. You can populate both at the same time."
+      }
+    ]
+  },
+  {
+    "id": 169,
+    "slug": "desktop-diy-amd-aimax300",
+    "items": [
+      {
+        "question": "How do I choose a fan?",
+        "answer": "Framework Desktop is compatible with 120mm fans. We have two 120mm Cooler Master fan options (customized version of Cooler Master's Mobius fans with improved start-up behavior) in the configurator operating at 2400 RPM. One of them is ARGB and the other one does not have lighting. We also have a Noctua 120mm fan (NF-A12x25 HS-PWM) operating at 2400 RPM, which does not have lighting, but provides excellent performance-to-noise efficiency and comes in Noctua's infamous brown brand colors."
+      },
+      {
+        "question": "Can I bring my own fan?",
+        "answer": "You can bring your own standard 120mmx25mm fan for your Framework Desktop. If you choose the \"CPU Fan Mounting Kit - 120mm (bring your own fan)\" option, we will include the fan mounting kit (fan duct and 4 screws for you to install your own fan to the heatsink). We recommend using a 12V fan capable of >100 m3/h airflow and >3mm H2O static pressure, supporting a standard 4-pin CPU fan header."
+      },
+      {
+        "question": "Do I need a fan at all?",
+        "answer": "You need a CPU fan to dissipate the heat generated by your processor, preventing it from overheating. Without adequate cooling, your CPU will slow down and throttle substantially, potentially causing system instability. Framework Desktop is compatible with standard 120mm fans."
+      },
+      {
+        "question": "What is ARGB?",
+        "answer": "ARGB (Addressable RGB) lighting allows customization of each individual LED, offering more advanced control than standard RGB lighting, which can only display one color at a time across all LEDs. The Mainboard has a standard ARGB header and supports common ARGB control software applications."
+      }
+    ]
+  },
+  {
+    "id": 334,
+    "slug": "desktop-diy-amd-aimax400",
+    "items": [
+      {
+        "question": "How much storage is right for me?",
+        "answer": "The amount of storage space you need depends on your use case, but 1TB is the most popular selection. If you ever need more space in the future, you can add a secondary storage drive or upgrade your primary storage drive."
+      },
+      {
+        "question": "What's the difference between all the different SSDs (SN7100, SN850X, etc)?",
+        "answer": "SN850X is Western Digital's top-end SSD, using NVMe Gen4 to support an incredible 7,300MB/s maximum read throughput. SN7100 is a DRAM-less SSD that uses NVMe Gen4 for up to 4,000MB/s with great power efficiency. SN8000S is an OEM (non-retail) drive similar in capability to SN850X."
+      },
+      {
+        "question": "Do I need to pick both primary and secondary storage?",
+        "answer": "Your Framework Desktop can operate with a single storage drive. This can be inserted into either location. If you want more storage, you can add a secondary drive."
+      },
+      {
+        "question": "What storage drives are compatible?",
+        "answer": "You can use M.2 2280-sized NVMe SSDs. We have drives from 250GB up to 8TB available in the Framework Marketplace. Either single-sided or double-sided 2280 SSDs can fit."
+      }
+    ]
+  },
+  {
+    "id": 335,
+    "slug": "desktop-diy-amd-aimax400",
+    "items": [
+      {
+        "question": "What is the slot compatibility for the Ethernet Expansion Card?",
+        "answer": "Ethernet Expansion Cards will work in any Expansion Card slot, but speeds will depend on the Ethernet Expansion Card you use and which slot you connect it to.You can check which USB speeds the Expansion Card slots on your Framework product support in this article."
+      },
+      {
+        "question": "What are the dedicated ports for Framework Desktop?",
+        "answer": "Framework Desktop has these ports in the back:1x HDMI - HDMI 2.1 with CEC support2x DisplayPort - DP 2.1 up to 10G2x USB-C - USB41x RJ45 - 5Gbit Ethernet2x USB-A - USB 3.21x 3.5mm Combo"
+      },
+      {
+        "question": "What is an Expansion Card?",
+        "answer": "Framework Expansion Cards allow you to customize the front ports and functionality of the Framework Desktop. You can select the ones you want at order time and change them whenever you’d like. The Framework Desktop supports two Expansion Cards. Expansion Cards are hot swappable; simply unlatch, slide, and click them into your Framework Desktop with no tools needed."
+      },
+      {
+        "question": "Which Expansion Cards can I use with the Framework Desktop?",
+        "answer": "Framework Desktop Expansion Card slots support all available Expansion Cards, except HDMI and DisplayPort. You can use the Ethernet Expansion Card and the Audio Expansion Card but we have dedicated ports in the back for those as well. If you're unsure, we suggest utilizing the front slots for additional USB-C and USB-A Expansion Cards."
+      },
+      {
+        "question": "Will you be adding additional Expansion Card types?",
+        "answer": "Yes! We'll be adding new Expansion Cards over time, and we've also opened up the design to enable third parties and community members to create their own versions. We'll be making these available in the Framework Marketplace over time."
+      }
+    ]
+  },
+  {
+    "id": 339,
+    "slug": "desktop-diy-amd-aimax400",
+    "items": [
+      {
+        "question": "What is LPDDR5X?",
+        "answer": "LPDDR5x is a memory standard that enables high memory bandwidth with low power consumption. AMD's Ryzen™ AI Max 300 Series processors use LPDDR5x memory to enable 256GB/s of throughput. One limitation of this memory with Ryzen™ AI Max 300 Series though is that it must be soldered, which makes it non-upgradeable."
+      },
+      {
+        "question": "Can I upgrade the memory?",
+        "answer": "Memory is soldered to the Mainboard in these models, which makes it impossible to upgrade it afterwards. Soldered memory is a limitation of the Ryzen™ AI Max platform, but it brings substantially increased memory throughput for higher gaming and AI performance."
+      },
+      {
+        "question": "Which system should I choose?",
+        "answer": "For moderate workloads and gaming, choose Max 385 - 32GB. For more demanding tasks, choose Max+ 395 - 64GB, which offers better graphics and multi-threaded CPU performance along with more memory to run AI workloads. If you are planning to run larger AI workloads like 100B+ parameter open weights models, we recommend Max+ 395 - 128GB. If you need to run even larger models or want more memory for context length and caching, choose Max+ PRO 495 - 192GB."
+      }
+    ]
+  },
+  {
+    "id": 340,
+    "slug": "desktop-diy-amd-aimax400",
+    "items": [
+      {
+        "question": "Do I need to order storage for both the primary and secondary storage?",
+        "answer": "Framework Desktop can boot off of either storage socket, so both are optional. You can populate both at the same time."
+      }
+    ]
+  },
+  {
+    "id": 341,
+    "slug": "desktop-diy-amd-aimax400",
+    "items": [
+      {
+        "question": "Can I use the AC cable from the Framework Laptop 13 or 16?",
+        "answer": "Framework Laptop 13 and Framework Laptop 16 have IEC C5 AC cables. You need a IEC C13 AC cable for this product."
+      },
+      {
+        "question": "Can I use my own AC cable?",
+        "answer": "Yes, you can use any IEC C13 AC power cable."
+      }
+    ]
+  },
+  {
+    "id": 343,
+    "slug": "desktop-diy-amd-aimax400",
+    "items": [
+      {
+        "question": "What are these tiles?",
+        "answer": "Framework Desktop has a front panel where you can decorate with resin tiles. You can get the tile packs and individual tiles with logos to decorate the front panel of your Framework Desktop. You can also 3D print your own tiles."
+      },
+      {
+        "question": "Are there going to be more tiles in the Marketplace in the future?",
+        "answer": "We are planning to bring more tiles to the Marketplace in the future."
+      }
+    ]
+  },
+  {
+    "id": 187,
+    "slug": "laptop12-diy-intel-13gen",
+    "items": [
+      {
+        "question": "What is an Expansion Card?",
+        "answer": "Framework Expansion Cards allow you to customize the ports and functionality of the Framework Laptop 12. Unlike other notebooks that require adapters and dongles to get to the ports you need, you can select the ones you want at order time and change them whenever you’d like. The Framework Laptop 12 supports four simultaneous Expansion Cards, with two on each side. Expansion Cards are hot swappable; simply slide and click them into your Framework Laptop with no tools needed."
+      },
+      {
+        "question": "Can I order less than four Expansion Cards?",
+        "answer": "You can, but we don't recommend it. There are four Expansion Card slots on the Framework Laptop 12, so we suggest using one in each slot."
+      },
+      {
+        "question": "Will you be adding additional Expansion Card types?",
+        "answer": "Yes! We'll be adding new Expansion Cards over time, and we've also opened up the design to enable third parties and community members to create their own versions. We'll be making these available in the Framework Marketplace over time."
+      },
+      {
+        "question": "Do I need to have a USB-C Expansion Card to charge the Framework Laptop 12?",
+        "answer": "The Framework Laptop 12 charges over USB-C from any one of the four Expansion Card slots. We suggest configuring with at least one USB-C Expansion Card since it is difficult to directly plug into the recessed USB-C charging port inside the bay."
+      },
+      {
+        "question": "Can I use any Expansion Card in any slot?",
+        "answer": "The Framework Laptop 12 supports four simultaneous Expansion Cards, with two on each side. You can select up to four USB-A, USB-C, HDMI, DisplayPort, MicroSD, Ethernet, 1TB storage, or 250GB storage cards to fit your needs. The Framework Laptop 12 comes with a 3.5mm built-in audio jack, so you probably don't need the Audio Expansion Card."
+      },
+      {
+        "question": "Why are the Storage Expansion Cards different generations?",
+        "answer": "1st Gen was slightly faster than 2nd Gen, but we switched due to the original flash chip being discontinued. Now that 2nd Gen's flash parts are also nearing end of life, our supplier has secured more of the original 1st Gen chips, allowing us to resume its production."
+      },
+      {
+        "question": "What is the slot compatibility for the Ethernet Expansion Card?",
+        "answer": "Ethernet Expansion Cards will work in any Expansion Card slot, but speeds will depend on the Ethernet Expansion Card you use and which slot you connect it to.You can check which USB speeds the Expansion Card slots on your Framework product support in this article."
+      }
+    ]
+  },
+  {
+    "id": 188,
+    "slug": "laptop12-diy-intel-13gen",
+    "items": [
+      {
+        "question": "What model of memory is offered in the Framework Laptop 12?",
+        "answer": "We offer Framework-branded DDR5-5600 modules, but in Framework Laptop 12, they are only able to run at DDR5-5200 speed."
+      },
+      {
+        "question": "Can I add more memory or storage later?",
+        "answer": "Yes! The Framework Laptop 12 is fully upgradeable, so you can easily add more memory or storage at any point in the future if you need to. We sell these modules in the Framework Marketplace, but you can also pick up compatible modules elsewhere. We publish step-by-step guides you can follow to do the upgrade yourself."
+      },
+      {
+        "question": "What memory is compatible?",
+        "answer": "There is 1x DDR5 SO-DIMM slot in the Framework Laptop 12. This means you can use up to 48GB of DDR5-5200 memory. While memory that meets that standard should work, the memory we sell in the Framework Marketplace is tested for compatibility, and we offer a mix of memory brands to ensure supply availability. We recommend avoiding XMP DDR5."
+      }
+    ]
+  },
+  {
+    "id": 189,
+    "slug": "laptop12-diy-intel-13gen",
+    "items": [
+      {
+        "question": "Can I purchase in volume for my business?",
+        "answer": "Currently, we only allow one laptop per pre-order, but there is no limit on the number of pre-orders per account. Once a configuration is in stock, you can add up to five laptops per order. If you need more or have special requests, please contact us through our support form and we’ll reach out to you."
+      },
+      {
+        "question": "Can I upgrade my CPU later?",
+        "answer": "Yes! If you ever need more performance in the future, you can upgrade to a new Mainboard with a new CPU on it. We publish step-by-step guides you can follow to do the upgrade yourself."
+      },
+      {
+        "question": "Which Processor should I choose?",
+        "answer": "For light workloads, the i3-1315U should be sufficient. For heavier multitasking or more graphics-intensive programs, the i5-1334U may be better suited for you."
+      },
+      {
+        "question": "What Wi-Fi modules are compatible?",
+        "answer": "M.2 2230 Wi-Fi modules supporting PCIe, USB and up to WiFi 6E should work. Intel AX211 Wi-Fi 6E is tested for compatibility."
+      }
+    ]
+  },
+  {
+    "id": 191,
+    "slug": "laptop12-diy-intel-13gen",
+    "items": [
+      {
+        "question": "Can I replace the keyboard?",
+        "answer": "Yes! If you ever want to to move to a different keyboard language or need to replace your keyboard for any other reason, you can do that. Both individual keyboards and replacement Input Covers are available in the Framework Marketplace."
+      }
+    ]
+  },
+  {
+    "id": 192,
+    "slug": "laptop12-diy-intel-13gen",
+    "items": [
+      {
+        "question": "What storage drives are compatible?",
+        "answer": "You can use any M.2 2230-sized NVMe™ SSD in the Framework Laptop 12. We have drives from 500GB up to 2TB available in the Framework Marketplace, and drives ranging from 128GB to 8TB are available from other brands. While drives from other brands should work, we've focused our compatibility testing on Western Digital's SN770M SSD."
+      }
+    ]
+  },
+  {
+    "id": 193,
+    "slug": "laptop12-diy-intel-13gen",
+    "items": [
+      {
+        "question": "Can I install Linux?",
+        "answer": "Yes! We have installation guides for Fedora, Ubuntu, and Bazzite. Additionally, the Framework Community has community-edited setup guides for more Linux distributions."
+      }
+    ]
+  },
+  {
+    "id": 313,
+    "slug": "laptop12-diy-intel-series3",
+    "items": [
+      {
+        "question": "Can I add more memory or storage later?",
+        "answer": "Yes! The Framework Laptop 12 is fully upgradeable, so you can easily add more memory or storage at any point in the future if you need to. We sell these modules in the Framework Marketplace, but you can also pick up compatible modules elsewhere. We publish step-by-step guides you can follow to do the upgrade yourself."
+      },
+      {
+        "question": "What memory is compatible?",
+        "answer": "The Framework Laptop 12 has one DDR5 SO-DIMM slot. We offer up to 48GB of DDR5-5600 when configuring a Framework Laptop 12, but you can choose to bring your own memory with up to 64GB of DDR5-6400. Memory that meets those standards should work, and the modules we sell in the Framework Marketplace are tested for compatibility. We recommend avoiding XMP DDR5."
+      }
+    ]
+  },
+  {
+    "id": 314,
+    "slug": "laptop12-diy-intel-series3",
+    "items": [
+      {
+        "question": "Which Processor should I choose?",
+        "answer": "Choose Core 3 if you want our most budget-friendly battery-efficient option for everyday browsing, writing, and streaming. Core 5 is the practical sweet spot for most daily work, adding a second Performance core and doubling the graphics power so it can handle heavy multitasking and video calls. Core 7 is great if you run heavier workloads involving creative or software development."
+      },
+      {
+        "question": "What are batches?",
+        "answer": "When a configuration is on pre-order, we ship it in batches. This lets us start getting Framework Laptops and Desktops to you as quickly as possible while we ramp up production, instead of making you wait for everything to be ready at once. The shipping window for each batch is shown at order time, so you'll know roughly when yours will arrive, and if the timeline changes, we'll email you with the new ship date. As each batch sells through, we open the next one automatically. Once a configuration is in stock, it ships right away without a batch. The best way to land an early batch is to order as soon as pre-orders open."
+      },
+      {
+        "question": "What Wi-Fi modules are compatible?",
+        "answer": "M.2 2230 Wi-Fi modules supporting PCIe, USB and up to Wi-Fi 7 should work. Intel BE213 Wi-Fi 7 is tested for compatibility."
+      },
+      {
+        "question": "Can I purchase in volume for my business?",
+        "answer": "Currently, we only allow one laptop per pre-order, but there is no limit on the number of pre-orders per account. Once a configuration is in stock, you can add up to five laptops per order. If you need more or have special requests, please contact us through our support form and we’ll reach out to you."
+      },
+      {
+        "question": "Can I upgrade my CPU later?",
+        "answer": "Yes! If you ever need more performance in the future, you can upgrade to a new Mainboard with a new CPU on it. We publish step-by-step guides you can follow to do the upgrade yourself."
+      }
+    ]
+  },
+  {
+    "id": 316,
+    "slug": "laptop12-diy-intel-series3",
+    "items": [
+      {
+        "question": "Can I replace the keyboard?",
+        "answer": "Yes! If you ever want to switch to a different keyboard language or need to replace your keyboard for any other reason, you can do that by picking up a replacement Input Cover Kit in the Framework Marketplace."
+      },
+      {
+        "question": "What's the difference between 1st Gen and 2nd Gen Keyboards?",
+        "answer": "The 2nd Gen model introduces an improved STM32 MCU and open-source ZMK firmware. You can upgrade your existing Input Cover to 2nd Gen by upgrading the Touchpad Kit to 2nd Gen."
+      }
+    ]
+  },
+  {
+    "id": 318,
+    "slug": "laptop12-diy-intel-series3",
+    "items": [
+      {
+        "question": "Can I run Linux?",
+        "answer": "Yes! You can pick up a pre-built unit with pre-installed Fedora or choose DIY and install your own OS. We have installation guides for Fedora and Bazzite. Additionally, the Framework Community has community-edited setup guides for more Linux distributions. We recommend a minimum libfprint version of 1.94.100 for fingerprint reader and minimum kernel version of 7.1 for Wi-Fi."
+      }
+    ]
+  },
+  {
+    "id": 319,
+    "slug": "laptop12-diy-intel-series3",
+    "items": [
+      {
+        "question": "What storage drives are compatible?",
+        "answer": "You can use any M.2 2230-sized NVMe™ SSD in the Framework Laptop 12. We have drives from 500GB up to 2TB available in the Framework Marketplace, and drives ranging from 128GB to 8TB are available from other brands. While drives from other brands should work, we've focused our compatibility testing on Western Digital's SN770M SSD."
+      }
+    ]
+  },
+  {
+    "id": 320,
+    "slug": "laptop12-diy-intel-series3",
+    "items": [
+      {
+        "question": "Can I use any Expansion Card in any slot?",
+        "answer": "The Framework Laptop 12 supports four simultaneous Expansion Cards, with two on each side. The rear two slots are Thunderbolt 4. You can select up to four USB-A, USB-C, HDMI, DisplayPort, MicroSD, Ethernet, 1TB storage, or 250GB storage cards to fit your needs. The Framework Laptop 12 comes with a 3.5mm built-in audio jack, so you probably don't need the Audio Expansion Card."
+      },
+      {
+        "question": "Will you be adding additional Expansion Card types?",
+        "answer": "Yes! We'll be adding new Expansion Cards over time, and we've also opened up the design to enable third parties and community members to create their own versions. We'll be making these available in the Framework Marketplace over time."
+      },
+      {
+        "question": "Can I order less than four Expansion Cards?",
+        "answer": "You can, but we don't recommend it. There are four Expansion Card slots on the Framework Laptop 12, so we suggest using one in each slot."
+      },
+      {
+        "question": "What is an Expansion Card?",
+        "answer": "Framework Expansion Cards allow you to customize the ports and functionality of the Framework Laptop 12. Unlike other notebooks that require adapters and dongles to get to the ports you need, you can select the ones you want at order time and change them whenever you’d like. The Framework Laptop 12 supports four simultaneous Expansion Cards, with two on each side. Expansion Cards are hot swappable; simply slide and click them into your Framework Laptop with no tools needed."
+      },
+      {
+        "question": "Do I need to have a USB-C Expansion Card to charge the Framework Laptop 12?",
+        "answer": "The Framework Laptop 12 charges over USB-C from any one of the four Expansion Card slots. We suggest configuring with at least one USB-C Expansion Card since it is difficult to directly plug into the recessed USB-C charging port inside the bay."
+      },
+      {
+        "question": "What is the slot compatibility for the Ethernet Expansion Card?",
+        "answer": "Ethernet Expansion Cards will work in any Expansion Card slot, but speeds will depend on the Ethernet Expansion Card you use and which slot you connect it to.You can check which USB speeds the Expansion Card slots on your Framework product support in this article."
+      }
+    ]
+  },
+  {
+    "id": 182,
+    "slug": "laptop12-intel-13gen",
+    "items": [
+      {
+        "question": "Can I purchase in volume for my business?",
+        "answer": "Currently, we only allow one laptop per pre-order, but there is no limit on the number of pre-orders per account. Once a configuration is in stock, you can add up to five laptops per order. If you need more or have special requests, please contact us through our support form and we’ll reach out to you."
+      },
+      {
+        "question": "Can I upgrade my CPU later?",
+        "answer": "Yes! If you ever need more performance in the future, you can upgrade to a new Mainboard with a new CPU on it. We publish step-by-step guides you can follow to do the upgrade yourself."
+      },
+      {
+        "question": "Which configuration should I choose?",
+        "answer": "The Base configuration has great performance out of the box for lighter use cases and is upgradeable if you ever need more power in the future. The Performance configuration has double the storage of the Base model and a faster CPU for heavier multitasking."
+      }
+    ]
+  },
+  {
+    "id": 184,
+    "slug": "laptop12-intel-13gen",
+    "items": [
+      {
+        "question": "Can I replace the keyboard?",
+        "answer": "Yes! If you ever want to to move to a different keyboard language or need to replace your keyboard for any other reason, you can do that. Both individual keyboards and replacement Input Covers are available in the Framework Marketplace."
+      }
+    ]
+  },
+  {
+    "id": 186,
+    "slug": "laptop12-intel-13gen",
+    "items": [
+      {
+        "question": "What is an Expansion Card?",
+        "answer": "Framework Expansion Cards allow you to customize the ports and functionality of the Framework Laptop 12. Unlike other notebooks that require adapters and dongles to get to the ports you need, you can select the ones you want at order time and change them whenever you’d like. The Framework Laptop 12 supports four simultaneous Expansion Cards, with two on each side. Expansion Cards are hot swappable; simply slide and click them into your Framework Laptop with no tools needed."
+      },
+      {
+        "question": "Can I order less than four Expansion Cards?",
+        "answer": "You can, but we don't recommend it. There are four Expansion Card slots on the Framework Laptop 12, so we suggest using one in each slot."
+      },
+      {
+        "question": "Will you be adding additional Expansion Card types?",
+        "answer": "Yes! We'll be adding new Expansion Cards over time, and we've also opened up the design to enable third parties and community members to create their own versions. We'll be making these available in the Framework Marketplace over time."
+      },
+      {
+        "question": "Do I need to have a USB-C Expansion Card to charge the Framework Laptop 12?",
+        "answer": "The Framework Laptop 12 charges over USB-C from any one of the four Expansion Card slots. We suggest configuring with at least one USB-C Expansion Card since it is difficult to directly plug into the recessed USB-C charging port inside the bay."
+      },
+      {
+        "question": "Why are the Storage Expansion Cards different generations?",
+        "answer": "1st Gen was slightly faster than 2nd Gen, but we switched due to the original flash chip being discontinued. Now that 2nd Gen's flash parts are also nearing end of life, our supplier has secured more of the original 1st Gen chips, allowing us to resume its production."
+      },
+      {
+        "question": "What is the slot compatibility for the Ethernet Expansion Card?",
+        "answer": "Ethernet Expansion Cards will work in any Expansion Card slot, but speeds will depend on the Ethernet Expansion Card you use and which slot you connect it to.You can check which USB speeds the Expansion Card slots on your Framework product support in this article."
+      }
+    ]
+  },
+  {
+    "id": 324,
+    "slug": "laptop12-intel-series3",
+    "items": [
+      {
+        "question": "Which Processor should I choose?",
+        "answer": "Choose Core 3 if you want our most budget-friendly battery-efficient option for everyday browsing, writing, and streaming. Core 5 is the practical sweet spot for most daily work, adding a second Performance core and doubling the graphics power so it can handle heavy multitasking and video calls. Core 7 is great if you run heavier workloads involving creative or software development."
+      },
+      {
+        "question": "What are batches?",
+        "answer": "When a configuration is on pre-order, we ship it in batches. This lets us start getting Framework Laptops and Desktops to you as quickly as possible while we ramp up production, instead of making you wait for everything to be ready at once. The shipping window for each batch is shown at order time, so you'll know roughly when yours will arrive, and if the timeline changes, we'll email you with the new ship date. As each batch sells through, we open the next one automatically. Once a configuration is in stock, it ships right away without a batch. The best way to land an early batch is to order as soon as pre-orders open."
+      },
+      {
+        "question": "Can I purchase in volume for my business?",
+        "answer": "Currently, we only allow one laptop per pre-order, but there is no limit on the number of pre-orders per account. Once a configuration is in stock, you can add up to five laptops per order. If you need more or have special requests, please contact us through our support form and we’ll reach out to you."
+      },
+      {
+        "question": "Can I upgrade my CPU later?",
+        "answer": "Yes! If you ever need more performance in the future, you can upgrade to a new Mainboard with a new CPU on it. We publish step-by-step guides you can follow to do the upgrade yourself."
+      }
+    ]
+  },
+  {
+    "id": 327,
+    "slug": "laptop12-intel-series3",
+    "items": [
+      {
+        "question": "Can I use any Expansion Card in any slot?",
+        "answer": "The Framework Laptop 12 supports four simultaneous Expansion Cards, with two on each side. The rear two slots are Thunderbolt 4. You can select up to four USB-A, USB-C, HDMI, DisplayPort, MicroSD, Ethernet, 1TB storage, or 250GB storage cards to fit your needs. The Framework Laptop 12 comes with a 3.5mm built-in audio jack, so you probably don't need the Audio Expansion Card."
+      },
+      {
+        "question": "Will you be adding additional Expansion Card types?",
+        "answer": "Yes! We'll be adding new Expansion Cards over time, and we've also opened up the design to enable third parties and community members to create their own versions. We'll be making these available in the Framework Marketplace over time."
+      },
+      {
+        "question": "Can I order less than four Expansion Cards?",
+        "answer": "You can, but we don't recommend it. There are four Expansion Card slots on the Framework Laptop 12, so we suggest using one in each slot."
+      },
+      {
+        "question": "What is an Expansion Card?",
+        "answer": "Framework Expansion Cards allow you to customize the ports and functionality of the Framework Laptop 12. Unlike other notebooks that require adapters and dongles to get to the ports you need, you can select the ones you want at order time and change them whenever you’d like. The Framework Laptop 12 supports four simultaneous Expansion Cards, with two on each side. Expansion Cards are hot swappable; simply slide and click them into your Framework Laptop with no tools needed."
+      },
+      {
+        "question": "Do I need to have a USB-C Expansion Card to charge the Framework Laptop 12?",
+        "answer": "The Framework Laptop 12 charges over USB-C from any one of the four Expansion Card slots. We suggest configuring with at least one USB-C Expansion Card since it is difficult to directly plug into the recessed USB-C charging port inside the bay."
+      },
+      {
+        "question": "What is the slot compatibility for the Ethernet Expansion Card?",
+        "answer": "Ethernet Expansion Cards will work in any Expansion Card slot, but speeds will depend on the Ethernet Expansion Card you use and which slot you connect it to.You can check which USB speeds the Expansion Card slots on your Framework product support in this article."
+      }
+    ]
+  },
+  {
+    "id": 329,
+    "slug": "laptop12-intel-series3",
+    "items": [
+      {
+        "question": "Can I run Linux?",
+        "answer": "Yes! You can pick up a pre-built unit with pre-installed Fedora or choose DIY and install your own OS. We have installation guides for Fedora and Bazzite. Additionally, the Framework Community has community-edited setup guides for more Linux distributions. We recommend a minimum libfprint version of 1.94.100 for fingerprint reader and minimum kernel version of 7.1 for Wi-Fi."
+      }
+    ]
+  },
+  {
+    "id": 180,
+    "slug": "laptop13-amd-ai300",
+    "items": [
+      {
+        "question": "Can I purchase in volume for my business?",
+        "answer": "Currently, we only allow one laptop per pre-order, but there is no limit on the number of pre-orders per account. Once a configuration is in stock, you can add up to five laptops per order. If you need more or have special requests, please contact us through our support form, and we’ll reach out to you."
+      },
+      {
+        "question": "What is the difference between the Framework Laptop 13 (Intel® Core™ Ultra Series 1) and the Framework Laptop 13 AMD Ryzen™ AI 300 Series)?",
+        "answer": "Both AMD and Intel offer incredible performance and the choice between them will come down to personal preference. The Intel® Core™ Ultra Series 1 and the AMD Ryzen™ AI 300 Series laptops contain the same system-level improvements including increased battery capacity options, louder speakers, more stable hinges, and the option to choose between a 2.2K and 2.8K Display."
+      },
+      {
+        "question": "Can I upgrade my CPU later?",
+        "answer": "Yes! If you ever need more performance in the future, you can upgrade to a new Mainboard with a new CPU on it. We publish step-by-step guides you can follow to do the upgrade yourself."
+      },
+      {
+        "question": "Which configuration should I choose?",
+        "answer": "The Base configuration has excellent performance out of the box for most use cases, and is upgradeable if you ever need more power in the future. Extended Base additionally includes a 3-year limited extended warranty. The Performance configuration has double the storage of Base, and a faster CPU for heavy-duty multitasking. Extended Performance additionally include a 3-year limited extended warranty. The Extended Pro configuration contains our top end CPU offering with double the storage of Performance, plus enterprise management functionality with Windows 11 Pro, and a 3-year limited extended warranty."
+      }
+    ]
+  },
+  {
+    "id": 181,
+    "slug": "laptop13-amd-ai300",
+    "items": [
+      {
+        "question": "Will you be adding additional Expansion Card types?",
+        "answer": "Yes! We'll be adding new Expansion Cards over time, and we've also opened up the design to enable third parties and community members to create their own versions. We'll be making these available in the Framework Marketplace over time."
+      },
+      {
+        "question": "Do I need to have a USB-C Expansion Card to charge the Framework Laptop 13?",
+        "answer": "The Framework Laptop 13 charges over USB-C from any one of the four Expansion Card bays. We suggest configuring with at least one USB-C Expansion Card, since it is difficult to directly plug into the recessed USB-C receptacle that is inside the bay."
+      },
+      {
+        "question": "What is an Expansion Card?",
+        "answer": "Framework Expansion Cards allow you to customize the ports and functionality of the Framework Laptop 13. Unlike other notebooks that require adapters and dongles to get to the ports you need, you can select the ones you want at order time and change them whenever you’d like. The Framework Laptop 13 supports four simultaneous Expansion Cards, with two on each side. Expansion Cards are hot swappable; simply slide and click them into your Framework Laptop with no tools needed."
+      },
+      {
+        "question": "Can I use any Expansion Card in any slot?",
+        "answer": "The Framework Laptop 13 supports four simultaneous Expansion Cards, with two on each side. You can select up to four USB-A, USB-C, HDMI, DisplayPort, MicroSD, Ethernet, Audio, 1 TB storage, or 250 GB storage cards to fit your needs."
+      },
+      {
+        "question": "Can I order less than four Expansion Cards?",
+        "answer": "You can, but we don't recommend it. There are four Expansion Card slots on the Framework Laptop 13 so we suggest you have one for each."
+      },
+      {
+        "question": "Why are the Storage Expansion Cards different generations?",
+        "answer": "1st Gen was slightly faster than 2nd Gen, but we switched due to the original flash chip being discontinued. Now that 2nd Gen's flash parts are also nearing end of life, our supplier has secured more of the original 1st Gen chips, allowing us to resume its production."
+      },
+      {
+        "question": "What is the slot compatibility for the Ethernet Expansion Card?",
+        "answer": "Ethernet Expansion Cards will work in any Expansion Card slot, but speeds will depend on the Ethernet Expansion Card you use and which slot you connect it to.You can check which USB speeds the Expansion Card slots on your Framework product support in this article."
+      }
+    ]
+  },
+  {
+    "id": 172,
+    "slug": "laptop13-diy-amd-ai300",
+    "items": [
+      {
+        "question": "What storage drives are compatible?",
+        "answer": "You can use M.2 2280-sized NVMe SSDs. We have drives from 500GB up to 4TB available in the Framework Marketplace, and drives ranging from 128GB to 8TB are available in the market. While drives from other brands should work, we've focused our compatibility testing on Western Digital's SN7100 and SN850X SSDs."
+      },
+      {
+        "question": "What's the difference between all the different SSDs (SN7100, SN850X, etc)?",
+        "answer": "SN850X is Western Digital's top-end SSD, using NVMe Gen4 to support an incredible 7,300MB/s maximum read throughput. SN7100 is a DRAM-less SSD that uses NVMe Gen4 for up to 7,250MB/s maximum read throughput."
+      }
+    ]
+  },
+  {
+    "id": 173,
+    "slug": "laptop13-diy-amd-ai300",
+    "items": [
+      {
+        "question": "Can I install Linux?",
+        "answer": "Yes! We have official support for Ubuntu LTS and Fedora, along with installation guides and community support for additional distros."
+      }
+    ]
+  },
+  {
+    "id": 174,
+    "slug": "laptop13-diy-amd-ai300",
+    "items": [
+      {
+        "question": "Can I replace the keyboard?",
+        "answer": "Yes! If you ever want to to move to a different keyboard language or need to replace your keyboard for any other reason, you can do that. Both individual keyboards and replacement Input Covers are available in the Framework Marketplace."
+      },
+      {
+        "question": "What's the difference between 1st Gen and 2nd Gen Keyboards?",
+        "answer": "Both 1st Gen and 2nd Gen Keyboards include 1.5mm key travel. 2nd Gen reduces resonance at high speaker volume and contains new artwork with the Framework logo or Copilot+ key. Currently, only the Japanese is only available in the 1st Gen Keyboard. We will add the 2nd Gen Japanese Keyboard once it is ready."
+      }
+    ]
+  },
+  {
+    "id": 175,
+    "slug": "laptop13-diy-amd-ai300",
+    "items": [
+      {
+        "question": "When will other Bezel options be available?",
+        "answer": "Bezels in a range of colors are now available as a configurable option for the latest versions of the Framework Laptop 13 DIY Edition. You can also find a variety of Bezels Framework Marketplace."
+      }
+    ]
+  },
+  {
+    "id": 176,
+    "slug": "laptop13-diy-amd-ai300",
+    "items": [
+      {
+        "question": "Will you be adding additional Expansion Card types?",
+        "answer": "Yes! We'll be adding new Expansion Cards over time, and we've also opened up the design to enable third parties and community members to create their own versions. We'll be making these available in the Framework Marketplace over time."
+      },
+      {
+        "question": "Do I need to have a USB-C Expansion Card to charge the Framework Laptop 13?",
+        "answer": "The Framework Laptop 13 charges over USB-C from any one of the four Expansion Card bays. We suggest configuring with at least one USB-C Expansion Card, since it is difficult to directly plug into the recessed USB-C receptacle that is inside the bay."
+      },
+      {
+        "question": "What is an Expansion Card?",
+        "answer": "Framework Expansion Cards allow you to customize the ports and functionality of the Framework Laptop 13. Unlike other notebooks that require adapters and dongles to get to the ports you need, you can select the ones you want at order time and change them whenever you’d like. The Framework Laptop 13 supports four simultaneous Expansion Cards, with two on each side. Expansion Cards are hot swappable; simply slide and click them into your Framework Laptop with no tools needed."
+      },
+      {
+        "question": "Can I use any Expansion Card in any slot?",
+        "answer": "The Framework Laptop 13 supports four simultaneous Expansion Cards, with two on each side. You can select up to four USB-A, USB-C, HDMI, DisplayPort, MicroSD, Ethernet, Audio, 1 TB storage, or 250 GB storage cards to fit your needs."
+      },
+      {
+        "question": "Can I order less than four Expansion Cards?",
+        "answer": "You can, but we don't recommend it. There are four Expansion Card slots on the Framework Laptop 13 so we suggest you have one for each."
+      },
+      {
+        "question": "Why are the Storage Expansion Cards different generations?",
+        "answer": "1st Gen was slightly faster than 2nd Gen, but we switched due to the original flash chip being discontinued. Now that 2nd Gen's flash parts are also nearing end of life, our supplier has secured more of the original 1st Gen chips, allowing us to resume its production."
+      },
+      {
+        "question": "What is the slot compatibility for the Ethernet Expansion Card?",
+        "answer": "Ethernet Expansion Cards will work in any Expansion Card slot, but speeds will depend on the Ethernet Expansion Card you use and which slot you connect it to.You can check which USB speeds the Expansion Card slots on your Framework product support in this article."
+      }
+    ]
+  },
+  {
+    "id": 177,
+    "slug": "laptop13-diy-amd-ai300",
+    "items": [
+      {
+        "question": "Can I purchase in volume for my business?",
+        "answer": "Currently, we only allow one laptop per pre-order, but there is no limit on the number of pre-orders per account. Once a configuration is in stock, you can add up to five laptops per order. If you need more or have special requests, please contact us through our support form, and we’ll reach out to you."
+      },
+      {
+        "question": "What is the difference between the Framework Laptop 13 (Intel® Core™ Ultra Series 1) and the Framework Laptop 13 AMD Ryzen™ AI 300 Series)?",
+        "answer": "Both AMD and Intel offer incredible performance and the choice between them will come down to personal preference. The Intel® Core™ Ultra Series 1 and the AMD Ryzen™ AI 300 Series laptops contain the same system-level improvements including increased battery capacity options, louder speakers, more stable hinges, and the option to choose between a 2.2K and 2.8K Display."
+      },
+      {
+        "question": "Can I upgrade my CPU later?",
+        "answer": "Yes! If you ever need more performance in the future, you can upgrade to a new Mainboard with a new CPU on it. We publish step-by-step guides you can follow to do the upgrade yourself."
+      },
+      {
+        "question": "Which Processor should I choose?",
+        "answer": "For moderate workloads, choose Ryzen™ AI 5 340. For more demanding tasks and gaming, you can choose Ryzen™ AI 7 350 which offers better graphics and multi-threaded CPU performance. If you are planning to run very demanding tasks or graphics-intensive gaming, we recommend AMD Ryzen™ AI 9 HX 370."
+      },
+      {
+        "question": "What Wi-Fi modules are compatible?",
+        "answer": "M.2 2230 Wi-Fi modules supporting PCI-e, USB and up to WiFi 7 should work. AMD RZ717 Wi-Fi 7 is tested for compatibility."
+      },
+      {
+        "question": "What is Wi-Fi 7?",
+        "answer": "Wi-Fi 7 is the latest standard that works across all three frequency bands - 2.4GHz, 5GHz, and 6GHz. It allows for even higher throughput and is less congested than Wi-Fi 6E. You'll need a WiFi 7 compatible wireless network to get maximum performance, but the card is compatible with existing 2.4GHz and 5GHz WiFi 6E and older networks."
+      }
+    ]
+  },
+  {
+    "id": 178,
+    "slug": "laptop13-diy-amd-ai300",
+    "items": [
+      {
+        "question": "Can I add more memory or storage later?",
+        "answer": "Yes! The Framework Laptop 13 is fully upgradeable, so you can easily add more memory or storage at any point in the future if you need to. We sell these modules in the Framework Marketplace, but you can also pick up compatible modules elsewhere. We publish step-by-step guides you can follow to do the upgrade yourself."
+      },
+      {
+        "question": "What memory is compatible?",
+        "answer": "DDR5 SO-DIMMs up to 48GB each at up to to DDR5-5600 speeds are compatible with the Framework Laptop 13. While memory that meets that standard should work, the memory we sell in the Framework Marketplace is tested for compatibility, and we offer a mix of memory brands to ensure supply availability. We recommend avoiding XMP DDR5."
+      }
+    ]
+  },
+  {
+    "id": 127,
+    "slug": "laptop13-diy-intel-ultra-1",
+    "items": [
+      {
+        "question": "When will other keyboard options be available?",
+        "answer": "Keyboard options available at configuration time depend on the region you are ordering from. We'll continue to increase the number of configurations available as we enter new countries and regions. You can also easily replace the keyboard or Input Cover with other keyboard languages and layouts, with all options available in the Framework Marketplace."
+      },
+      {
+        "question": "Can I replace the keyboard?",
+        "answer": "Yes! If you ever want to to move to a different keyboard language or need to replace your keyboard for any other reason, you can do that. Both individual keyboards and replacement Input Covers are available in the Framework Marketplace."
+      }
+    ]
+  },
+  {
+    "id": 129,
+    "slug": "laptop13-diy-intel-ultra-1",
+    "items": [
+      {
+        "question": "Can I add more memory or storage later?",
+        "answer": "Yes! The Framework Laptop 13 is fully upgradeable, so you can easily add more memory or storage at any point in the future if you need to. We sell these modules in the Framework Marketplace, but you can also pick up compatible modules elsewhere. We publish step-by-step guides you can follow to do the upgrade yourself."
+      }
+    ]
+  },
+  {
+    "id": 130,
+    "slug": "laptop13-diy-intel-ultra-1",
+    "items": [
+      {
+        "question": "What is an Expansion Card?",
+        "answer": "Framework Expansion Cards allow you to customize the ports and functionality of the Framework Laptop 13. Unlike other notebooks that require adapters and dongles to get to the ports you need, you can select the ones you want at order time and change them whenever you’d like. The Framework Laptop 13 supports four simultaneous Expansion Cards, with two on each side. Expansion Cards are hot swappable; simply slide and click them into your Framework Laptop with no tools needed."
+      },
+      {
+        "question": "Do I need to have a USB-C Expansion Card to charge the Framework Laptop 13?",
+        "answer": "The Framework Laptop 13 charges over USB-C from any one of the four Expansion Card bays. We suggest configuring with at least one USB-C Expansion Card, since it is difficult to directly plug into the recessed USB-C receptacle that is inside the bay."
+      },
+      {
+        "question": "Will you be adding additional Expansion Card types?",
+        "answer": "Yes! We'll be adding new Expansion Cards over time, and we've also opened up the design to enable third parties and community members to create their own versions. We'll be making these available in the Framework Marketplace over time."
+      },
+      {
+        "question": "Why are the Storage Expansion Cards different generations?",
+        "answer": "1st Gen was slightly faster than 2nd Gen, but we switched due to the original flash chip being discontinued. Now that 2nd Gen's flash parts are also nearing end of life, our supplier has secured more of the original 1st Gen chips, allowing us to resume its production."
+      },
+      {
+        "question": "What is the slot compatibility for the Ethernet Expansion Card?",
+        "answer": "Ethernet Expansion Cards will work in any Expansion Card slot, but speeds will depend on the Ethernet Expansion Card you use and which slot you connect it to.You can check which USB speeds the Expansion Card slots on your Framework product support in this article."
+      }
+    ]
+  },
+  {
+    "id": 131,
+    "slug": "laptop13-diy-intel-ultra-1",
+    "items": [
+      {
+        "question": "Can I use a different Operating System?",
+        "answer": "Base and Performance configurations ship with Windows 11 Home pre-installed and Professional ships with Windows 11 Pro pre-installed. You can also load your own operating system later, like a Linux distribution."
+      }
+    ]
+  },
+  {
+    "id": 132,
+    "slug": "laptop13-diy-intel-ultra-1",
+    "items": [
+      {
+        "question": "What storage drives are compatible?",
+        "answer": "You can use M.2 2280-sized NVMe SSDs. We have drives from 500GB up to 4TB available in the Framework Marketplace, and drives ranging from 128GB to 8TB are available in the market. While drives from other brands should work, we've focused our compatibility testing on Western Digital's SN7100 and SN850X SSDs."
+      },
+      {
+        "question": "What's the difference between all the different SSDs (SN7100, SN850X, etc)?",
+        "answer": "SN850X is Western Digital's top-end SSD, using NVMe Gen4 to support an incredible 7,300MB/s maximum read throughput. SN7100 is a DRAM-less SSD that uses NVMe Gen4 for up to 7,250MB/s maximum read throughput."
+      }
+    ]
+  },
+  {
+    "id": 263,
+    "slug": "laptop13pro-amd-ai300",
+    "items": [
+      {
+        "question": "What is the difference between the Framework Laptop 13 Pro (Intel® Core™ Ultra Series 3) and the Framework Laptop 13 Pro (AMD Ryzen™ AI 300 Series)?",
+        "answer": "Both AMD and Intel deliver outstanding performance, and choosing between them ultimately comes down to personal preference and platform needs. Laptops powered by Intel® Core™ Ultra Series 3 and AMD Ryzen™ AI 300 Series share the same premium hardware features, including a 74Wh battery, upgraded speakers, a 2.8K touchscreen display, and a haptic touchpad. Intel® Core™ Ultra Series 3 systems add Dolby Atmos® support (currently on Windows 11) and are compatible with LPCAMM2 LPDDR5X memory and M.2 2280 PCIe® 5.0 SSDs, while AMD Ryzen™ AI 300 Series systems are compatible with DDR5-5600 memory and M.2 2280 PCIe® 4.0 SSDs."
+      },
+      {
+        "question": "Which configuration should I choose?",
+        "answer": "The AI 7 350 configuration delivers excellent out-of-the-box performance for most use cases, featuring ample memory and storage alongside a fast CPU for smooth multitasking. The AI 9 HX 370 configuration builds on this with our top-end CPU and doubles the storage and memory of Performance, making it ideal for demanding workloads. All configurations come with Windows 11 Pro, with an optional 3-year limited extended warranty available."
+      },
+      {
+        "question": "Can I upgrade my CPU later?",
+        "answer": "Yes! If you ever need more performance in the future, you can upgrade to a new Mainboard with a new CPU on it. We publish step-by-step guides you can follow to do the upgrade yourself."
+      },
+      {
+        "question": "What kind of speakers does the Framework Laptop 13 Pro have?",
+        "answer": "The Framework Laptop 13 Pro features stereo side-firing speakers rated at 2W per channel, designed to deliver clear, balanced audio with plenty of volume for everyday use like music, video playback, and calls."
+      },
+      {
+        "question": "Does the Framework Laptop 13 Pro have a touch display?",
+        "answer": "Yes. The Framework Laptop 13 Pro features a 2.8K in-cell touchscreen display with a 13.5″ 3:2 panel at a 2880 × 1920 resolution. It delivers 700nits of typical brightness (600nits minimum), supports a 30–120Hz variable refresh rate, and covers 100% of the sRGB color gamut. The display also includes an ambient contrast ratio surface and per-panel color calibration for consistent, accurate color."
+      },
+      {
+        "question": "Can I purchase in volume for my business?",
+        "answer": "Currently on our website, pre-orders are limited to 1, but there is no limit on the number of per orders per account. For larger pre-order quantities, please reach out to B2B sales team using our support form."
+      }
+    ]
+  },
+  {
+    "id": 265,
+    "slug": "laptop13pro-amd-ai300",
+    "items": [
+      {
+        "question": "What is an Expansion Card?",
+        "answer": "Framework Expansion Cards allow you to customize the ports and functionality of the Framework Laptop 13 Pro. Unlike other notebooks that require adapters and dongles to get to the ports you need, you can select the ones you want at order time and change them whenever you’d like. The Framework Laptop 13 Pro supports four simultaneous Expansion Cards, with two on each side. Expansion Cards are hot swappable; simply slide and click them into your Framework Laptop with no tools needed."
+      },
+      {
+        "question": "Can I use any Expansion Card in any slot?",
+        "answer": "The Framework Laptop 13 Pro supports four simultaneous Expansion Cards, with two on each side. You can select up to four USB-A, USB-C, HDMI, DisplayPort, MicroSD, Ethernet, Audio, 1TB storage, or 250GB storage cards to fit your needs."
+      },
+      {
+        "question": "Can I order less than four Expansion Cards?",
+        "answer": "You can, but we don't recommend it. There are four Expansion Card slots on the Framework Laptop 13 Pro so we suggest you have one for each."
+      },
+      {
+        "question": "Do I need to have a USB-C Expansion Card to charge the Framework Laptop 13 Pro?",
+        "answer": "The Framework Laptop 13 Pro charges over USB-C from any one of the four Expansion Card slots. We suggest configuring with at least one USB-C Expansion Card, since it is difficult to directly plug into the recessed USB-C receptacle that is inside the bay."
+      },
+      {
+        "question": "Will you be adding additional Expansion Card types?",
+        "answer": "Yes! We'll be adding new Expansion Cards over time, and we've also opened up the design to enable third parties and community members to create their own versions. We'll be making these available in the Framework Marketplace over time."
+      },
+      {
+        "question": "What is the slot compatibility for the Ethernet Expansion Card?",
+        "answer": "Ethernet Expansion Cards will work in any Expansion Card slot, but speeds will depend on the Ethernet Expansion Card you use and which slot you connect it to.You can check which USB speeds the Expansion Card slots on your Framework product support in this article."
+      }
+    ]
+  },
+  {
+    "id": 252,
+    "slug": "laptop13pro-diy-amd-ai300",
+    "items": [
+      {
+        "question": "What is the difference between the Framework Laptop 13 Pro (Intel® Core™ Ultra Series 3) and the Framework Laptop 13 Pro (AMD Ryzen™ AI 300 Series)?",
+        "answer": "Both AMD and Intel deliver outstanding performance, and choosing between them ultimately comes down to personal preference and platform needs. Laptops powered by Intel® Core™ Ultra Series 3 and AMD Ryzen™ AI 300 Series share the same premium hardware features, including a 74Wh battery, upgraded speakers, a 2.8K touchscreen display, and a haptic touchpad. Intel® Core™ Ultra Series 3 systems add Dolby Atmos® support (currently on Windows 11) and are compatible with LPCAMM2 LPDDR5X memory and M.2 2280 PCIe® 5.0 SSDs, while AMD Ryzen™ AI 300 Series systems are compatible with DDR5-5600 memory and M.2 2280 PCIe® 4.0 SSDs. All configurations come with an optional 3-year limited extended warranty available."
+      },
+      {
+        "question": "Can I upgrade my CPU later?",
+        "answer": "Yes! If you ever need more performance in the future, you can upgrade to a new Mainboard with a new CPU on it. We publish step-by-step guides you can follow to do the upgrade yourself."
+      },
+      {
+        "question": "Which Processor should I choose?",
+        "answer": "For balanced performance and everyday productivity, the Ryzen™ AI 7 350 is an excellent choice. For very demanding workloads or graphics-intensive gaming, we recommend the Ryzen™ AI 9 HX 370, which delivers higher CPU performance and enhanced graphics capabilities."
+      },
+      {
+        "question": "What is Wi-Fi 7?",
+        "answer": "Wi-Fi 7 is the latest standard that works across all three frequency bands - 2.4GHz, 5GHz, and 6GHz. It allows for even higher throughput and is less congested than Wi-Fi 6E. You'll need a WiFi 7 compatible wireless network to get maximum performance, but the card is compatible with existing 2.4GHz and 5GHz WiFi 6E and older networks."
+      },
+      {
+        "question": "What kind of speakers does the Framework Laptop 13 Pro have?",
+        "answer": "The Framework Laptop 13 Pro features stereo side-firing speakers rated at 2W per channel, designed to deliver clear, balanced audio with plenty of volume for everyday use like music, video playback, and calls."
+      },
+      {
+        "question": "Does the Framework Laptop 13 Pro have a touch display?",
+        "answer": "Yes. The Framework Laptop 13 Pro features a 2.8K in-cell touchscreen display with a 13.5″ 3:2 panel at a 2880 × 1920 resolution. It delivers 700nits of typical brightness (600nits minimum), supports a 30–120Hz variable refresh rate, and covers 100% of the sRGB color gamut. The display also includes an ambient contrast ratio surface and per-panel color calibration for consistent, accurate color."
+      },
+      {
+        "question": "What Wi-Fi modules are compatible?",
+        "answer": "M.2 2230 Wi-Fi modules supporting PCI-e, USB, and up to Wi-Fi 7 should work. AMD RZ717 Wi-Fi 7 is tested for compatibility."
+      },
+      {
+        "question": "Can I purchase in volume for my business?",
+        "answer": "Currently on our website, pre-orders are limited to 1, but there is no limit on the number of per orders per account. For larger pre-order quantities, please reach out to B2B sales team using our support form."
+      }
+    ]
+  },
+  {
+    "id": 253,
+    "slug": "laptop13pro-diy-amd-ai300",
+    "items": [
+      {
+        "question": "Which operating system should I choose?",
+        "answer": "You can choose the operating system that best fits your needs, Windows 11 and Linux are both supported. For Linux, Ubuntu and Fedora are officially supported with installation guides, and the Framework Community offers additional setup guides for many other distributions; other operating systems like OpenBSD may also work but are community-supported."
+      }
+    ]
+  },
+  {
+    "id": 256,
+    "slug": "laptop13pro-diy-amd-ai300",
+    "items": [
+      {
+        "question": "Can I add more memory or storage later?",
+        "answer": "Yes! The Framework Laptop 13 Pro is fully upgradeable, so you can easily add more memory or storage at any point in the future if you need to. We sell these modules in the Framework Marketplace, but you can also pick up compatible modules elsewhere. We publish step-by-step guides you can follow to do the upgrade yourself."
+      },
+      {
+        "question": "What memory is compatible?",
+        "answer": "DDR5 SO-DIMMs up to 64GB each at up to to DDR5-5600 speeds are compatible with the Framework Laptop 13 Pro. While memory that meets that standard should work, the memory we sell in the Framework Marketplace is tested for compatibility, and we offer a mix of memory brands to ensure supply availability. We recommend avoiding XMP DDR5."
+      }
+    ]
+  },
+  {
+    "id": 258,
+    "slug": "laptop13pro-diy-amd-ai300",
+    "items": [
+      {
+        "question": "How much storage should I get?",
+        "answer": "How much storage you need depends on what you plan to store and work with on your laptop:512GB is a good starting point for most users, with enough space for apps, files, and everyday work.1TB is ideal if you work with larger files like photos, videos, games, or local development environments.2TB or more is best for heavy storage needs, such as professional media work or keeping large amounts of data stored locally.And if your needs change, storage is easy to upgrade later, so you don’t have to decide everything up front."
+      },
+      {
+        "question": "What storage drives are compatible?",
+        "answer": "You can use M.2 2280-sized NVMe SSDs. We have drives from 500GB up to 8TB available in the Framework Marketplace, and drives ranging from 128GB to 8TB are available in the market. While drives from other brands should work, we've focused our compatibility testing on Western Digital's SN7100 and SN850X SSDs."
+      },
+      {
+        "question": "What's the difference between all the different SSDs (SN7100, SN850X, etc)?",
+        "answer": "SN850X is Western Digital's top-end SSD, using NVMe Gen4 to support an incredible 7,300MB/s maximum read throughput. SN7100 is a DRAM-less SSD that uses NVMe Gen4 for up to 7,250MB/s maximum read throughput."
+      }
+    ]
+  },
+  {
+    "id": 259,
+    "slug": "laptop13pro-diy-amd-ai300",
+    "items": [
+      {
+        "question": "What is an Expansion Card?",
+        "answer": "Framework Expansion Cards allow you to customize the ports and functionality of the Framework Laptop 13 Pro. Unlike other notebooks that require adapters and dongles to get to the ports you need, you can select the ones you want at order time and change them whenever you’d like. The Framework Laptop 13 Pro supports four simultaneous Expansion Cards, with two on each side. Expansion Cards are hot swappable; simply slide and click them into your Framework Laptop with no tools needed."
+      },
+      {
+        "question": "Can I use any Expansion Card in any slot?",
+        "answer": "The Framework Laptop 13 Pro supports four simultaneous Expansion Cards, with two on each side. You can select up to four USB-A, USB-C, HDMI, DisplayPort, MicroSD, Ethernet, Audio, 1TB storage, or 250GB storage cards to fit your needs."
+      },
+      {
+        "question": "Can I order less than four Expansion Cards?",
+        "answer": "You can, but we don't recommend it. There are four Expansion Card slots on the Framework Laptop 13 Pro so we suggest you have one for each."
+      },
+      {
+        "question": "Do I need to have a USB-C Expansion Card to charge the Framework Laptop 13 Pro?",
+        "answer": "The Framework Laptop 13 Pro charges over USB-C from any one of the four Expansion Card slots. We suggest configuring with at least one USB-C Expansion Card, since it is difficult to directly plug into the recessed USB-C receptacle that is inside the bay."
+      },
+      {
+        "question": "Will you be adding additional Expansion Card types?",
+        "answer": "Yes! We'll be adding new Expansion Cards over time, and we've also opened up the design to enable third parties and community members to create their own versions. We'll be making these available in the Framework Marketplace over time."
+      },
+      {
+        "question": "What is the slot compatibility for the Ethernet Expansion Card?",
+        "answer": "Ethernet Expansion Cards will work in any Expansion Card slot, but speeds will depend on the Ethernet Expansion Card you use and which slot you connect it to.You can check which USB speeds the Expansion Card slots on your Framework product support in this article."
+      }
+    ]
+  },
+  {
+    "id": 268,
+    "slug": "laptop13pro-diy-intel-ultra-3",
+    "items": [
+      {
+        "question": "Which operating system should I choose?",
+        "answer": "You can choose the operating system that best fits your needs, Windows 11 and Linux are both supported. For Linux, Ubuntu and Fedora are officially supported with installation guides, and the Framework Community offers additional setup guides for many other distributions; other operating systems like OpenBSD may also work but are community-supported."
+      }
+    ]
+  },
+  {
+    "id": 269,
+    "slug": "laptop13pro-diy-intel-ultra-3",
+    "items": [
+      {
+        "question": "What is the difference between the Framework Laptop 13 Pro (Intel® Core™ Ultra Series 3) and the Framework Laptop 13 Pro (AMD Ryzen™ AI 300 Series)?",
+        "answer": "Both AMD and Intel deliver outstanding performance, and choosing between them ultimately comes down to personal preference and platform needs. Laptops powered by Intel® Core™ Ultra Series 3 and AMD Ryzen™ AI 300 Series share the same premium hardware features, including a 74Wh battery, upgraded speakers, a 2.8K touchscreen display, and a haptic touchpad. Intel® Core™ Ultra Series 3 systems add Dolby Atmos® support (currently on Windows 11) and are compatible with LPCAMM2 LPDDR5X memory and M.2 2280 PCIe® 5.0 SSDs, while AMD Ryzen™ AI 300 Series systems are compatible with DDR5-5600 memory and M.2 2280 PCIe® 4.0 SSDs. All configurations come with an optional 3-year limited extended warranty available."
+      },
+      {
+        "question": "Can I upgrade my CPU later?",
+        "answer": "Yes! If you ever need more performance in the future, you can upgrade to a new Mainboard with a new CPU on it. We publish step-by-step guides you can follow to do the upgrade yourself."
+      },
+      {
+        "question": "Which Processor should I choose?",
+        "answer": "For everyday multitasking, choose Intel® Core™ Ultra 5 325. It’s a great fit for standard office productivity, handling stacks of browser tabs, video calls, streaming, and day-to-day project management with ease.If you need stronger performance for professional workloads, choose Intel® Core™ Ultra 7 358H. In addition to more CPU cores, it offers a significant boost in GPU performance, making a noticeable difference for data-heavy applications, local development environments, multiple Docker containers, and visual or compute-intensive workflows.For the most demanding use cases, choose Intel® Core™ Ultra 9 388H. It builds on the Ultra 7 with additional CPU headroom for the heaviest workloads, such as frequent code compilation, full-scale virtualization, and local AI-assisted development, where every bit of extra performance helps."
+      },
+      {
+        "question": "What is Wi-Fi 7?",
+        "answer": "Wi-Fi 7 is the latest standard that works across all three frequency bands - 2.4GHz, 5GHz, and 6GHz. It allows for even higher throughput and is less congested than Wi-Fi 6E. You'll need a WiFi 7 compatible wireless network to get maximum performance, but the card is compatible with existing 2.4GHz and 5GHz WiFi 6E and older networks."
+      },
+      {
+        "question": "What kind of speakers does the Framework Laptop 13 Pro have?",
+        "answer": "The Framework Laptop 13 Pro features stereo side-firing speakers rated at 2W per channel, designed to deliver clear, balanced audio with plenty of volume for everyday use like music, video playback, and calls."
+      },
+      {
+        "question": "Does the Framework Laptop 13 Pro have a touch display?",
+        "answer": "Yes. The Framework Laptop 13 Pro features a 2.8K in-cell touchscreen display with a 13.5″ 3:2 panel at a 2880 × 1920 resolution. It delivers 700nits of typical brightness (600nits minimum), supports a 30–120Hz variable refresh rate, and covers 100% of the sRGB color gamut. The display also includes an ambient contrast ratio surface and per-panel color calibration for consistent, accurate color."
+      },
+      {
+        "question": "Can I purchase in volume for my business?",
+        "answer": "Currently on our website, pre-orders are limited to 1, but there is no limit on the number of per orders per account. For larger pre-order quantities, please reach out to B2B sales team using our support form."
+      }
+    ]
+  },
+  {
+    "id": 273,
+    "slug": "laptop13pro-diy-intel-ultra-3",
+    "items": [
+      {
+        "question": "What is an Expansion Card?",
+        "answer": "Framework Expansion Cards allow you to customize the ports and functionality of the Framework Laptop 13 Pro. Unlike other notebooks that require adapters and dongles to get to the ports you need, you can select the ones you want at order time and change them whenever you’d like. The Framework Laptop 13 Pro supports four simultaneous Expansion Cards, with two on each side. Expansion Cards are hot swappable; simply slide and click them into your Framework Laptop with no tools needed."
+      },
+      {
+        "question": "Can I use any Expansion Card in any slot?",
+        "answer": "The Framework Laptop 13 Pro supports four simultaneous Expansion Cards, with two on each side. You can select up to four USB-A, USB-C, HDMI, DisplayPort, MicroSD, Ethernet, Audio, 1TB storage, or 250GB storage cards to fit your needs."
+      },
+      {
+        "question": "Can I order less than four Expansion Cards?",
+        "answer": "You can, but we don't recommend it. There are four Expansion Card slots on the Framework Laptop 13 Pro so we suggest you have one for each."
+      },
+      {
+        "question": "Do I need to have a USB-C Expansion Card to charge the Framework Laptop 13 Pro?",
+        "answer": "The Framework Laptop 13 Pro charges over USB-C from any one of the four Expansion Card slots. We suggest configuring with at least one USB-C Expansion Card, since it is difficult to directly plug into the recessed USB-C receptacle that is inside the bay."
+      },
+      {
+        "question": "Will you be adding additional Expansion Card types?",
+        "answer": "Yes! We'll be adding new Expansion Cards over time, and we've also opened up the design to enable third parties and community members to create their own versions. We'll be making these available in the Framework Marketplace over time."
+      },
+      {
+        "question": "What is the slot compatibility for the Ethernet Expansion Card?",
+        "answer": "Ethernet Expansion Cards will work in any Expansion Card slot, but speeds will depend on the Ethernet Expansion Card you use and which slot you connect it to.You can check which USB speeds the Expansion Card slots on your Framework product support in this article."
+      }
+    ]
+  },
+  {
+    "id": 274,
+    "slug": "laptop13pro-diy-intel-ultra-3",
+    "items": [
+      {
+        "question": "How much storage should I get?",
+        "answer": "How much storage you need depends on what you plan to store and work with on your laptop:512GB is a good starting point for most users, with enough space for apps, files, and everyday work.1TB is ideal if you work with larger files like photos, videos, games, or local development environments.2TB or more is best for heavy storage needs, such as professional media work or keeping large amounts of data stored locally.And if your needs change, storage is easy to upgrade later, so you don’t have to decide everything up front."
+      },
+      {
+        "question": "What storage drives are compatible?",
+        "answer": "The Framework Laptop 13 Pro models with Intel® Core™ Ultra Series 3 processors support a single M.2 2280 PCIe 5.0 NVMe SSD. You can use M.2 2280-sized NVMe SSDs, including PCIe 4.0 drives, which are fully compatible but will operate at PCIe 4.0 speeds. In the Framework Marketplace, we offer SSDs ranging from 500GB to 8TB, while the broader market includes drives from 128GB up to 8TB."
+      },
+      {
+        "question": "What's the difference between all the different SSDs (SN7100, SN850X, etc)?",
+        "answer": "Framework Laptop 13 Pro with Intel Core Ultra Series 3 processors supports both PCIe Gen 4.0 and Gen 5.0 SSDs. For PCIe Gen 4.0 SSDs, SN850X is SANDISK's top-end option, supporting up to 7,300MB/s maximum read throughput. SN7100 is a DRAM-less design with better power efficiency, supporting up to 7,250MB/s maximum read throughput. ADATA MARS 970 PLUS is PCIe Gen 5.0 SSD with much higher read speeds up to 11,000 MB/s, coming with a DRAM-less design at good power efficiency. However, Gen 5 is still more power-consuming than Gen 4."
+      },
+      {
+        "question": "How do I install the SSD with the thermal pad on the Mainboard? Can I attach the heat-spreader if that comes with my SSD?",
+        "answer": "It depends on which SSD you've chosen. We offer several SSD options in the configurator, and a few require extra steps during installation. For SANDISK 850X PCIe® 4.0 M.2 2280 - 4TB and 8TB, please remove the SSD thermal pad before installing it. For ADATA MARS 970 PLUS PCIe® 5.0 M.2 2280 - 1TB and 2TB, Please avoid using the heat-spreader if included in the box.We have detailed instructions in this link: Important notice for installing double-sided SSDs and avoiding SSD heat-spreaders, including guidance for SSDs you might bring on your own."
+      }
+    ]
+  },
+  {
+    "id": 276,
+    "slug": "laptop13pro-diy-intel-ultra-3",
+    "items": [
+      {
+        "question": "Can I add more memory or storage later?",
+        "answer": "Yes! The Framework Laptop 13 Pro is fully upgradeable, so you can easily add more memory or storage at any point in the future if you need to. We sell these modules in the Framework Marketplace, but you can also pick up compatible modules elsewhere. We publish step-by-step guides you can follow to do the upgrade yourself."
+      },
+      {
+        "question": "What is LPCAMM2 LPDDR5X?",
+        "answer": "LPCAMM2 LPDDR5X is a next-generation, removable memory module standard that brings the high speed and power efficiency of LPDDR5X (traditionally soldered RAM) into a compact, upgradable form factor. We offer 16GB, 32GB, and 64GB modules, and you can also bring and use your own compatible LPCAMM2 memory sticks."
+      },
+      {
+        "question": "What memory is compatible?",
+        "answer": "We recommend using the LPCAMM2 modules available in the configurator, as these are fully validated for compatibility and performance. Our Intel® Core™ Ultra Series 3 Mainboard uses a 666-pin interposer and power architecture designed to be compatible with the final JEDEC LPCAMM2 standard in both E0 and E1 pinout formats. If you wish to use third-party LPCAMM2 modules, you can find the full compatibility details here. The supported memory speed for Intel® Core™ Ultra Series 3 processors is up to 6800 MT/s on Core™ Ultra 5 325, and 7467 MT/s on Core™ Ultra X7 358H and X9 388H, and the system supports configurations of up to 96GB of memory. When choosing between 16GB, 32GB, and 64GB of LPCAMM2 memory, it mainly comes down to how you use your laptop. 16GB is suitable for most everyday users, handling web browsing, office work, media, and typical multitasking without issue. 32GB is ideal for more demanding workflows such as software development, heavier multitasking, or photo and video editing. 64GB is best for specialized or highly memory intensive work like large codebases, professional video editing, 3D work, data analysis, or running multiple virtual machines."
+      }
+    ]
+  },
+  {
+    "id": 279,
+    "slug": "laptop13pro-intel-ultra-3",
+    "items": [
+      {
+        "question": "Can I use a different Operating System?",
+        "answer": "Ultra 5 325, Ultra X7 358H, and Ultra X9 388H system configurations come with either Windows 11 Pro or Ubuntu 24.04 LTS preinstalled. You can also install your own operating system later. You can find a list of supported Linux distributions on our Framework Laptop 13 Pro Linux landing page."
+      }
+    ]
+  },
+  {
+    "id": 281,
+    "slug": "laptop13pro-intel-ultra-3",
+    "items": [
+      {
+        "question": "Which configuration should I choose?",
+        "answer": "The Ultra 5 325 configuration offers excellent out-of-the-box performance for most use cases. The Ultra X7 358H configuration includes double the storage and memory of Ultra 5 325, along with a faster CPU for heavier multitasking, while the Ultra X9 388H configuration features our top-end CPU and doubles the storage and memory of Ultra X7 358H, making it ideal for demanding workloads. All configurations come with your choice of Windows 11 Pro or Ubuntu 24.04 LTS, with an optional 3-year limited extended warranty available."
+      },
+      {
+        "question": "What is the difference between the Framework Laptop 13 Pro (Intel® Core™ Ultra Series 3) and the Framework Laptop 13 Pro (AMD Ryzen™ AI 300 Series)?",
+        "answer": "Both AMD and Intel deliver outstanding performance, and choosing between them ultimately comes down to personal preference and platform needs. Laptops powered by Intel® Core™ Ultra Series 3 and AMD Ryzen™ AI 300 Series share the same premium hardware features, including a 74Wh battery, upgraded speakers, a 2.8K touchscreen display, and a haptic touchpad. Intel® Core™ Ultra Series 3 systems add Dolby Atmos® support (currently on Windows 11) and are compatible with LPCAMM2 LPDDR5X memory and M.2 2280 PCIe® 5.0 SSDs, while AMD Ryzen™ AI 300 Series systems are compatible with DDR5-5600 memory and M.2 2280 PCIe® 4.0 SSDs."
+      },
+      {
+        "question": "Can I upgrade my CPU later?",
+        "answer": "Yes! If you ever need more performance in the future, you can upgrade to a new Mainboard with a new CPU on it. We publish step-by-step guides you can follow to do the upgrade yourself."
+      },
+      {
+        "question": "What kind of speakers does the Framework Laptop 13 Pro have?",
+        "answer": "The Framework Laptop 13 Pro features stereo side-firing speakers rated at 2W per channel, designed to deliver clear, balanced audio with plenty of volume for everyday use like music, video playback, and calls."
+      },
+      {
+        "question": "Does the Framework Laptop 13 Pro have a touch display?",
+        "answer": "Yes. The Framework Laptop 13 Pro features a 2.8K in-cell touchscreen display with a 13.5″ 3:2 panel at a 2880 × 1920 resolution. It delivers 700nits of typical brightness (600nits minimum), supports a 30–120Hz variable refresh rate, and covers 100% of the sRGB color gamut. The display also includes an ambient contrast ratio surface and per-panel color calibration for consistent, accurate color."
+      },
+      {
+        "question": "Can I purchase in volume for my business?",
+        "answer": "Currently on our website, pre-orders are limited to 1, but there is no limit on the number of per orders per account. For larger pre-order quantities, please reach out to B2B sales team using our support form."
+      }
+    ]
+  },
+  {
+    "id": 283,
+    "slug": "laptop13pro-intel-ultra-3",
+    "items": [
+      {
+        "question": "What is an Expansion Card?",
+        "answer": "Framework Expansion Cards allow you to customize the ports and functionality of the Framework Laptop 13 Pro. Unlike other notebooks that require adapters and dongles to get to the ports you need, you can select the ones you want at order time and change them whenever you’d like. The Framework Laptop 13 Pro supports four simultaneous Expansion Cards, with two on each side. Expansion Cards are hot swappable; simply slide and click them into your Framework Laptop with no tools needed."
+      },
+      {
+        "question": "Can I use any Expansion Card in any slot?",
+        "answer": "The Framework Laptop 13 Pro supports four simultaneous Expansion Cards, with two on each side. You can select up to four USB-A, USB-C, HDMI, DisplayPort, MicroSD, Ethernet, Audio, 1TB storage, or 250GB storage cards to fit your needs."
+      },
+      {
+        "question": "Can I order less than four Expansion Cards?",
+        "answer": "You can, but we don't recommend it. There are four Expansion Card slots on the Framework Laptop 13 Pro so we suggest you have one for each."
+      },
+      {
+        "question": "Do I need to have a USB-C Expansion Card to charge the Framework Laptop 13 Pro?",
+        "answer": "The Framework Laptop 13 Pro charges over USB-C from any one of the four Expansion Card slots. We suggest configuring with at least one USB-C Expansion Card, since it is difficult to directly plug into the recessed USB-C receptacle that is inside the bay."
+      },
+      {
+        "question": "Will you be adding additional Expansion Card types?",
+        "answer": "Yes! We'll be adding new Expansion Cards over time, and we've also opened up the design to enable third parties and community members to create their own versions. We'll be making these available in the Framework Marketplace over time."
+      },
+      {
+        "question": "What is the slot compatibility for the Ethernet Expansion Card?",
+        "answer": "Ethernet Expansion Cards will work in any Expansion Card slot, but speeds will depend on the Ethernet Expansion Card you use and which slot you connect it to.You can check which USB speeds the Expansion Card slots on your Framework product support in this article."
+      }
+    ]
+  },
+  {
+    "id": 199,
+    "slug": "laptop16-amd-ai300",
+    "items": [
+      {
+        "question": "What is the difference between the Graphics Module and the Expansion Bay Shell?",
+        "answer": "The Graphics Module can be populated in the Expansion Bay to enable high-performance discrete graphics for heavy gaming, creation, and simulation workloads. The Expansion Bay Shell is the default Expansion Bay Module that provides cooling to the system, and has an empty card area for accessories."
+      },
+      {
+        "question": "Can I upgrade the discrete graphics card later?",
+        "answer": "Yes! If you ever need more graphics performance in the future or if you purchase your Framework Laptop 16 with only an Expansion Bay Shell, you can upgrade to a new Graphics Module with a new GPU installed. We publish step-by-step guides you can follow to perform the upgrade yourself."
+      },
+      {
+        "question": "Will you be adding additional Expansion Card types?",
+        "answer": "Yes! We'll be adding new Expansion Cards over time, and we've also opened up the design to enable third parties and community members to create their own versions. We'll be making these available in the Framework Marketplace over time."
+      }
+    ]
+  },
+  {
+    "id": 201,
+    "slug": "laptop16-amd-ai300",
+    "items": [
+      {
+        "question": "Can I purchase in volume for my business?",
+        "answer": "Currently, we only allow one laptop per pre-order, but there is no limit on the number of pre-orders per account. Once a configuration is in stock, you can add up to five laptops per order. If you need more or have special requests, please contact us through our support form, and we’ll reach out to you."
+      },
+      {
+        "question": "Can I upgrade my CPU later?",
+        "answer": "Yes! If you ever need more performance in the future, you can upgrade to a new Framework Laptop 16 Mainboard with a new CPU on it. We publish step-by-step guides you can follow to do the upgrade yourself."
+      }
+    ]
+  },
+  {
+    "id": 202,
+    "slug": "laptop16-amd-ai300",
+    "items": [
+      {
+        "question": "How many Input Modules should I order?",
+        "answer": "While you can order as many input modules as you'd like, at one time, the Framework Laptop 16 can utilize 1 keyboard + 2 small input modules or 1 keyboard + 1 medium input module."
+      },
+      {
+        "question": "What's the difference between 1st Gen and 2nd Gen Numpad module and RGB Macropad module?",
+        "answer": "Both 1st Gen and 2nd Gen Numpad and RGB Macropad modules share the same hardware and artwork. The 2nd Gen modules feature updated firmware, which includes a fix to prevent the system from waking while being carried in a bag. 1st Gen Numpad and RGB Macropad users will be able to update their firmware in the future for compatibility and to gain the same functionality."
+      }
+    ]
+  },
+  {
+    "id": 204,
+    "slug": "laptop16-amd-ai300",
+    "items": [
+      {
+        "question": "Why are the Storage Expansion Cards different generations?",
+        "answer": "1st Gen was slightly faster than 2nd Gen, but we switched due to the original flash chip being discontinued. Now that 2nd Gen's flash parts are also nearing end of life, our supplier has secured more of the original 1st Gen chips, allowing us to resume its production."
+      },
+      {
+        "question": "What is an Expansion Card?",
+        "answer": "Framework Expansion Cards allow you to customize the ports and functionality of the Framework Laptop 16. Unlike other notebooks that require adapters and dongles to get to the ports you need, you can select the ones you want at order time and change them whenever you’d like. The Framework Laptop 16 supports six simultaneous Expansion Cards, with three on each side. You can select up to six USB-A, USB-C, HDMI, DisplayPort, MicroSD, Ethernet, Audio, 1TB storage, or 250GB storage cards to fit your needs."
+      },
+      {
+        "question": "Do I need to have a USB-C Expansion Card to charge the Framework Laptop 16?",
+        "answer": "The Framework Laptop 16 charges over USB-C from the back four Expansion Card bays and from the USB-C slot on the NVIDIA® GeForce RTX™ 5070 Graphics Module. We suggest configuring with at least one USB-C Expansion Card unless you have this graphics module, since it is difficult to directly plug into the recessed USB-C receptacle that is inside the bay."
+      },
+      {
+        "question": "Do I need to have an Audio Expansion Card to use wired headphones?",
+        "answer": "Yes, if you plan to use wired 3.5mm headphones, you will need an Audio Expansion Card. You can also use Bluetooth headphones or USB headphones without an Audio Expansion Card."
+      },
+      {
+        "question": "Can I order less than six Expansion Cards?",
+        "answer": "You can, but we don't recommend it. There are six Expansion Card slots on the Framework Laptop 16, so we suggest you have one for each."
+      },
+      {
+        "question": "What is the slot compatibility for the Ethernet Expansion Card?",
+        "answer": "Ethernet Expansion Cards will work in any Expansion Card slot, but speeds will depend on the Ethernet Expansion Card you use and which slot you connect it to.You can check which USB speeds the Expansion Card slots on your Framework product support in this article."
+      },
+      {
+        "question": "Will you be adding additional Expansion Card types?",
+        "answer": "Yes! We'll be adding new Expansion Cards over time, and we've also opened up the design to enable third parties and community members to create their own versions. We'll be making these available in the Framework Marketplace over time."
+      }
+    ]
+  },
+  {
+    "id": 288,
+    "slug": "laptop16-amd-ai300",
+    "items": [
+      {
+        "question": "What’s the difference between the Three Piece Touchpad Module and the One Piece Haptic Touchpad Module?",
+        "answer": "The Framework Laptop 16 Three Piece Touchpad Module, introduced in 2023, is a Windows Precision Touchpad Module with a 122.6×76.6mm touch surface and a matte glass finish. It uses a traditional clickpad design and does not have haptic capability. The module is accompanied by two spacers, which allow you to position the touchpad aligned to the left, right, or center, providing modularity and layout flexibility.The Framework Laptop 16 One Piece Haptic Touchpad Module, introduced in 2026, features a 124.0mm x 77.0mm touch surface and includes haptic capability. The touchpad module itself is always aligned in the middle, and spacers are not required for installation, allowing the keyboard to be installed in the middle or aligned to the left. This design provides a more seamless, integrated feel across the bottom row."
+      },
+      {
+        "question": "Which Touchpad Module should I choose?",
+        "answer": "Choose the Three Piece Touchpad Module if you prefer modularity and flexible positioning, or want a smaller traditional clickpad surface that can be aligned to the left, right, or center.Choose the One Piece Haptic Touchpad Module if you want haptic feedback and a more seamless bottom-row experience, with a single module that covers the entire lower half of the midplate and requires no spacers.Both options are fully compatible with all Framework Laptop 16 configurations."
+      }
+    ]
+  },
+  {
+    "id": 289,
+    "slug": "laptop16-amd-ai300",
+    "items": [
+      {
+        "question": "What’s the difference between the Three Piece Touchpad Module and the One Piece Haptic Touchpad Module?",
+        "answer": "The Framework Laptop 16 Three Piece Touchpad Module, introduced in 2023, is a Windows Precision Touchpad Module with a 122.6×76.6mm touch surface and a matte glass finish. It uses a traditional clickpad design and does not have haptic capability. The module is accompanied by two spacers, which allow you to position the touchpad aligned to the left, right, or center, providing modularity and layout flexibility.The Framework Laptop 16 One Piece Haptic Touchpad Module, introduced in 2026, features a 124.0mm x 77.0mm touch surface and includes haptic capability. The touchpad module itself is always aligned in the middle, and spacers are not required for installation, allowing the keyboard to be installed in the middle or aligned to the left. This design provides a more seamless, integrated feel across the bottom row."
+      },
+      {
+        "question": "Which Touchpad Module should I choose?",
+        "answer": "Choose the Three Piece Touchpad Module if you prefer modularity and flexible positioning, or want a smaller traditional clickpad surface that can be aligned to the left, right, or center.Choose the One Piece Haptic Touchpad Module if you want haptic feedback and a more seamless bottom-row experience, with a single module that covers the entire lower half of the midplate and requires no spacers.Both options are fully compatible with all Framework Laptop 16 configurations."
+      }
+    ]
+  },
+  {
+    "id": 290,
+    "slug": "laptop16-amd-ai300",
+    "items": [
+      {
+        "question": "What features do the keyboards contain?",
+        "answer": "All Framework Laptop 16 keyboards are backlit and have 1.5mm key travel. They're designed for flexibility and performance, supporting NKRO and leveraging open source QMK firmware on a Raspberry Pi RP2040 microcontroller. The keycaps are made from 30% post-consumer recycled plastics and use a water-based paint process to minimize environmental impact."
+      },
+      {
+        "question": "Do the RGB Keyboards contain lighting effects?",
+        "answer": "Yes, you can use hotkeys or QMK-compatible utilities to cycle through lighting effects or create custom effects."
+      },
+      {
+        "question": "What's the difference between 1st Gen and 2nd Gen Keyboards?",
+        "answer": "Both 1st Gen and 2nd Gen Keyboards have the same hardware. The 2nd Gen Keyboard features new artwork with the Framework logo or a Copilot+ key (English only) and updated firmware. In the future, 1st Gen Keyboard users will be able to update their firmware (which includes a fix to prevent the system from waking while carried in a bag) for compatibility and to achieve the same functionality."
+      },
+      {
+        "question": "What is the One Piece Keyboard Module? Which keyboard should I choose?",
+        "answer": "Framework Laptop 16 offers a modular experience for customers who wish to customize their input deck by choosing from different keyboard layouts, touchpads, numpad or macropad, LED Matrix sets, or colored spacers. Customers can place their keyboard and touchpad modules in the center, or align them to the left or right in various combinations to personalize the layout to their needs.The One Piece Keyboard Module fills the entire upper section of Framework Laptop 16, creating a seamless surface for customers who want a fixed input layout and a minimalist look. This option is ideal if you prefer a clean, consistent typing layout without additional modules.If you want maximum flexibility and configurability, such as choosing different language keyboard layouts, adding a numpad or macropad, or including an LED matrix, you should choose a regular keyboard from the Flexible Layout section along with additional input modules."
+      }
+    ]
+  },
+  {
+    "id": 156,
+    "slug": "laptop16-diy-amd-7040",
+    "items": [
+      {
+        "question": "Can I purchase in volume for my business?",
+        "answer": "Currently, we only allow one laptop per pre-order, but there is no limit on the number of pre-orders per account. Once a configuration is in stock, you can add up to five laptops per order. If you need more or have special requests, please contact us through our support form and we’ll reach out to you."
+      },
+      {
+        "question": "Can I upgrade my CPU later?",
+        "answer": "Yes! If you ever need more performance in the future, you can upgrade to a new Framework Laptop 16 Mainboard with a new CPU on it. We publish step-by-step guides you can follow to do the upgrade yourself."
+      },
+      {
+        "question": "What is WiFi 6E?",
+        "answer": "WiFi 6E is the latest standards that adds a new 6GHz frequency band. This band allows for even higher throughput and is less congested than existing WiFi bands. You'll need a WiFi 6E compatible wireless network to get maximum performance, but the card is compatible with existing 2.4GHz and 5GHz WiFi 6 and older networks."
+      }
+    ]
+  },
+  {
+    "id": 157,
+    "slug": "laptop16-diy-amd-7040",
+    "items": [
+      {
+        "question": "What power adapters are compatible?",
+        "answer": "Framework Laptop 16 supports USB-C power adapters up to 240W. We recommend at least a 180W power adapter if using a Graphics Module, and at least a 100W power adapter if not. Note that power adapters above 100W need to support USB-PD 3.1, also known as EPR."
+      },
+      {
+        "question": "Why is the \"None (Bring your own)\" power adapter option out of stock? Do I have to buy the adapter?",
+        "answer": "For operational reasons, some laptop configurations are stocked with a power adapter in the box and others are stocked without one. When the configuration without an adapter is out of stock, that system can only be ordered with the adapter included. The \"None (Bring your own)\" option becomes available again once that configuration is restocked, so you can order with the adapter now or wait for the restock."
+      }
+    ]
+  },
+  {
+    "id": 158,
+    "slug": "laptop16-diy-amd-7040",
+    "items": [
+      {
+        "question": "What is the difference between the Graphics Module and the Expansion Bay Shell?",
+        "answer": "The Graphics Module can be populated in the Expansion Bay to enable high-performance discrete graphics for heavy gaming, creation, and simulation workloads. The Expansion Bay Shell is the default Expansion Bay Module that provides cooling to the system, and has an empty card area for accessories."
+      },
+      {
+        "question": "Can I upgrade the discrete graphics card later?",
+        "answer": "Yes! If you ever need more graphics performance in the future or if you purchase your Framework Laptop 16 with only an Expansion Bay Shell, you can upgrade to a new Graphics Module with a new GPU installed. We publish step-by-step guides you can follow to perform the upgrade yourself."
+      },
+      {
+        "question": "Will you be adding additional Expansion Card types?",
+        "answer": "Yes! We'll be adding new Expansion Cards over time, and we've also opened up the design to enable third parties and community members to create their own versions. We'll be making these available in the Framework Marketplace over time."
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "slug": "laptop16-diy-amd-7040",
+    "items": [
+      {
+        "question": "What is an Expansion Card?",
+        "answer": "Framework Expansion Cards allow you to customize the ports and functionality of the Framework Laptop 16. Unlike other notebooks that require adapters and dongles to get to the ports you need, you can select the ones you want at order time and change them whenever you’d like. The Framework Laptop 16 supports six simultaneous Expansion Cards, with three on each side. You can select up to six USB-A, USB-C, HDMI, DisplayPort, MicroSD, Ethernet, Audio, 1TB storage, or 250GB storage cards to fit your needs."
+      },
+      {
+        "question": "Do I need to have a USB-C Expansion Card to charge the Framework Laptop 16?",
+        "answer": "The Framework Laptop 16 charges over USB-C from the back four Expansion Card bays. We suggest configuring with at least one USB-C Expansion Card, since it is difficult to directly plug into the recessed USB-C receptacle that is inside the bay."
+      },
+      {
+        "question": "Do I need to have an Audio Expansion Card to use wired headphones?",
+        "answer": "Yes, if you plan to use wired 3.5mm headphones, you will need an Audio Expansion Card. You can also use Bluetooth headphones or USB headphones without an Audio Expansion Card."
+      },
+      {
+        "question": "Can I order less than six Expansion Cards?",
+        "answer": "You can, but we don't recommend it. There are six Expansion Card slots on the Framework Laptop 16, so we suggest you have one for each."
+      },
+      {
+        "question": "Why are the Storage Expansion Cards different generations?",
+        "answer": "1st Gen was slightly faster than 2nd Gen, but we switched due to the original flash chip being discontinued. Now that 2nd Gen's flash parts are also nearing end of life, our supplier has secured more of the original 1st Gen chips, allowing us to resume its production."
+      },
+      {
+        "question": "What is the slot compatibility for the Ethernet Expansion Card?",
+        "answer": "Ethernet Expansion Cards will work in any Expansion Card slot, but speeds will depend on the Ethernet Expansion Card you use and which slot you connect it to.You can check which USB speeds the Expansion Card slots on your Framework product support in this article."
+      },
+      {
+        "question": "Will you be adding additional Expansion Card types?",
+        "answer": "Yes! We'll be adding new Expansion Cards over time, and we've also opened up the design to enable third parties and community members to create their own versions. We'll be making these available in the Framework Marketplace over time."
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "slug": "laptop16-diy-amd-7040",
+    "items": [
+      {
+        "question": "What features do the keyboards contain?",
+        "answer": "All Framework Laptop 16 keyboards are backlit and have 1.5mm key travel. They're designed for flexibility and performance, supporting NKRO and leveraging open source QMK firmware on a Raspberry Pi RP2040 microcontroller. The keycaps are made from 30% post-consumer recycled plastics and use a water-based paint process to minimize environmental impact."
+      },
+      {
+        "question": "Do the RGB Keyboards contain lighting effects?",
+        "answer": "Yes, you can use hotkeys or QMK-compatible utilities to cycle through lighting effects or create custom effects."
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "slug": "laptop16-diy-amd-7040",
+    "items": [
+      {
+        "question": "How many Input Modules should I order?",
+        "answer": "While you can order as many input modules as you'd like, at one time, the Framework Laptop 16 can utilize 1 keyboard + 2 small input modules or 1 keyboard + 1 medium input module."
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "slug": "laptop16-diy-amd-7040",
+    "items": [
+      {
+        "question": "How much storage is right for me?",
+        "answer": "The amount of storage space you need depends on your use case, but 1TB is the most popular selection. If you ever need more space in the future, you can add a secondary storage drive or upgrade your primary storage drive."
+      },
+      {
+        "question": "What's the difference between all the different SSDs (SN730, SN770, SN850X, etc)?",
+        "answer": "SN850X is Western Digital's top-end SSD, using NVMe Gen4 to support an incredible 7,300MB/s maximum read throughput. SN770 is a DRAM-less SSD that uses NVMe Gen4 for up to 4,000MB/s with great power efficiency. SN7100 is also DRAM-less and uses the PCIe Gen4 interface to deliver up to 7,250MB/s read speed. SN810 is an OEM (non-retail) drive similar in capability to SN850X, and SN740 is an OEM drive with similar capabilities to SN770. The configurator may show different compatible SSD models depending on stock availability."
+      },
+      {
+        "question": "Do I need to order storage for both the primary and secondary storage?",
+        "answer": "Framework Laptop 16 can boot off of either storage socket, so both are optional. You can populate both at the same time, but note that there are height limitations if using double-sided SSDs. Check the Knowledge Base article here for more information."
+      },
+      {
+        "question": "Do I need to pick both primary and secondary storage?",
+        "answer": "Framework Laptop 16 can boot off of either storage socket, so both are optional. You can populate both at the same time, but note that there are height limitations if using double-sided SSDs. Check the Knowledge Base article for more information."
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "slug": "laptop16-diy-amd-7040",
+    "items": [
+      {
+        "question": "Do I need to order storage for both the primary and secondary storage?",
+        "answer": "Framework Laptop 16 can boot off of either storage socket, so both are optional. You can populate both at the same time, but note that there are height limitations if using double-sided SSDs. Check the Knowledge Base article here for more information."
+      },
+      {
+        "question": "Do I need to order storage for both the primary and secondary storage?",
+        "answer": "Framework Laptop 16 can boot off of either storage socket, so both are optional. You can populate both at the same time, but note that there are height limitations if using double-sided SSDs. Check the Knowledge Base article for more information."
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "slug": "laptop16-diy-amd-7040",
+    "items": [
+      {
+        "question": "Can I add more memory or storage later?",
+        "answer": "Yes! The Framework Laptop 16 is fully upgradeable, so you can easily add more memory or storage at any point in the future if you need to. We sell these modules in the Framework Marketplace, but you can also pick up compatible modules elsewhere. We publish step-by-step guides you can follow to do the upgrade yourself."
+      },
+      {
+        "question": "What memory is compatible?",
+        "answer": "Framework Laptop 16 supports two slots of DDR5 SO-DIMM memory at the recommended native DDR5-5600 speed, with a maximum capacity of up to 96GB. While memory that meets that standard should work, the memory we sell in the Framework Marketplace is tested for compatibility, and we offer a mix of memory brands to ensure supply availability. We recommend avoiding XMP DDR5."
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "slug": "laptop16-diy-amd-7040",
+    "items": [
+      {
+        "question": "Can I install Linux?",
+        "answer": "Yes! We have official support for Ubuntu LTS and Fedora, along with installation guides and community support for additional distros."
+      }
+    ]
+  },
+  {
+    "id": 205,
+    "slug": "laptop16-diy-amd-ai300",
+    "items": [
+      {
+        "question": "What is the difference between the Graphics Module and the Expansion Bay Shell?",
+        "answer": "The Graphics Module can be populated in the Expansion Bay to enable high-performance discrete graphics for heavy gaming, creation, and simulation workloads. The Expansion Bay Shell is the default Expansion Bay Module that provides cooling to the system, and has an empty card area for accessories."
+      },
+      {
+        "question": "Can I upgrade the discrete graphics card later?",
+        "answer": "Yes! If you ever need more graphics performance in the future or if you purchase your Framework Laptop 16 with only an Expansion Bay Shell, you can upgrade to a new Graphics Module with a new GPU installed. We publish step-by-step guides you can follow to perform the upgrade yourself."
+      },
+      {
+        "question": "Should I choose NVIDIA® GeForce RTX™ 5070 or AMD Radeon™ RX 7700S (2nd Gen)?",
+        "answer": "Graphics Modules bring a massive boost to gaming, creation, and simulation performance. Framework Laptop 16 currently offers two Graphics Module options: the NVIDIA® GeForce RTX™ 5070 and the AMD Radeon™ RX 7700S. The AMD Radeon™ RX 7700S Graphics Board was originally released in 2023 and features 8GB of GDDR6 memory. The Graphics Module (AMD Radeon™ RX 7700S) (2nd Gen) uses the same graphics board but includes upgraded fans and thermal improvements. It also has a USB-C port with DisplayPort Alt Mode. The Graphics Module (NVIDIA® GeForce RTX™ 5070), released in 2025, features 8GB of GDDR7 memory and includes a USB-C port with DisplayPort Alt Mode and charging support."
+      },
+      {
+        "question": "Will you be adding additional Expansion Card types?",
+        "answer": "Yes! We'll be adding new Expansion Cards over time, and we've also opened up the design to enable third parties and community members to create their own versions. We'll be making these available in the Framework Marketplace over time."
+      }
+    ]
+  },
+  {
+    "id": 206,
+    "slug": "laptop16-diy-amd-ai300",
+    "items": [
+      {
+        "question": "Can I add more memory or storage later?",
+        "answer": "Yes! The Framework Laptop 16 is fully upgradeable, so you can easily add more memory or storage at any point in the future if you need to. We sell these modules in the Framework Marketplace, but you can also pick up compatible modules elsewhere. We publish step-by-step guides you can follow to do the upgrade yourself."
+      },
+      {
+        "question": "What memory is compatible?",
+        "answer": "Framework Laptop 16 supports two slots of DDR5 SO-DIMM memory at the recommended native DDR5-5600 speed, with a maximum capacity of up to 96GB. While memory that meets that standard should work, the memory we sell in the Framework Marketplace is tested for compatibility, and we offer a mix of memory brands to ensure supply availability. We recommend avoiding XMP DDR5."
+      }
+    ]
+  },
+  {
+    "id": 207,
+    "slug": "laptop16-diy-amd-ai300",
+    "items": [
+      {
+        "question": "Can I install Linux?",
+        "answer": "Yes! We have official support for Ubuntu LTS and Fedora, along with installation guides and community support for additional distros."
+      }
+    ]
+  },
+  {
+    "id": 209,
+    "slug": "laptop16-diy-amd-ai300",
+    "items": [
+      {
+        "question": "How much storage is right for me?",
+        "answer": "The amount of storage space you need depends on your use case, but 1TB is the most popular selection. If you ever need more space in the future, you can add a secondary storage drive or upgrade your primary storage drive."
+      },
+      {
+        "question": "What storage drives are compatible?",
+        "answer": "There are two SSD sockets within the Framework Laptop 16. The primary socket is compatible with M.2 2280-sized NVMe SSDs while the secondary socket is compatible with M.2 2230-sized NVMe SSDs. We have drives from 250GB up to 8TB available in the Framework Marketplace. There are also drives ranging from 128GB to 8TB available elsewhere. While drives from other brands should work, we've focused our compatibility testing on Western Digital's SN740 and SN810 SSDs."
+      },
+      {
+        "question": "What's the difference between all the different SSDs (SN730, SN770, SN850X, etc)?",
+        "answer": "SN850X is Western Digital's top-end SSD, using NVMe Gen4 to support an incredible 7,300MB/s maximum read throughput. SN770 is a DRAM-less SSD that uses NVMe Gen4 for up to 4,000MB/s with great power efficiency. SN7100 is also DRAM-less and uses the PCIe Gen4 interface to deliver up to 7,250MB/s read speed. SN810 is an OEM (non-retail) drive similar in capability to SN850X, and SN740 is an OEM drive with similar capabilities to SN770. The configurator may show different compatible SSD models depending on stock availability."
+      },
+      {
+        "question": "Do I need to pick both primary and secondary storage?",
+        "answer": "Framework Laptop 16 can boot off of either storage socket, so both are optional. You can populate both at the same time, but note that there are height limitations if using double-sided SSDs. Check the Knowledge Base article for more information."
+      }
+    ]
+  },
+  {
+    "id": 210,
+    "slug": "laptop16-diy-amd-ai300",
+    "items": [
+      {
+        "question": "Can I purchase in volume for my business?",
+        "answer": "Currently, we only allow one laptop per pre-order, but there is no limit on the number of pre-orders per account. Once a configuration is in stock, you can add up to five laptops per order. If you need more or have special requests, please contact us through our support form, and we’ll reach out to you."
+      },
+      {
+        "question": "Can I upgrade my CPU later?",
+        "answer": "Yes! If you ever need more performance in the future, you can upgrade to a new Framework Laptop 16 Mainboard with a new CPU on it. We publish step-by-step guides you can follow to do the upgrade yourself."
+      }
+    ]
+  },
+  {
+    "id": 211,
+    "slug": "laptop16-diy-amd-ai300",
+    "items": [
+      {
+        "question": "Do I need to order storage for both the primary and secondary storage?",
+        "answer": "Framework Laptop 16 can boot off of either storage socket, so both are optional. You can populate both at the same time, but note that there are height limitations if using double-sided SSDs. Check the Knowledge Base article for more information."
+      }
+    ]
+  },
+  {
+    "id": 213,
+    "slug": "laptop16-diy-amd-ai300",
+    "items": [
+      {
+        "question": "How many Input Modules should I order?",
+        "answer": "While you can order as many input modules as you'd like, at one time, the Framework Laptop 16 can utilize 1 keyboard + 2 small input modules or 1 keyboard + 1 medium input module."
+      },
+      {
+        "question": "What's the difference between 1st Gen and 2nd Gen Numpad module and RGB Macropad module?",
+        "answer": "Both 1st Gen and 2nd Gen Numpad and RGB Macropad modules share the same hardware and artwork. The 2nd Gen modules feature updated firmware, which includes a fix to prevent the system from waking while being carried in a bag. 1st Gen Numpad and RGB Macropad users will be able to update their firmware in the future for compatibility and to gain the same functionality."
+      }
+    ]
+  },
+  {
+    "id": 215,
+    "slug": "laptop16-diy-amd-ai300",
+    "items": [
+      {
+        "question": "Why are the Storage Expansion Cards different generations?",
+        "answer": "1st Gen was slightly faster than 2nd Gen, but we switched due to the original flash chip being discontinued. Now that 2nd Gen's flash parts are also nearing end of life, our supplier has secured more of the original 1st Gen chips, allowing us to resume its production."
+      },
+      {
+        "question": "What is an Expansion Card?",
+        "answer": "Framework Expansion Cards allow you to customize the ports and functionality of the Framework Laptop 16. Unlike other notebooks that require adapters and dongles to get to the ports you need, you can select the ones you want at order time and change them whenever you’d like. The Framework Laptop 16 supports six simultaneous Expansion Cards, with three on each side. You can select up to six USB-A, USB-C, HDMI, DisplayPort, MicroSD, Ethernet, Audio, 1TB storage, or 250GB storage cards to fit your needs."
+      },
+      {
+        "question": "Do I need to have a USB-C Expansion Card to charge the Framework Laptop 16?",
+        "answer": "The Framework Laptop 16 charges over USB-C from the back four Expansion Card bays and from the USB-C slot on the NVIDIA® GeForce RTX™ 5070 Graphics Module. We suggest configuring with at least one USB-C Expansion Card unless you have this graphics module, since it is difficult to directly plug into the recessed USB-C receptacle that is inside the bay."
+      },
+      {
+        "question": "Do I need to have an Audio Expansion Card to use wired headphones?",
+        "answer": "Yes, if you plan to use wired 3.5mm headphones, you will need an Audio Expansion Card. You can also use Bluetooth headphones or USB headphones without an Audio Expansion Card."
+      },
+      {
+        "question": "Can I order less than six Expansion Cards?",
+        "answer": "You can, but we don't recommend it. There are six Expansion Card slots on the Framework Laptop 16, so we suggest you have one for each."
+      },
+      {
+        "question": "What is the slot compatibility for the Ethernet Expansion Card?",
+        "answer": "Ethernet Expansion Cards will work in any Expansion Card slot, but speeds will depend on the Ethernet Expansion Card you use and which slot you connect it to.You can check which USB speeds the Expansion Card slots on your Framework product support in this article."
+      },
+      {
+        "question": "Will you be adding additional Expansion Card types?",
+        "answer": "Yes! We'll be adding new Expansion Cards over time, and we've also opened up the design to enable third parties and community members to create their own versions. We'll be making these available in the Framework Marketplace over time."
+      }
+    ]
+  },
+  {
+    "id": 284,
+    "slug": "laptop16-diy-amd-ai300",
+    "items": [
+      {
+        "question": "What’s the difference between the Three Piece Touchpad Module and the One Piece Haptic Touchpad Module?",
+        "answer": "The Framework Laptop 16 Three Piece Touchpad Module, introduced in 2023, is a Windows Precision Touchpad Module with a 122.6×76.6mm touch surface and a matte glass finish. It uses a traditional clickpad design and does not have haptic capability. The module is accompanied by two spacers, which allow you to position the touchpad aligned to the left, right, or center, providing modularity and layout flexibility.The Framework Laptop 16 One Piece Haptic Touchpad Module, introduced in 2026, features a 124.0mm x 77.0mm touch surface and includes haptic capability. The touchpad module itself is always aligned in the middle, and spacers are not required for installation, allowing the keyboard to be installed in the middle or aligned to the left. This design provides a more seamless, integrated feel across the bottom row."
+      },
+      {
+        "question": "Which Touchpad Module should I choose?",
+        "answer": "Choose the Three Piece Touchpad Module if you prefer modularity and flexible positioning, or want a smaller traditional clickpad surface that can be aligned to the left, right, or center.Choose the One Piece Haptic Touchpad Module if you want haptic feedback and a more seamless bottom-row experience, with a single module that covers the entire lower half of the midplate and requires no spacers.Both options are fully compatible with all Framework Laptop 16 configurations."
+      }
+    ]
+  },
+  {
+    "id": 285,
+    "slug": "laptop16-diy-amd-ai300",
+    "items": [
+      {
+        "question": "What’s the difference between the Three Piece Touchpad Module and the One Piece Haptic Touchpad Module?",
+        "answer": "The Framework Laptop 16 Three Piece Touchpad Module, introduced in 2023, is a Windows Precision Touchpad Module with a 122.6×76.6mm touch surface and a matte glass finish. It uses a traditional clickpad design and does not have haptic capability. The module is accompanied by two spacers, which allow you to position the touchpad aligned to the left, right, or center, providing modularity and layout flexibility.The Framework Laptop 16 One Piece Haptic Touchpad Module, introduced in 2026, features a 124.0mm x 77.0mm touch surface and includes haptic capability. The touchpad module itself is always aligned in the middle, and spacers are not required for installation, allowing the keyboard to be installed in the middle or aligned to the left. This design provides a more seamless, integrated feel across the bottom row."
+      },
+      {
+        "question": "Which Touchpad Module should I choose?",
+        "answer": "Choose the Three Piece Touchpad Module if you prefer modularity and flexible positioning, or want a smaller traditional clickpad surface that can be aligned to the left, right, or center.Choose the One Piece Haptic Touchpad Module if you want haptic feedback and a more seamless bottom-row experience, with a single module that covers the entire lower half of the midplate and requires no spacers.Both options are fully compatible with all Framework Laptop 16 configurations."
+      }
+    ]
+  },
+  {
+    "id": 286,
+    "slug": "laptop16-diy-amd-ai300",
+    "items": [
+      {
+        "question": "What power adapters are compatible?",
+        "answer": "Framework Laptop 16 supports USB-C power adapters up to 240W. We recommend at least a 180W power adapter if using a Graphics Module, and at least a 100W power adapter if not. Note that power adapters above 100W need to support USB-PD 3.1, also known as EPR."
+      }
+    ]
+  },
+  {
+    "id": 287,
+    "slug": "laptop16-diy-amd-ai300",
+    "items": [
+      {
+        "question": "What features do the keyboards contain?",
+        "answer": "All Framework Laptop 16 keyboards are backlit and have 1.5mm key travel. They're designed for flexibility and performance, supporting NKRO and leveraging open source QMK firmware on a Raspberry Pi RP2040 microcontroller. The keycaps are made from 30% post-consumer recycled plastics and use a water-based paint process to minimize environmental impact."
+      },
+      {
+        "question": "Do the RGB Keyboards contain lighting effects?",
+        "answer": "Yes, you can use hotkeys or QMK-compatible utilities to cycle through lighting effects or create custom effects."
+      },
+      {
+        "question": "What's the difference between 1st Gen and 2nd Gen Keyboards?",
+        "answer": "Both 1st Gen and 2nd Gen Keyboards have the same hardware. The 2nd Gen Keyboard features new artwork with the Framework logo or a Copilot+ key (English only) and updated firmware. In the future, 1st Gen Keyboard users will be able to update their firmware (which includes a fix to prevent the system from waking while carried in a bag) for compatibility and to achieve the same functionality."
+      },
+      {
+        "question": "What is the One Piece Keyboard Module? Which keyboard should I choose?",
+        "answer": "Framework Laptop 16 offers a modular experience for customers who wish to customize their input deck by choosing from different keyboard layouts, touchpads, numpad or macropad, LED Matrix sets, or colored spacers. Customers can place their keyboard and touchpad modules in the center, or align them to the left or right in various combinations to personalize the layout to their needs.The One Piece Keyboard Module fills the entire upper section of Framework Laptop 16, creating a seamless surface for customers who want a fixed input layout and a minimalist look. This option is ideal if you prefer a clean, consistent typing layout without additional modules.If you want maximum flexibility and configurability, such as choosing different language keyboard layouts, adding a numpad or macropad, or including an LED matrix, you should choose a regular keyboard from the Flexible Layout section along with additional input modules."
+      }
+    ]
+  },
+  {
+    "id": 293,
+    "slug": "laptop16-diy-amd-ai300",
+    "items": [
+      {
+        "question": "What power adapters are compatible?",
+        "answer": "Framework Laptop 16 supports USB-C power adapters up to 240W. We recommend at least a 180W power adapter if using a Graphics Module, and at least a 100W power adapter if not. Note that power adapters above 100W need to support USB-PD 3.1, also known as EPR."
+      }
+    ]
+  }
+]

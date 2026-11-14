@@ -1,0 +1,856 @@
+{
+  "desktop-diy-amd-aimax300": {
+    "title": "Compare Framework Desktop Systems",
+    "options": [
+      "Max 385 - 32GB",
+      "Max+ 395 - 64GB",
+      "Max+ 395 - 128GB"
+    ],
+    "rows": [
+      {
+        "label": "Memory",
+        "values": [
+          "32GB LPDDR5x-8000 memory (soldered)",
+          "64GB LPDDR5x-8000 memory (soldered)",
+          "128GB LPDDR5x-8000 memory (soldered)"
+        ]
+      },
+      {
+        "label": "Processor",
+        "values": [
+          "AMD Ryzen™ AI Max 385 (soldered)",
+          "AMD Ryzen™ AI Max+ 395 (soldered)",
+          "AMD Ryzen™ AI Max+ 395 (soldered)"
+        ]
+      },
+      {
+        "label": "CPU",
+        "values": [
+          "Max 385\nUp to 5.0GHz max boost\n8-core/16-thread\n40MB cache",
+          "Max+ 395\nUp to 5.1GHz max boost\n16-core/32-thread\n80MB cache",
+          "Max+ 395\nUp to 5.1GHz max boost\n16-core/32-thread\n80MB cache"
+        ]
+      },
+      {
+        "label": "GPU",
+        "values": [
+          "AMD Radeon™ 8050S Graphics\nUp to 2.8GHz\n32 Compute Units\n32MB MALL Cache",
+          "AMD Radeon™ 8060S Graphics\nUp to 2.9GHz\n40 Compute Units\n32MB MALL Cache",
+          "AMD Radeon™ 8060S Graphics\nUp to 2.9GHz\n40 Compute Units\n32MB MALL Cache"
+        ]
+      },
+      {
+        "label": "NPU",
+        "values": [
+          "32 Tiles\nUp to 50 TOPS",
+          "32 Tiles\nUp to 50 TOPS",
+          "32 Tiles\nUp to 50 TOPS"
+        ]
+      },
+      {
+        "label": "Case Dimensions",
+        "values": [
+          "96.8 x 205.5 x 226.1mm (4.5L)",
+          "96.8 x 205.5 x 226.1mm (4.5L)",
+          "96.8 x 205.5 x 226.1mm (4.5L)"
+        ]
+      },
+      {
+        "label": "Weight",
+        "values": [
+          "3.1kg",
+          "3.1kg",
+          "3.1kg"
+        ]
+      },
+      {
+        "label": "PSU",
+        "values": [
+          "FlexATX 400 W Power Supply",
+          "FlexATX 400 W Power Supply",
+          "FlexATX 400 W Power Supply"
+        ]
+      }
+    ]
+  },
+  "laptop12-diy-intel-13gen": {
+    "title": "Compare Framework Laptop 12 DIY Edition systems",
+    "options": [
+      "i3-1315U",
+      "i5-1334U"
+    ],
+    "rows": [
+      {
+        "label": "Release Year",
+        "values": [
+          "2025",
+          "2025"
+        ]
+      },
+      {
+        "label": "Highlights",
+        "values": [
+          "Dimensions: 18.45 x 287 x 213.88mm Weight: 1.3kgDisplay: 12.2\" LCD, 1920 x 1200, 16:10 aspect ratio, >400nit, Soda-lime Glass",
+          "Dimensions: 18.45 x 287 x 213.88mm Weight: 1.3kgDisplay: 12.2\" LCD, 1920 x 1200, 16:10 aspect ratio, >400nit, Soda-lime Glass"
+        ]
+      },
+      {
+        "label": "Processor",
+        "values": [
+          "Up to 4.5GHz\n2 Performance-cores\n4 Efficient-cores\n8 total threads",
+          "Up to 4.6GHz\n2 Performance-cores\n8 Efficient-cores\n12 total threads"
+        ]
+      },
+      {
+        "label": "Graphics",
+        "values": [
+          "Intel® UHD Graphics\nUp to 1.25GHz\n64 Execution Units",
+          "Intel® UHD Graphics\nUp to 1.25GHz\n80 Execution Units"
+        ]
+      }
+    ]
+  },
+  "laptop12-diy-intel-series3": {
+    "title": "Compare Framework Laptop 12 DIY Edition Systems",
+    "options": [
+      "Core 3 304",
+      "Core 5 320",
+      "Core 7 350"
+    ],
+    "rows": [
+      {
+        "label": "Release Year",
+        "values": [
+          "2026",
+          "2026",
+          "2026"
+        ]
+      },
+      {
+        "label": "Highlights",
+        "values": [
+          "Dimensions: 18.45 x 287 x 213.88mm Weight: 1.3kg Display: 12.2\" LCD, 1920 x 1200, 16:10 aspect ratio, >400nit",
+          "Dimensions: 18.45 x 287 x 213.88mm\nWeight: 1.3kg\nDisplay: 12.2\" LCD, 1920 x 1200, 16:10 aspect ratio, >400nit\nBiometrics: fingerprint reader",
+          "Dimensions: 18.45 x 287 x 213.88mm\nWeight: 1.3kg\nDisplay: 12.2\" LCD, 1920 x 1200, 16:10 aspect ratio, >400nit\nBiometrics: fingerprint reader"
+        ]
+      },
+      {
+        "label": "Processor",
+        "values": [
+          "Up to 4.3GHz\n1 Performance-cores\n4 Low Power Efficient-cores\n5 total threads",
+          "Up to 4.6GHz\n2 Performance-cores\n4 Low Power Efficient-cores\n6 total threads",
+          "Up to 4.8GHz\n2 Performance-cores\n4 Low Power Efficient-cores\n6 total threads"
+        ]
+      },
+      {
+        "label": "Graphics",
+        "values": [
+          "Intel® Graphics\nUp to 2.3GHz\n1 Xe3-cores",
+          "Intel® Graphics\nUp to 2.5GHz\n2 Xe3-cores",
+          "Intel® Graphics\nUp to 2.6GHz\n2 Xe3-cores"
+        ]
+      }
+    ]
+  },
+  "laptop12-intel-13gen": {
+    "title": "Compare Framework Laptop 12 systems",
+    "options": [
+      "Base",
+      "Performance"
+    ],
+    "rows": [
+      {
+        "label": "Release Year",
+        "values": [
+          "2025",
+          "2025"
+        ]
+      },
+      {
+        "label": "Highlights",
+        "values": [
+          "Dimensions: 18.45 x 287 x 213.88mm Weight: 1.3kgDisplay: 12.2\" LCD, 1920 x 1200, 16:10 aspect ratio, >400nit, Soda-lime Glass",
+          "Dimensions: 18.45 x 287 x 213.88mm Weight: 1.3kgDisplay: 12.2\" LCD, 1920 x 1200, 16:10 aspect ratio, >400nit, Soda-lime Glass"
+        ]
+      },
+      {
+        "label": "Processor",
+        "values": [
+          "Up to 4.5GHz\n2 Performance-cores\n4 Efficient-cores\n8 total threads",
+          "Up to 4.6GHz\n2 Performance-cores\n8 Efficient-cores\n12 total threads"
+        ]
+      },
+      {
+        "label": "Graphics",
+        "values": [
+          "Intel® UHD Graphics\nUp to 1.25GHz\n64 Execution Units",
+          "Intel® UHD Graphics\nUp to 1.25GHz\n80 Execution Units"
+        ]
+      },
+      {
+        "label": "Memory",
+        "values": [
+          "8GB",
+          "16GB"
+        ]
+      },
+      {
+        "label": "Storage",
+        "values": [
+          "512GB",
+          "512GB"
+        ]
+      }
+    ]
+  },
+  "laptop12-intel-series3": {
+    "title": "Compare Framework Laptop 12 systems",
+    "options": [
+      "Core 3 304 - US English",
+      "Core 5 320 - US English",
+      "Core 5 320 - German",
+      "Core 5 320 - British English",
+      "Core 7 350 - US English"
+    ],
+    "rows": [
+      {
+        "label": "Release Year",
+        "values": [
+          "2026",
+          "2026",
+          "2026",
+          "2026",
+          "2026"
+        ]
+      },
+      {
+        "label": "Highlights",
+        "values": [
+          "Dimensions: 18.45 x 287 x 213.88mm\nWeight: 1.3kg\nDisplay: 12.2\" LCD, 1920 x 1200, 16:10 aspect ratio, >400nit, Soda-lime Glass",
+          "Dimensions: 18.45 x 287 x 213.88mm\nWeight: 1.3kg\nDisplay: 12.2\" LCD, 1920 x 1200, 16:10 aspect ratio, >400nit, Soda-lime Glass\nBiometrics: fingerprint reader",
+          "Dimensions: 18.45 x 287 x 213.88mm\nWeight: 1.3kg\nDisplay: 12.2\" LCD, 1920 x 1200, 16:10 aspect ratio, >400nit, Soda-lime Glass\nBiometrics: fingerprint reader",
+          "Dimensions: 18.45 x 287 x 213.88mm\nWeight: 1.3kg\nDisplay: 12.2\" LCD, 1920 x 1200, 16:10 aspect ratio, >400nit, Soda-lime Glass\nBiometrics: fingerprint reader",
+          "Dimensions: 18.45 x 287 x 213.88mm\nWeight: 1.3kg\nDisplay: 12.2\" LCD, 1920 x 1200, 16:10 aspect ratio, >400nit, Soda-lime Glass\nBiometrics: fingerprint reader"
+        ]
+      },
+      {
+        "label": "Processor",
+        "values": [
+          "Up to 4.3GHz\n1 Performance-cores\n0 Efficient-cores\n4 Low Power Efficient-cores\n5 total threads",
+          "Up to 4.6GHz\n2 Performance-cores\n0 Efficient-cores\n4 Low Power Efficient-cores\n6 total threads",
+          "Up to 4.6GHz\n2 Performance-cores\n0 Efficient-cores\n4 Low Power Efficient-cores\n6 total threads",
+          "Up to 4.6GHz\n2 Performance-cores\n0 Efficient-cores\n4 Low Power Efficient-cores\n6 total threads",
+          "Up to 4.8GHz\n2 Performance-cores\n0 Efficient-cores\n4 Low Power Efficient-cores\n6 total threads"
+        ]
+      },
+      {
+        "label": "Graphics",
+        "values": [
+          "Intel® Graphics\nUp to 2.3GHz\n1 Xe-cores",
+          "Intel® Graphics\nUp to 2.5GHz\n2 Xe-cores",
+          "Intel® Graphics\nUp to 2.5GHz\n2 Xe-cores",
+          "Intel® Graphics\nUp to 2.5GHz\n2 Xe-cores",
+          "Intel® Graphics\nUp to 2.6GHz\n2 Xe-cores"
+        ]
+      }
+    ]
+  },
+  "laptop13-amd-ai300": {
+    "title": "Compare AMD Pre-built Systems",
+    "options": [
+      "Extended Pro - DE"
+    ],
+    "rows": [
+      {
+        "label": "Year released",
+        "values": [
+          "2025"
+        ]
+      },
+      {
+        "label": "Recommended For",
+        "values": [
+          "Businesses - Engineers and IT staff\nReady for your business with more memory, storage, and Windows 11 Pro."
+        ]
+      },
+      {
+        "label": "Highlights",
+        "values": [
+          "Dimensions:\n15.85mm x 296.63mm x 228.98mm\nWeight:\n1.3kg\nDisplay size:\n13.5\", 3:2 aspect ratio"
+        ]
+      },
+      {
+        "label": "Processor",
+        "values": [
+          "Ryzen™ AI 9 HX 370\nUp to 5.1 GHz\n12 cores/24 threads"
+        ]
+      },
+      {
+        "label": "Memory",
+        "values": [
+          "32GB (2 x 16GB) DDR5-5600"
+        ]
+      },
+      {
+        "label": "Storage",
+        "values": [
+          "512GB"
+        ]
+      },
+      {
+        "label": "Operating System",
+        "values": [
+          "Windows 11 Pro"
+        ]
+      },
+      {
+        "label": "Warranty",
+        "values": [
+          "3-year limited warranty"
+        ]
+      }
+    ]
+  },
+  "laptop13-diy-amd-ai300": {
+    "title": "Compare AMD DIY Edition Systems",
+    "options": [
+      "Ryzen™ AI 5 340",
+      "Ryzen™ AI 7 350",
+      "Ryzen™ AI 9 HX 370"
+    ],
+    "rows": [
+      {
+        "label": "Year released",
+        "values": [
+          "2025",
+          "2025",
+          "2025"
+        ]
+      },
+      {
+        "label": "Highlights",
+        "values": [
+          "Dimensions\n15.85mm x 296.63mm x 228.98mm\nWeight\n1.3kg\nDisplay size\n13.5\", 3:2 aspect ratio",
+          "Dimensions\n15.85mm x 296.63mm x 228.98mm\nWeight\n1.3kg\nDisplay size\n13.5\", 3:2 aspect ratio",
+          "Dimensions\n15.85mm x 296.63mm x 228.98mm\nWeight\n1.3kg\nDisplay size\n13.5\", 3:2 aspect ratio"
+        ]
+      },
+      {
+        "label": "Processor",
+        "values": [
+          "Ryzen™ AI 5 340\nUp to 4.8 GHz\n6 cores\n12 threads",
+          "Ryzen™ AI 7 350\nUp to 5.0 GHz\n8 cores\n16 threads",
+          "Ryzen™ AI 9 HX 370\nUp to 5.1 GHz\n12 cores\n24 threads"
+        ]
+      },
+      {
+        "label": "Graphics",
+        "values": [
+          "AMD Radeon™ 840M",
+          "AMD Radeon™ 860M",
+          "AMD Radeon™ 890M"
+        ]
+      },
+      {
+        "label": "Display",
+        "values": [
+          "Choose between Matte and 2.8K Display",
+          "Choose between Matte and 2.8K Display",
+          "2.8K Display only"
+        ]
+      },
+      {
+        "label": "Battery",
+        "values": [
+          "Battery - 61Wh",
+          "Battery - 61Wh",
+          "Battery - 61Wh"
+        ]
+      },
+      {
+        "label": "Webcam",
+        "values": [
+          "Webcam Module (2nd Gen)\n1080p 30fps",
+          "Webcam Module (2nd Gen)\n1080p 30fps",
+          "Webcam Module (2nd Gen)\n1080p 30fps"
+        ]
+      }
+    ]
+  },
+  "laptop13-diy-intel-ultra-1": {
+    "title": "Compare Intel Core Ultra DIY Edition Systems",
+    "options": [
+      "Ultra 5 125H",
+      "Ultra 7 155H",
+      "Ultra 7 165H"
+    ],
+    "rows": [
+      {
+        "label": "Year released",
+        "values": [
+          "2024",
+          "2024",
+          "2024"
+        ]
+      },
+      {
+        "label": "Highlights",
+        "values": [
+          "Dimensions\n15.85mm x 296.63mm x 228.98mm\nWeight\n1.3kg\nDisplay size\n13.5\", 3:2 aspect ratio",
+          "Dimensions\n15.85mm x 296.63mm x 228.98mm\nWeight\n1.3kg\nDisplay size\n13.5\", 3:2 aspect ratio",
+          "Dimensions\n15.85mm x 296.63mm x 228.98mm\nWeight\n1.3kg\nDisplay size\n13.5\", 3:2 aspect ratio"
+        ]
+      },
+      {
+        "label": "Processor",
+        "values": [
+          "Ultra 5 125H\nUp to 4.5GHz\n4 Performance-cores\n8 Efficient-cores\n18 total threads",
+          "Ultra 7 155H\nUp to 4.8Ghz\n6 Performance-cores\n8 Efficient-cores\n22 total threads",
+          "Ultra 7 165H\nUp to 5.0Ghz\n6 Performance-cores\n8 Efficient-cores\n22 total threads"
+        ]
+      },
+      {
+        "label": "Graphics",
+        "values": [
+          "Intel® Arc™ graphics",
+          "Intel® Arc™ graphics",
+          "Intel® Arc™ graphics"
+        ]
+      },
+      {
+        "label": "Battery",
+        "values": [
+          "Battery - 61Wh",
+          "Battery - 61Wh",
+          "Battery - 61Wh"
+        ]
+      }
+    ]
+  },
+  "laptop13pro-amd-ai300": {
+    "title": "Compare Pre-built Systems",
+    "options": [
+      "Ryzen™ AI 9 HX 370"
+    ],
+    "rows": [
+      {
+        "label": "Release year",
+        "values": [
+          "2026"
+        ]
+      },
+      {
+        "label": "Recommended for",
+        "values": [
+          "Compute-heavy workloads\nGreat for sustained, high-intensity CPU and GPU workloads like long builds, rendering, simulation, or machine learning."
+        ]
+      },
+      {
+        "label": "Highlights",
+        "values": [
+          "Dimensions\n15.85mm x 296.63mm x 228.98mm\nWeight\n1.4kg\nDisplay\n2.8K 13.5\"Touchscreen Display\n2880 x 1920 resolution\n700nit typical brightness (600nit minimum)\n30-120Hz refresh rate\nPer-panel color calibration"
+        ]
+      },
+      {
+        "label": "Processor",
+        "values": [
+          "Ryzen™ AI 9 HX 370\nUp to 5.1GHz\n12-core/24 thread"
+        ]
+      },
+      {
+        "label": "Memory",
+        "values": [
+          "64GB (2 x 32GB) DDR5-5600"
+        ]
+      },
+      {
+        "label": "Storage",
+        "values": [
+          "2TB"
+        ]
+      },
+      {
+        "label": "Operating System",
+        "values": [
+          "Windows 11 Pro"
+        ]
+      },
+      {
+        "label": "Warranty",
+        "values": [
+          "1-year limited warranty"
+        ]
+      },
+      {
+        "label": "Extended Warranty",
+        "values": [
+          "Optional 3-year extended limited warranty"
+        ]
+      }
+    ]
+  },
+  "laptop13pro-diy-amd-ai300": {
+    "title": "Compare DIY Edition Systems",
+    "options": [
+      "Ryzen™ AI 7 350",
+      "Ryzen™ AI 9 HX 370"
+    ],
+    "rows": [
+      {
+        "label": "Release year",
+        "values": [
+          "2026",
+          "2026"
+        ]
+      },
+      {
+        "label": "Highlights",
+        "values": [
+          "Dimensions\n15.85mm x 296.63mm x 228.98mm\nWeight\n1.4kg\nDisplay\n2.8K 13.5\"Touchscreen Display\n2880 x 1920 resolution\n700nit typical brightness (600nit minimum)\n30-120Hz refresh rate\nPer-panel color calibration",
+          "Dimensions\n15.85mm x 296.63mm x 228.98mm\nWeight\n1.4kg\nDisplay\n2.8K 13.5\"Touchscreen Display\n2880 x 1920 resolution\n700nit typical brightness (600nit minimum)\n30-120Hz refresh rate\nPer-panel color calibration"
+        ]
+      },
+      {
+        "label": "Processor",
+        "values": [
+          "Ryzen™ AI 7 350\nUp to 5.0GHz\n8 cores\n16 threads",
+          "Ryzen™ AI 9 HX 370\nUp to 5.1GHz\n12 cores\n24 threads"
+        ]
+      },
+      {
+        "label": "Graphics",
+        "values": [
+          "AMD Radeon™ 860M",
+          "AMD Radeon™ 890M"
+        ]
+      },
+      {
+        "label": "Battery",
+        "values": [
+          "Battery - 74Wh",
+          "Battery - 74Wh"
+        ]
+      },
+      {
+        "label": "Webcam",
+        "values": [
+          "Webcam Module (2nd Gen)\n1080p 30fps",
+          "Webcam Module (2nd Gen)\n1080p 30fps"
+        ]
+      }
+    ]
+  },
+  "laptop13pro-diy-intel-ultra-3": {
+    "title": "Compare DIY Edition Systems",
+    "options": [
+      "Ultra 5 325",
+      "Ultra X7 358H",
+      "Ultra X9 388H"
+    ],
+    "rows": [
+      {
+        "label": "Year released",
+        "values": [
+          "2026",
+          "2026",
+          "2026"
+        ]
+      },
+      {
+        "label": "Highlights",
+        "values": [
+          "Dimensions\n15.85mm x 296.63mm x 228.98mm\nWeight\n1.4kg\nDisplay\n2.8K 13.5\" Touchscreen Display\n2880 x 1920 resolution\n700nit typical brightness (600nit minimum)\n30-120Hz refresh rate\nPer-panel color calibration",
+          "Dimensions\n15.85mm x 296.63mm x 228.98mm\nWeight\n1.4kg\nDisplay\n2.8K 13.5\" Touchscreen Display\n2880 x 1920 resolution\n700nit typical brightness (600nit minimum)\n30-120Hz refresh rate\nPer-panel color calibration",
+          "Dimensions\n15.85mm x 296.63mm x 228.98mm\nWeight\n1.4kg\nDisplay\n2.8K 13.5\" Touchscreen Display\n2880 x 1920 resolution\n700nit typical brightness (600nit minimum)\n30-120Hz refresh rate\nPer-panel color calibration"
+        ]
+      },
+      {
+        "label": "Processor",
+        "values": [
+          "Intel® Core™ Ultra 5 325\nUp to 4.5GHz\n4 Performance-cores\n4 Low Power Efficient-cores\n8 Total Threads",
+          "Intel® Core™ Ultra X7 358H\nUp to 4.8GHz\n4 Performance-cores\n8 Efficient-cores\n4 Low Power Efficient-cores\n16 Total Threads",
+          "Intel® Core™ Ultra X9 388H\nUp to 5.1GHz\n4 Performance-cores\n8 Efficient-cores\n4 Low Power Efficient-cores\n16 Total Threads"
+        ]
+      },
+      {
+        "label": "Graphics",
+        "values": [
+          "Intel® Graphics",
+          "Intel® Arc™ B390 GPU",
+          "Intel® Arc™ B390 GPU"
+        ]
+      },
+      {
+        "label": "Battery",
+        "values": [
+          "Battery - 74Wh",
+          "Battery - 74Wh",
+          "Battery - 74Wh"
+        ]
+      },
+      {
+        "label": "Webcam",
+        "values": [
+          "Webcam Module (2nd Gen)\n1080p 30fps",
+          "Webcam Module (2nd Gen)\n1080p 30fps",
+          "Webcam Module (2nd Gen)\n1080p 30fps"
+        ]
+      },
+      {
+        "label": "Memory",
+        "values": [
+          "LPCAMM2 LPDDR5X up to 96GB",
+          "LPCAMM2 LPDDR5X up to 96GB",
+          "LPCAMM2 LPDDR5X up to 96GB"
+        ]
+      },
+      {
+        "label": "Storage",
+        "values": [
+          "PCIe® 5.0 NVMe™ SSD - M.2 2280",
+          "PCIe® 5.0 NVMe™ SSD - M.2 2280",
+          "PCIe® 5.0 NVMe™ SSD - M.2 2280"
+        ]
+      }
+    ]
+  },
+  "laptop13pro-intel-ultra-3": {
+    "title": "Compare Pre-built Systems",
+    "options": [
+      "Ultra 5 325",
+      "Ultra X7 358H"
+    ],
+    "rows": [
+      {
+        "label": "Year released",
+        "values": [
+          "2026",
+          "2026"
+        ]
+      },
+      {
+        "label": "Highlights",
+        "values": [
+          "Dimensions\n15.85mm x 296.63mm x 228.98mm\nWeight\n1.4kg\nDisplay\n2.8K 13.5\" Touchscreen Display\n2880 x 1920 resolution\n700nit typical brightness (600nit minimum)\n30-120Hz refresh rate\nPer-panel color calibration",
+          "Dimensions\n15.85mm x 296.63mm x 228.98mm\nWeight\n1.4kg\nDisplay\n2.8K 13.5\" Touchscreen Display\n2880 x 1920 resolution\n700nit typical brightness (600nit minimum)\n30-120Hz refresh rate\nPer-panel color calibration"
+        ]
+      },
+      {
+        "label": "Recommended for",
+        "values": [
+          "Everyday performance\nGreat for daily work, creative tools, and light development with responsive performance and best battery life efficiency.",
+          "Advanced performance\nGreat for large projects, heavy multitasking, parallel workloads, and occasional acceleration from GPUs or machine learning features."
+        ]
+      },
+      {
+        "label": "Processor",
+        "values": [
+          "Ultra 5 325\nUp to 4.5GHz\n8-core/8-thread",
+          "Ultra X7 358H\nUp to 4.8GHz\n16-core/16-thread"
+        ]
+      },
+      {
+        "label": "Memory",
+        "values": [
+          "16GB LPCAMM2 LPDDR5X Memory",
+          "32GB LPCAMM2 LPDDR5X Memory"
+        ]
+      },
+      {
+        "label": "Storage",
+        "values": [
+          "512GB PCIe® 4.0 NVMe™ Storage",
+          "1TB PCIe® 4.0 NVMe™ Storage"
+        ]
+      },
+      {
+        "label": "Operating System",
+        "values": [
+          "Choose between Windows 11 Pro and Ubuntu 24.04 LTS",
+          "Choose between Windows 11 Pro and Ubuntu 24.04 LTS"
+        ]
+      },
+      {
+        "label": "Warranty",
+        "values": [
+          "1-year limited warranty",
+          "1-year limited warranty"
+        ]
+      },
+      {
+        "label": "Extended Warranty",
+        "values": [
+          "Optional 3-year extended limited warranty",
+          "Optional 3-year extended limited warranty"
+        ]
+      }
+    ]
+  },
+  "laptop16-amd-ai300": {
+    "title": "Compare AMD Pre-built Systems",
+    "options": [
+      "Base",
+      "Performance",
+      "Performance Pro",
+      "Overkill"
+    ],
+    "rows": [
+      {
+        "label": "Year released",
+        "values": [
+          "2026",
+          "2025",
+          "2025",
+          "2025"
+        ]
+      },
+      {
+        "label": "Highlights",
+        "values": [
+          "Dimensions17.95mm x 356.58mm x 270.00mm\nWeight2.1kg\nDisplay size16\", 16:10 aspect ratio",
+          "Dimensions17.95mm x 356.58mm x 270.00mm\nWeight2.1kg\nDisplay size16\", 16:10 aspect ratio",
+          "Dimensions17.95mm x 356.58mm x 270.00mm\nWeight2.1kg\nDisplay size16\", 16:10 aspect ratio",
+          "Dimensions17.95mm x 356.58mm x 270.00mm\nWeight2.1kg\nDisplay size16\", 16:10 aspect ratio"
+        ]
+      },
+      {
+        "label": "Processor",
+        "values": [
+          "Ryzen™ AI 5 340Up to 4.8GHz6 Cores12 Threads",
+          "Ryzen™ AI 7 350Up to 5.0GHz8 Cores16 Threads",
+          "Ryzen™ AI 7 350Up to 5.0GHz8 Cores16 Threads",
+          "Ryzen™ AI 7 350Up to 5.0GHz8 Cores16 Threads"
+        ]
+      },
+      {
+        "label": "Integrated Graphics",
+        "values": [
+          "AMD Radeon™ 840MUp to 2.9GHz4 Graphics Cores",
+          "AMD Radeon™ 890MUp to 2.9GHz16 Graphics Cores",
+          "AMD Radeon™ 860MUp to 3.0GHz8 Graphics Cores",
+          "AMD Radeon™ 860MUp to 3.0GHz8 Graphics Cores"
+        ]
+      },
+      {
+        "label": "Discrete Graphics Options (configurable)",
+        "values": [
+          "None (use integrated graphics)",
+          "None (use integrated graphics)\nNVIDIA® GeForce RTX™ 5070 Laptop GPU798 AI TOPSUp to 100W TGP (on AC)Up to 50W TGP (on battery)8GB GDDR7 memory128-bit memory bus384GB/s memory bandwidth2.0GHz base clock and up to 2.4GHz boostUSB-C port with DP Alt Mode and charging4,608 CUDA coresDLSS 45th gen tensor cores4th gen ray tracing1x 9th gen NVIDIA encoder1x 6th gen NVIDIA decoder",
+          "None (use integrated graphics)\nNVIDIA® GeForce RTX™ 5070 Laptop GPU798 AI TOPSUp to 100W TGP (on AC)Up to 50W TGP (on battery)8GB GDDR7 memory128-bit memory bus384GB/s memory bandwidth2.0GHz base clock and up to 2.4GHz boostUSB-C port with DP Alt Mode and charging4,608 CUDA coresDLSS 45th gen tensor cores4th gen ray tracing1x 9th gen NVIDIA encoder1x 6th gen NVIDIA decoder",
+          "None (use integrated graphics)\nNVIDIA® GeForce RTX™ 5070 Laptop GPU798 AI TOPSUp to 100W TGP (on AC)Up to 50W TGP (on battery)8GB GDDR7 memory128-bit memory bus384GB/s memory bandwidth2.0GHz base clock and up to 2.4GHz boostUSB-C port with DP Alt Mode and charging4,608 CUDA coresDLSS 45th gen tensor cores4th gen ray tracing1x 9th gen NVIDIA encoder1x 6th gen NVIDIA decoder"
+        ]
+      },
+      {
+        "label": "Memory",
+        "values": [
+          "16GB (2x8GB DDR5-5600)",
+          "16GB (2x8GB DDR5-5600)",
+          "32GB (2x16GB DDR5-5600)",
+          "64GB (2x32GB DDR5-5600)"
+        ]
+      },
+      {
+        "label": "Storage",
+        "values": [
+          "512GB",
+          "512GB",
+          "1TB",
+          "2TB"
+        ]
+      },
+      {
+        "label": "Battery",
+        "values": [
+          "85Wh80% capacity at 1000 cycles",
+          "85Wh80% capacity at 1000 cycles",
+          "85Wh80% capacity at 1000 cycles",
+          "85Wh80% capacity at 1000 cycles"
+        ]
+      },
+      {
+        "label": "Webcam",
+        "values": [
+          "Webcam Module (2nd Gen) 1080p 30fps",
+          "Webcam Module (2nd Gen) 1080p 30fps",
+          "Webcam Module (2nd Gen) 1080p 30fps",
+          "Webcam Module (2nd Gen) 1080p 30fps"
+        ]
+      },
+      {
+        "label": "Operating System",
+        "values": [
+          "Windows 11 Pro",
+          "Windows 11 Home",
+          "Windows 11 Pro",
+          "Windows 11 Pro"
+        ]
+      }
+    ]
+  },
+  "laptop16-diy-amd-ai300": {
+    "title": "Compare AMD DIY Edition Systems",
+    "options": [
+      "Ryzen™ AI 5 340",
+      "Ryzen™ AI 7 350",
+      "Ryzen™ AI 9 HX 370"
+    ],
+    "rows": [
+      {
+        "label": "Year released",
+        "values": [
+          "2026",
+          "2025",
+          "2025"
+        ]
+      },
+      {
+        "label": "Highlights",
+        "values": [
+          "Dimensions\nWithout Graphics Module: 17.95mm x 356.58mm x270.00mm\nWith Graphics module: 20.95mm x 356.58mm x290.20mm\nWeight\nWithout Graphics Module: 2.1kg\nWith Graphics Module: 2.4kg\nDisplay size\n16\", 16:10 aspect ratio",
+          "Dimensions\nWithout Graphics Module: 17.95mm x 356.58mm x270.00mm\nWith Graphics module: 20.95mm x 356.58mm x290.20mm\nWeight\nWithout Graphics Module: 2.1kg\nWith Graphics Module: 2.4kg\nDisplay size\n16\", 16:10 aspect ratio",
+          "Dimensions\nWithout Graphics Module: 17.95mm x 356.58mm x270.00mm\nWith Graphics module: 20.95mm x 356.58mm x290.20mm\nWeight\nWithout Graphics Module: 2.1kg\nWith Graphics Module: 2.4kg\nDisplay size\n16\", 16:10 aspect ratio"
+        ]
+      },
+      {
+        "label": "Processor",
+        "values": [
+          "Ryzen™ AI 5 340\nUp to 4.8GHz\n6 Cores\n12 Threads",
+          "Ryzen™ AI 7 350\nUp to 5.0GHz\n8 cores\n16 threads",
+          "Ryzen™ AI 9 HX 370\nUp to 5.1GHz\n12 cores\n24 threads"
+        ]
+      },
+      {
+        "label": "Integrated Graphics",
+        "values": [
+          "AMD Radeon™ 840M\nUp to 2.9GHz\n4 graphics cores",
+          "AMD Radeon™ 860M\nUp to 3.0GHz\n8 graphics cores",
+          "AMD Radeon™ 890M\nUp to 2.9GHz\n16 graphics cores"
+        ]
+      },
+      {
+        "label": "Discrete Graphics Options (configurable)",
+        "values": [
+          "None (use integrated graphics)\nRadeon™ RX 7700S (2nd Gen)\n32 compute units\nUp to 100W TGP (on AC)\n8GB 18Gbps GDDR6 memory\nUSB-C port with DP Alt Mode\nImproved fan thermals and acoustics",
+          "None (use integrated graphics)\nNVIDIA® GeForce RTX™ 5070 Laptop GPU - 8GB\n798 AI TOPS\nUp to 100W TGP (on AC)\n8GB GDDR7 memory\n128-bit memory bus\n384GB/s memory bandwidth\n2.0GHz base clock and up to 2.4GHz boost\nUSB-C port with DP Alt Mode and charging\n4,608 CUDA cores\nDLSS 4\n5th gen tensor cores\n4th gen ray tracing\n1x 9th gen NVIDIA encoder\n1x 6th gen NVIDIA decoder\nRadeon™ RX 7700S (2nd Gen)\n32 compute units\nUp to 100W TGP (on AC)\n8GB 18Gbps GDDR6 memory\nUSB-C port with DP Alt Mode\nImproved fan thermals and acoustics",
+          "None (use integrated graphics)\nNVIDIA® GeForce RTX™ 5070 Laptop GPU - 8GB\n798 AI TOPS\nUp to 100W TGP (on AC)\n8GB GDDR7 memory\n128-bit memory bus\n384GB/s memory bandwidth\n2.0GHz base clock and up to 2.4GHz boost\nUSB-C port with DP Alt Mode and charging\n4,608 CUDA cores\nDLSS 4\n5th gen tensor cores\n4th gen ray tracing\n1x 9th gen NVIDIA encoder\n1x 6th gen NVIDIA decoder\nNVIDIA® GeForce RTX™ 5070 Laptop GPU - 12GB\n798 AI TOPS\nUp to 100W TGP (on AC)\n12GB GDDR7 memory\n128-bit memory bus\n384GB/s memory bandwidth\n2.0GHz base clock and up to 2.4GHz boost\nUSB-C port with DP Alt Mode and charging\n4,608 CUDA cores\nDLSS 4\n5th gen tensor cores\n4th gen ray tracing\n1x 9th gen NVIDIA encoder\n1x 6th gen NVIDIA decoder\nRadeon™ RX 7700S (2nd Gen)\n32 compute units\nUp to 100W TGP (on AC)\n8GB 18Gbps GDDR6 memory\nUSB-C port with DP Alt Mode\nImproved fan thermals and acoustics"
+        ]
+      },
+      {
+        "label": "Battery",
+        "values": [
+          "85Wh\n80% capacity at 1000 cycles",
+          "85Wh\n80% capacity at 1000 cycles",
+          "85Wh\n80% capacity at 1000 cycles"
+        ]
+      },
+      {
+        "label": "Webcam",
+        "values": [
+          "Webcam Module (2nd Gen)\n1080p 30fps",
+          "Webcam Module (2nd Gen)\n1080p 30fps",
+          "Webcam Module (2nd Gen)\n1080p 30fps"
+        ]
+      }
+    ]
+  }
+}
