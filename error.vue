@@ -37,9 +37,9 @@ useSeoMeta({ title, robots: 'noindex' })
 .left, .right { position: absolute; }
 .left { top: -24px; left: -192px; }
 .right { top: -40px; right: -96px; }
-h1 { max-width: 360px; font-size: 1.5rem; }
+h1 { max-width: 352px; font-size: 1.5rem; line-height: 32px; }
 @media (max-width: 767px) {
-  .error-page { padding-block: 80px; }
+  .error-page { padding: 80px min(80px, 20vw); }
   .left { left: -128px; }
   .right { right: -80px; }
 }

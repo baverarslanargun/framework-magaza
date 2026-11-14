@@ -8,7 +8,7 @@ defineEmits<{ preview: [slug: string]; favorite: [sku: string] }>()
 
 <template>
   <article class="card">
-    <NuxtLink :to="'/products/' + product.slug">
+    <NuxtLink :to="{ path: '/products/' + product.slug, query: { v: product.sku } }">
       <div class="photo">
         <picture>
           <source v-if="product.thumbnail" media="(max-width: 500px) and (max-resolution: 1dppx)" :srcset="product.thumbnail">
@@ -32,9 +32,9 @@ defineEmits<{ preview: [slug: string]; favorite: [sku: string] }>()
 </template>
 
 <style scoped>
-.card { min-width: 0; position: relative; margin-block: 8px; container-type: inline-size; }
+.card { min-width: 0; position: relative; margin-block: 9px; container-type: inline-size; }
 a { display: block; text-decoration: none; }
-.photo { position: relative; width: 100%; aspect-ratio: 1056 / 1290; max-height: 384px; border-radius: 8px; overflow: hidden; background: white; }
+.photo { position: relative; width: 100%; aspect-ratio: 1056 / 1290; border-radius: 8px; overflow: hidden; background: white; }
 .photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .back { opacity: 0; transition: opacity .16s; }
 .stock { position: absolute; left: 12px; top: 12px; }
@@ -68,7 +68,7 @@ s { color: var(--error); margin-right: 6px; }
   .quick, .favorite { min-width: 40px; min-height: 40px; }
 }
 @media (max-width: 767px) {
-  h3 { margin-top: 12px; margin-bottom: 2px; }
-  h3, p { font-size: .75rem; }
+  h3 { margin-top: 16px; margin-bottom: 0; }
+  h3, p { font-size: .75rem; line-height: 16px; }
 }
 </style>

@@ -23,11 +23,12 @@ defineProps<{ model: ComputerModel }>()
       <div class="words">
         <img v-if="model.badge" :src="model.badge" alt="Updated" width="73" height="24">
         <h1>{{ model.title }} <span v-if="model.accent">{{ model.accent }}</span></h1>
-        <p>{{ model.description }}</p>
+        <p v-if="model.slug !== 'laptop12'">{{ model.description }}</p>
         <slot v-if="model.slug === 'keyboard'" />
         <NuxtLink v-else class="btn" :to="'/configure/' + model.slug">Configure now</NuxtLink>
       </div>
     </div>
+    <p v-if="model.slug === 'laptop12'" class="description">{{ model.description }}</p>
   </section>
 </template>
 
@@ -44,9 +45,21 @@ defineProps<{ model: ComputerModel }>()
 .laptop13pro .picture { aspect-ratio: 1280 / 957; }
 .laptop13pro span { display: block; color: #ff7145; }
 .laptop13 { background: #d3ddc9; }
-.laptop13 .picture { aspect-ratio: 1; }
-.laptop12 { display: flex; flex-direction: column-reverse; text-align: center; background: #a9ba9e; }
-.laptop12 .words { max-width: 1024px; margin: auto; }
+.laptop13 h1 span { display: block; }
+@media (max-width: 1023px) {
+  .laptop13 { display: grid; min-height: calc(100svh - var(--nav-height)); }
+  .laptop13 .picture, .laptop13 .position { grid-area: 1 / 1; }
+  .laptop13 .picture { position: relative; }
+  .laptop13 .picture img { position: absolute; inset: 0; height: 100%; object-fit: cover; object-position: center bottom; }
+  .laptop13 .position { z-index: 1; }
+  .laptop13 .words { padding: 32px 32px max(42svh, 300px); }
+  .keyboard h1 { line-height: 40px; }
+}
+.laptop12 { display: flex; flex-direction: column; text-align: center; background: #a9ba9e; }
+.laptop12 .position { order: -1; }
+.laptop12 .words { max-width: 1120px; margin: auto; padding-bottom: 0; }
+.laptop12 h1 { font-size: 40px; line-height: 1.25; }
+.description { width: min(100% - var(--gutter) * 2, 896px); margin-inline: auto; line-height: 28px; padding-bottom: 64px; }
 .laptop12 .picture { aspect-ratio: 3; }
 .laptop16 { background: #fcbe52; }
 .laptop16 h1 { font-family: FrameworkPixel, monospace; font-weight: 400; line-height: 1.28; }
@@ -64,15 +77,19 @@ defineProps<{ model: ComputerModel }>()
   .words { padding: 0; grid-column: 1 / 6; pointer-events: auto; }
   .laptop13pro .picture { aspect-ratio: 2; }
   .laptop13pro .words { grid-column: 8 / 13; }
-  .laptop13 .picture { aspect-ratio: 3787 / 2367; }
-  .desktop .picture, .movie { aspect-ratio: 16 / 9; }
+  .laptop13 .picture { aspect-ratio: auto; height: calc(100svh - 48px); min-height: 540px; }
+  .laptop13 .picture img { object-position: right center; }
+  .desktop .picture { aspect-ratio: 16 / 9; }
+  .movie { aspect-ratio: 1.92; }
+  .laptop16 .position { padding-bottom: 96px; }
   .laptop16 .words { grid-column: 1 / 7; }
   .laptop16 .words { padding-top: 0; }
-  .laptop12 h1 { font-size: clamp(3rem, 5vw, 4.5rem); line-height: 1.06; }
-  .laptop12 .position { display: block; padding: 96px 40px 48px; }
-  .laptop12 p { max-width: 720px; margin: 24px auto 0; }
-  .keyboard { grid-template-columns: 1fr 1fr; }
-  .keyboard .picture { aspect-ratio: 2 / 3; }
+  .laptop12 h1 { font-size: clamp(3rem, 5vw, 4.5rem); line-height: 1; }
+  .laptop12 .position { display: block; padding: 33px 40px 0; }
+  .description { padding-bottom: 80px; }
+  .keyboard { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .keyboard .picture { position: relative; aspect-ratio: auto; min-height: calc(100svh - var(--nav-height)); }
+  .keyboard .picture img { position: absolute; inset: 0; }
   .keyboard .position { grid-column: 2; display: block; padding: 80px 40px; }
   .keyboard .words { max-width: 512px; }
   .keyboard h1 { font-size: 3rem; line-height: 1; }

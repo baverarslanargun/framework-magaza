@@ -6,6 +6,8 @@ export interface ApiError {
 }
 
 export interface ProductDetail {
+  title: string
+  options: Record<string, string>
   product: Product
   category: Category
   brand: Brand

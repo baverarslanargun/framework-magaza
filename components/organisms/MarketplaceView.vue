@@ -63,6 +63,7 @@ function search(q: string) {
       <h1 class="sr-only">{{ view.title }}</h1>
       <aside class="desktop">
         <ProductSearch :initial="view.filters.q" @search="search" />
+        <a class="skip-link" href="#product-list">Skip to product list</a>
         <div class="summary">
           <span>{{ view.result?.total || 0 }} results</span>
           <button v-if="filtered" class="link" @click="apply({})">Clear filters</button>
@@ -82,7 +83,7 @@ function search(q: string) {
         </template>
       </div>
 
-      <div class="results">
+      <div id="product-list" class="results" tabindex="-1">
         <div class="tags">
           <TagButton
             v-for="[key, label] in tags"
@@ -124,7 +125,9 @@ function search(q: string) {
 
 <style scoped>
 .market { background: var(--wash); min-height: 90vh; padding: 64px 0 80px; }
-.layout { display: grid; grid-template-columns: minmax(210px, 22.06%) minmax(0, 1fr); gap: 48px; }
+.layout { display: grid; grid-template-columns: minmax(210px, 20.84%) minmax(0, 1fr); gap: 4.7%; }
+.desktop { align-self: start; position: sticky; top: calc(var(--nav-height) + 32px); max-height: calc(100dvh - var(--nav-height) - 48px); overflow: auto; scrollbar-width: thin; }
+.results { min-width: 0; }
 .summary, .filter-actions { display: flex; align-items: center; justify-content: space-between; }
 .summary { font-size: .75rem; color: var(--quiet); margin-block: 32px; }
 .mobile { display: none; }
@@ -152,7 +155,7 @@ sup { font-size: .75rem; font-weight: 500; vertical-align: top; line-height: 20p
   .filter-toggle { display: flex; align-items: center; gap: 8px; border-radius: 20px; padding-inline: 12px; font-weight: 500; }
   .mobile .search-toggle { width: 32px; }
   .tags { margin-top: 4px; }
-  section { margin-top: 28px; }
+  section { margin-top: 29px; }
   section + section { padding-top: 28px; }
   h2 { font-size: 1.25rem; line-height: 28px; margin-bottom: 24px; }
   sup { font-size: .625rem; line-height: 18px; }

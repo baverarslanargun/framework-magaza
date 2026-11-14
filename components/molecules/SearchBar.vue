@@ -27,6 +27,10 @@ function clear(event: MouseEvent) {
 
 <style scoped>
 form { background: white; display: flex; align-items: center; border-radius: 8px; height: 48px; }
-form input { border: 0; min-height: 44px; padding: 8px 0; font-size: .875rem; }
+form { position: relative; }
+form input { border: 0; min-height: 48px; padding: 8px 44px; font-size: .875rem; background: transparent; }
+button { position: absolute; }
+button[type=submit] { left: 0; }
+button[type=button] { right: 0; }
 button { display: grid; place-items: center; min-width: 44px; height: 44px; }
 </style>

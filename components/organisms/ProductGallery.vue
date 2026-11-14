@@ -27,7 +27,7 @@ const zoom = ref(false)
 </template>
 
 <style scoped>
-.gallery { display: flex; align-items: start; gap: 14px; min-width: 0; }
+.gallery { display: flex; align-items: start; gap: 12px; min-width: 0; }
 .main-image { width: 100%; background: white; border-radius: 8px; overflow: hidden; cursor: zoom-in; }
 .main-image img { width: 100%; aspect-ratio: 1056 / 1290; object-fit: contain; }
 .thumbs { display: flex; order: -1; flex-direction: column; flex: none; gap: 12px; }
@@ -41,7 +41,8 @@ const zoom = ref(false)
 @media (max-width: 900px) {
   .gallery { flex-direction: column; }
   .thumbs { order: 0; flex-direction: row; flex-wrap: wrap; }
-  .thumbs button { width: 56px; }
-  .main-image img { max-height: 50vh; }
+  .thumbs button { width: 64px; }
+  .thumbs { gap: 16px; padding-inline: 4px; }
+  .gallery:not(.compact) { gap: 20px; margin-bottom: 20px; }
 }
 </style>

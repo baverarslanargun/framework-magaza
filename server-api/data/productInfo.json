@@ -1,0 +1,1199 @@
+{
+  "16-antenna-module-kit": {
+    "title": "Framework Laptop 16 Antenna Module Kit",
+    "description": "Supporting 2.4GHz, 5GHz, and 6GHz bands, the Antenna module attaches to a Wi-Fi module over U.FL connectors to enable the latest Wi-Fi standards.",
+    "options": {}
+  },
+  "16-battery": {
+    "title": "Framework Laptop 16 Battery - 85Wh",
+    "description": "Designed to be long-lasting and simple to replace if you ever need to. Battery typically retains 80% capacity after 1,000 cycles of use.",
+    "options": {}
+  },
+  "16-bezel": {
+    "title": "Framework Laptop 16 Bezel",
+    "description": "Thanks to the bezel’s magnetic attachment system, you can access the display for replacements and swap in new bezel colors in a matter of seconds.",
+    "options": {}
+  },
+  "16-bottom-cover-kit": {
+    "title": "Framework Laptop 16 Bottom Cover Kit",
+    "description": "The bottom enclosure part that the Mainboard, Battery, and other modules are installed into. Crafted from a single, intricately structured magnesium alloy part using thixomolding, it offers high rigidity and low weight. Made of 90% post-industrial recycled alloy. Comes with fasteners pre-installed.",
+    "options": {}
+  },
+  "16-display-kit": {
+    "title": "Framework Laptop 16 Display Kit",
+    "description": "Take advantage of brilliant visuals with a 16\" anti-glare matte display, offering 2560x1600 resolution and 165Hz refresh rate. Experience gaming with VRR and FreeSync support, while enjoying vivid colors and sharp contrasts with 100% DCI-P3 color gamut, 500nit brightness, and a 1500:1 contrast ratio. Work and play effortlessly with this high-performance panel. 1st Gen and 2nd Gen Display kits use the same panel hardware. The 2nd Gen Display comes with updated firmware that enables G-Sync support. This kit includes the display panel only. It does not include the eDP cable, which is required for installation.",
+    "options": {}
+  },
+  "16-edp-cable": {
+    "title": "Framework Laptop 16 eDP Cable",
+    "description": "The eDP cable connects the display on Framework Laptop 16 to the Mainboard.",
+    "options": {}
+  },
+  "16-expansion-bay-shell": {
+    "title": "Framework Laptop 16 Expansion Bay Shell",
+    "description": "Keep your Framework Laptop 16 as portable as possible and protect the connection points during transportation. Includes the Expansion Bay Shell Interposer, which is needed to connect the Expansion Bay Shell to the Mainboard.",
+    "options": {}
+  },
+  "16-expansion-bay-shell-cover": {
+    "title": "Framework Laptop 16 Expansion Bay Shell Cover",
+    "description": "Easily swap out dings and dents with a replacement cover for the Expansion Bay Shell. Made out of 75% recycled aluminum. Comes with fasteners pre-installed.",
+    "options": {}
+  },
+  "16-expansion-bay-shell-fan": {
+    "title": "Framework Laptop 16 Expansion Bay Shell Fan",
+    "description": "75mm x 8.2mm Cooler Master fan that sits in the Expansion Bay Shell to provide powerful and quiet cooling for the whole system.",
+    "options": {}
+  },
+  "16-expansion-bay-shell-fan-board": {
+    "title": "Framework Laptop 16 Expansion Bay Shell Fan Board",
+    "description": "A replacement interface board for the fans in the Expansion Bay Shell.",
+    "options": {}
+  },
+  "16-expansion-bay-shell-interposer": {
+    "title": "Framework Laptop 16 Expansion Bay Shell Interposer",
+    "description": "The compression-mounted cable that connects the Expansion Bay Shell to the Mainboard. Contains captive fasteners that are impossible to lose!",
+    "options": {}
+  },
+  "16-fingerprint-reader-kit": {
+    "title": "Framework Laptop 16 Fingerprint Reader Kit",
+    "description": "Signing into your laptop couldn’t be easier. Thanks to the Framework Laptop 16 Fingerprint Reader Kit, you can securely access your computer in an instant, without the hassle of a lengthy password. Supported in both Windows and Linux. Includes the Fingerprint Reader, and cable.",
+    "options": {}
+  },
+  "16-graphics-module-amd-radeon-rx-7700s": {
+    "title": "Framework Laptop 16 Graphics Module (AMD Radeon™ RX 7700S)",
+    "description": "Upgrade your laptop’s graphics for next-level gaming and creative performance. This module features the Radeon™ RX 7700S with up to 100W TGP, 8GB of GDDR6 memory, and a USB-C port with DisplayPort Alt Mode support. Both the 1st Gen and 2nd Gen versions include the same graphics card. The 2nd Gen version comes with updated fans and shell to improve thermals and acoustics.",
+    "options": {}
+  },
+  "16-graphics-module-cover": {
+    "title": "Framework Laptop 16 Graphics Module Cover",
+    "description": "Easily swap out dings and dents with a replacement cover for the Graphics Module. Made out of 75% recycled aluminum. Comes with fasteners pre-installed. The 1st Gen and 2nd Gen Graphics Module Covers are outwardly the same and are compatible with the same internal parts, but the 2nd Gen version has a newly optimized airflow path in the vent design.",
+    "options": {}
+  },
+  "16-graphics-module-fan": {
+    "title": "Framework Laptop 16 Graphics Module Fan",
+    "description": "75mm x 11.5mm Cooler Master fan that sits in the Graphics Module to provide powerful and quiet cooling for the CPU and GPU simultaneously. 2nd Gen Graphics Module Fans feature a redesigned shape for improved acoustics.",
+    "options": {}
+  },
+  "16-graphics-module-heatsink-amd-ryzen-7040-series": {
+    "title": "Framework Laptop 16 Graphics Module Heatsink (AMD Radeon™ RX 7700S)",
+    "description": "The Framework Laptop 16 Graphics Module Heatsink has dual heatpipes meant to handle up to 100W total graphics power, keeping GPU performance stable and quiet. Comes with thermal paste and pads applied.",
+    "options": {}
+  },
+  "16-graphics-module-interposer": {
+    "title": "Framework Laptop 16 Graphics Module Interposer",
+    "description": "Compression-mounted cable that connects the Graphics Module to the Mainboard. Contains captive fasteners that are impossible to lose!",
+    "options": {}
+  },
+  "16-heatsink-amd-ryzen-7040-series": {
+    "title": "Framework Laptop 16 Heatsink",
+    "description": "The Framework Laptop 16 Heatsink comes pre-applied with Honeywell phase change thermal interface material and has three heatpipes meant to handle up to 45W continuous processor power, keeping CPU performance stable and quiet.",
+    "options": {}
+  },
+  "16-hinge-kit": {
+    "title": "Framework Laptop 16 Hinge Kit",
+    "description": "Capable of opening to 155 degrees, the Framework Laptop 16 hinges let you work in any posture you prefer, whether you’re at your desk, on your couch, or in your bed. The default 6.1kg hinge force enables one-hand-opening while holding the lid angle across the full range.",
+    "options": {}
+  },
+  "16-input-module-connector-board": {
+    "title": "Framework Laptop 16 Input Module Connector Board",
+    "description": "A replacement connector board that interfaces to the Input Modules and Touchpad through pogo connectors. Note that you'll need to reuse your existing fasteners or pick up a Fastener Kit to mount the board to the Mid Plate.",
+    "options": {}
+  },
+  "16-led-matrix": {
+    "title": "Framework Laptop 16 LED Matrix",
+    "description": "The LED Matrix Input Module has a 34x9 grid of LEDs that can be endlessly customized; the open source firmware on the Raspberry Pi RP2040 Microcontroller and interface APIs make it easy for you to personalize and create your own features. Track your battery life levels, set a timer, have a flashing notification alert, scroll text or even play a game of snake. It's up to you and the community of developers.",
+    "options": {}
+  },
+  "16-liquid-thermal-pad-amd-ryzen-7040-series": {
+    "title": "Framework Laptop 16 Liquid Thermal Pad (AMD Ryzen™ 7040 Series)",
+    "description": "A replacement liquid metal thermal pad for your CPU in case you need to reapply or replace your heatsink. Note that this has special handling and installation instructions, so make sure to follow the guide.",
+    "options": {}
+  },
+  "16-mainboard-amd-ryzen-7040-series": {
+    "title": "Framework Laptop 16 Mainboard (AMD Ryzen™ 7040 Series)",
+    "description": "Upgrade your Framework Laptop 16 or build a standalone PC with the AMD Ryzen™ 7040 Series Mainboard. Featuring up to 8 cores and Radeon™ 780M graphics, it delivers fast, efficient performance for seamless multitasking and blazing-fast processing.",
+    "options": {}
+  },
+  "16-mid-plate-cable": {
+    "title": "Framework Laptop 16 Mid Plate Cable",
+    "description": "A replacement cable to interface the Input Module Connector Board to the Mainboard.",
+    "options": {}
+  },
+  "16-mid-plate-kit": {
+    "title": "Framework Laptop 16 Mid Plate Kit",
+    "description": "The mounting plate that Input Modules are installed on top of, providing rigidity and protecting the internal system components. The Kit includes the Mid Plate, Input Module Connector Board, and all of the necessary captive fasteners pre-installed.",
+    "options": {}
+  },
+  "16-numpad": {
+    "title": "Framework Laptop 16 Numpad",
+    "description": "Black keys with a togglable white backlight, 1.5mm key travel and NKRO support. Runs open source QMK firmware, enabling you to configure to any layout. These Medium Input Modules can only be used in the top row of the Framework Laptop 16. The 2nd Gen Numpad retains the same hardware as the 1st Gen but introduces updated firmware, which includes a fix to prevent the system from waking while carried in a bag. If you already have a 1st Gen Numpad, you can update its firmware to access the same functionality.",
+    "options": {}
+  },
+  "16-power-adapter": {
+    "title": "Power Adapter - 180W",
+    "description": "An ultra-high-efficiency 180W charger using GaN technology to stay cool and compact. The included detachable USB-C and AC cables make it easy to adapt to your needs.",
+    "options": {}
+  },
+  "16-rgb-macropad": {
+    "title": "Framework Laptop 16 RGB Macropad",
+    "description": "Clear keys with a per-key RGB. 1.5mm key travel, NKRO support, and open source QMK firmware. Use hotkeys or QMK utilities to cycle through lighting effects and configure to any layout. These Medium-sized Input Modules can only be used to the left or right of the Keyboard. The 2nd Gen RGB Macropad retains the same hardware as the 1st Gen but introduces updated firmware, which includes a fix to prevent the system from waking while carried in a bag. If you already have a 1st Gen RGB Macropad, you can update its firmware to access the same functionality.",
+    "options": {}
+  },
+  "16-rtc-battery-cable": {
+    "title": "RTC Battery - Cable",
+    "description": "Rechargeable 3V lithium battery with wire leads and connector attached. This RTC battery is useful when using the Mainboard standalone without a main battery, enabling you to preserve your system clock and hardware state.",
+    "options": {}
+  },
+  "16-spacer": {
+    "title": "Framework Laptop 16 Spacer",
+    "description": "Cosmetic spacers may not add functionality, but they do look cool. Pick your favorite color, match your Bezel, or choose alternative materials. These Small Input Modules can only be used in the top row of the Framework Laptop 16.",
+    "options": {}
+  },
+  "16-speaker-kit": {
+    "title": "Framework Laptop 16 Speaker Kit",
+    "description": "These stereo bi-amp speakers let you hear your music, videos, and games loud and clear. Equipped with 2x1W high frequency drivers and 2x2W wide band drivers.",
+    "options": {}
+  },
+  "16-top-cover-kit": {
+    "title": "Framework Laptop 16 Top Cover Kit",
+    "description": "This is the lid enclosure part that the Display is installed into. Milled out of a solid block of 6063 aluminum, the Framework Laptop 16 Top Cover Kit has an optimized structure for rigidity. Made of 75% pre-consumer-recycled material. Comes with the Antenna Module, Webcam Cable, and fasteners pre-installed. With a new CNC aluminum structure, the Framework Laptop 16 now comes with a revamped 2nd Gen Top Cover for enhanced rigidity.",
+    "options": {}
+  },
+  "16-touchpad-module": {
+    "title": "Framework Laptop 16 Touchpad Module",
+    "description": "This Windows Precision Touchpad Module has a 122.6x76.6 touch surface with a matte glass surface for durability and a smooth feel. This is the full module with the touchpad pre-installed into the surrounding aluminum palm rest.",
+    "options": {}
+  },
+  "16-touchpad-spacer": {
+    "title": "Framework Laptop 16 Touchpad Spacer",
+    "description": "Replacement Touchpad Spacers that fill in your input deck and lock your Input Modules into place.",
+    "options": {}
+  },
+  "16-ventilation-plate": {
+    "title": "Framework Laptop 16 Ventilation Plate",
+    "description": "A replacement plate providing air intake to the system and an attachment point for the Fingerprint Reader Kit.",
+    "options": {}
+  },
+  "amd-rz616-wi-fi-6e": {
+    "title": "AMD RZ616 Wi-Fi 6E",
+    "description": "AMD's RZ616 Wi-Fi modules support the latest Wi-Fi 6E (802.11ax) standard, along with Bluetooth 5.2. Compatible with both the the Framework Laptop 13 and Framework Laptop 16 (AMD Ryzen™ 7040 Series).",
+    "options": {}
+  },
+  "amd-rz717-wi-fi-7": {
+    "title": "AMD RZ717 Wi-Fi 7",
+    "description": "AMD's RZ717 Wi-Fi modules support the latest Wi-Fi 7 (802.11be) standard. Compatible with Framework Laptop 13 and Framework Laptop 16 with AMD Ryzen™ AI 300 Series processors and Framework Desktop with AMD Ryzen™ AI Max 300 Series processors. Note: This module supports a channel width of up to 160MHz.",
+    "options": {}
+  },
+  "antenna-module": {
+    "title": "Framework Laptop 13 Antenna Module",
+    "description": "Supporting 2.4GHz, 5GHz, and 6GHz bands, the Antenna module attaches to a Wi-Fi module over U.FL connectors to enable the latest Wi-Fi standards.",
+    "options": {}
+  },
+  "audio-board-kit": {
+    "title": "Framework Laptop 13 Audio Board Kit",
+    "description": "The Audio Board contains a 3.5mm headphone jack supporting four-button headsets. Comes with the Audio Board Cable pre-assembled.",
+    "options": {}
+  },
+  "audio-expansion-card": {
+    "title": "Audio Expansion Card",
+    "description": "The Audio Expansion Card contains a 3.5mm headphone jack, which supports audio input and output. This Expansion Card enables 3.5mm headphones on Framework Laptop 16 and provides increased dynamic range and improved signal to noise ratio in comparison to the Framework Laptop 13 built-in audio jack.",
+    "options": {}
+  },
+  "battery": {
+    "title": "Framework Laptop 13 Battery",
+    "description": "The Framework Laptop 13 Battery is designed to be replaceable and upgradeable. Both 55Wh and higher-capacity 61Wh options retain up to 80% capacity after 1,000 cycles of use. Before installing a 61Wh battery, make sure you update to the latest BIOS release.",
+    "options": {}
+  },
+  "bezel": {
+    "title": "Framework Laptop 13 Bezel",
+    "description": "Thanks to the bezel’s magnetic attachment system, you can access the screen for replacements and swap in new bezel colors in a matter of seconds.",
+    "options": {}
+  },
+  "bottom-cover-kit": {
+    "title": "Framework Laptop 13 Bottom Cover Kit",
+    "description": "Durable and made of 50% post-consumer-recycled aluminum, the Bottom Cover Kit provides a sturdy base for the Framework Laptop. It includes the Audio Board, Audio Board Cable, Speakers, and WiFi Bracket.",
+    "options": {}
+  },
+  "camera-cable": {
+    "title": "Framework Laptop 13 Webcam Cable",
+    "description": "This is the replacement Webcam Cable for all Framework Laptop 13 models. It connects the webcam module in the Display to the Mainboard. If your webcam isn’t being detected or is showing visual glitches, the cable might be to blame. Swapping it out is a quick and easy fix to get your video back in focus.",
+    "options": {}
+  },
+  "carbon-capture": {
+    "title": "Carbon Capture",
+    "description": "Make your Framework Laptop carbon neutral by buying one unit of carbon capture and sequestration, which translates to 334kg of CO2e. Our carbon inventory comes from Running Tide, who capture carbon in the ocean through kelp microforests that sink to the ocean floor, sequestering carbon for hundreds to thousands of years. Note that while Running Tide has shut down, we pre-purchased our carbon inventory and have verified the carbon was captured.",
+    "options": {}
+  },
+  "cooler-master-mainboard-case": {
+    "title": "Framework Laptop 13 Cooler Master Mainboard Case",
+    "description": "Cooler Master and Framework team up to produce a transparent case for the Framework Laptop 13 Mainboard. Easily display the inner workings of your Framework Laptop 13 without compromising on protection. Since the Framework Laptop 13 Mainboard is a standalone module, all you need for a powered up computer is the Cooler Master Mainboard Case, memory, storage, WiFi or an Ethernet Expansion Card, USB-C Power Adapter and a display.",
+    "options": {}
+  },
+  "cooler-master-mainboard-case-and-mainboard-13th-gen-intel-core-kit": {
+    "title": "Framework Laptop 13 Cooler Master Mainboard Case and Mainboard (Intel® Core™ Ultra Series 1) Kit",
+    "description": "Build your own small form factor PC, powered by a Framework Mainboard (Intel® Core™ Ultra Series 1)! This Cooler Master Mainboard Case and Mainboard Kit gives you the barebones options to start building a mini workstation. You can pick up additional modules in the Marketplace to expand your build into a fully functioning PC with networking, memory, and storage.",
+    "options": {}
+  },
+  "ddr5-5600": {
+    "title": "DDR5-5600",
+    "description": "DDR5-5600 SO-DIMMs are compatible with Framework Laptop 13 and Framework Laptop 16 with AMD Ryzen 7040 Series processors and AMD AI 300 Series processors, as well as Framework Laptop 13 with Intel Core Ultra Series 1 processors, with up to 2x48GB in a system. The modules are custom-label Framework-branded ones and are tested and validated for compatibility.",
+    "options": {
+      "FRANRM0001": "8GB (1 x 8GB) DDR5-5600",
+      "FRANRM0001X2": "16GB (2 x 8GB) DDR5-5600",
+      "FRANRM0002": "16GB (1 x 16GB) DDR5-5600",
+      "FRANRM0002X2": "32GB (2 x 16GB) DDR5-5600",
+      "FRANRM0003": "32GB (1 x 32GB) DDR5-5600",
+      "FRANRM0004": "48GB (1 x 48GB) DDR5-5600",
+      "FRANRM0003X2": "64GB (2 x 32GB) DDR5-5600",
+      "FRANRM0004X2": "96GB (2 x 48GB) DDR5-5600"
+    }
+  },
+  "deep-computing-risc-v-mainboard": {
+    "title": "DeepComputing RISC-V Mainboard",
+    "description": "The Framework Laptop 13 RISC-V Edition Mainboard, developed in partnership with DeepComputing, provides access to the open-source RISC-V architecture. This mainboard features a StarFive JH7110 processor with four SiFive U74 RISC-V cores and is compatible with the Framework Laptop 13 chassis and the Cooler Master Mainboard Case. Targeted towards developers, tinkerers, and early adopters, this platform allows exploration and development within the RISC-V ecosystem. While performance and peripheral capabilities are currently limited, it offers a unique opportunity to engage with this emerging technology in a refined laptop form factor. Linux support is provided through Ubuntu and Fedora, and all technical support will be provided by the DeepComputing team. Please note that the board has 8GB of LPDDR4 soldered memory and uses MicroSD/eMMC storage. This is very much a developer-focused board to help accelerate maturing the software ecosystem around RISC-V, so we recommend waiting for future RISC-V products if you’re looking for a consumer-ready experience.",
+    "options": {}
+  },
+  "deskpi-rackmate-10-inch-2u-mini-itx-shelf": {
+    "title": "DeskPi RackMate 10-inch 2U Mini-ITX Shelf",
+    "description": "A 2U shelf compatible with the Framework Desktop Mainboard and Power Supply, perfect for home lab and modular cluster setups in 10” racks. Easily mount it in a DeskPi 10” RackMate T1 2U rack and stack multiple shelves to build scalable systems. Each shelf features a built-in power button and supports most Mini-ITX mainboards.",
+    "options": {}
+  },
+  "desktop-120-fan-mounting-kit": {
+    "title": "Framework Desktop Fan Mounting Kit",
+    "description": "The Fan Mounting Kit is required to mount any CPU Fan into your Framework Desktop. When you order a Framework Desktop, you will always receive a Fan Mounting Kit (even if you select bring your own fan).",
+    "options": {}
+  },
+  "desktop-ac-cable": {
+    "title": "AC Cable - C13",
+    "description": "The 1.5m long AC cable uses a standard IEC C13 connector. Compatible with Framework Desktop.",
+    "options": {}
+  },
+  "desktop-antenna-module": {
+    "title": "Framework Desktop Antenna Module",
+    "description": "Supporting 2.4GHz, 5GHz, and 6GHz bands, the Antenna Module attaches to a Wi-Fi module over U.FL connectors to enable the latest Wi-Fi standards.",
+    "options": {}
+  },
+  "desktop-case": {
+    "title": "Framework Desktop Case",
+    "description": "4.5L case designed for the Framework Desktop Mainboard, but standardized to accommodate a Mini-ITX motherboard, Flex-ATX Power Supply, and 120mm CPU Fan. Modular for easy assembly and has an optional carrying handle. Please note that the default configuration does not come with a Left Panel or Tiles.",
+    "options": {}
+  },
+  "desktop-cooler-master-cpu-fan": {
+    "title": "Framework Desktop CPU Fan Kit - Cooler Master",
+    "description": "This Cooler Master Mobius 120P ARGB Fan was customized for quiet cooling in the Framework Desktop. Running at 2400 RPM, it pushes up to 75.2 CFM while keeping noise levels in check at 30 dBA. Built-in ARGB lighting lets your further customize your Framework Desktop with colors and effects to match your setup. Each fan comes with a mounting kit and four screws, required for installation in the Framework Desktop.Specs:Size: 120x120x25mmConnector & pin-configuration: 4-pin PWM + 3-pin ARGBRotational speed: 2400 RPMAcoustical noise: 30dBA (max. 34)Max. airflow at rated voltage: 68.4 CFM (max 75.2)",
+    "options": {}
+  },
+  "desktop-expansion-card-interface-kit": {
+    "title": "Framework Desktop Expansion Card Interface Kit",
+    "description": "Comes with two Type C to Type E cables that connect the Framework Desktop Mainboard and the Expansion Card slots.",
+    "options": {}
+  },
+  "desktop-fastener-kit": {
+    "title": "Framework Desktop Fastener Kit",
+    "description": "Lose a screw? This kit has all the fasteners required for your Framework Desktop. The kit contains: 4x Mainboard screws (PH#2 PMS #6-32 L4 OD5.5 T1.2) 4x Power Supply screws (PH#2 PMS #6-32 L4 OD5.5 T1.2) 8x Case scews (PH#2 M3 L3.5 OD5.5 T0.9) 2x Top Panel screws (Customized screw) 4x CPU Fan screws (PH#2 M3 L27.5 OD8 T2.0)",
+    "options": {}
+  },
+  "desktop-front-panel-frame": {
+    "title": "Framework Desktop Front Panel Frame",
+    "description": "Front panel for the Framework Desktop Case. Tiles not included.",
+    "options": {}
+  },
+  "desktop-left-panel": {
+    "title": "Framework Desktop Left Panel",
+    "description": "Side panel with venting holes that smoothly slides on to latch into place. Choose between Black for a sleek look or go Translucent and show off the internals of your Framework Desktop.",
+    "options": {}
+  },
+  "desktop-noctua-cpu-fan": {
+    "title": "Framework Desktop CPU Fan Kit - Noctua",
+    "description": "Built for performance-driven setups, the Noctua NF-A12x25 HS-PWM delivers impressively quiet cooling. It operates at 2400 RPM while maintaining a low 28.8 dBA acoustic profile. Each fan comes with a fan mounting kit and 4 screws, which are required to install into the Framework Desktop. Specs: Size: 120x120x25mm Connector & pin-configuration: 4-pin PWM Rotational speed: 2400RPM Acoustical noise: 28.8dBA Airflow :117.6 m³/h (69.25 CFM)",
+    "options": {}
+  },
+  "desktop-power-supply-400w": {
+    "title": "Framework Desktop Power Supply - 400W",
+    "description": "An ultra-compact 400W Power Supply based on Flex-ATX 3.0 standards. Meets 80 Plus Silver efficiency standards. Leverages a 40mm Delta fan designed to operate at zero RPM at low load. Detachable AC Cable not included.",
+    "options": {}
+  },
+  "desktop-right-panel-black": {
+    "title": "Framework Desktop Right Panel - Black",
+    "description": "Removeable side panel allowing easy access to secondary storage, made from 30% post-consumer-recycled plastic.",
+    "options": {}
+  },
+  "desktop-special-tiles": {
+    "title": "Framework Desktop Tile",
+    "description": "Framework Desktop Tiles give you full color customization. Pick one of these special tiles and rep your favorite brand or distro, or even touch grass from your desk! Each Tile is sold individually. Can't find what you're looking for? 3D print your own! Each Framework Desktop can fit 21 tiles.",
+    "options": {
+      "FRAMCY000H": "Arch Linux",
+      "FRAMCY000X": "Linux Mint",
+      "FRAMCY000A": "AMD",
+      "FRAMCY000F": "Framework",
+      "FRAMCY000T": "Tux",
+      "FRAMCY000E": "Happy Earth",
+      "FRAMCY000K": "Touch Grass",
+      "FRAMCY000R": "Rainbow Heart",
+      "FRAMCY000P": "Blank",
+      "FRAMCY000D": "Fedora"
+    }
+  },
+  "desktop-tile-pack": {
+    "title": "Framework Desktop Tile Pack",
+    "description": "Framework Desktop Tiles give you full color customization. Each Tile Pack comes with 7 Tiles. Pick your preferred color and choose between vertical and diagonal orientations. Can't find what you're looking for? 3D print your own! Each Framework Desktop can fit 21 Tiles.",
+    "options": {
+      "FRAMBT0006": "Pack of 7 - Lavender Straight",
+      "FRAMBZ0006": "Pack of 7 - Lavender Diagonal",
+      "FRAMBT0002": "Pack of 7 - Gray Straight",
+      "FRAMBZ0002": "Pack of 7 - Gray Diagonal",
+      "FRAMBT0007": "Pack of 7 - Red Straight",
+      "FRAMBZ0007": "Pack of 7 - Red Diagonal",
+      "FRAMBT0003": "Pack of 7 - Orange Straight",
+      "FRAMBZ0003": "Pack of 7 - Orange Diagonal",
+      "FRAMBT0005": "Pack of 7 - Green Straight",
+      "FRAMBZ0005": "Pack of 7 - Green Diagonal",
+      "FRAMBT0001": "Pack of 7 - Black Straight",
+      "FRAMBZ0001": "Pack of 7 - Black Diagonal"
+    }
+  },
+  "display-hinge-kit": {
+    "title": "Framework Laptop 13 Hinge Kit",
+    "description": "Capable of folding flat to 180 degrees, the Framework Laptop Display Hinge lets you work in any posture you prefer, whether you’re at your desk, on your couch, or in your bed. The default 3.3kg Hinge enables one-hand-opening while holding the lid angle across the full range. The 4.0kg Hinge increases force to keep the lid angle stationary on the go and in bumpier environments, but trading off against easy one-hand-opening. The 2nd generation hinges have increased screen stability, while the moderate force profile keeps the lid angle stationary on the go.",
+    "options": {}
+  },
+  "display-kit": {
+    "title": "Framework Laptop 13 Display Kit",
+    "description": "The Framework Laptop 13's 13.5-inch 3:2 display offers a high pixel density for crisp visuals and enough real estate to effectively multitask. Its extra height makes it perfect for writing code, editing documents, and more. The 2.2K matte display features a resolution of 2256x1504, refresh rate of 60Hz, and an anti-glare surface that lets you work comfortably in a wide range of lighting conditions. For even sharper visuals and a faster refresh rate, the 2.8K display steps it up to 2880x1920 at 120Hz. Note: The 2.8K display has a rounded active area.",
+    "options": {}
+  },
+  "displayport-2nd-gen-expansion-card": {
+    "title": "DisplayPort (2nd Gen) Expansion Card",
+    "description": "The DisplayPort (2nd Gen) Expansion Card has optimized firmware to reduce system power consumption, improving laptop battery life. Passes through DP Alt Mode directly from the Mainboard, enabling support for the maximum DisplayPort version and monitor resolution supported by the processor.",
+    "options": {}
+  },
+  "dual-m-2-adapter-bundle": {
+    "title": "Framework Laptop 16 Expansion Bay Shell Dual M.2 Adapter Bundle",
+    "description": "Upgrade your Framework Laptop 16 with two additional M-key M.2 modules in any of these sizes: 2230, 2242, 2260, 2280. The most common use case for this is adding NVMe SSDs, letting you load up to an additional 16TB of storage! The Dual M.2 Adapter drops into the Framework Laptop 16 Expansion Bay Shell and requires a Graphics Module Interposer to interface to the system. Make sure you are on the latest BIOS for compatibility. You can access the installation guide here.",
+    "options": {}
+  },
+  "edp-cable": {
+    "title": "Framework Laptop 13 eDP Cable",
+    "description": "The eDP cable connects the display on Framework Laptop 13 to the Mainboard. It comes with the Display Kit, so you probably only need this if you're building your own projects.",
+    "options": {}
+  },
+  "ethernet-expansion-card": {
+    "title": "Ethernet Expansion Card",
+    "description": "Supporting 2.5Gbit/s and 10/100/1000Mbit/s Ethernet, the Ethernet Expansion Card gives you ultra fast and reliable networking over an RJ45 jack. The clear housing lets you peek at the RTL8156 controller that powers it.",
+    "options": {}
+  },
+  "expansion-card-shell-pack-20-pack": {
+    "title": "Expansion Card Shell Pack (20-pack)",
+    "description": "We had a batch of non-functional DisplayPort Expansion Cards in storage. Rather than letting these go to waste, we’re selling them in 20-packs so that you can take out the PCBs and repurpose the shells for your own Expansion Card designs.",
+    "options": {}
+  },
+  "factory-seconds-framework-laptop-13-diy-edition-11th-gen-intel-core-kit-eu": {
+    "title": "Factory Seconds Framework Laptop 13 DIY Edition (11th Gen Intel® Core™) Kit - UK/EU",
+    "description": "Factory Seconds laptops are new systems that use excess parts. Rather than scrapping this material, we combine it with new parts, run it through our normal factory tests, and make the resulting laptops available at greatly reduced prices. Each laptop comes with a Framework Screwdriver in the box. You can bring your own Memory, Storage, Power Adapter, Operating System, and Expansion Cards, or you can pick them up in the Framework Marketplace. A-stock units contain a 2.2K matte display, while B-stock units contain an original display with slight cosmetic issues: fine lines on the surface that are noticeable from certain angles and/or backlight non-uniformity visible from an angle on a white screen (shown in the GIFs). Aside from the display, the A-stock and B-stock systems match the cosmetic specs we use for new laptops.",
+    "options": {}
+  },
+  "fastener-kit-bottom-cover-and-mainboard": {
+    "title": "Framework Laptop 13 Fastener Kit - Bottom Cover and Mainboard",
+    "description": "Lose a screw or need a whole new set? This kit has all the fasteners required by your Bottom Cover and Mainboard. This kit contains: M2 3.0mm fastener with a T5 head which is 4.5mm diameter and 0.7mm thick (x4) M1.6 1.5mm fastener with a T5 head which is 5.5mm diameter and 0.6mm thick (x5) M2 4.0mm fastener with a T5 head which is 4.6mm diameter and 0.6mm thick (x4) M2 5.75mm with a T5 head which is 4.6mm diameter and 0.8mm thick (x5)",
+    "options": {}
+  },
+  "fastener-kit-input-cover-and-keyboard": {
+    "title": "Framework Laptop 13 Fastener Kit - Input Cover and Keyboard",
+    "description": "Lose a screw or need a whole new set? This kit has all the fasteners required by your Input Cover and Keyboard. This kit contains: M1.4 3.5mm fastener with a T5 head which is 3.0mm diameter and 0.6mm thick (x3) M1.4 1.8mm fastener with a PH0 head which is 4.0mm diameter and 0.4mm thick (x5) M1.2 1mm with a PH0 head which is 4.4mm diameter and 0.25mm thick (x48) M1.2 1.3mm with a PH0 head which is 3.2mm diameter and 0.3mm thick (x25)",
+    "options": {}
+  },
+  "fastener-kit-top-cover": {
+    "title": "Framework Laptop 13 Fastener Kit - Top Cover",
+    "description": "Lose a screw or need a whole new set? This kit has all the fasteners required by your Top Cover. This kit contains: M1.6 1.5mm fastener with a T5 head which is 5.5mm diameter and 0.6mm thick (x2) M2 2.0mm fastener with a T5 head which is 4.5mm diameter and 0.5mm thick (x8) M1.6 3.0mm fastener with a T5 head which is 3.0mm diameter and 0.65mm thick (x4)",
+    "options": {}
+  },
+  "fingerprint-reader-kit": {
+    "title": "Framework Laptop 13 Fingerprint Reader Kit",
+    "description": "Signing into your laptop couldn’t be easier. Thanks to the Framework Laptop Fingerprint Reader Kit, you can securely access your computer in an instant, without the hassle of a lengthy password. Fingerprint Reader Kit (2nd Gen) contains updated materials and LED for a more uniform look.",
+    "options": {}
+  },
+  "framework-desktop-handle": {
+    "title": "Framework Desktop Handle",
+    "description": "The Framework Desktop Handle adds a secure, functional grip to your Framework Desktop case. Whether you're headed to a LAN party or just shifting setups, the handle makes moving your 4.5L system easier and more ergonomic. It attaches cleanly to the top panel and blends seamlessly with the rest of your build.",
+    "options": {}
+  },
+  "framework-desktop-heatsink": {
+    "title": "Framework Desktop Heatsink",
+    "description": "Featuring six copper heatpipes and aluminum fins to handle a whopping of 140W of continuous processor load, the Framework Desktop Heatsink takes advantage of a pre-applied Honeywell PTM9758 thermal interface and comes with the support bracket. If you purchased a DIY Edition or Mainboard, you will have already received the heatsink. Please note that the fan is not included.",
+    "options": {}
+  },
+  "framework-desktop-mainboard-amd-ryzen-ai-max-300-series": {
+    "title": "Framework Desktop Mainboard (AMD Ryzen™ AI Max 300 Series)",
+    "description": "Upgrade your Framework Desktop or build a standalone PC with the Framework Desktop Mainboard. Powered by AMD Ryzen™ AI Max 300 Series processors, it’s compatible with all Framework Desktop parts or can be used with third party parts, letting you mix and match with the best of the wide open PC ecosystem.",
+    "options": {}
+  },
+  "framework-desktop-mainboard-amd-ryzen-ai-max-pro-400-series-fan": {
+    "title": "Framework Desktop Mainboard (AMD Ryzen™ AI Max PRO 400 Series)",
+    "description": "Upgrade your Framework Desktop or build a standalone PC with the Framework Desktop Mainboard. Powered by AMD Ryzen™ AI Max PRO 400 Series processors, it’s compatible with all Framework Desktop parts or can be used with third party parts, letting you mix and match with the best of the wide open PC ecosystem.",
+    "options": {}
+  },
+  "framework-desktop-power-button-board": {
+    "title": "Framework Desktop Power Button Board",
+    "description": "This board connects to the mainboard and mounts inside the Framework Desktop case to handle power button input. Includes the board, cable, and two screws for easy installation. Note: This kit does not include the actual power button, which is part of the Front Panel.",
+    "options": {}
+  },
+  "framework-desktop-screwdriver": {
+    "title": "Framework Desktop Screwdriver",
+    "description": "The Framework Desktop Screwdriver comes with a magnetized T5/PH2 double-sided bit. It is longer than the Framework Laptop Screwdriver to reach the deepest fasteners in the Framework Desktop.",
+    "options": {}
+  },
+  "framework-hat": {
+    "title": "Framework Hat",
+    "description": "Show off your love for Framework with our Framework Hat. Made from upcycled and organic cotton twill, metal scraps, and recycled plastic. Unisex and easy-fitting with an adjustable back strap.",
+    "options": {}
+  },
+  "framework-laptop-12-fan": {
+    "title": "Framework Laptop 12 Fan",
+    "description": "Compact 64mm x 5.5mm fan designed for efficient airflow and low noise. Pairs with the Heatsink to keep your system cool under sustained load.",
+    "options": {}
+  },
+  "framework-laptop-12-heatsink": {
+    "title": "Framework Laptop 12 Heatsink",
+    "description": "Effectively disperses heat from the processor using an 8mm heat pipe. Comes pre-applied with high-performance Honeywell PTM7958 thermal paste for easy installation.",
+    "options": {}
+  },
+  "framework-laptop-13-chassis-p6100": {
+    "title": "Framework Laptop 13 Chassis (2nd Gen)",
+    "description": "Have an extra mainboard? Give it a home with the Framework Laptop 13 Shell. This almost-complete laptop contains a 61Wh Battery, Original Speaker Kit, Original Display, Original Top Cover Kit, Black Bezel, Webcam Module (1st Gen), and an Input Cover Kit (2nd Gen). To turn it into a complete Framework Laptop 13, you'll need to pick up or bring your own Framework Laptop 13 Mainboard (with Storage and Memory), Wi-Fi, Expansion Cards, and Power Adapter.",
+    "options": {}
+  },
+  "framework-laptop-13-mainboard-home-server-kit": {
+    "title": "Framework Laptop 13 Mainboard Home Server Kit",
+    "description": "Create a home server to manage your data from a single device or publish websites to the public internet using a Framework Laptop 13 Mainboard, a Cooler Master Mainboard Case, memory and storage, as well as some Expansion Cards. In this kit, we recommend some of the most cost-effective parts available from the Framework Marketplace. If you need more performance for your home server, scroll down on this page and check out our Compatibility section for parts compatible with your desired Mainboard. For step-by-step video instructions to set up your home server, follow our video guide.Zach Feldman was the original creator of this DIY project. Check out Zach's written instructions on his blog post.",
+    "options": {}
+  },
+  "framework-laptop-13-pro-bottom-cover-upgrade-kit-graphite": {
+    "title": "Framework Laptop 13 Pro Bottom Cover Upgrade Kit - Graphite",
+    "description": "The Framework Laptop 13 Pro Bottom Cover Upgrade Kit is the all-in-one upgrade path for Framework Laptop 13 users looking to add a larger battery, upgraded speakers, a haptic touchpad, and the supporting hardware to make it all work. This kit is compatible with all generations of Framework Laptop 13.",
+    "options": {}
+  },
+  "framework-laptop-13-pro-chassis-kit-graphite": {
+    "title": "Framework Laptop 13 Pro Chassis Kit - Graphite",
+    "description": "Designed for upgrades and reuse, the Framework Laptop 13 Pro Chassis lets you transform a Framework Laptop 13 into Pro, or build around an extra Mainboard.",
+    "options": {}
+  },
+  "framework-laptop-13-pro-chassis-kit-silver": {
+    "title": "Framework Laptop 13 Pro Chassis Kit - Silver",
+    "description": "Designed for upgrades and reuse, the Framework Laptop 13 Pro Chassis lets you transform a Framework Laptop 13 into Pro, or build around an extra Mainboard.",
+    "options": {}
+  },
+  "framework-laptop-13-pro-chassis-kit-silver-us": {
+    "title": "Framework Laptop 13 Pro Chassis Kit - Silver - US English",
+    "description": "Designed for upgrades and reuse, the Framework Laptop 13 Pro Chassis lets you transform a Framework Laptop 13 into Pro, or build around an extra Mainboard.",
+    "options": {}
+  },
+  "framework-laptop-13-pro-input-cover-kit-diy-bundle-silver": {
+    "title": "Framework Laptop 13 Pro Input Cover Kit DIY Bundle - Silver",
+    "description": "Made of 75% pre-consumer recycled 6063 aluminum, CNC-machined from a solid block, the Input Cover Kit includes a pre-assembled Haptic Touchpad, Fingerprint Reader and a non-assembled Keyboard with 1.5mm key travel and a white backlight. It’s available in a range of keycap colorways and languages. Compatible with both the Framework Laptop 13 and Framework Laptop 13 Pro.",
+    "options": {}
+  },
+  "framework-laptop-16-expansion-bay-shell-dual-m-2-adapter-parent": {
+    "title": "Framework Laptop 16 Expansion Bay Shell Dual M.2 Adapter",
+    "description": "Upgrade your Framework Laptop 16 with two additional M-key M.2 modules in any of these sizes: 2230, 2242, 2260, 2280. The most common use case for this is adding NVMe SSDs, letting you load up to an additional 16TB of storage! The Dual M.2 Adapter drops into the Framework Laptop 16 Expansion Bay Shell and requires a Graphics Module Interposer to interface to the system. Make sure you are on the latest BIOS for compatibility. You can access the installation guide here.",
+    "options": {}
+  },
+  "framework-laptop-16-fastener-kit": {
+    "title": "Framework Laptop 16 Fastener Kit",
+    "description": "Lose a screw or need a whole new set? This kit has all the fasteners required for the Framework Laptop 16.",
+    "options": {}
+  },
+  "framework-laptop-16-interposer-door": {
+    "title": "Framework Laptop 16 Interposer Door",
+    "description": "The Interposer Door on the Framework Laptop 16 gives you quick, tool-free access to the Expansion Bay interposer connector, making module swaps easy while keeping internal components protected. If the door is damaged or no longer closes securely, this replacement restores full functionality without the need to replace the full bottom cover.",
+    "options": {}
+  },
+  "framework-laptop-sleeve": {
+    "title": "Framework Laptop Sleeve",
+    "description": "The Framework Laptop Sleeve is a simple way to keep your Framework Laptop 12 or 13 safe from bumps and scratches. With magnets for closure, the padded main pocket cushions your laptop, while the front compartment has slots for Expansion Cards, a stylus, or even your Framework Screwdriver. The sturdy handle makes it easy to grab and carry on the go.",
+    "options": {}
+  },
+  "framework-oculink-dev-kit": {
+    "title": "Framework OCuLink Dev Kit",
+    "description": "The Framework OCuLink Dev Kit is a modular adapter and dock system that lets your Framework Laptop 16 connect directly to hardware outside the laptop. Use it to connect a desktop graphics card for lower latency and more consistent frame rates, or run your Framework Laptop 16 Graphics Module externally so you can keep your system lighter when you’re on the go. Beyond graphics, it also supports PCIe devices like storage expansion, network cards, video capture cards, and more, giving you flexibility in how you balance performance and portability. Built around OCuLink, the kit provides a high-speed direct PCIe connection, leveraging an OCuLink 8i interface (PCIe x8, up to 128 GT/s), that bypasses the bandwidth limitations of traditional external solutions like Thunderbolt or USB4. The system is made up of modular building blocks that you can mix and match to fit your setup: OCuLink Expansion Bay Adapter: Adds a dedicated external OCuLink 8i port to your Framework Laptop 16. Graphics Module OCuLink Dock: Lets you run your Framework Graphics Module externally. PCIe OCuLink Dock: Supports standard desktop graphics cards and full-sized PCIe hardware. OCuLink 8i Cable: The high-speed 8-lane cable that connects your Laptop 16 to the OCuLink Dock.",
+    "options": {}
+  },
+  "framework-screwdriver": {
+    "title": "Framework Screwdriver",
+    "description": "The Framework Screwdriver is a super-convenient combination spudger and screwdriver that comes with a magnetically attached T5/PH0 double-sided bit along with a nifty kraft sticker sheet. It makes for a great fidget toy at your desk, but more importantly, it can help you repair the products around you.",
+    "options": {}
+  },
+  "framework-wireless-touchpad-keyboard-battery": {
+    "title": "Framework Wireless Touchpad Keyboard Battery",
+    "description": "The Framework Wireless Touchpad Keyboard Battery is designed to be easily replaceable, so a worn battery never means a new keyboard. The 1200mAh battery lasts over a month with daily use and over a year when idle. It recharges over USB-C.",
+    "options": {}
+  },
+  "framework-wireless-touchpad-keyboard-control-board": {
+    "title": "Framework Wireless Touchpad Keyboard Control Board",
+    "description": "The Control Board holds the core electronics of the Framework Wireless Touchpad Keyboard, and we're making it available on its own so you can build a keyboard of your own design. It's built around Nordic's ultra-low-power nRF54LM20A wireless SoC and runs open-source ZMK Firmware, so every key is yours to remap. Breakout pinouts make it a solid base for DIY keyboard builds and other custom projects. Documentation and CAD files are available on our GitHub.",
+    "options": {}
+  },
+  "framework-wireless-touchpad-keyboard-usb-a-adapter-expansion-card": {
+    "title": "Framework Wireless Touchpad Keyboard USB-A Adapter Expansion Card",
+    "description": "A USB-A receiver sticking out of the side of your computer is one bump away from bending or breaking. The USB-A Adapter Expansion Card fixes that by holding the dongle fully inside the card, so nothing sticks out. It fits the Framework Wireless Touchpad Keyboard USB-A Dongle and most other low-profile receivers, and works with all Framework computers.",
+    "options": {}
+  },
+  "framework-wireless-touchpad-keyboard-usb-a-dongle": {
+    "title": "Framework Wireless Touchpad Keyboard USB-A Dongle",
+    "description": "Connect your Framework Wireless Touchpad Keyboard to any device with a USB-A port, from a desktop or HTPC to a single-board computer. Every keyboard ships with a pre-paired dongle in the box. If yours goes missing or gets damaged, pick up a replacement here.",
+    "options": {}
+  },
+  "hdmi-expansion-card-3rd-gen": {
+    "title": "HDMI (3rd Gen) Expansion Card",
+    "description": "The HDMI (3rd Gen) Expansion Card has been reoptimized to reduce system power consumption, improving battery life. Supports HDMI 2.0b for resolutions up to 4k 60Hz, along with audio output. You can use multiple simultaneously to handle additional monitors, up to the number your processor supports.",
+    "options": {}
+  },
+  "hdmi-expansion-card-4th-gen": {
+    "title": "HDMI (4th Gen) Expansion Card",
+    "description": "The HDMI (4th Gen) Expansion Card detects when it's not in use, letting the system reduce power consumption and improve battery life during sleep mode. It brings you next-generation connectivity with support for HDMI 2.1a, HDCP 2.3, and DSC 1.2a, delivering stunning video output up to 8K 60Hz or 4K 240Hz.",
+    "options": {}
+  },
+  "heatsink-and-fan-kit": {
+    "title": "Framework Laptop 13 Heatsink and Fan Kit",
+    "description": "Featuring a quiet, powerful 65mm fan, the Heatsink and Fan Kit smoothly handles continuous processor load. It operates with reduced noise and comes pre-applied with thermal interface material. If you are purchasing a Heatsink and Fan Kit for an 11th Gen Framework Laptop, you will need to follow this guide.",
+    "options": {}
+  },
+  "input-cover-kit": {
+    "title": "Framework Laptop 13 Input Cover Kit",
+    "description": "Made of 50% post-consumer-recycled aluminum, the Input Cover Kit comes in a wide range of layouts and languages to meet your needs. This kit includes a pre-assembled Touchpad, Fingerprint Reader, and Keyboard. The Input Cover Kit (2nd Gen) features keyboard improvements with new artwork, a new fingerprint reader, and the choice between a Framework key or a Copilot key in select languages.",
+    "options": {
+      "FRANHC0009": "Belgian (1st Gen)",
+      "FRANHC0003": "French Canadian (1st Gen)",
+      "FRANHC0008": "Italian (1st Gen)",
+      "FRANHC000E": "Spanish (Latin American) (1st Gen)",
+      "FRANHC0004": "Spanish (Spain) (1st Gen)",
+      "FRANHC000S": "Swedish/Finnish (1st Gen)",
+      "FRANHC000T": "Traditional Chinese (Cangjie & Zhuyin) (1st Gen)",
+      "FRANHC000N": "Norwegian (1st Gen)",
+      "FRANHC000Q": "Portuguese (1st Gen)",
+      "FRANHC00BA": "Slovenian/Croatian (1st Gen)",
+      "FRANHC000J": "Hungarian (1st Gen)",
+      "FRANHV0001": "US English (2nd Gen)",
+      "FRANHV0006": "French (2nd Gen)",
+      "FRANHV000S": "Swedish/Finnish (2nd Gen)",
+      "FRANHV000Y": "Czech/Slovak (2nd Gen)",
+      "FRANHV00BA": "Slovenian/Croatian (2nd Gen)",
+      "FRANHW00BK": "International English - Windows (2nd Gen)",
+      "FRANHW00BG": "US English - Windows (2nd Gen)",
+      "FRANHW00BJ": "German - Windows (2nd Gen)",
+      "FRANHV0008": "Italian (2nd Gen)",
+      "FRANHV0004": "Spanish (Spain) (2nd Gen)",
+      "FRANHV000Q": "Portuguese (2nd Gen)",
+      "FRANHV000T": "Traditional Chinese (2nd Gen)",
+      "FRANHV0003": "French Canadian (2nd Gen)",
+      "FRANHV000F": "Belgian (2nd Gen)",
+      "FRANHV000M": "Hungarian (2nd Gen)",
+      "FRANHV000E": "Spanish (Latin American) (2nd Gen)",
+      "FRANHW00BF": "British English - Windows (2nd Gen)",
+      "FRANHV000K": "Korean (2nd Gen)",
+      "FRANHC00BC": "International English - Linux (1st Gen)",
+      "FRANHC000Z": "Swiss (1st Gen)",
+      "FRANHV0005": "International English (2nd Gen)",
+      "FRANHV000J": "Japanese (2nd Gen)",
+      "FRANHC0005": "International English (1st Gen)",
+      "FRANHC000V": "Danish (1st Gen)",
+      "FRANHC0006": "French (1st Gen)",
+      "FRANHC000M": "Japanese (1st Gen)",
+      "FRANHC000F": "Korean (1st Gen)",
+      "FRANHC000Y": "Czech/Slovak (1st Gen)",
+      "FRANHV0002": "British English (2nd Gen)",
+      "FRANHV0007": "German (2nd Gen)",
+      "FRANHV000V": "Danish (2nd Gen)"
+    }
+  },
+  "input-cover-kit-blank": {
+    "title": "Framework Laptop 13 Input Cover Kit - Blank",
+    "description": "Made of 50% post-consumer-recycled aluminum, the Input Cover Kit comes in a wide range of layouts and languages to meet your needs. This kit includes a pre-assembled Touchpad, Fingerprint Reader, and Keyboard. The Input Cover Kit (2nd Gen) features keyboard improvements with new artwork, a new fingerprint reader, and the choice between a Framework key or a CoPilot key in select languages.",
+    "options": {}
+  },
+  "input-cover-kit-clear": {
+    "title": "Framework Laptop 13 Input Cover Kit - Clear",
+    "description": "Made of 50% post-consumer-recycled aluminum, the Input Cover Kit comes in a wide range of layouts and languages to meet your needs. This kit includes a pre-assembled Touchpad, Fingerprint Reader, and Keyboard. The Input Cover Kit (2nd Gen) features keyboard improvements with new artwork, a new fingerprint reader, and the choice between a Framework key or a CoPilot key in select languages.",
+    "options": {}
+  },
+  "intel-wi-fi-6e-ax210": {
+    "title": "Intel® Wi-Fi 6E AX210",
+    "description": "Intel's AX210 Wi-Fi modules support the latest Wi-Fi 6E (802.11ax) standard, along with Bluetooth 5.2. Available in standard and vPro versions.",
+    "options": {}
+  },
+  "intel-wi-fi-6e-ax211-no-vpro": {
+    "title": "Intel® Wi-Fi 6E AX211 No vPro®",
+    "description": "Intel's AX211 Wi-Fi modules support the latest Wi-Fi 6E (802.11ax) standard, along with Bluetooth 5.2. Compatible with 12th Gen Intel® Core™ and newer Intel processors, like those in Framework Laptop Chromebook Edition, Framework Laptop 12, and Framework Laptop 13.",
+    "options": {}
+  },
+  "intel-wi-fi-7-be211-no-vpro": {
+    "title": "Intel® Wi-Fi 7 BE211 No vPro®",
+    "description": "Intel® Wi-Fi 7 BE211 modules support the latest Wi-Fi 7 (802.11be) standard, along with Bluetooth® 6.0.",
+    "options": {}
+  },
+  "intel-wifi-7-be213": {
+    "title": "Intel® Wi-Fi 7 BE213",
+    "description": "Intel's BE213 Wi-Fi modules support the Wi-Fi 7 standard, along with Bluetooth 6.0. Available in the no vPro version. Compatible with Framework Laptop 12 (Intel Core Series 3) only.",
+    "options": {}
+  },
+  "keyboard": {
+    "title": "Framework Laptop 13 Keyboard",
+    "description": "Smooth, satisfying, and responsive, the Framework Laptop Keyboard checks all the boxes. Choose from a wide variety of layouts and languages. The 2nd Gen keyboard features new artwork and an improved structure to reduce key noise when cranking up the speaker volume.",
+    "options": {
+      "FRANBKEN02": "British English (1st Gen)",
+      "FRANBKEN0F": "Belgian (1st Gen)",
+      "FRANBKEN0V": "Danish (1st Gen)",
+      "FRANBKEN06": "French (1st Gen)",
+      "FRANBKEN03": "French Canadian (1st Gen)",
+      "FRANBKEN07": "German (1st Gen)",
+      "FRANBKEN08": "Italian (1st Gen)",
+      "FRANBKEN0J": "Japanese (1st Gen)",
+      "FRANBKEN0K": "Korean (1st Gen)",
+      "FRANBKEN0E": "Spanish (Latin American) (1st Gen)",
+      "FRANBKEN04": "Spanish (Spain) (1st Gen)",
+      "FRANBKEN0S": "Swedish/Finnish (1st Gen)",
+      "FRANBKEN0T": "Traditional Chinese (Cangjie & Zhuyin) (1st Gen)",
+      "FRANBKEN0M": "Hungarian (1st Gen)",
+      "FRANBKEN0N": "Norwegian (1st Gen)",
+      "FRANBKEN0Q": "Portuguese (1st Gen)",
+      "FRANBKENBA": "Slovenian/Croatian (1st Gen)",
+      "FRANRH00BA": "Slovenian/Croatian (2nd Gen)",
+      "FRANRH00AS": "Swedish/Finnish (2nd Gen)",
+      "FRANRH00AQ": "Portuguese (2nd Gen)",
+      "FRANRP00BK": "International English - Windows (2nd Gen)",
+      "FRANRP00BF": "British English - Windows (2nd Gen)",
+      "FRANRH00A2": "British English (2nd Gen)",
+      "FRANRH00A8": "Italian (2nd Gen)",
+      "FRANRH00AK": "Korean (2nd Gen)",
+      "FRANRH00AE": "Spanish (Latin American) (2nd Gen)",
+      "FRANRH00A3": "French Canadian (2nd Gen)",
+      "FRANRH00AM": "Hungarian (2nd Gen)",
+      "FRANRH00AY": "Czech/Slovak (2nd Gen)",
+      "FRANRP00BG": "US English - Windows (2nd Gen)",
+      "FRANRH00A1": "US English (2nd Gen)",
+      "FRANRH00AF": "Belgian (2nd Gen)",
+      "FRANRP00BJ": "German - Windows (2nd Gen)",
+      "FRANRH00A5": "International English (2nd Gen)",
+      "FRANRH00A4": "Spanish (Spain) (2nd Gen)",
+      "FRANRH00AT": "Traditional Chinese (2nd Gen)",
+      "FRANRH00AV": "Danish (2nd Gen)",
+      "FRANBKEN0Y": "Czech/Slovak (1st Gen)",
+      "FRANBKEN0Z": "Swiss (1st Gen)",
+      "FRANRH00A7": "German (2nd Gen)",
+      "FRANRH00A6": "French (2nd Gen)"
+    }
+  },
+  "keyboard-blank": {
+    "title": "Framework Laptop 13 Keyboard - Blank",
+    "description": "Our blank ISO and ANSI keysets make it hard for you to type, but even harder for others. Have fun! The 2nd Gen keyboard features an improved structure to reduce key noise when cranking up the speaker volume.",
+    "options": {}
+  },
+  "keyboard-clear": {
+    "title": "Framework Laptop 13 Keyboard - Clear",
+    "description": "Smooth, satisfying, and responsive, the Framework Laptop Keyboard checks all the boxes. Choose from a wide variety of layouts and languages. The 2nd Gen keyboard features new artwork and an improved structure to reduce key noise when cranking up the speaker volume.",
+    "options": {}
+  },
+  "keyboard-module": {
+    "title": "Framework Laptop 16 Keyboard",
+    "description": "The Framework Laptop 16 Keyboard offers 1.5 mm of key travel, delivering a smooth and responsive typing experience. It features a toggleable white backlight, full NKRO support, and runs on open-source QMK firmware, giving you maximum flexibility for customization. Choose from a range of language layouts, including International English with a dedicated Super key for Linux users (1st Gen only). The keyboard can be positioned on the left, center, or right of the Input Module row, adapting to your preferred setup. The 2nd Gen Keyboard retains the same hardware as the 1st Gen but introduces refreshed artwork and updated firmware, which includes a fix to prevent the system from waking while carried in a bag. If you already have a 1st Gen Keyboard, it will be possible to update firmware in the future to access the same functionality.",
+    "options": {
+      "FRAKDW00A6": "French (1st Gen)",
+      "FRAKDW00AQ": "Portuguese (1st Gen)",
+      "FRAKEA00A1": "US English (2nd Gen)",
+      "FRAKEA00A5": "International English (2nd Gen)",
+      "FRAKEA00A4": "Spanish (Spain) (2nd Gen)",
+      "FRAKEA00AE": "Spanish (Latin American) (2nd Gen)",
+      "FRAKEA00AF": "Belgian (2nd Gen)",
+      "FRAKEB00AC": "RGB Clear ANSI (2nd Gen)",
+      "FRAKEA00A3": "French Canadian (2nd Gen)",
+      "FRAKEA00AA": "Blank ANSI (2nd Gen)",
+      "FRAKEA00AV": "Danish (2nd Gen)",
+      "FRAKEA00AY": "Czech/Slovak (2nd Gen)",
+      "FRAKEA00A8": "Italian (2nd Gen)",
+      "FRAKEA00AM": "Hungarian (2nd Gen)",
+      "FRAKEA00AK": "Korean (2nd Gen)",
+      "FRAKEA00AT": "Traditional Chinese (Cangjie & Zhuyin) (2nd Gen)",
+      "FRAKEA00A2": "British English (2nd Gen)",
+      "FRAKEA00A7": "German (2nd Gen)",
+      "FRAKEA00AS": "Swedish/Finnish (2nd Gen)",
+      "FRAKEA00A6": "French (2nd Gen)",
+      "FRAKEA00AQ": "Portuguese (2nd Gen)",
+      "FRAKEA00BA": "Slovenian/Croatian (2nd Gen)",
+      "FRAKEA00AB": "Blank ISO (2nd Gen)",
+      "FRAKEB00A1": "RGB US English (2nd Gen)",
+      "FRAKDY00BG": "US English - Copilot (2nd Gen)",
+      "FRAKDW00A1": "US English (1st Gen)",
+      "FRAKDK00A1": "RGB US English (1st Gen)",
+      "FRAKDW00A2": "British English (1st Gen)",
+      "FRAKDW00A5": "International English (1st Gen)",
+      "FRAKDW00BC": "International English - Linux (1st Gen)",
+      "FRAKDW00AF": "Belgian (1st Gen)",
+      "FRAKDW00AV": "Danish (1st Gen)",
+      "FRAKDW00A3": "French Canadian (1st Gen)",
+      "FRAKDW00A7": "German (1st Gen)",
+      "FRAKDW00A8": "Italian (1st Gen)",
+      "FRAKDW00AK": "Korean (1st Gen)",
+      "FRAKDW00AE": "Spanish (Latin America) (1st Gen)",
+      "FRAKDW00A4": "Spanish (Spain) (1st Gen)",
+      "FRAKDW00AS": "Swedish/Finnish (1st Gen)",
+      "FRAKDW00AT": "Traditional Chinese (Cangjie & Zhuyin) (1st Gen)",
+      "FRAKDW00AA": "Blank ANSI (1st Gen)",
+      "FRAKDW00AB": "Blank ISO (1st Gen)",
+      "FRAKDK00AC": "RGB Clear ANSI (1st Gen)",
+      "FRAKDW00AY": "Czech/Slovak (1st Gen)",
+      "FRAKDW00AM": "Hungarian (1st Gen)",
+      "FRAKDW00AN": "Norwegian (1st Gen)",
+      "FRAKDW00BA": "Slovenian/Croatian (1st Gen)",
+      "FRAKDW00AZ": "Swiss (1st Gen)"
+    }
+  },
+  "laptop12-antenna-kit": {
+    "title": "Framework Laptop 12 Antenna Kit",
+    "description": "Supporting 2.4GHz, 5GHz, and 6GHz bands, the Antenna module attaches to a Wi-Fi module over U.FL connectors to enable the latest Wi-Fi standards.",
+    "options": {}
+  },
+  "laptop12-audio-board": {
+    "title": "Framework Laptop 12 Audio Board",
+    "description": "The Audio Board contains a 3.5mm headphone jack supporting four-button headsets.",
+    "options": {}
+  },
+  "laptop12-battery-50wh": {
+    "title": "Framework Laptop 12 Battery - 50Wh",
+    "description": "This 3-cell, 50Wh Battery is designed for the Framework Laptop 12, delivering long-lasting power for everyday use. It’s rated to retain up to 80% of its original capacity after 1,000 charge cycles, balancing longevity and performance.",
+    "options": {}
+  },
+  "laptop12-bottom-cover-kit": {
+    "title": "Framework Laptop 12 Bottom Cover Kit",
+    "description": "Made with a 30% post-consumer recycled plastic and TPU overmolded to form a shock absorbing border, the Bottom Cover Kit is designed to absorb everyday wear and tear.",
+    "options": {}
+  },
+  "laptop12-display-cover": {
+    "title": "Framework Laptop 12 Display Cover",
+    "description": "The Display Cover is the bottom piece on your Display. Made with 35% post-consumer recycled plastic, it has built-in magnets that snap into place securely.",
+    "options": {}
+  },
+  "laptop12-display-kit": {
+    "title": "Framework Laptop 12 Display Kit",
+    "description": "12.2\" touchscreen display designed for sharp visuals and stylus-friendly interaction. With a 1920x1200 resolution in a 16:10 aspect ratio, it gives you more vertical space for code, documents, and everything else you work on. The panel hits over 400 nits of brightness, has a 1500:1 contrast ratio, and supports both MPP 2.0 and USI 2.0 styluses—so it’s great for sketching or precise input. It’s topped with soda-lime glass and covers 50% of the NTSC color gamut.",
+    "options": {}
+  },
+  "laptop12-edp-cable": {
+    "title": "Framework Laptop 12 eDP Cable",
+    "description": "This internal cable connects the display to the Mainboard on the Framework Laptop 12. If your screen isn't lighting up and you've ruled out the panel and mainboard, this might be the fix.",
+    "options": {}
+  },
+  "laptop12-fastener-kit": {
+    "title": "Framework Laptop 12 Fastener Kit",
+    "description": "Lost a screw or need a whole new set? This kit has all the fasteners required for your system: M2.0 2.8mm fasteners with T5 heads, 0.5mm thick (x7) M2.0 2.0mm fasteners with T5 heads, 0.5mm thick (x9) M1.6 3.0mm fasteners with T5 heads, 0.65mm thick (x2) M1.6 1.5mm fasteners with T5 heads, 0.6mm thick (x11) M1.6 3.5mm fasteners with T5 heads, 0.5mm thick (x5) M1.6 2.5mm fasteners with T5 heads, 0.5mm thick (x4) M2.0 5.0mm fasteners with T5 heads, 0.8mm thick (x7)",
+    "options": {}
+  },
+  "laptop12-fingerprint-reader-kit": {
+    "title": "Framework Laptop 12 Fingerprint Reader Kit",
+    "description": "Instantly sign in with the optional fingerprint reader. It works with Windows Hello on Windows 11 and with libfprint 1.94.100 or newer on Linux. Available now on some distros with more coming soon. And because it's built into the replaceable Power Button Board, you can add it whenever you want, or skip it entirely.",
+    "options": {}
+  },
+  "laptop12-framework-screwdriver": {
+    "title": "Framework Laptop 12 Screwdriver",
+    "description": "The Framework Screwdriver is a compact, dual-purpose tool designed for upgrades and repairs across all Framework Laptops. It features a magnetically attached double-ended bit (T5 and PH0) and an integrated spudger that nests neatly into the handle. This edition comes in a finish that matches the Framework Laptop 12.",
+    "options": {}
+  },
+  "laptop12-hinge-kit": {
+    "title": "Framework Laptop 12 Hinge Kit",
+    "description": "Featuring a 360-degree hinge and a hinge cap made from 30% post-consumer recycled plastic, this design lets you work in any position by effortlessly adjusting your laptop to any angle.",
+    "options": {}
+  },
+  "laptop12-input-cover-kit": {
+    "title": "Framework Laptop 12 Input Cover Kit",
+    "description": "Made of 30% post-consumer recycled plastic resin, the Input Cover Kit comes in a variety of layouts and languages. This kit includes a pre-assembled Keyboard and Touchpad. It features full-size keyboard with 19mm key spacing, 1.5mm key travel, and a non-backlit layout. 1st Gen Input Covers contain a fixed IT8801 controller, while 2nd Gen Input Covers have a STM32 controller, which enables open source ZMK firmware. With 2nd Gen Input Covers, you can modify and build the firmware to your preference (although it does not currently support real-time configuration). If you're already running a 1st Gen Input Cover, you can get the same ZMK customization by swapping in a 2nd Gen Trackpad, which carries the new controller, no need to replace the whole Input Cover. The US English - Backlit keyboard uses one zone white LED.",
+    "options": {
+      "FRAPBM0001": "US English - Gray (1st Gen)",
+      "FRAPBM0004": "Spanish (Spain) - Gray (1st Gen)",
+      "FRAPBM000Q": "Portuguese - Gray (1st Gen)",
+      "FRAPBM00BJ": "German - Windows - Gray (1st Gen)",
+      "FRAPBM000K": "Korean - Gray (1st Gen)",
+      "FRAPBM000M": "Hungarian - Gray (1st Gen)",
+      "FRAPBM0008": "Italian - Gray (1st Gen)",
+      "FRAPBM000T": "Traditional Chinese (Cangjie & Zhuyin) - Gray (1st Gen)",
+      "FRAPBM0002": "British English - Gray (1st Gen)",
+      "FRAPBM0007": "German - Gray (1st Gen)",
+      "FRAPBN0001": "US English - Lavender (1st Gen)",
+      "FRAPBM00BF": "British English - Windows - Gray (1st Gen)",
+      "FRAPBM00BK": "International English - Windows - Gray (1st Gen)",
+      "FRAPBM00BG": "US English - Windows - Gray (1st Gen)",
+      "FRAPBM000S": "Swedish/Finnish - Gray (1st Gen)",
+      "FRAPBM0003": "French Canadian - Gray (1st Gen)",
+      "FRAPBM000E": "Spanish (Latin America) - Gray (1st Gen)",
+      "FRAPBM0005": "International English - Gray (1st Gen)",
+      "FRAPBM0006": "French - Gray (1st Gen)",
+      "FRAPBM000F": "Belgian - Gray (1st Gen)",
+      "FRAPBM000V": "Danish - Gray (1st Gen)",
+      "FRAPBM00BA": "Slovenian - Gray (1st Gen)",
+      "FRAPBM000Y": "Czech/Slovak - Gray (1st Gen)",
+      "FRAPCE00BA": "Slovenian - Gray (2nd Gen)",
+      "FRAPCE00A8": "Italian - Gray (2nd Gen)",
+      "FRAPCE00A4": "Spanish (Spain) - Gray (2nd Gen)",
+      "FRAPCE00AF": "Belgian - Gray (2nd Gen)",
+      "FRAPCE00AE": "Spanish (Latin America) - Gray (2nd Gen)",
+      "FRAPCE00BG": "US English - Windows - Gray (2nd Gen)",
+      "FRAPCE00A6": "French - Gray (2nd Gen)",
+      "FRAPCE00A3": "French Canadian - Gray (2nd Gen)",
+      "FRAPCE00A1": "US English - Gray (2nd Gen)",
+      "FRAPCE00A7": "German - Gray (2nd Gen)",
+      "FRAPCE00A5": "International English - Gray (2nd Gen)",
+      "FRAPCE00A2": "British English - Gray (2nd Gen)",
+      "FRAPCE00BF": "British English - Windows - Gray (2nd Gen)",
+      "FRAPCE00AQ": "Portuguese - Gray (2nd Gen)",
+      "FRAPCE00AZ": "Swiss - Gray (2nd Gen)",
+      "FRAPCE00AT": "Traditional Chinese (Cangjie & Zhuyin) - Gray (2nd Gen)",
+      "FRAPCE00AM": "Hungarian - Gray (2nd Gen)",
+      "FRAPCE00AY": "Czech/Slovak - Gray (2nd Gen)",
+      "FRAPCP00A1": "US English - Gray - Backlit (2nd Gen)",
+      "FRAPCE00AH": "Nordic - Gray (2nd Gen)",
+      "FRAPCE00BJ": "German - Windows - Gray (2nd Gen)",
+      "FRAPCF00A1": "US English - Lavender (2nd Gen)"
+    }
+  },
+  "laptop12-mainboard-13th-gen-intel-core": {
+    "title": "Framework Laptop 12 Mainboard (13th Gen Intel® Core™)",
+    "description": "Available with Intel® Core™ i3-1315U or i5-1334U processors, the Framework Laptop 12 Mainboard is built for everyday performance, upgradeability, and repairability.",
+    "options": {}
+  },
+  "laptop12-mainboard-series3": {
+    "title": "Framework Laptop 12 Mainboard (Intel® Core™ Series 3)",
+    "description": "Available with Intel® Core™ Core 3 304, Core 5 320, or Core 7 350 processors, the Framework Laptop 12 Mainboard is built for everyday performance, upgradeability, and repairability.",
+    "options": {}
+  },
+  "laptop12-power-button-board": {
+    "title": "Framework Laptop 12 Power Button Board",
+    "description": "This Power Button Board turns your Framework Laptop 12 on and off, with a built-in LED to show when it’s active.",
+    "options": {}
+  },
+  "laptop12-speaker-kit": {
+    "title": "Framework Laptop 12 Speaker Kit",
+    "description": "These stereo 2W speakers let you hear your music, videos, and games loud and clear.",
+    "options": {}
+  },
+  "laptop12-ssd-clip": {
+    "title": "Framework Laptop 12 SSD Clip",
+    "description": "This small clip secures your M.2 storage drive to the mainboard on the Framework Laptop 12. If yours has gets broken during an upgrade or repair, this is the replacement part you need.",
+    "options": {}
+  },
+  "laptop12-stylus": {
+    "title": "Framework Laptop 12 Stylus",
+    "description": "The Framework Laptop 12 Stylus supports the USI 2.0 standard. It features 4096 levels of pressure sensitivity, 60-degree tilt, and two programmable buttons. It charges via USB-C (cable not included). The 80mAh Li-ion battery is both rechargeable and removable. The tip is replaceable too, and we include an extra one. At 10mm in diameter and weighing just 15g, it’s easy to carry and comfortable to use for writing, drawing, or navigation. The best part? Color and finish match the Framework Laptop 12, so it looks right at home in your workspace.",
+    "options": {}
+  },
+  "laptop12-stylus-battery": {
+    "title": "Framework Laptop 12 Stylus Battery",
+    "description": "The 80mAh Li-ion Stylus Battery is rechargeable, removable, and ready for the long haul. Power it up via USB-C (cable not included) and keep creating, sketching, or note-taking with mininmum downtime. Supports up to 72 hours of continuous usage.",
+    "options": {}
+  },
+  "laptop12-stylus-tip-pack": {
+    "title": "Framework Laptop 12 Stylus Tip Pack",
+    "description": "Stylus tip worn down? We've got replacements! Pick up a pack of 3 stylus tips and swap them out easily whenever you need to.",
+    "options": {}
+  },
+  "laptop12-top-cover-kit": {
+    "title": "Framework Laptop 12 Top Cover Kit",
+    "description": "Made with 30% post-consumer recycled plastic and overmolded TPU, the Top Cover Kit resists bumps, drops, and vibrations. Includes Hinge screws and the Wi-Fi Antenna screws. The Wi-Fi Antenna is not included.",
+    "options": {}
+  },
+  "laptop12-touchpad-kit": {
+    "title": "Framework Laptop 12 Touchpad Kit",
+    "description": "The Touchpad Kit includes a 111.6mm x 69.6mm touchpad with a durable mylar surface for smooth, responsive input. 1st Gen Touchpads contain a fixed IT8801 controller, while 2nd Gen Touchpads have a STM32 controller, which enables open source ZMK firmware. With 2nd Gen Touchpads, you can modify and build the firmware to your preference (although it does not currently support real-time configuration). If you're already using a 1st Gen Touchpad, you can get the same ZMK customization by swapping in a 2nd Gen Touchpad, which carries the new controller.",
+    "options": {}
+  },
+  "laptop12-webcam-cable": {
+    "title": "Framework Laptop 12 Webcam Cable",
+    "description": "This internal cable connects the Webcam Module to the Mainboard on the Framework Laptop 12. If your webcam stops showing up and you've confirmed the module itself is fine, this could be the fix.",
+    "options": {}
+  },
+  "laptop13pro-bottom-cover-kit": {
+    "title": "Framework Laptop 13 Pro Bottom Cover Kit",
+    "description": "CNC-machined from a solid block of 6063 aluminum, this Bottom Cover brings more rigidity to the base of your Framework Laptop 13 Pro. It’s designed to accommodate the 74Wh battery and side-firing speakers, with a structure that supports the upgraded layout of the Framework Laptop 13 Pro. Built with 75% pre-consumer recycled aluminum, it helps reduce environmental impact while adding strength and stability.Compatible with Framework Laptop 13 Pro Input Covers and all generations of Framework Laptop 13 and Framework Laptop 13 Pro Mainboards.",
+    "options": {}
+  },
+  "laptop13pro-bottom-cover-upgrade-kit": {
+    "title": "Framework Laptop 13 Pro Bottom Cover Upgrade Kit - Silver",
+    "description": "The Framework Laptop 13 Pro Bottom Cover Upgrade Kit is the all-in-one upgrade path for Framework Laptop 13 users looking to add a larger battery, upgraded speakers, a haptic touchpad, and the supporting hardware to make it all work. This kit is compatible with all generations of Framework Laptop 13.",
+    "options": {}
+  },
+  "laptop13pro-bottom-cover-upgrade-kit-us": {
+    "title": "Framework Laptop 13 Pro Bottom Cover Upgrade Kit - Silver - US English",
+    "description": "The Framework Laptop 13 Pro Bottom Cover Upgrade Kit is the all-in-one upgrade path for Framework Laptop 13 users looking to add a larger battery, upgraded speakers, a haptic touchpad, and the supporting hardware to make it all work. This kit is compatible with all generations of Framework Laptop 13.",
+    "options": {}
+  },
+  "laptop13pro-display-kit": {
+    "title": "Framework Laptop 13 Pro Touchscreen Display Kit - 2.8K",
+    "description": "The Framework Laptop 13 Pro Touchscreen Display Kit - 2.8K features a 13.5‑inch 3:2 display with a 2880 × 1920 resolution and a 30-120Hz variable refresh rate. The matte anti-glare surface is great for working in all types of environments.This Display Kit is compatible with both the Framework Laptop 13 and the Framework Laptop 13 Pro. For Framework Laptop 13, please update to the latest BIOS before swapping to the Pro Display to ensure full functionality of the Touchscreen Display after booting.",
+    "options": {}
+  },
+  "laptop13pro-input-cover-frame": {
+    "title": "Framework Laptop 13 Pro Input Cover Frame",
+    "description": "This is the base Input Cover for the Framework Laptop 13 Pro, precision CNC-milled from 75% pre-consumer recycled 6063 aluminum. Designed for modular customization, it’s the starting point for building your Input Cover Kit with your preferred Keyboard language, Keyboard color, and Haptic Touchpad color. This part includes the Input Cover and Haptic Touchpad only; Keyboard and Fasteners are not included.This part only works with the Framework Laptop 13 Pro Keyboard and Haptic Touchpad Module. The Input Cover you build will be compatible with both Framework Laptop 13 and Framework Laptop 13 Pro models.",
+    "options": {}
+  },
+  "laptop13pro-input-cover-kit": {
+    "title": "Framework Laptop 13 Pro Input Cover Kit",
+    "description": "Made of 75% pre-consumer recycled 6063 aluminum, CNC-machined from a solid block, the Input Cover Kit includes a pre-assembled Haptic Touchpad, Fingerprint Reader, and Keyboard with 1.5mm key travel and a white backlight. It features a redesigned all-metal Input Cover frame (replacing the previous metal-and-plastic construction used in the Framework Laptop 13 Input Cover) to create a more robust and responsive foundation around the keyboard area for a more solid typing feel. It’s available in US English and compatible with both the Framework Laptop 13 and Framework Laptop 13 Pro.",
+    "options": {
+      "FRANKJ00A1": "US English - Silver",
+      "FRANKK00A1": "US English - Graphite",
+      "FRANQV00A1": "US English - Graphite - Gray/Black",
+      "FRANQX00A1": "US English - Graphite - Lavender/Black",
+      "FRANKK00A5": "International English - Graphite",
+      "FRANKK00A2": "British English - Graphite",
+      "FRANKK00A7": "German - Graphite",
+      "FRANKK00A6": "French - Graphite",
+      "FRANKK00A3": "French Canadian - Graphite",
+      "FRANKK00AE": "Spanish (Latin American) - Graphite",
+      "FRANKK00A4": "Spanish (Spain) - Graphite",
+      "FRANKK00A8": "Italian - Graphite",
+      "FRANKK00AQ": "Portuguese - Graphite",
+      "FRANKK00AY": "Czech/Slovak - Graphite",
+      "FRANKK00AV": "Danish - Graphite",
+      "FRANKK00AS": "Swedish/Finnish - Graphite",
+      "FRANKK00AF": "Belgian - Graphite",
+      "FRANKK00AZ": "Swiss - Graphite",
+      "FRANKK00AN": "Norwegian - Graphite",
+      "FRANKK00AM": "Hungarian - Graphite",
+      "FRANKK00BA": "Slovenian/Croatian - Graphite",
+      "FRANKK00AJ": "Japanese - Graphite",
+      "FRANKK00AT": "Traditional Chinese - Graphite"
+    }
+  },
+  "laptop13pro-input-cover-kit-blank": {
+    "title": "Framework Laptop 13 Pro Input Cover Kit - Blank",
+    "description": "Made of 75% pre-consumer recycled 6063 aluminum, CNC-machined from a solid block, the Input Cover Kit includes a pre-assembled Haptic Touchpad, Fingerprint Reader, and Keyboard with 1.5mm key travel and a white backlight. It features a redesigned all-metal Input Cover frame (replacing the previous metal-and-plastic construction used in the Framework Laptop 13 Input Cover) to create a more robust and responsive foundation around the keyboard area for a more solid typing feel. It’s available in a range of keycap colorways and languages. Compatible with both the Framework Laptop 13 and Framework Laptop 13 Pro.",
+    "options": {}
+  },
+  "laptop13pro-input-cover-kit-clear": {
+    "title": "Framework Laptop 13 Pro Input Cover Kit - Clear",
+    "description": "Made of 75% pre-consumer recycled 6063 aluminum, CNC-machined from a solid block, the Input Cover Kit includes a pre-assembled Haptic Touchpad, Fingerprint Reader, and Keyboard with 1.5mm key travel and a white backlight. It features a redesigned all-metal Input Cover frame (replacing the previous metal-and-plastic construction used in the Framework Laptop 13 Input Cover) to create a more robust and responsive foundation around the keyboard area for a more solid typing feel. It’s available in a range of keycap colorways and languages. Compatible with both the Framework Laptop 13 and Framework Laptop 13 Pro.",
+    "options": {}
+  },
+  "laptop13pro-keyboard": {
+    "title": "Framework Laptop 13 Pro Keyboard",
+    "description": "Smooth, responsive, and built for daily use, the Framework Laptop Pro Keyboard features 1.5mm key travel and reduced resonance at high speaker volume. Available in a variety of languages, layouts, and colors. Compatible with Framework Laptop 13 Pro Input Covers.",
+    "options": {
+      "FRANKQ00A1": "US English - Black",
+      "FRANQQ00A1": "US English - Gray/Black",
+      "FRANQR00A1": "US English - Lavender/Black",
+      "FRANKQ00A5": "International English - Black",
+      "FRANKQ00A2": "British English - Black",
+      "FRANKQ00A7": "German - Black",
+      "FRANKQ00A6": "French - Black",
+      "FRANKQ00A3": "French Canadian - Black",
+      "FRANKQ00AE": "Spanish (Latin America) - Black",
+      "FRANKQ00A4": "Spanish (Spain) - Black",
+      "FRANKQ00A8": "Italian - Black",
+      "FRANKQ00BA": "Slovenian/Croatian - Black",
+      "FRANKQ00AY": "Czech/Slovak - Black",
+      "FRANKQ00AQ": "Portuguese - Black",
+      "FRANKQ00AM": "Hungarian - Black",
+      "FRANKQ00AV": "Danish - Black",
+      "FRANKQ00AF": "Belgian - Black",
+      "FRANKQ00AS": "Swedish/Finnish - Black",
+      "FRANKQ00AJ": "Japanese - Black",
+      "FRANKQ00AT": "Traditional Chinese - Black"
+    }
+  },
+  "laptop13pro-keyboard-blank": {
+    "title": "Framework Laptop 13 Pro Keyboard - Blank",
+    "description": "Smooth, responsive, and built for daily use, the Framework Laptop Pro Keyboard features 1.5mm key travel and reduced resonance at high speaker volume. Available in a variety of languages, layouts, and colors. Compatible with Framework Laptop 13 Pro Input Covers.",
+    "options": {}
+  },
+  "laptop13pro-keyboard-clear": {
+    "title": "Framework Laptop 13 Pro Keyboard - Clear",
+    "description": "Smooth, responsive, and built for daily use, the Framework Laptop Pro Keyboard features 1.5mm key travel and reduced resonance at high speaker volume. Available in a variety of languages, layouts, and colors. Compatible with Framework Laptop 13 Pro Input Covers.",
+    "options": {}
+  },
+  "laptop13pro-mainboard-intel-ultra-3": {
+    "title": "Framework Laptop 13 Pro Mainboard (Intel® Core™ Ultra Series 3)",
+    "description": "Available in two configurations of Intel® Core™ Ultra Series 3 processors with up to up to 4+8+4 cores/16 threads, the Framework Laptop 13 Pro Mainboard is built for fast, responsive performance and long-term upgradeability. With up to Intel® Arc™ B390 GPU integrated graphics, it delivers strong graphics performance for demanding workflows and frequent acceleration.",
+    "options": {}
+  },
+  "laptop13pro-speaker-kit": {
+    "title": "Framework Laptop 13 Pro Speaker Kit",
+    "description": "Side-firing stereo speakers designed for the Framework Laptop 13 Pro, delivering rich, high-quality sound. With 2W per channel, they provide clear, detailed audio and plenty of volume for music, videos, and calls.",
+    "options": {}
+  },
+  "laptop16-graphics-module-nvidia-geforce-rtx-5070": {
+    "title": "Framework Laptop 16 Graphics Module (NVIDIA® GeForce RTX™ 5070)",
+    "description": "Upgrade your laptop's graphics for exceptional gaming and creative performance. Equipped with NVIDIA® GeForce RTX™ 5070 Laptop GPU at up to 100W TGP, 8GB or 12GB of GDDR7 memory, and a USB-C port with DisplayPort Alt Mode and charging support.",
+    "options": {}
+  },
+  "laptop16-keyboard-module": {
+    "title": "Framework Laptop 16 One Piece Keyboard Module - US English",
+    "description": "This One Piece Keyboard Module for the Framework Laptop 16 covers the entire upper half of the input deck with a centered keyboard and full-width black anodized aluminum input module body. The result is a cleaner fit and finish with no gaps. It features 1.5 mm of key travel,delivering a smooth and responsive typing experience. It features a toggleable white backlight, full NKRO support, and runs on open-source QMK firmware, giving you maximum flexibility for customization.Available in US English layout.",
+    "options": {}
+  },
+  "laptop16-mainboard-amd-ai300": {
+    "title": "Framework Laptop 16 Mainboard (AMD Ryzen™ AI 300 Series)",
+    "description": "Upgrade your Framework Laptop 16 or build a standalone PC with the AMD Ryzen™ AI 300 Series Mainboard. Featuring three configurations with up to 12 cores and Radeon™ 890M integrated graphics, it delivers strong performance and efficiency in a compact, modular design.",
+    "options": {}
+  },
+  "laptop16-touchpad-module-haptic": {
+    "title": "Framework Laptop 16 One Piece Touchpad Module - Haptic",
+    "description": "Haptic touchpad module for Framework Laptop 16 featuring a full-width CNC aluminum palmrest structure. Four piezo haptic elements deliver precise, adjustable click force and feedback across a 124.0 × 77.0mm touch surface, for consistent response edge to edge.The centered, one-piece design spans the full width of the lower midplate and installs without spacers.",
+    "options": {}
+  },
+  "mainboard-amd-ai300": {
+    "title": "Framework Laptop 13 Mainboard (AMD Ryzen™ AI 300 Series)",
+    "description": "Upgrade your Framework Laptop 13 or build a standalone PC with the AMD Ryzen™ AI 300 Series Mainboard. Featuring up to 12 cores and Radeon™ 890M graphics, it delivers strong performance for demanding workloads and gaming capability.",
+    "options": {}
+  },
+  "mainboard-amd-ryzen-7040-series": {
+    "title": "Framework Laptop 13 Mainboard (AMD Ryzen™ 7040 Series)",
+    "description": "Upgrade your Framework Laptop 13 or build a standalone PC with the AMD Ryzen™ 7040 Series Mainboard. Featuring up to 8 cores and Radeon™ 700M Graphics, this mainboard is designed for performance and upgradeability.",
+    "options": {}
+  },
+  "mainboard-ultra-1-intel-core": {
+    "title": "Framework Laptop 13 Mainboard (Intel® Core™ Ultra Series 1)",
+    "description": "Upgrade your Framework Laptop 13 or build a standalone PC with the Intel® Core™ Ultra Series 1 Mainboard. Featuring up to 6+8 cores and Intel® Arc™ graphics, it delivers responsive performance with fast PCIe 4.0 storage.",
+    "options": {}
+  },
+  "microsd-2nd-gen-expansion-card": {
+    "title": "MicroSD (2nd Gen) Expansion Card",
+    "description": "The MicroSD (2nd Gen) Expansion Card supports MicroSD UHS-I and UHS-II cards. Designed to reduce power consumption when a card is not inserted.",
+    "options": {}
+  },
+  "one-key-module": {
+    "title": "Framework Laptop 16 One Key Module - 9-Pack",
+    "description": "The One Key Module enables hardware developers to create their own keyboards and other Input Modules for Framework Laptop 16. It uses the same key structure as the official keyboard, but modularized to enable creation of custom layouts on a carrier PCB. Check out the GitHub repository for more documentation on how to design with it.",
+    "options": {}
+  },
+  "power-adapter": {
+    "title": "Power Adapter - 60W",
+    "description": "An ultra-high-efficiency 60W charger using GaN technology to stay cool and compact. The included detachable USB-C and AC cables make it easy to adapt to your needs.",
+    "options": {}
+  },
+  "power-adapter-100w": {
+    "title": "Power Adapter - 100W",
+    "description": "An ultra-high-efficiency power adapter built with GaN technology to deliver up to 100W over USB-C, perfect for Framework Laptop 13 Pro and Framework Laptop 16 setups without a Graphics Module. Fixed outputs from 5V to 20V give you wide device compatibility, while the included removable 1m USB-C and 2m AC cables keep things flexible.",
+    "options": {}
+  },
+  "power-adapter-240w": {
+    "title": "Power Adapter - 240W",
+    "description": "A compact powerhouse built with GaN technology to deliver up to 240W over USB-C, perfect for Framework Laptop 16 setups with a Graphics Module. Fixed outputs from 5V to 48V and AVS support give you wide device compatibility, while the included 2m USB-C and 1m AC cables keep things flexible. All this in a 150 × 58.2 × 27mm, 400g package.",
+    "options": {}
+  },
+  "pro-battery-74wh": {
+    "title": "Framework Laptop 13 Pro Battery - 74Wh",
+    "description": "The Framework Laptop 13 Pro Battery is designed to be replaceable and upgradeable. With a 74Wh capacity and 850Wh/L energy density, it delivers extended unplugged time without compromising longevity, retaining up to 80% capacity after 1,000 cycles of use.This product can only be used with both the Framework Laptop 13 Pro Bottom Cover and Framework Laptop 13 Pro Input Cover.",
+    "options": {}
+  },
+  "ptm7958-thermal-pad": {
+    "title": "PTM7958 Thermal Pad",
+    "description": "The Thermal Pad Kit includes a replacement Honeywell PTM7958 phase change thermal interface pad for the CPU. You can reference below or in our Knowledge Base for more information on compatibility by size.",
+    "options": {}
+  },
+  "sd-expansion-card": {
+    "title": "SD Expansion Card",
+    "description": "The SD Expansion Card supports UHS-I and UHS-II, letting you transfer data to and from SD Cards of all available capacities.",
+    "options": {}
+  },
+  "speaker-kit": {
+    "title": "Framework Laptop 13 Speaker Kit",
+    "description": "These stereo 2W speakers let you hear your music, videos, and games loud and clear. The Speaker Kit - Original has more accurate audio fidelity while the Speaker Kit - 80dB is louder.",
+    "options": {}
+  },
+  "storage-expansion-card": {
+    "title": "Storage (1st Gen) Expansion Card - 1TB",
+    "description": "The 1TB Expansion Card gives you the performance of an internal drive with the flexibility of an external one. With a USB 3.2 Gen 2 interface, the 1TB card exceeds 1000 MB/s read and write speeds. It is fast enough to run apps and you can plug it into other computers for high-speed file transfer. 1st Gen was slightly faster than 2nd Gen, but we switched due to the original flash chip being discontinued. Now that 2nd Gen's flash parts are also nearing end of life, our supplier has secured more of the original 1st Gen chips, allowing us to resume its production.",
+    "options": {}
+  },
+  "storage-expansion-card-2nd-gen": {
+    "title": "Storage (2nd Gen) Expansion Card - 250GB",
+    "description": "The 250GB (2nd Gen) Expansion Card gives you the performance of an internal drive with the flexibility of an external one. With a USB 3.2 Gen 2 interface, it reaches 1000 MB/s read and 800 MB/s write speeds. It is fast enough to run apps and you can plug it into other computers for high-speed file transfer.",
+    "options": {}
+  },
+  "top-cover-cnc": {
+    "title": "Framework Laptop 13 Top Cover - CNC",
+    "description": "Milled out of a solid block of 6063 aluminum, the CNC version of the Top Cover has an optimized structure and increased rigidity. 75% pre-consumer-recycled material reduces environmental impact too. Comes with the Antenna Module and Webcam Cable pre-installed.",
+    "options": {}
+  },
+  "touchpad-cable": {
+    "title": "Framework Laptop 13 Touchpad Cable",
+    "description": "This replacement cable securely connects the Touchpad to the Mainboard, routing all input signals.",
+    "options": {}
+  },
+  "touchpad-kit": {
+    "title": "Framework Laptop 13 Touchpad Kit",
+    "description": "Measuring 115 x 76.6 mm, this Windows Precision Touchpad is constructed with a matte glass surface for durability and a smooth feel.",
+    "options": {}
+  },
+  "usb-a-2nd-gen-expansion-card": {
+    "title": "USB-A (2nd Gen) Expansion Card",
+    "description": "The USB-A (2nd Gen) Expansion Card detects when no devices are plugged in, letting the system reduce power consumption and improve battery life while giving you access to devices like keyboards, mice, thumb drives, and more using USB-A connections at up to USB 3.2 Gen 2 speeds. Available in silver and graphite.",
+    "options": {
+      "FRACDABZ01": "Aluminum - Silver",
+      "FRACDABZ01-H": "Aluminum - Graphite",
+      "FRACDDBZ01": "Plastic - Black",
+      "FRACDDBZ02": "Plastic - Gray",
+      "FRACDDBZ06": "Plastic - Lavender",
+      "FRACDDBZ0F": "Plastic - Sage",
+      "FRACDDBZ0G": "Plastic - Bubblegum"
+    }
+  },
+  "usb-a-expansion-card": {
+    "title": "USB-A Expansion Card",
+    "description": "The USB-A Expansion Card gives you access to devices like keyboards, mice, thumbdrives, and more using USB-A connections at up to USB 3.2 Gen 2 speeds.",
+    "options": {}
+  },
+  "usb-c-cable-epr": {
+    "title": "USB-C Cable - EPR",
+    "description": "The 2m long USB-C cable supports up to 48V/5A along with USB 2.0. One end has a straight connector and the other is right angle, giving you flexibility in your setup.",
+    "options": {}
+  },
+  "usb-c-expansion-card": {
+    "title": "USB-C Expansion Card",
+    "description": "The USB-C Expansion Card passes through the supported protocols on the processor directly. On Framework Laptop 13 Intel platforms, that means Thunderbolt 4/USB4, 20V/5A charging, and DisplayPort Alt Mode, while on Ryzen platforms, protocols depend on the specific Expansion Card slot. Framework Laptop 16 additionally supports up to 48V/5A charging.",
+    "options": {
+      "FRACCKBZ01": "Aluminum - Silver",
+      "FRACCQ0003": "Plastic - Orange",
+      "FRACCQ0006": "Plastic - Lavender",
+      "FRACCQ0004": "Plastic - Translucent",
+      "FRACCQ0009": "Plastic - Translucent Purple",
+      "FRACCQ000C": "Plastic - Translucent Orange",
+      "FRACCQ000D": "Plastic - Translucent Green",
+      "FRACCQ0008": "Plastic - Translucent Pink",
+      "FRACCQ000A": "Plastic - Translucent Black",
+      "FRACCQ000F": "Plastic - Sage",
+      "FRACCQ000G": "Plastic - Bubblegum",
+      "FRACCQ0001": "Plastic - Black",
+      "FRACCQ0002": "Plastic - Gray",
+      "FRACCKBZ01-H": "Aluminum - Graphite",
+      "FRACCQ0007": "Plastic - Red"
+    }
+  },
+  "wd-black-sn7100-nvme": {
+    "title": "SANDISK SN7100 NVMe™",
+    "description": "Using the PCIe Gen4 x4 interface, Western Digital's Optimus™ GX SN7100 NVMe SSDs offer unbelievably fast read and write speeds. Available in 500GB, 1TB, 2TB, and 4TB capacity.",
+    "options": {}
+  },
+  "wd-black-sn770m-nvme": {
+    "title": "SANDISK SN770M NVMe™",
+    "description": "Western Digital's SN770M NVMe™ - M.2 2230 SSD offers unbelievably fast read and write speeds in a compact form factor. Available in up to 2TB capacity. Perfect for upgrading Steam Deck storage. This item is compatible with Framework Laptop 16, but not Framework Laptop 13.",
+    "options": {}
+  },
+  "wd-black-sn850x-nvme": {
+    "title": "Optimus™ GX PRO SN850X NVMe™",
+    "description": "Using the PCIe Gen4 x4 interface, Western Digital's Optimus™ GX PRO SN850X NVMe™ SSDs offer unbelievably fast read and write speeds. Available in 1TB, 2TB, 4TB, and 8TB capacity.",
+    "options": {}
+  },
+  "webcam-module": {
+    "title": "Webcam Module",
+    "description": "Crafted for clarity and privacy, the Webcam Module features built-in microphones and a large, high-resolution 1080p OmniVision sensor to keep you looking your best at any angle.",
+    "options": {}
+  },
+  "windows-11": {
+    "title": "Windows (Download)",
+    "description": "Microsoft's digital Windows 11 license lets you minimize packaging waste and get started without needing to wait for a physical copy to show up. Available for Windows 11 Home or Windows 11 Pro.",
+    "options": {}
+  },
+  "wisdpi-10g-ethernet-expansion-card": {
+    "title": "WisdPi 10G Ethernet Expansion Card",
+    "description": "Developed in partnership with WisdPi, the 10G Ethernet Expansion Card supports 10Gbit/s and 10/100/1000/2500/5000/10000Mbit/s Ethernet so you can have ultra fast and reliable networking over an RJ45 jack. The black translucent housing lets you peek at the RTL8159 controller that powers it. You can check which USB speeds the Expansion Card slots on your Framework product support in this article.",
+    "options": {}
+  }
+}

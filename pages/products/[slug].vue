@@ -12,21 +12,22 @@ const { data, status, error, refresh } = await useAsyncData(
 if (error.value?.statusCode === 404) {
   throw createError({ statusCode: 404, statusMessage: 'Product not found', fatal: true })
 }
-function openVariant() {
-  if (!route.query.v || !data.value) return
-  const variant = data.value.variants.find(item => item.sku === route.query.v)
-  return navigateTo('/products/' + (variant?.slug ?? slug), { replace: true })
-}
-if (route.query.v) await openVariant()
-watch(() => route.query.v, openVariant)
+const selected = computed(() => {
+  const detail = data.value
+  if (!detail) return
+  const variant = detail.variants.find(item => item.sku === route.query.v)
+  const isGroup = slug === detail.product.group && Object.keys(detail.options ?? {}).length > 0
+  const product = variant ?? (isGroup ? detail.variants[0] : detail.product)
+  return { ...detail, product }
+})
 usePageMeta(
-  () => data.value?.product.title || 'Product details',
+  () => selected.value?.product.title || 'Product details',
   () => data.value?.description || 'Explore Framework products and spare parts.',
-  () => data.value?.product.images[0] || '/favicon.png',
+  () => selected.value?.product.images[0] || '/favicon.png',
 )
 const recent = computed(() => catalog.recent.filter(item => item.slug !== slug).slice(0, 3))
 onMounted(() => {
-  if (data.value) catalog.remember(data.value.product)
+  if (selected.value) catalog.remember(selected.value.product)
 })
 </script>
 
@@ -34,13 +35,13 @@ onMounted(() => {
   <main>
     <div class="wrap">
       <DataStatus :pending="status === 'pending'" :error="!!error" :empty="!data" @retry="refresh()">
-        <template v-if="data">
+        <template v-if="data && selected">
           <BreadcrumbTrail
             :parents="[{ to: '/marketplace/' + data.category.slug, title: data.category.name }]"
-            :current="data.product.title"
+            :current="data.title || data.product.title"
           />
-          <ProductDetails :detail="data" />
-          <ProductReviews id="reviews" :product="data.product" />
+          <ProductDetails :key="selected.product.sku" :detail="selected" />
+          <ProductReviews id="reviews" :key="selected.product.slug" :product="selected.product" />
           <section v-if="data.related.length">
             <h2>Similar products</h2>
             <ProductGrid :items="data.related.slice(0, 3)" />
@@ -57,9 +58,9 @@ onMounted(() => {
 
 <style scoped>
 main { padding: 36px 0 80px; background: var(--wash); min-height: 70vh; }
-.wrap { max-width: 1128px; }
-nav { margin-bottom: 38px; }
+.wrap { max-width: 1112px; }
+nav { margin-bottom: 40px; line-height: 16px; padding-inline: 8px; }
 section { margin-top: 72px; }
 h2 { margin-bottom: 20px; }
-@media (max-width: 767px) { main { padding-top: 20px; } nav { margin-bottom: 20px; } }
+@media (max-width: 767px) { main { padding-top: 24px; } nav { margin-bottom: 28px; } }
 </style>
