@@ -8,7 +8,7 @@ import { modelDetail, models } from './models.ts'
 import type { ModelDetail } from '../types/model.ts'
 import { configurator } from './configurator.ts'
 import type { Configurator } from '../types/configurator.ts'
-import { blogPage, posts } from './blog.ts'
+import { articleBySlug, blogPage } from './blog.ts'
 
 export const app = express()
 app.disable('x-powered-by')
@@ -37,7 +37,7 @@ api.get('/blog', (req, res) => {
 })
 
 api.get('/blog/:slug', (req, res) => {
-  const article = posts.find(post => post.slug === req.params.slug)
+  const article = articleBySlug(req.params.slug)
   return article ? res.json(article) : missing(res)
 })
 

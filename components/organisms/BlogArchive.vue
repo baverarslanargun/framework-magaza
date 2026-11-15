@@ -57,7 +57,7 @@ h2 a:hover { text-decoration: underline; }
   .section { padding-top: 112px; }
   .posts { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 104px 24px; }
   .lead { grid-template-columns: 56.5% 34.6%; gap: 8.9%; }
-  .lead h2 { font-size: clamp(2.375rem, 3.2vw, 3rem); line-height: 1.25; }
+  .lead h2 { font-size: clamp(2.375rem, 3.5vw, 3rem); line-height: 1.1; }
   .lead .btn { margin-top: 16px; }
 }
 </style>

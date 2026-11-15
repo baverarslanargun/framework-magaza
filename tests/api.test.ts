@@ -6,7 +6,31 @@ import { app } from '../server-api/app.ts'
 import { brands, categories, products } from '../server-api/catalog.ts'
 import type { ProductList } from '../types/api.ts'
 import { modelDetail, models } from '../server-api/models.ts'
-import { posts, blogPage } from '../server-api/blog.ts'
+import { articleBySlug, posts, blogPage } from '../server-api/blog.ts'
+
+test('yazı gövdesi yalnızca tekil blog isteğinde gelir', () => {
+  assert.equal(articleBySlug('olmayan-yazi'), undefined)
+  assert.ok(blogPage('all', 1).items.every(post => !('body' in post)))
+  for (const post of posts) {
+    const body = articleBySlug(post.slug)!.body
+    assert.ok(body.length > 0)
+    for (const block of body) {
+      if (block.kind === 'figure') {
+        assert.ok(existsSync('public' + block.image))
+      } else if (block.kind === 'link') {
+        assert.match(block.to, /^https:\/\/(www\.youtube\.com|docs\.google\.com)\//)
+      } else if ('parts' in block) {
+        assert.ok(block.parts.length)
+        for (const part of block.parts) {
+          if (part.to) assert.match(part.to, /^(https:\/\/|\/(?!\/))/)
+        }
+      } else {
+        assert.ok(['p', 'h2', 'h3', 'h4', 'blockquote', 'ol', 'ul'].includes(block.kind))
+        assert.ok('items' in block ? block.items.length : block.text.trim())
+      }
+    }
+  }
+})
 
 test('blog sayfalandırması, kategoriler ve kapak görselleri tutarlı', () => {
   assert.equal(new Set(posts.map(post => post.slug)).size, posts.length)
