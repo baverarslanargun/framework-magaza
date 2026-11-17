@@ -43,9 +43,12 @@ function subscribe() {
 .controls input { flex: 1 1 210px; color: var(--ink); }
 select { padding: 8px; border: 1px solid #838383; border-radius: 6px; background: white; }
 .feedback { margin-top: 8px; }
+.compact .controls { flex-wrap: nowrap; }
+.compact .controls input { flex: 1; min-width: 0; background: var(--wash); }
+.compact button { width: auto; flex: none; }
 .compact .feedback { color: #ffad95; }
 @media (max-width: 600px) {
-  .controls > * { width: 100%; }
+  .controls > *:not(button) { width: 100%; }
   .controls input { flex-basis: 100%; }
 }
 </style>

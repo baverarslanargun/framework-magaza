@@ -57,7 +57,7 @@ const products = [
 </template>
 
 <style scoped>
-.wrap { max-width: 1128px; }
+.wrap { max-width: 1117px; }
 .intro { padding-block: 64px 80px; background: #5e7656; color: white; }
 .intro img { margin: 0 auto 16px; width: 100%; height: auto; }
 h1 { font-size: clamp(2.5rem, 12.3vw, 8rem); line-height: 1; text-align: center; }
@@ -71,7 +71,7 @@ article img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 12
 @media (min-width: 768px) {
   .intro { padding-top: 96px; }
   .intro img { width: 428px; margin-bottom: 24px; }
-  h1 { font-size: clamp(5rem, 8vw, 8rem); }
+  h1 { font-size: clamp(5rem, 9vw, 8rem); }
   .columns { grid-template-columns: 1fr 1fr; }
 }
 </style>

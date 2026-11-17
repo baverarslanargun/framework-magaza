@@ -38,7 +38,7 @@ const years = [
 
 <style scoped>
 main { color: #141d2a; padding-top: 48px; }
-h1 { font-size: clamp(2.5rem, 12.3vw, 8rem); line-height: 1; text-align: center; padding-inline: 12px; }
+h1 { font-size: clamp(2.5rem, 12.3vw, 8rem); line-height: 1; text-align: center; width: min(100% - var(--gutter) * 2, 1360px); margin: auto; }
 .globe { width: min(100% - var(--gutter) * 2, 440px); aspect-ratio: 1920 / 986; margin: 64px auto 36px; }
 .story { max-width: 896px; gap: 24px; }
 .story h2 { font-weight: 400; font-size: clamp(1.625rem, 7vw, 1.875rem); margin-bottom: 24px; }
@@ -49,7 +49,7 @@ p { line-height: 1.75; }
 picture img { width: 100%; }
 @media (min-width: 768px) {
   main { padding-top: 56px; }
-  h1 { font-size: clamp(5rem, 8vw, 8rem); }
+  h1 { font-size: clamp(5rem, 9vw, 8rem); }
   .globe { margin-block: 72px; }
 }
 </style>
