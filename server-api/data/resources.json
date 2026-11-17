@@ -1,0 +1,4320 @@
+[
+  {
+    "slug": "laptop12",
+    "guides": [
+      {
+        "title": "Getting started with your Framework Laptop 12",
+        "cards": [
+          {
+            "title": "Setting up your DIY Edition",
+            "body": "Build your laptop in 10-20 minutes.",
+            "links": [
+              {
+                "label": "Go to guide",
+                "href": "https://fr.mw/link/12_Intel_DIY_Quick_Start"
+              }
+            ],
+            "image": "/models/laptop12/guides.avif"
+          },
+          {
+            "title": "Setting up your pre-built",
+            "body": "Set up your laptop in 2-5 minutes with Windows pre-installed.",
+            "links": [
+              {
+                "label": "Go to guide",
+                "href": "https://fr.mw/link/12_PreBuilt_Quick_Start"
+              }
+            ],
+            "image": "/handbook/laptop12-0-1.avif"
+          },
+          {
+            "title": "Installing Windows and Linux",
+            "body": "Choose which OS to install on your DIY Edition laptop.",
+            "links": [
+              {
+                "label": "Installing Windows for Intel-based systems",
+                "href": "https://fr.mw/12_Windows11_Intel"
+              },
+              {
+                "label": "Installing Linux",
+                "href": "/laptop12?tab=linux"
+              }
+            ]
+          },
+          {
+            "title": "Software updates",
+            "body": "Download the driver bundle and firmware updates.",
+            "links": [
+              {
+                "label": "Go to the downloads page",
+                "href": "https://fr.mw/link/12_BIOS"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Upgrade and repair",
+        "cards": [
+          {
+            "title": "Framework Marketplace",
+            "body": "Pick up new modules for upgrade, replacement, and customization.",
+            "links": [
+              {
+                "label": "Go to Marketplace",
+                "href": "/marketplace"
+              }
+            ],
+            "image": "/handbook/laptop12-1-0.avif"
+          },
+          {
+            "title": "Framework Outlet",
+            "body": "On a budget or just looking to save? Explore some of our refurbished and Factory Seconds options at discounted prices.",
+            "links": [
+              {
+                "label": "Go to Outlet",
+                "href": "/marketplace?outlet=true"
+              }
+            ],
+            "image": "/handbook/laptop12-1-1.avif"
+          },
+          {
+            "title": "Step-by-step guides",
+            "body": "Find a guide to replace or upgrade any part.",
+            "links": [
+              {
+                "label": "Step-by-step guides",
+                "href": "https://guides.frame.work/c/Framework_Laptop_12"
+              },
+              {
+                "label": "Replace your Mainboard",
+                "href": "https://guides.frame.work/Guide/Mainboard/436"
+              },
+              {
+                "label": "Replace your Fingerprint Reader",
+                "href": "https://guides.frame.work/Guide/Fingerprint+Reader+Replacement+on+Framework+Laptop+12/861"
+              },
+              {
+                "label": "Swap your Battery",
+                "href": "https://guides.frame.work/Guide/Battery/425?lang=en"
+              }
+            ],
+            "image": "/handbook/laptop12-1-2.avif"
+          }
+        ]
+      },
+      {
+        "title": "Customize",
+        "cards": [
+          {
+            "title": "Expansion Cards",
+            "body": "Learn how to insert, remove, and choose your ports to fit our compatibility guidelines.",
+            "links": [
+              {
+                "label": "Go to guide",
+                "href": "https://guides.frame.work/Guide/How+to+Install+and+Remove+Expansion+Cards/431?lang=en"
+              }
+            ],
+            "image": "/handbook/laptop12-2-0.avif"
+          },
+          {
+            "title": "Chassis",
+            "body": "Transform and personalize your device with our customizable chassis options.",
+            "links": [
+              {
+                "label": "Swap your Input Cover",
+                "href": "https://guides.frame.work/Guide/Input+Cover/435?lang=en"
+              },
+              {
+                "label": "Change your Touchpad",
+                "href": "https://guides.frame.work/Guide/Touchpad/447?lang=en"
+              },
+              {
+                "label": "Replace your Display Cover",
+                "href": "https://guides.frame.work/Guide/Display+Cover/427?lang=en"
+              }
+            ],
+            "image": "/handbook/laptop12-2-1.avif"
+          },
+          {
+            "title": "Stylus",
+            "body": "Boost your creative workflow with the addition of a stylus.",
+            "links": [
+              {
+                "label": "Order your Stylus",
+                "href": "/products/laptop12-stylus"
+              },
+              {
+                "label": "Set up your Stylus",
+                "href": "https://downloads.frame.work/manuals/Sunflower_Stylus%20legal%20guide_Englsih_250924.pdf"
+              },
+              {
+                "label": "Swap the Stylus Battery",
+                "href": "https://guides.frame.work/Guide/Stylus+Battery+Module+Replacement/444"
+              }
+            ],
+            "image": "/handbook/laptop12-2-2.avif"
+          }
+        ]
+      },
+      {
+        "title": "Developer resources",
+        "cards": [
+          {
+            "title": "Hardware development",
+            "body": "Open source CAD and reference designs to get started on building custom modules.",
+            "links": [
+              {
+                "label": "Go to GitHub repository",
+                "href": "https://github.com/FrameworkComputer/Framework-Laptop-12"
+              }
+            ],
+            "image": "/handbook/laptop12-3-0.avif"
+          },
+          {
+            "title": "Developer community forum",
+            "body": "Share projects and ideas to create new modules and re-use Framework parts.",
+            "links": [
+              {
+                "label": "Go to Community",
+                "href": "https://community.frame.work/c/developer-program/85"
+              }
+            ],
+            "image": "/handbook/laptop12-3-1.avif"
+          },
+          {
+            "title": "Software development",
+            "body": "Open source embedded controller firmware and utilities to customize and extend on.",
+            "links": [
+              {
+                "label": "Go to GitHub repository",
+                "href": "https://github.com/FrameworkComputer/EmbeddedController"
+              }
+            ],
+            "image": "/handbook/laptop12-3-2.avif"
+          }
+        ]
+      },
+      {
+        "title": "Stay connected",
+        "cards": [
+          {
+            "title": "Our blog",
+            "body": "Product updates and news about new launches and initiatives.",
+            "links": [
+              {
+                "label": "Go to blog",
+                "href": "/blog"
+              }
+            ],
+            "image": "/handbook/laptop12-4-0.avif"
+          },
+          {
+            "title": "Learn more about Framework",
+            "body": "Meet the team and learn about our mission to remake consumer electronics.",
+            "links": [
+              {
+                "label": "Learn more",
+                "href": "/about"
+              }
+            ],
+            "image": "/handbook/laptop12-4-1.avif"
+          },
+          {
+            "title": "See what others are saying",
+            "body": "Read some of our reviews and customer testimonials.",
+            "links": [
+              {
+                "label": "Go to reviews",
+                "href": "/blog/category/reviews"
+              }
+            ],
+            "image": "/handbook/laptop12-4-2.avif"
+          },
+          {
+            "title": "Sustainability",
+            "body": "Learn about our commitment to reducing environmental impact and our initiatives to redefine the industry.",
+            "links": [
+              {
+                "label": "Learn more",
+                "href": "/sustainability"
+              }
+            ],
+            "image": "/handbook/laptop12-4-3.avif"
+          }
+        ]
+      },
+      {
+        "title": "Need help?",
+        "cards": [
+          {
+            "title": "Knowledge Base",
+            "body": "A collection of frequently asked questions around Framework products.",
+            "links": [
+              {
+                "label": "Go to Knowledge Base",
+                "href": "https://knowledgebase.frame.work/"
+              }
+            ]
+          },
+          {
+            "title": "Community",
+            "body": "Online forum for questions, projects, support help, and more.",
+            "links": [
+              {
+                "label": "Go to Community",
+                "href": "https://community.frame.work/"
+              }
+            ]
+          },
+          {
+            "title": "Framework for Business",
+            "body": "Volume ordering and support for businesses and schools.",
+            "links": [
+              {
+                "label": "Connect with the Business team",
+                "href": "/framework-for-business"
+              }
+            ]
+          },
+          {
+            "title": "Framework Laptop safety & compliance manual",
+            "body": "",
+            "links": [
+              {
+                "label": "Download",
+                "href": "https://downloads.frame.work/manuals/Laptop%2012%20Online%20User%20Manual%20Bundle.zip"
+              }
+            ]
+          },
+          {
+            "title": "Still have questions?",
+            "body": "We're here to help!",
+            "links": [
+              {
+                "label": "Submit support request",
+                "href": "/support"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "title": "Framework Laptop 12 (Intel® Core™ Series 3) Compatibility",
+        "support": "Libfprint support Minimum: 1.94.100 | Best Experience: Latest Available now on some distros with more coming soon \nKernel support Minimum: 7.1 | Best Experience: Latest",
+        "groups": [
+          {
+            "title": "Officially supported",
+            "distros": [
+              {
+                "name": "Fedora 44 KDE Plasma (OEM)",
+                "ratings": [
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Fedora+KDE+Plasma+Desktop+Installation+on+the+Framework+Laptop+12+Intel%C2%AE+Core%E2%84%A2+Series+3/856?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/fedora-44-kde-plasma-oem-on-the-framework-laptop-12-intel-core-series-3/86307"
+                  }
+                ],
+                "image": "/handbook/fedora-44-kde-plasma-oem.svg"
+              },
+              {
+                "name": "Fedora 44 Workstation",
+                "ratings": [
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Fedora+44+Workstation+Installation+on+the+Framework+Laptop+12/729?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/fedora-44-on-the-framework-laptop-12/86255"
+                  }
+                ],
+                "image": "/handbook/fedora-44-kde-plasma-oem.svg"
+              },
+              {
+                "name": "Fedora 45 Workstation",
+                "ratings": [
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Fedora+45+Workstation+on+a+Framework+Laptop+12/865"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/fedora-45-on-the-framework-laptop-12/86250"
+                  }
+                ],
+                "image": "/handbook/fedora-44-kde-plasma-oem.svg"
+              },
+              {
+                "name": "Ubuntu 26.10",
+                "ratings": [
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Ubuntu+26.10+Installation+on+the+Framework+Laptop+12/869?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/ubuntu-26-10-on-the-framework-laptop-12/86251"
+                  }
+                ],
+                "image": "/handbook/ubuntu-26-10.svg"
+              }
+            ]
+          },
+          {
+            "title": "Compatible community supported",
+            "distros": [
+              {
+                "name": "Arch Linux",
+                "ratings": [
+                  "Requires setup",
+                  "Some Risk",
+                  "Medium difficulty"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Arch+Linux+on+the+Framework+Laptop+12/408"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/arch-linux-on-the-framework-laptop-12/66960"
+                  }
+                ],
+                "image": "/handbook/arch-linux.avif"
+              },
+              {
+                "name": "NixOS 26.05",
+                "ratings": [
+                  "Requires setup",
+                  "Stable",
+                  "Medium difficulty"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/NixOS+on+the+Framework+Laptop+12/412"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/nixos-on-the-framework-laptop-12/66962"
+                  }
+                ],
+                "image": "/handbook/nixos-26-05.avif"
+              },
+              {
+                "name": "Bazzite",
+                "ratings": [
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Bazzite+Installation+on+the+Framework+Laptop+12/409?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/bazzite-on-the-framework-laptop-12/66957"
+                  }
+                ],
+                "image": "/handbook/bazzite.svg"
+              },
+              {
+                "name": "CachyOS",
+                "ratings": [
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/CachyOS+Installation+on+the+Framework+Laptop+12/855?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/cachyos-on-the-framework-laptop-12/86257"
+                  }
+                ],
+                "image": "/handbook/cachyos.svg"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Framework Laptop 12 (13th Gen Intel® Core™) Compatibility",
+        "support": "Kernel support Minimum: 6.1 | Recommended: 6.13+ | Best Experience: Latest",
+        "groups": [
+          {
+            "title": "Officially supported",
+            "distros": [
+              {
+                "name": "Fedora 44 KDE Plasma",
+                "ratings": [
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Fedora+KDE+Plasma+Desktop+44+on+a+Framework+Laptop+12+(13th+Gen+Intel%C2%AE+Core%E2%84%A2)/857?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/fedora-44-kde-plasma-on-the-framework-laptop-12-13th-gen-intel-core/86253"
+                  }
+                ],
+                "image": "/handbook/fedora-44-kde-plasma-oem.svg"
+              },
+              {
+                "name": "Fedora 44 Workstation",
+                "ratings": [
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Fedora+44+Workstation+Installation+on+the+Framework+Laptop+12/729?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/fedora-44-on-the-framework-laptop-12/86255"
+                  }
+                ],
+                "image": "/handbook/fedora-44-kde-plasma-oem.svg"
+              },
+              {
+                "name": "Fedora 45 Workstation",
+                "ratings": [
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Fedora+45+Workstation+on+a+Framework+Laptop+12/865"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/fedora-45-on-the-framework-laptop-12/86250"
+                  }
+                ],
+                "image": "/handbook/fedora-44-kde-plasma-oem.svg"
+              },
+              {
+                "name": "Ubuntu 26.10",
+                "ratings": [
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Ubuntu+26.10+Installation+on+the+Framework+Laptop+12/869?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/ubuntu-26-10-on-the-framework-laptop-12/86251"
+                  }
+                ],
+                "image": "/handbook/ubuntu-26-10.svg"
+              }
+            ]
+          },
+          {
+            "title": "Compatible community supported",
+            "distros": [
+              {
+                "name": "Arch Linux",
+                "ratings": [
+                  "Requires setup",
+                  "Some Risk",
+                  "Medium difficulty"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Arch+Linux+on+the+Framework+Laptop+12/408"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/arch-linux-on-the-framework-laptop-12/66960"
+                  }
+                ],
+                "image": "/handbook/arch-linux.avif"
+              },
+              {
+                "name": "NixOS 26.05",
+                "ratings": [
+                  "Works out of the box",
+                  "Stable",
+                  "Medium difficulty"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/NixOS+on+the+Framework+Laptop+12/412"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/nixos-on-the-framework-laptop-12/66962"
+                  }
+                ],
+                "image": "/handbook/nixos-26-05.avif"
+              },
+              {
+                "name": "CachyOS",
+                "ratings": [
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/CachyOS+Installation+on+the+Framework+Laptop+12/855?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/cachyos-on-the-framework-laptop-12/86257"
+                  }
+                ],
+                "image": "/handbook/cachyos.svg"
+              },
+              {
+                "name": "Bazzite",
+                "ratings": [
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Bazzite+Installation+on+the+Framework+Laptop+12/409?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/bazzite-on-the-framework-laptop-12/66957"
+                  }
+                ],
+                "image": "/handbook/bazzite.svg"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "laptop13",
+    "guides": [
+      {
+        "title": "Getting started with your Framework Laptop 13",
+        "cards": [
+          {
+            "title": "Setting up your DIY Edition",
+            "body": "Build your laptop in 10-20 minutes.",
+            "links": [
+              {
+                "label": "Framework Laptop 13 DIY Edition (AMD Ryzen™ AI 300 Series)",
+                "href": "https://guides.frame.work/Guide/Framework+Laptop+13+(AMD+Ryzen%E2%84%A2+AI+300+Series)+DIY+Edition+Quick+Start+Guide/404"
+              },
+              {
+                "label": "Framework Laptop 13 DIY Edition (Intel Core Ultra Series 1)",
+                "href": "https://guides.frame.work/Guide/Framework+Laptop+13+(Intel+Core+Ultra+Series+1)+DIY+Edition+Quick+Start+Guide/332?lang=en"
+              },
+              {
+                "label": "Framework Laptop 13 DIY Edition (AMD Ryzen™ 7040 Series)",
+                "href": "https://guides.frame.work/Guide/Framework+Laptop+13+(AMD+Ryzen%E2%84%A2+7040+Series)+DIY+Edition+Quick+Start+Guide/211?lang=en"
+              },
+              {
+                "label": "Framework Laptop 13 DIY Edition (13th Gen Intel Core)",
+                "href": "https://guides.frame.work/Guide/Framework+Laptop+13+(13th+Gen+Intel+Core)+DIY+Edition+Quick+Start+Guide/168?lang=en"
+              },
+              {
+                "label": "Framework Laptop 13 DIY Edition (11th Gen and 12th Gen Intel Core)",
+                "href": "https://guides.frame.work/Guide/Framework+Laptop+13+(11th+Gen+and+12th+Gen+Intel+Core)+DIY+Edition+Quick+Start+Guide/57?lang=en"
+              }
+            ],
+            "image": "/models/laptop13/guides.avif"
+          },
+          {
+            "title": "Setting up your pre-built",
+            "body": "Set up your laptop in 2-5 minutes with Windows pre-installed.",
+            "links": [
+              {
+                "label": "Go to guide",
+                "href": "https://guides.frame.work/Guide/Framework+Laptop+13+Pre-Built+Quick+Start+Guide/81?lang=en"
+              }
+            ],
+            "image": "/handbook/laptop13-0-1.avif"
+          },
+          {
+            "title": "Installing Windows and Linux",
+            "body": "Choose which OS to install on your DIY Edition laptop.",
+            "links": [
+              {
+                "label": "Installing Windows for Intel-based systems",
+                "href": "https://fr.mw/FRANNCMGMS"
+              },
+              {
+                "label": "Installing Windows for AMD-based systems",
+                "href": "https://fr.mw/FRANNCACMS"
+              },
+              {
+                "label": "Installing Linux",
+                "href": "/linux"
+              }
+            ]
+          },
+          {
+            "title": "Software updates",
+            "body": "Download the driver bundle and firmware updates.",
+            "links": [
+              {
+                "label": "Go to the downloads page",
+                "href": "https://resources.frame.work/downloads/laptop-13/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Upgrade and repair",
+        "cards": [
+          {
+            "title": "Framework Marketplace",
+            "body": "Pick up new modules for upgrade, replacement, and customization.",
+            "links": [
+              {
+                "label": "Go to Marketplace",
+                "href": "/marketplace"
+              }
+            ],
+            "image": "/handbook/laptop13-1-0.avif"
+          },
+          {
+            "title": "Framework Outlet",
+            "body": "On a budget or just looking to save? Explore some of our refurbished and Factory Seconds options at discounted prices.",
+            "links": [
+              {
+                "label": "Go to Outlet",
+                "href": "/marketplace?outlet=true"
+              }
+            ],
+            "image": "/handbook/laptop13-1-1.avif"
+          },
+          {
+            "title": "Step-by-step guides",
+            "body": "Find a guide to replace or upgrade any part.",
+            "links": [
+              {
+                "label": "Step-by-step guides",
+                "href": "https://guides.frame.work/c/Framework_Laptop"
+              },
+              {
+                "label": "Replace your Display",
+                "href": "https://guides.frame.work/Guide/Display+Replacement+Guide/86?lang=en"
+              },
+              {
+                "label": "Swap your Battery",
+                "href": "https://guides.frame.work/Guide/Battery+Replacement+Guide/85?lang=en"
+              }
+            ],
+            "image": "/handbook/laptop13-1-2.avif"
+          }
+        ]
+      },
+      {
+        "title": "Customize",
+        "cards": [
+          {
+            "title": "Expansion Cards",
+            "body": "Learn how to insert, remove, and choose your ports to fit our compatibility guidelines.",
+            "links": [
+              {
+                "label": "Check your Expansion Card slot compatibility",
+                "href": "https://knowledgebase.frame.work/expansion-card-functionality-on-framework-laptop-13-amd-ryzen-7040-series-SkrVx7gAh"
+              },
+              {
+                "label": "Install your Expansion Cards",
+                "href": "https://guides.frame.work/Guide/Installing+Expansion+Cards/303"
+              }
+            ],
+            "image": "/handbook/laptop13-2-0.avif"
+          },
+          {
+            "title": "Bezels",
+            "body": "Transform and personalize your device with our customizable bezel options.",
+            "links": [
+              {
+                "label": "Order your Bezel",
+                "href": "/marketplace/customization"
+              },
+              {
+                "label": "Swap your Bezel",
+                "href": "https://guides.frame.work/Guide/Bezel+Replacement+Guide/82?lang=en"
+              }
+            ],
+            "image": "/handbook/laptop13-2-1.avif"
+          }
+        ]
+      },
+      {
+        "title": "Developer resources",
+        "cards": [
+          {
+            "title": "Hardware development",
+            "body": "Open source CAD and reference designs to get started on building custom modules.",
+            "links": [
+              {
+                "label": "Go to GitHub repository",
+                "href": "https://github.com/FrameworkComputer/Framework-Laptop-13"
+              }
+            ],
+            "image": "/handbook/laptop12-3-0.avif"
+          },
+          {
+            "title": "Developer community forum",
+            "body": "Share projects and ideas to create new modules and re-use Framework parts.",
+            "links": [
+              {
+                "label": "Go to Community",
+                "href": "https://community.frame.work/c/developer-program/85"
+              }
+            ],
+            "image": "/handbook/laptop12-3-1.avif"
+          },
+          {
+            "title": "Software development",
+            "body": "Open source embedded controller firmware and utilities to customize and extend on.",
+            "links": [
+              {
+                "label": "Go to GitHub repository",
+                "href": "https://github.com/FrameworkComputer/EmbeddedController"
+              }
+            ],
+            "image": "/handbook/laptop12-3-2.avif"
+          }
+        ]
+      },
+      {
+        "title": "Stay connected",
+        "cards": [
+          {
+            "title": "Our Blog",
+            "body": "Product updates and news about new launches and initiatives.",
+            "links": [
+              {
+                "label": "Go to blog",
+                "href": "/blog"
+              }
+            ],
+            "image": "/handbook/laptop12-4-0.avif"
+          },
+          {
+            "title": "Learn more about Framework",
+            "body": "Meet the team and learn about our mission to remake consumer electronics.",
+            "links": [
+              {
+                "label": "Learn more",
+                "href": "/about"
+              }
+            ],
+            "image": "/handbook/laptop12-4-1.avif"
+          },
+          {
+            "title": "See what others are saying",
+            "body": "Read some of our reviews and customer testimonials.",
+            "links": [
+              {
+                "label": "Go to reviews",
+                "href": "/blog/category/reviews"
+              }
+            ],
+            "image": "/handbook/laptop12-4-2.avif"
+          },
+          {
+            "title": "Sustainability",
+            "body": "Learn about our commitment to reducing environmental impact and our initiatives to redefine the industry.",
+            "links": [
+              {
+                "label": "Learn more",
+                "href": "/sustainability"
+              }
+            ],
+            "image": "/handbook/laptop12-4-3.avif"
+          }
+        ]
+      },
+      {
+        "title": "Need help?",
+        "cards": [
+          {
+            "title": "Knowledge Base",
+            "body": "A collection of frequently asked questions around Framework products.",
+            "links": [
+              {
+                "label": "Go to Knowledge Base",
+                "href": "https://knowledgebase.frame.work/"
+              }
+            ]
+          },
+          {
+            "title": "Community",
+            "body": "Online forum for questions, projects, support help, and more.",
+            "links": [
+              {
+                "label": "Go to Community",
+                "href": "https://community.frame.work/"
+              }
+            ]
+          },
+          {
+            "title": "Framework for Business",
+            "body": "Volume ordering and support for businesses.",
+            "links": [
+              {
+                "label": "Connect with the Business team",
+                "href": "/framework-for-business"
+              }
+            ]
+          },
+          {
+            "title": "Framework Laptop safety & compliance manual",
+            "body": "",
+            "links": [
+              {
+                "label": "Download",
+                "href": "https://downloads.frame.work/manuals/Framework-Online-User-Manual.pdf"
+              }
+            ]
+          },
+          {
+            "title": "Still have questions?",
+            "body": "We're here to help!",
+            "links": [
+              {
+                "label": "Submit support request",
+                "href": "/support"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "title": "Framework Laptop 13 (AMD Ryzen™ AI 300 Series) Compatibility",
+        "support": "Kernel support Minimum: 6.11 | Recommended: 6.15+ | Best Experience: Latest",
+        "groups": [
+          {
+            "title": "Officially supported",
+            "distros": [
+              {
+                "name": "Fedora 44",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Fedora+44+Workstation+Installation+on+the+Framework+Laptop+13/730?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/fedora-44-on-the-framework-laptop-13/86259"
+                  }
+                ],
+                "image": "/handbook/fedora-44-kde-plasma-oem.svg"
+              },
+              {
+                "name": "Fedora 45",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Fedora+45+Workstation+Installation+on+the+Framework+Laptop+13/867"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/fedora-45-on-the-framework-laptop-13/86261"
+                  }
+                ],
+                "image": "/handbook/fedora-44-kde-plasma-oem.svg"
+              },
+              {
+                "name": "Ubuntu 26.04 LTS",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Ubuntu+26.04+LTS+Installation+on+the+Framework+Laptop+13/744?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/ubuntu-26-04-on-the-framework-laptop-13/86263"
+                  }
+                ],
+                "image": "/handbook/ubuntu-26-10.svg"
+              },
+              {
+                "name": "Ubuntu 26.10",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Ubuntu+26.10+Installation+on+the+Framework+Laptop+13/871?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/ubuntu-26-10-on-the-framework-laptop-13/86265"
+                  }
+                ],
+                "image": "/handbook/ubuntu-26-10.svg"
+              }
+            ]
+          },
+          {
+            "title": "Compatible community supported",
+            "distros": [
+              {
+                "name": "Arch Linux",
+                "ratings": [
+                  "Requires setup",
+                  "Requires setup",
+                  "Some Risk",
+                  "Medium difficulty"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Arch+Linux+on+the+Framework+Laptop+13/398"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/arch-linux-on-the-framework-laptop-13-2026/86309"
+                  }
+                ],
+                "image": "/handbook/arch-linux.avif"
+              },
+              {
+                "name": "NixOS 26.05",
+                "ratings": [
+                  "Works out of the box",
+                  "Requires setup",
+                  "Stable",
+                  "Medium difficulty"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/NixOS+on+the+Framework+Laptop+13/400"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/framework-nixos-linux-users-self-help/31426"
+                  }
+                ],
+                "image": "/handbook/nixos-26-05.avif"
+              },
+              {
+                "name": "CachyOS",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/CachyOS+Installation+on+the+Framework+Laptop+13/820?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/cachyos-on-the-framework-laptop-13/86267"
+                  }
+                ],
+                "image": "/handbook/cachyos.svg"
+              },
+              {
+                "name": "Bazzite",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Bazzite+Installation+on+the+Framework+Laptop+13/405?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/bazzite-community-page-framework-laptop-13-amd-intel/51303"
+                  }
+                ],
+                "image": "/handbook/bazzite.svg"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Framework Laptop 13 (Intel® Core™ Ultra Series 1) Compatibility",
+        "support": "Kernel support Minimum: 6.8 | Recommended: 6.12+ | Best Experience: Latest",
+        "groups": [
+          {
+            "title": "Officially supported",
+            "distros": [
+              {
+                "name": "Fedora 44",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Fedora+44+Workstation+Installation+on+the+Framework+Laptop+13/730?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/fedora-44-on-the-framework-laptop-13/86259"
+                  }
+                ],
+                "image": "/handbook/fedora-44-kde-plasma-oem.svg"
+              },
+              {
+                "name": "Fedora 45",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Fedora+45+Workstation+Installation+on+the+Framework+Laptop+13/867"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/fedora-45-on-the-framework-laptop-13/86261"
+                  }
+                ],
+                "image": "/handbook/fedora-44-kde-plasma-oem.svg"
+              },
+              {
+                "name": "Ubuntu 26.04 LTS",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Ubuntu+26.04+LTS+Installation+on+the+Framework+Laptop+13/744?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/ubuntu-26-04-on-the-framework-laptop-13/86263"
+                  }
+                ],
+                "image": "/handbook/ubuntu-26-10.svg"
+              },
+              {
+                "name": "Ubuntu 26.10",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Ubuntu+26.10+Installation+on+the+Framework+Laptop+13/871?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/ubuntu-26-10-on-the-framework-laptop-13/86265"
+                  }
+                ],
+                "image": "/handbook/ubuntu-26-10.svg"
+              },
+              {
+                "name": "Ubuntu 24.04+",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Ubuntu+24.04+LTS+Installation+on+the+Framework+Laptop+13/331"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/ubuntu-24-04-on-the-framework-laptop-13/49668"
+                  }
+                ],
+                "image": "/handbook/ubuntu-26-10.svg"
+              }
+            ]
+          },
+          {
+            "title": "Compatible community supported",
+            "distros": [
+              {
+                "name": "Arch Linux",
+                "ratings": [
+                  "Requires setup",
+                  "Requires setup",
+                  "Some Risk",
+                  "Medium difficulty"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Arch+Linux+on+the+Framework+Laptop+13/398"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/arch-linux-on-the-framework-laptop-13-2026/86309"
+                  }
+                ],
+                "image": "/handbook/arch-linux.avif"
+              },
+              {
+                "name": "NixOS 26.05",
+                "ratings": [
+                  "Works out of the box",
+                  "Requires setup",
+                  "Stable",
+                  "Medium difficulty"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/NixOS+on+the+Framework+Laptop+13/400"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/framework-nixos-linux-users-self-help/31426"
+                  }
+                ],
+                "image": "/handbook/nixos-26-05.avif"
+              },
+              {
+                "name": "CachyOS",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/CachyOS+Installation+on+the+Framework+Laptop+13/820?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/cachyos-on-the-framework-laptop-13/86267"
+                  }
+                ],
+                "image": "/handbook/cachyos.svg"
+              },
+              {
+                "name": "Bazzite",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Bazzite+Installation+on+the+Framework+Laptop+13/405?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/bazzite-community-page-framework-laptop-13-amd-intel/51303"
+                  }
+                ],
+                "image": "/handbook/bazzite.svg"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Framework Laptop 13 (AMD Ryzen™ 7040 Series) Compatibility",
+        "support": "Kernel support Minimum: 6.6 | Recommended: 6.10+ | Best Experience: Latest",
+        "groups": [
+          {
+            "title": "Officially supported",
+            "distros": [
+              {
+                "name": "Fedora 44",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Fedora+44+Workstation+Installation+on+the+Framework+Laptop+13/730?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/fedora-44-on-the-framework-laptop-13/86259"
+                  }
+                ],
+                "image": "/handbook/fedora-44-kde-plasma-oem.svg"
+              },
+              {
+                "name": "Fedora 45",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Fedora+45+Workstation+Installation+on+the+Framework+Laptop+13/867"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/fedora-45-on-the-framework-laptop-13/86261"
+                  }
+                ],
+                "image": "/handbook/fedora-44-kde-plasma-oem.svg"
+              },
+              {
+                "name": "Ubuntu 26.04 LTS",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Ubuntu+26.04+LTS+Installation+on+the+Framework+Laptop+13/744?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/ubuntu-26-04-on-the-framework-laptop-13/86263"
+                  }
+                ],
+                "image": "/handbook/ubuntu-26-10.svg"
+              },
+              {
+                "name": "Ubuntu 26.10",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Ubuntu+26.10+Installation+on+the+Framework+Laptop+13/871?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/ubuntu-26-10-on-the-framework-laptop-13/86265"
+                  }
+                ],
+                "image": "/handbook/ubuntu-26-10.svg"
+              },
+              {
+                "name": "Ubuntu 24.04+",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Ubuntu+24.04+LTS+Installation+on+the+Framework+Laptop+13/331"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/ubuntu-24-04-on-the-framework-laptop-13/49668"
+                  }
+                ],
+                "image": "/handbook/ubuntu-26-10.svg"
+              },
+              {
+                "name": "Ubuntu 22.04 LTS",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Ubuntu+22.04+LTS+Installation+on+the+Framework+Laptop+13/109"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/ubuntu-22-04-on-the-framework-laptop/14238"
+                  }
+                ],
+                "image": "/handbook/ubuntu-26-10.svg"
+              }
+            ]
+          },
+          {
+            "title": "Compatible community supported",
+            "distros": [
+              {
+                "name": "Arch Linux",
+                "ratings": [
+                  "Requires setup",
+                  "Requires setup",
+                  "Some Risk",
+                  "Medium difficulty"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Arch+Linux+on+the+Framework+Laptop+13/398"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/arch-linux-on-the-framework-laptop-13-2026/86309"
+                  }
+                ],
+                "image": "/handbook/arch-linux.avif"
+              },
+              {
+                "name": "NixOS 26.05",
+                "ratings": [
+                  "Works out of the box",
+                  "Requires setup",
+                  "Stable",
+                  "Medium difficulty"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/NixOS+on+the+Framework+Laptop+13/400"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/framework-nixos-linux-users-self-help/31426"
+                  }
+                ],
+                "image": "/handbook/nixos-26-05.avif"
+              },
+              {
+                "name": "CachyOS",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/CachyOS+Installation+on+the+Framework+Laptop+13/820?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/cachyos-on-the-framework-laptop-13/86267"
+                  }
+                ],
+                "image": "/handbook/cachyos.svg"
+              },
+              {
+                "name": "Bazzite",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Bazzite+Installation+on+the+Framework+Laptop+13/405?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/bazzite-community-page-framework-laptop-13-amd-intel/51303"
+                  }
+                ],
+                "image": "/handbook/bazzite.svg"
+              },
+              {
+                "name": "Linux Mint",
+                "ratings": [
+                  "Works out of the box",
+                  "Not officially supported",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Linux+Mint+Installation+on+the+Framework+Laptop+13/159"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/linux-mint-on-the-framework-laptop-13/25378"
+                  }
+                ],
+                "image": "/handbook/linux-mint.svg"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Framework Laptop 13 (13th Gen Intel® Core™) Compatibility",
+        "support": "",
+        "groups": [
+          {
+            "title": "Officially supported",
+            "distros": [
+              {
+                "name": "Fedora 44",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Fedora+44+Workstation+Installation+on+the+Framework+Laptop+13/730?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/fedora-44-on-the-framework-laptop-13/86259"
+                  }
+                ],
+                "image": "/handbook/fedora-44-kde-plasma-oem.svg"
+              },
+              {
+                "name": "Fedora 45",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Fedora+45+Workstation+Installation+on+the+Framework+Laptop+13/867"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/fedora-45-on-the-framework-laptop-13/86261"
+                  }
+                ],
+                "image": "/handbook/fedora-44-kde-plasma-oem.svg"
+              },
+              {
+                "name": "Ubuntu 26.04 LTS",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Ubuntu+26.04+LTS+Installation+on+the+Framework+Laptop+13/744?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/ubuntu-26-04-on-the-framework-laptop-13/86263"
+                  }
+                ],
+                "image": "/handbook/ubuntu-26-10.svg"
+              },
+              {
+                "name": "Ubuntu 26.10",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Ubuntu+26.10+Installation+on+the+Framework+Laptop+13/871?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/ubuntu-26-10-on-the-framework-laptop-13/86265"
+                  }
+                ],
+                "image": "/handbook/ubuntu-26-10.svg"
+              },
+              {
+                "name": "Ubuntu 24.04+",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Ubuntu+24.04+LTS+Installation+on+the+Framework+Laptop+13/331"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/ubuntu-24-04-on-the-framework-laptop-13/49668"
+                  }
+                ],
+                "image": "/handbook/ubuntu-26-10.svg"
+              }
+            ]
+          },
+          {
+            "title": "Compatible community supported",
+            "distros": [
+              {
+                "name": "Arch Linux",
+                "ratings": [
+                  "Requires setup",
+                  "Requires setup",
+                  "Some Risk",
+                  "Medium difficulty"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Arch+Linux+on+the+Framework+Laptop+13/398"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/arch-linux-on-the-framework-laptop-13-2026/86309"
+                  }
+                ],
+                "image": "/handbook/arch-linux.avif"
+              },
+              {
+                "name": "NixOS 26.05",
+                "ratings": [
+                  "Works out of the box",
+                  "Requires setup",
+                  "Stable",
+                  "Medium difficulty"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/NixOS+on+the+Framework+Laptop+13/400"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/framework-nixos-linux-users-self-help/31426"
+                  }
+                ],
+                "image": "/handbook/nixos-26-05.avif"
+              },
+              {
+                "name": "CachyOS",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/CachyOS+Installation+on+the+Framework+Laptop+13/820?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/cachyos-on-the-framework-laptop-13/86267"
+                  }
+                ],
+                "image": "/handbook/cachyos.svg"
+              },
+              {
+                "name": "Bazzite",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Bazzite+Installation+on+the+Framework+Laptop+13/405?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/bazzite-community-page-framework-laptop-13-amd-intel/51303"
+                  }
+                ],
+                "image": "/handbook/bazzite.svg"
+              },
+              {
+                "name": "Linux Mint",
+                "ratings": [
+                  "Works out of the box",
+                  "Not officially supported",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Linux+Mint+Installation+on+the+Framework+Laptop+13/159"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/linux-mint-on-the-framework-laptop-13/25378"
+                  }
+                ],
+                "image": "/handbook/linux-mint.svg"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Framework Laptop 13 (12th Gen Intel® Core™) Compatibility",
+        "support": "",
+        "groups": [
+          {
+            "title": "Officially supported",
+            "distros": [
+              {
+                "name": "Fedora 44",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Fedora+44+Workstation+Installation+on+the+Framework+Laptop+13/730?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/fedora-44-on-the-framework-laptop-13/86259"
+                  }
+                ],
+                "image": "/handbook/fedora-44-kde-plasma-oem.svg"
+              },
+              {
+                "name": "Fedora 45",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Fedora+45+Workstation+Installation+on+the+Framework+Laptop+13/867"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/fedora-45-on-the-framework-laptop-13/86261"
+                  }
+                ],
+                "image": "/handbook/fedora-44-kde-plasma-oem.svg"
+              },
+              {
+                "name": "Ubuntu 26.04 LTS",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Ubuntu+26.04+LTS+Installation+on+the+Framework+Laptop+13/744?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/ubuntu-26-04-on-the-framework-laptop-13/86263"
+                  }
+                ],
+                "image": "/handbook/ubuntu-26-10.svg"
+              },
+              {
+                "name": "Ubuntu 26.10",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Ubuntu+26.10+Installation+on+the+Framework+Laptop+13/871?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/ubuntu-26-10-on-the-framework-laptop-13/86265"
+                  }
+                ],
+                "image": "/handbook/ubuntu-26-10.svg"
+              },
+              {
+                "name": "Ubuntu 24.04+",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Ubuntu+24.04+LTS+Installation+on+the+Framework+Laptop+13/331"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/ubuntu-24-04-on-the-framework-laptop-13/49668"
+                  }
+                ],
+                "image": "/handbook/ubuntu-26-10.svg"
+              }
+            ]
+          },
+          {
+            "title": "Compatible community supported",
+            "distros": [
+              {
+                "name": "Linux Mint",
+                "ratings": [
+                  "Works out of the box",
+                  "Not officially supported",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Linux+Mint+Installation+on+the+Framework+Laptop+13/159"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/linux-mint-on-the-framework-laptop-13/25378"
+                  }
+                ],
+                "image": "/handbook/linux-mint.svg"
+              },
+              {
+                "name": "Arch Linux",
+                "ratings": [
+                  "Requires setup",
+                  "Requires setup",
+                  "Some Risk",
+                  "Medium difficulty"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Arch+Linux+on+the+Framework+Laptop+13/398"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/arch-linux-on-the-framework-laptop-13-2026/86309"
+                  }
+                ],
+                "image": "/handbook/arch-linux.avif"
+              },
+              {
+                "name": "NixOS 26.05",
+                "ratings": [
+                  "Works out of the box",
+                  "Requires setup",
+                  "Stable",
+                  "Medium difficulty"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/NixOS+on+the+Framework+Laptop+13/400"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/framework-nixos-linux-users-self-help/31426"
+                  }
+                ],
+                "image": "/handbook/nixos-26-05.avif"
+              },
+              {
+                "name": "CachyOS",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/CachyOS+Installation+on+the+Framework+Laptop+13/820?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/cachyos-on-the-framework-laptop-13/86267"
+                  }
+                ],
+                "image": "/handbook/cachyos.svg"
+              },
+              {
+                "name": "Bazzite",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Bazzite+Installation+on+the+Framework+Laptop+13/405?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/bazzite-community-page-framework-laptop-13-amd-intel/51303"
+                  }
+                ],
+                "image": "/handbook/bazzite.svg"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Framework Laptop 13 (11th Gen Intel® Core™) Compatibility",
+        "support": "",
+        "groups": [
+          {
+            "title": "Officially supported",
+            "distros": [
+              {
+                "name": "Fedora 44",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Fedora+44+Workstation+Installation+on+the+Framework+Laptop+13/730?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/fedora-44-on-the-framework-laptop-13/86259"
+                  }
+                ],
+                "image": "/handbook/fedora-44-kde-plasma-oem.svg"
+              },
+              {
+                "name": "Fedora 45",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Fedora+45+Workstation+Installation+on+the+Framework+Laptop+13/867"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/fedora-45-on-the-framework-laptop-13/86261"
+                  }
+                ],
+                "image": "/handbook/fedora-44-kde-plasma-oem.svg"
+              },
+              {
+                "name": "Ubuntu 26.04 LTS",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Ubuntu+26.04+LTS+Installation+on+the+Framework+Laptop+13/744?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/ubuntu-26-04-on-the-framework-laptop-13/86263"
+                  }
+                ],
+                "image": "/handbook/ubuntu-26-10.svg"
+              },
+              {
+                "name": "Ubuntu 26.10",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Ubuntu+26.10+Installation+on+the+Framework+Laptop+13/871?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/ubuntu-26-10-on-the-framework-laptop-13/86265"
+                  }
+                ],
+                "image": "/handbook/ubuntu-26-10.svg"
+              },
+              {
+                "name": "Ubuntu 24.04+",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Ubuntu+24.04+LTS+Installation+on+the+Framework+Laptop+13/331"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/ubuntu-24-04-on-the-framework-laptop-13/49668"
+                  }
+                ],
+                "image": "/handbook/ubuntu-26-10.svg"
+              }
+            ]
+          },
+          {
+            "title": "Compatible community supported",
+            "distros": [
+              {
+                "name": "Linux Mint",
+                "ratings": [
+                  "Works out of the box",
+                  "Not officially supported",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Linux+Mint+Installation+on+the+Framework+Laptop+13/159"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/linux-mint-on-the-framework-laptop-13/25378"
+                  }
+                ],
+                "image": "/handbook/linux-mint.svg"
+              },
+              {
+                "name": "Arch Linux",
+                "ratings": [
+                  "Requires setup",
+                  "Requires setup",
+                  "Some Risk",
+                  "Medium difficulty"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Arch+Linux+on+the+Framework+Laptop+13/398"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/arch-linux-on-the-framework-laptop-13-2026/86309"
+                  }
+                ],
+                "image": "/handbook/arch-linux.avif"
+              },
+              {
+                "name": "NixOS 26.05",
+                "ratings": [
+                  "Works out of the box",
+                  "Requires setup",
+                  "Stable",
+                  "Medium difficulty"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/NixOS+on+the+Framework+Laptop+13/400"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/framework-nixos-linux-users-self-help/31426"
+                  }
+                ],
+                "image": "/handbook/nixos-26-05.avif"
+              },
+              {
+                "name": "CachyOS",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/CachyOS+Installation+on+the+Framework+Laptop+13/820?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/cachyos-on-the-framework-laptop-13/86267"
+                  }
+                ],
+                "image": "/handbook/cachyos.svg"
+              },
+              {
+                "name": "Bazzite",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Bazzite+Installation+on+the+Framework+Laptop+13/405?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/bazzite-community-page-framework-laptop-13-amd-intel/51303"
+                  }
+                ],
+                "image": "/handbook/bazzite.svg"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "laptop13pro",
+    "guides": [
+      {
+        "title": "Getting started with your Framework Laptop 13 Pro",
+        "cards": [
+          {
+            "title": "Setting up your pre-built",
+            "body": "Set up your laptop in 2-5 minutes with Windows or Ubuntu pre-installed.",
+            "links": [
+              {
+                "label": "Go to guide",
+                "href": "https://fr.mw/link/13Pro_PreBuilt_Quick_Start"
+              }
+            ],
+            "image": "/models/laptop13pro/guides.avif"
+          },
+          {
+            "title": "Software updates",
+            "body": "Download the driver bundle and firmware updates.",
+            "links": [
+              {
+                "label": "Go to the downloads page",
+                "href": "https://resources.frame.work/downloads/laptop-13-pro/"
+              }
+            ]
+          },
+          {
+            "title": "Framework Laptop safety & compliance manual",
+            "body": "",
+            "links": [
+              {
+                "label": "Download",
+                "href": "https://downloads.frame.work/manuals/Framework-Online-User-Manual-Laptop-13-Pro.pdf"
+              }
+            ]
+          },
+          {
+            "title": "Setting up your DIY Edition",
+            "body": "Build your laptop in 10-20 minutes and choose your OS to install.",
+            "links": [
+              {
+                "label": "Go to guide",
+                "href": "https://fr.mw/link/13Pro_DIY_Quick_Start"
+              }
+            ],
+            "image": "/models/tabs/diy.avif"
+          },
+          {
+            "title": "Installing Windows and Linux",
+            "body": "Choose which OS to install on your DIY Edition laptop.",
+            "links": [
+              {
+                "label": "Installing Windows for Intel-based systems",
+                "href": "https://fr.mw/link/13Pro_Windows11_Intel"
+              },
+              {
+                "label": "Installing Windows for AMD-based systems",
+                "href": "https://fr.mw/link/13Pro_Windows11_AMD"
+              },
+              {
+                "label": "Installing Linux",
+                "href": "/laptop13pro?tab=linux"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Upgrade and repair",
+        "cards": [
+          {
+            "title": "Framework Marketplace",
+            "body": "Pick up new modules for upgrade, replacement, and customization.",
+            "links": [
+              {
+                "label": "Go to Marketplace",
+                "href": "/marketplace"
+              }
+            ],
+            "image": "/handbook/laptop13pro-3-0.avif"
+          },
+          {
+            "title": "Framework Outlet",
+            "body": "On a budget or just looking to save? Explore some of our refurbished options at discounted prices.",
+            "links": [
+              {
+                "label": "Go to Outlet",
+                "href": "/marketplace?outlet=true"
+              }
+            ],
+            "image": "/handbook/laptop13pro-3-1.avif"
+          },
+          {
+            "title": "Step-by-step guides",
+            "body": "Find a guide to replace or upgrade any part.\nUpgrade your chassis Coming soon",
+            "links": [
+              {
+                "label": "Step-by-step guides",
+                "href": "https://guides.frame.work/c/Framework_Laptop"
+              },
+              {
+                "label": "Replace your display",
+                "href": "https://guides.frame.work/Guide/Display+Replacement+Guide/86?lang=en"
+              },
+              {
+                "label": "Switch to Haptic Touchpad",
+                "href": "https://guides.frame.work/Guide/Input+Cover+Replacement+for+Framework+Laptop+13+Pro/757?lang=en"
+              },
+              {
+                "label": "Swap your bottom chassis",
+                "href": "https://guides.frame.work/Guide/Upgrade+using+Bottom+Cover+Upgrade+Kit/774?lang=en"
+              }
+            ],
+            "image": "/handbook/laptop13pro-3-2.avif"
+          }
+        ]
+      },
+      {
+        "title": "Customize",
+        "cards": [
+          {
+            "title": "Expansion Cards",
+            "body": "Learn how to insert, remove, and choose your ports to fit our compatibility guidelines.",
+            "links": [
+              {
+                "label": "Check your Expansion Card slot compatibility",
+                "href": "https://fr.mw/link/ECF"
+              },
+              {
+                "label": "Install your Expansion Cards",
+                "href": "https://guides.frame.work/Guide/Installing+Expansion+Cards/303"
+              }
+            ],
+            "image": "/handbook/laptop13pro-4-0.avif"
+          },
+          {
+            "title": "Bezels",
+            "body": "Transform and personalize your device with our customizable bezel options.",
+            "links": [
+              {
+                "label": "Order your Bezel",
+                "href": "/marketplace/customization"
+              },
+              {
+                "label": "Swap your Bezel",
+                "href": "https://guides.frame.work/Guide/Bezel+Replacement+Guide/82?lang=en"
+              }
+            ],
+            "image": "/handbook/laptop13pro-4-1.avif"
+          }
+        ]
+      },
+      {
+        "title": "Developer resources",
+        "cards": [
+          {
+            "title": "Hardware development",
+            "body": "Open source CAD and reference designs to get started on building custom modules.",
+            "links": [
+              {
+                "label": "Go to GitHub repository",
+                "href": "https://github.com/FrameworkComputer/Framework-Laptop-13"
+              }
+            ],
+            "image": "/handbook/laptop12-3-0.avif"
+          },
+          {
+            "title": "Developer community forum",
+            "body": "Share projects and ideas to create new modules and re-use Framework parts.",
+            "links": [
+              {
+                "label": "Go to Community",
+                "href": "https://community.frame.work/c/developer-program/85"
+              }
+            ],
+            "image": "/handbook/laptop12-3-1.avif"
+          },
+          {
+            "title": "Software development",
+            "body": "Open source embedded controller firmware and utilities to customize and extend on.",
+            "links": [
+              {
+                "label": "Go to GitHub repository",
+                "href": "https://github.com/FrameworkComputer/EmbeddedController"
+              }
+            ],
+            "image": "/handbook/laptop12-3-2.avif"
+          }
+        ]
+      },
+      {
+        "title": "Stay connected",
+        "cards": [
+          {
+            "title": "Our Blog",
+            "body": "Product updates and news about new launches and initiatives.",
+            "links": [
+              {
+                "label": "Go to blog",
+                "href": "/blog"
+              }
+            ],
+            "image": "/handbook/laptop12-4-0.avif"
+          },
+          {
+            "title": "Learn more about Framework",
+            "body": "Meet the team and learn about our mission to remake consumer electronics.",
+            "links": [
+              {
+                "label": "Learn more",
+                "href": "/about"
+              }
+            ],
+            "image": "/handbook/laptop12-4-1.avif"
+          },
+          {
+            "title": "See what others are saying",
+            "body": "Read some of our reviews and customer testimonials.",
+            "links": [
+              {
+                "label": "Go to reviews",
+                "href": "/blog/category/reviews"
+              }
+            ],
+            "image": "/handbook/laptop12-4-2.avif"
+          },
+          {
+            "title": "Sustainability",
+            "body": "Learn about our commitment to reducing environmental impact and our initiatives to redefine the industry.",
+            "links": [
+              {
+                "label": "Learn more",
+                "href": "/sustainability"
+              }
+            ],
+            "image": "/handbook/laptop12-4-3.avif"
+          }
+        ]
+      },
+      {
+        "title": "Need help?",
+        "cards": [
+          {
+            "title": "Knowledge Base",
+            "body": "A collection of frequently asked questions around Framework products.",
+            "links": [
+              {
+                "label": "Go to Knowledge Base",
+                "href": "https://knowledgebase.frame.work/"
+              }
+            ]
+          },
+          {
+            "title": "Community",
+            "body": "Online forum for questions, projects, support help, and more.",
+            "links": [
+              {
+                "label": "Go to Community",
+                "href": "https://community.frame.work/"
+              }
+            ]
+          },
+          {
+            "title": "Still have questions?",
+            "body": "We're here to help!",
+            "links": [
+              {
+                "label": "Submit support request",
+                "href": "/support"
+              }
+            ]
+          },
+          {
+            "title": "Framework for Business",
+            "body": "Volume ordering and support for businesses or schools.",
+            "links": [
+              {
+                "label": "Connect with the Business team",
+                "href": "/framework-for-business"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "title": "Framework Laptop 13 Pro (Intel® Core™ Ultra Series 3) Compatibility",
+        "support": "Kernel support Minimum: 6.19 | Recommended: 7.0+ | Best Experience: Latest",
+        "groups": [
+          {
+            "title": "Officially supported",
+            "distros": [
+              {
+                "name": "Fedora 44",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Fedora+44+Installation+on+the+Framework+Laptop+13+Pro/740?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/fedora-44-on-the-framework-laptop-13-pro/83106"
+                  }
+                ],
+                "image": "/handbook/fedora-44-kde-plasma-oem.svg"
+              },
+              {
+                "name": "Ubuntu 26.04",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Ubuntu+26.04+LTS+Installation+on+the+Framework+Laptop+13+Pro/779?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/ubuntu-26-04-on-the-framework-laptop-13-pro/83107"
+                  }
+                ],
+                "image": "/handbook/ubuntu-26-10.svg"
+              },
+              {
+                "name": "Ubuntu 24.04 LTS (Pre-installed OEM Edition on Pre-Built)",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Ubuntu+24.04+LTS+Installation+on+the+Pre-Built+Framework+Laptop+13+Pro/738?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/ubuntu-24-04-on-the-framework-laptop-13-pro/86269"
+                  }
+                ],
+                "image": "/handbook/ubuntu-26-10.svg"
+              }
+            ]
+          },
+          {
+            "title": "Compatible community supported",
+            "distros": [
+              {
+                "name": "CachyOS",
+                "ratings": [
+                  "Works out of the box",
+                  "Requires setup",
+                  "Some Risk",
+                  "Medium difficulty"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/CachyOS+Installation+on+the+Framework+Laptop+13+Pro/741?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/cachyos-on-the-framework-laptop-13-pro/83108"
+                  }
+                ],
+                "image": "/handbook/cachyos.svg"
+              },
+              {
+                "name": "Bazzite",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Bazzite+Installation+on+the+Framework+Laptop+13+Pro/778?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/bazzite-on-the-framework-laptop-13-pro/83109"
+                  }
+                ],
+                "image": "/handbook/bazzite.svg"
+              },
+              {
+                "name": "Arch Linux",
+                "ratings": [
+                  "Requires setup",
+                  "Requires setup",
+                  "Some Risk",
+                  "Medium difficulty"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Arch+Linux+on+the+Framework+Laptop+13+Pro/782?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/arch-linux-on-the-framework-laptop-13-pro/83110"
+                  }
+                ],
+                "image": "/handbook/arch-linux.avif"
+              },
+              {
+                "name": "NixOS 26.05",
+                "ratings": [
+                  "Works out of the box",
+                  "Requires setup",
+                  "Stable",
+                  "Medium difficulty"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/NixOS+on+the+Framework+Laptop+13+Pro/780?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/nixos-on-the-framework-laptop-13-pro/83111"
+                  }
+                ],
+                "image": "/handbook/nixos-26-05.avif"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Framework Laptop 13 Pro (AMD Ryzen™ AI 300 Series) Compatibility",
+        "support": "Kernel support Minimum: 6.19 | Recommended: 7.0+ | Best Experience: Latest",
+        "groups": [
+          {
+            "title": "Officially supported",
+            "distros": [
+              {
+                "name": "Fedora 44",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Fedora+44+Installation+on+the+Framework+Laptop+13/730?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/fedora-44-on-the-framework-laptop-13-pro/83106"
+                  }
+                ],
+                "image": "/handbook/fedora-44-kde-plasma-oem.svg"
+              },
+              {
+                "name": "Ubuntu 26.04",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Ubuntu+26.04+LTS+Installation+on+the+Framework+Laptop+13/744?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/ubuntu-26-04-on-the-framework-laptop-13-pro/83107"
+                  }
+                ],
+                "image": "/handbook/ubuntu-26-10.svg"
+              }
+            ]
+          },
+          {
+            "title": "Compatible community supported",
+            "distros": [
+              {
+                "name": "CachyOS",
+                "ratings": [
+                  "Works out of the box",
+                  "Requires setup",
+                  "Some Risk",
+                  "Medium difficulty"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/CachyOS+Installation+on+the+Framework+Laptop+13+Pro/741?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/cachyos-on-the-framework-laptop-13-pro/83108"
+                  }
+                ],
+                "image": "/handbook/cachyos.svg"
+              },
+              {
+                "name": "Bazzite",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Bazzite+Installation+on+the+Framework+Laptop+13/405?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/bazzite-on-the-framework-laptop-13-pro/83109"
+                  }
+                ],
+                "image": "/handbook/bazzite.svg"
+              },
+              {
+                "name": "Arch Linux",
+                "ratings": [
+                  "Requires setup",
+                  "Requires setup",
+                  "Some Risk",
+                  "Medium difficulty"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Arch+Linux+on+the+Framework+Laptop+13/398?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/arch-linux-on-the-framework-laptop-13-pro/83110"
+                  }
+                ],
+                "image": "/handbook/arch-linux.avif"
+              },
+              {
+                "name": "NixOS 26.05",
+                "ratings": [
+                  "Works out of the box",
+                  "Requires setup",
+                  "Stable",
+                  "Medium difficulty"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/NixOS+on+the+Framework+Laptop+13/400?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/nixos-on-the-framework-laptop-13-pro/83111"
+                  }
+                ],
+                "image": "/handbook/nixos-26-05.avif"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "laptop16",
+    "guides": [
+      {
+        "title": "Using your Framework Laptop 16",
+        "cards": [
+          {
+            "title": "Setting up your DIY Edition",
+            "body": "Build your laptop in 10-20 minutes.",
+            "links": [
+              {
+                "label": "Framework Laptop 16DIY Edition (AMD Ryzen™ AI 300 Series)",
+                "href": "https://guides.frame.work/Guide/Framework+Laptop+16+DIY+Edition+Quick+Start+Guide/270?lang=en"
+              },
+              {
+                "label": "Framework Laptop 16DIY Edition (AMD Ryzen™ 7040 Series)",
+                "href": "https://guides.frame.work/Guide/Framework+Laptop+16+DIY+Edition+Quick+Start+Guide/270"
+              }
+            ],
+            "image": "/models/laptop16/guides.avif"
+          },
+          {
+            "title": "Setting up your pre-built",
+            "body": "Set up your laptop in 5-10 minutes with Windows pre-installed.",
+            "links": [
+              {
+                "label": "Go to guide",
+                "href": "https://guides.frame.work/Guide/Framework+Laptop+16+Pre-Built+Quick+Start+Guide/268?lang=en"
+              }
+            ],
+            "image": "/handbook/laptop16-0-1.avif"
+          },
+          {
+            "title": "Installing Windows and Linux",
+            "body": "Choose which OS to install on your DIY Edition laptop.",
+            "links": [
+              {
+                "label": "Installing Windows",
+                "href": "https://guides.frame.work/Guide/Windows+11+Installation+on+the+Framework+Laptop+16+DIY+Edition/305"
+              },
+              {
+                "label": "Installing Linux",
+                "href": "/laptop16?tab=linux"
+              }
+            ],
+            "image": "/handbook/laptop16-0-2.avif"
+          },
+          {
+            "title": "Downloads",
+            "body": "Download the driver bundle and firmware updates.",
+            "links": [
+              {
+                "label": "Go to the downloads page",
+                "href": "https://resources.frame.work/downloads/laptop-16/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Install your modules",
+        "cards": [
+          {
+            "title": "Input Modules",
+            "body": "Configure hot-swappable Input Modules like a Keyboard, Numpad, Macropad, or Spacers.",
+            "links": [
+              {
+                "label": "Possible Input Module combinations",
+                "href": "https://knowledgebase.frame.work/en_us/possible-input-module-combinations-on-framework-laptop-16-rJZi7BcwT"
+              },
+              {
+                "label": "Input Module installation guide",
+                "href": "https://guides.frame.work/Guide/How+to+remove+and+install+Input+Modules/311?lang=en"
+              }
+            ],
+            "image": "/handbook/laptop16-1-0.avif"
+          },
+          {
+            "title": "Expansion Cards",
+            "body": "Learn how to insert, remove, and choose your ports to fit our compatibility guidelines.",
+            "links": [
+              {
+                "label": "Check your Expansion Card slot compatibility",
+                "href": "https://knowledgebase.frame.work/en_us/expansion-card-slot-functionality-on-framework-laptop-16-rkUjGm7cn"
+              },
+              {
+                "label": "Expansion Card installation guide",
+                "href": "https://guides.frame.work/Guide/Installing+Expansion+Cards/303"
+              }
+            ],
+            "image": "/handbook/laptop16-1-1.avif"
+          },
+          {
+            "title": "Expansion Bay Modules",
+            "body": "Expansion Bay Modules can drastically expand your laptop’s functionality and performance. The Graphics Module and Expansion Bay Shell can be swapped in minutes.",
+            "links": [
+              {
+                "label": "Expansion Bay Shell installation guide",
+                "href": "https://guides.frame.work/Guide/Install+Expansion+Bay+Shell/272"
+              },
+              {
+                "label": "Graphics Module installation guide",
+                "href": "https://guides.frame.work/Guide/Install+Graphics+Module/271"
+              },
+              {
+                "label": "Performance tuning",
+                "href": "https://knowledgebase.frame.work/en_us/tuning-the-performance-of-your-framework-laptop-16-S1rnFS9Da"
+              }
+            ],
+            "image": "/handbook/laptop16-1-2.avif"
+          }
+        ]
+      },
+      {
+        "title": "Customize your laptop",
+        "cards": [
+          {
+            "title": "Keyboard, Numpad, and RGB Macropad",
+            "body": "Use the default key map or customize your keys with up to four layers.",
+            "links": [
+              {
+                "label": "Hotkeys on the Framework Laptop 16 Keyboard",
+                "href": "https://knowledgebase.frame.work/hotkeys-on-the-framework-laptop-16-keyboard-rkYIwFQPp"
+              },
+              {
+                "label": "Default keymap for the RGB Macropad",
+                "href": "https://knowledgebase.frame.work/default-keymap-for-the-rgb-macropad-rkBIgqmva"
+              },
+              {
+                "label": "Default keymap for the Numpad",
+                "href": "https://knowledgebase.frame.work/en_us/default-keymap-for-the-numpad-rJZv44owa"
+              },
+              {
+                "label": "Customize keymap and RGB lighting",
+                "href": "https://keyboard.frame.work"
+              }
+            ],
+            "image": "/handbook/laptop16-2-0.avif"
+          },
+          {
+            "title": "LED Matrix",
+            "body": "Draw your own LED design with the online drawing tool (beta) or unlock more functionality with the downloadable config app (beta).",
+            "links": [
+              {
+                "label": "Online drawing tool (beta)",
+                "href": "https://ledmatrix.frame.work/"
+              },
+              {
+                "label": "Configuration app for Windows (beta)",
+                "href": "https://github.com/FrameworkComputer/inputmodule-rs/releases/latest/download/ledmatrix_gui_windows.exe"
+              },
+              {
+                "label": "Configuration app for Linux (beta)",
+                "href": "https://github.com/FrameworkComputer/inputmodule-rs/releases/latest/download/inputmodule-control_cli_linux"
+              }
+            ],
+            "image": "/handbook/laptop16-2-1.avif"
+          }
+        ]
+      },
+      {
+        "title": "Upgrade and repair",
+        "cards": [
+          {
+            "title": "Framework Marketplace",
+            "body": "Pick up new modules for upgrade, replacement, and customization.",
+            "links": [
+              {
+                "label": "Order a Graphics Module",
+                "href": "/products/laptop16-graphics-module-nvidia-geforce-rtx-5070"
+              },
+              {
+                "label": "Upgrade your Power Adapter",
+                "href": "/products/power-adapter-240w"
+              }
+            ],
+            "image": "/models/laptop16/specs.avif"
+          },
+          {
+            "title": "Framework Outlet",
+            "body": "On a budget or just looking to save? Explore some of our refurbished and factory seconds options at discounted prices.",
+            "links": [
+              {
+                "label": "Go to Outlet",
+                "href": "/marketplace?outlet=true"
+              }
+            ],
+            "image": "/handbook/laptop16-3-1.avif"
+          },
+          {
+            "title": "Step-by-step guides",
+            "body": "Find a guide to repair or replace any part.",
+            "links": [
+              {
+                "label": "Step-by-step guides",
+                "href": "https://guides.frame.work/c/Framework_Laptop_16"
+              },
+              {
+                "label": "Replace your Display",
+                "href": "https://guides.frame.work/Guide/Display/284"
+              },
+              {
+                "label": "Swap your Graphics Module",
+                "href": "https://guides.frame.work/Guide/Install+Graphics+Module+(dGPU)/271#:~:text=With%20the%20Framework%20Laptop%2016%20closed%2C%20line%20up%20the%20Graphics,place%2C%20do%20not%20force%20it."
+              },
+              {
+                "label": "Install your Dual M.2 Adapter",
+                "href": "https://guides.frame.work/Guide/Install+Dual+M.2+Adapter/333"
+              },
+              {
+                "label": "Switch your Mainboard",
+                "href": "https://guides.frame.work/Guide/Mainboard/283?lang=en"
+              }
+            ],
+            "image": "/models/laptop16/feature.avif"
+          }
+        ]
+      },
+      {
+        "title": "Developer resources",
+        "cards": [
+          {
+            "title": "Hardware development",
+            "body": "Open source CAD and reference designs to get started on building custom modules.",
+            "links": [
+              {
+                "label": "Expansion Cards",
+                "href": "https://github.com/FrameworkComputer/ExpansionCards"
+              },
+              {
+                "label": "Input Modules",
+                "href": "https://github.com/FrameworkComputer/InputModules"
+              },
+              {
+                "label": "Expansion Bay Modules",
+                "href": "https://github.com/FrameworkComputer/ExpansionBay"
+              }
+            ],
+            "image": "/handbook/laptop16-4-0.avif"
+          },
+          {
+            "title": "Developer community forum",
+            "body": "Share projects and ideas to create new modules and re-use Framework parts.",
+            "links": [
+              {
+                "label": "Go to forum",
+                "href": "https://community.frame.work/c/developer-program/85"
+              }
+            ],
+            "image": "/handbook/laptop16-4-1.avif"
+          },
+          {
+            "title": "Software development",
+            "body": "Open source firmware and utilities to customize the functionality of your modules.",
+            "links": [
+              {
+                "label": "LED Matrix",
+                "href": "https://github.com/FrameworkComputer/inputmodule-rs"
+              },
+              {
+                "label": "Keyboard and RGB Macropad",
+                "href": "https://github.com/FrameworkComputer/qmk_firmware"
+              },
+              {
+                "label": "Embedded controller",
+                "href": "https://github.com/FrameworkComputer/EmbeddedController"
+              }
+            ],
+            "image": "/handbook/laptop16-4-2.avif"
+          }
+        ]
+      },
+      {
+        "title": "Need help?",
+        "cards": [
+          {
+            "title": "Knowledge Base",
+            "body": "A collection of frequently asked questions around Framework products.",
+            "links": [
+              {
+                "label": "Go to Knowledge Base",
+                "href": "https://knowledgebase.frame.work/categories/framework-laptop-16-ryxzcVsOn"
+              }
+            ]
+          },
+          {
+            "title": "Community",
+            "body": "Online forum for questions, projects, support help, and more.",
+            "links": [
+              {
+                "label": "Go to forum",
+                "href": "https://community.frame.work"
+              }
+            ]
+          },
+          {
+            "title": "Framework for Business",
+            "body": "Volume ordering for businesses or schools.",
+            "links": [
+              {
+                "label": "Connect with the business team",
+                "href": "/framework-for-business"
+              }
+            ]
+          },
+          {
+            "title": "Framework Laptop safety & compliance manual",
+            "body": "",
+            "links": [
+              {
+                "label": "Download",
+                "href": "https://downloads.frame.work/manuals/Laptop%2016%20Online%20Manual%20Bundle.zip"
+              }
+            ]
+          },
+          {
+            "title": "Still have questions?",
+            "body": "We’re here to help!",
+            "links": [
+              {
+                "label": "Submit support request",
+                "href": "/support"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "title": "Framework Laptop 16 (AMD Ryzen™ AI 300 Series) Compatibility",
+        "support": "Kernel support Minimum: 6.15 | Recommended: 6.15+ | Best Experience: Latest",
+        "groups": [
+          {
+            "title": "Officially supported",
+            "distros": [
+              {
+                "name": "Fedora 44",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Fedora+44+Workstation+Installation+on+the+Framework+Laptop+16/731?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/fedora-44-on-the-framework-laptop-16/86271"
+                  }
+                ],
+                "image": "/handbook/fedora-44-kde-plasma-oem.svg"
+              },
+              {
+                "name": "Fedora 45",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Fedora+45+Workstation+on+a+Framework+Laptop+16/875"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/fedora-45-on-the-framework-laptop-16/86273"
+                  }
+                ],
+                "image": "/handbook/fedora-44-kde-plasma-oem.svg"
+              },
+              {
+                "name": "Ubuntu 26.04 LTS",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Ubuntu+26.04+LTS+Installation+on+the+Framework+Laptop+16/742?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/ubuntu-26-04-on-the-framework-laptop-16/86305"
+                  }
+                ],
+                "image": "/handbook/ubuntu-26-10.svg"
+              },
+              {
+                "name": "Ubuntu 26.10",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Ubuntu+26.10+Installation+on+the+Framework+Laptop+16/874?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/ubuntu-26-10-on-the-framework-laptop-16/86306"
+                  }
+                ],
+                "image": "/handbook/ubuntu-26-10.svg"
+              }
+            ]
+          },
+          {
+            "title": "Compatible community supported",
+            "distros": [
+              {
+                "name": "Arch Linux",
+                "ratings": [
+                  "Requires setup",
+                  "Requires setup",
+                  "Some Risk",
+                  "Medium difficulty"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Arch+Linux+on+the+Framework+Laptop+16/399"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/arch-linux-on-the-framework-laptop-16/44854"
+                  }
+                ],
+                "image": "/handbook/arch-linux.avif"
+              },
+              {
+                "name": "NixOS 26.05",
+                "ratings": [
+                  "Works out of the box",
+                  "Requires setup",
+                  "Stable",
+                  "Medium difficulty"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/NixOS+on+the+Framework+Laptop+16/401"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/nixos-26-05-on-the-framework-laptop-16/86308"
+                  }
+                ],
+                "image": "/handbook/nixos-26-05.avif"
+              },
+              {
+                "name": "Bazzite",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Bazzite+Installation+on+the+Framework+Laptop+16/407?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/bazzite-community-page-framework-laptop-16/51307"
+                  }
+                ],
+                "image": "/handbook/bazzite.svg"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Framework Laptop 16 (AMD Ryzen™ 7040 Series) Compatibility",
+        "support": "Kernel support Minimum: 6.6 | Recommended: 6.10+ | Best Experience: Latest",
+        "groups": [
+          {
+            "title": "Officially supported",
+            "distros": [
+              {
+                "name": "Fedora 44",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Fedora+44+Workstation+Installation+on+the+Framework+Laptop+16/731?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/fedora-44-on-the-framework-laptop-16/86271"
+                  }
+                ],
+                "image": "/handbook/fedora-44-kde-plasma-oem.svg"
+              },
+              {
+                "name": "Fedora 45",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Fedora+45+Workstation+on+a+Framework+Laptop+16/875"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/fedora-45-on-the-framework-laptop-16/86273"
+                  }
+                ],
+                "image": "/handbook/fedora-44-kde-plasma-oem.svg"
+              },
+              {
+                "name": "Ubuntu 26.04 LTS",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Ubuntu+26.04+LTS+Installation+on+the+Framework+Laptop+16/742?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/ubuntu-26-04-on-the-framework-laptop-16/86305"
+                  }
+                ],
+                "image": "/handbook/ubuntu-26-10.svg"
+              },
+              {
+                "name": "Ubuntu 26.10",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Ubuntu+26.10+Installation+on+the+Framework+Laptop+16/874?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/ubuntu-26-10-on-the-framework-laptop-16/86306"
+                  }
+                ],
+                "image": "/handbook/ubuntu-26-10.svg"
+              },
+              {
+                "name": "Ubuntu 24.04+",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Ubuntu+24.04+LTS+Installation+on+the+Framework+Laptop+16/330"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/ubuntu-24-04-on-the-framework-laptop-16/49667"
+                  }
+                ],
+                "image": "/handbook/ubuntu-26-10.svg"
+              }
+            ]
+          },
+          {
+            "title": "Compatible community supported",
+            "distros": [
+              {
+                "name": "Arch Linux",
+                "ratings": [
+                  "Requires setup",
+                  "Requires setup",
+                  "Some Risk",
+                  "Medium difficulty"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Arch+Linux+on+the+Framework+Laptop+16/399"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/arch-linux-on-the-framework-laptop-16/44854"
+                  }
+                ],
+                "image": "/handbook/arch-linux.avif"
+              },
+              {
+                "name": "NixOS 26.05",
+                "ratings": [
+                  "Works out of the box",
+                  "Requires setup",
+                  "Stable",
+                  "Medium difficulty"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/NixOS+on+the+Framework+Laptop+16/401"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/nixos-26-05-on-the-framework-laptop-16/86308"
+                  }
+                ],
+                "image": "/handbook/nixos-26-05.avif"
+              },
+              {
+                "name": "Bazzite",
+                "ratings": [
+                  "Works out of the box",
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Bazzite+Installation+on+the+Framework+Laptop+16/407?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/bazzite-community-page-framework-laptop-16/51307"
+                  }
+                ],
+                "image": "/handbook/bazzite.svg"
+              },
+              {
+                "name": "Linux Mint",
+                "ratings": [
+                  "Works out of the box",
+                  "Not officially supported",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Linux+Mint+Installation+on+the+Framework+Laptop+16/397"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/linux-mint-on-framework-laptop-16/50905"
+                  }
+                ],
+                "image": "/handbook/linux-mint.svg"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "desktop",
+    "guides": [
+      {
+        "title": "Getting started with your Framework Desktop",
+        "cards": [
+          {
+            "title": "Setting up your DIY Edition",
+            "body": "Build your desktop in 10-20 minutes and choose your OS to install.",
+            "links": [
+              {
+                "label": "Framework Desktop (AMD Ryzen™ AI Max PRO 400 Series)",
+                "href": "https://fr.mw/link/Desktop_AIMax400_DIY_Quick_Start"
+              },
+              {
+                "label": "Framework Desktop (AMD Ryzen™ AI Max 300 Series)",
+                "href": "https://fr.mw/link/Desktop_AI300_DIY_Quick_Start"
+              }
+            ],
+            "image": "/models/desktop/guides.avif"
+          },
+          {
+            "title": "Setting up your pre-built",
+            "body": "Set up your desktop in 2-5 minutes and choose your OS to install.",
+            "links": [
+              {
+                "label": "Go to guide",
+                "href": "https://fr.mw/link/Desktop_AIMax400_PreBuilt_Quick_Start"
+              }
+            ],
+            "image": "/handbook/desktop-0-1.avif"
+          },
+          {
+            "title": "Installing Windows and Linux",
+            "body": "Choose which OS to install on your DIY Edition desktop.",
+            "links": [
+              {
+                "label": "Installing Windows",
+                "href": "https://fr.mw/link/Desktop_Windows11_AMD"
+              },
+              {
+                "label": "Installing Linux",
+                "href": "https://guides.frame.work/c/Framework_Desktop#Section_Installation"
+              }
+            ],
+            "image": "/handbook/laptop16-0-2.avif"
+          },
+          {
+            "title": "Software updates",
+            "body": "Download the driver bundle and BIOS updates.",
+            "links": [
+              {
+                "label": "Go to the downloads page",
+                "href": "https://fr.mw/link/Desktop_BIOS"
+              }
+            ],
+            "image": "/handbook/desktop-0-3.avif"
+          }
+        ]
+      },
+      {
+        "title": "Upgrade and repair",
+        "cards": [
+          {
+            "title": "Framework Marketplace",
+            "body": "Pick up new modules for upgrade, replacement, and customization.",
+            "links": [
+              {
+                "label": "Go to Marketplace",
+                "href": "/marketplace"
+              }
+            ],
+            "image": "/handbook/desktop-1-0.avif"
+          },
+          {
+            "title": "Framework Outlet",
+            "body": "On a budget or just looking to save? Explore some of our refurbished and factory seconds options at discounted prices.",
+            "links": [
+              {
+                "label": "Go to Outlet",
+                "href": "/marketplace?outlet=true"
+              }
+            ],
+            "image": "/handbook/desktop-1-1.avif"
+          },
+          {
+            "title": "Step-by-step guides",
+            "body": "Find a guide to replace or upgrade any part.",
+            "links": [
+              {
+                "label": "Step-by-step guides",
+                "href": "https://guides.frame.work/c/Framework_Desktop"
+              },
+              {
+                "label": "Swap your fan",
+                "href": "https://guides.frame.work/Guide/CPU+Fan/489?lang=en"
+              },
+              {
+                "label": "Add more storage",
+                "href": "https://guides.frame.work/Guide/Secondary+Storage/504"
+              }
+            ],
+            "image": "/handbook/desktop-1-2.avif"
+          }
+        ]
+      },
+      {
+        "title": "Customize",
+        "cards": [
+          {
+            "title": "Expansion Cards",
+            "body": "Learn how to insert, remove, and choose your ports to fit our compatibility guidelines.",
+            "links": [
+              {
+                "label": "Check your Expansion Card slot compatibility (AMD Ryzen™ AI Max PRO 400 Series)",
+                "href": "https://fr.mw/link/Desktop_ECF_AIMax400"
+              },
+              {
+                "label": "Check your Expansion Card slot compatibility (AMD Ryzen™ AI Max 300 Series)",
+                "href": "https://fr.mw/link/Desktop_ECF_AI300"
+              },
+              {
+                "label": "Install your Expansion Cards",
+                "href": "https://guides.frame.work/Guide/How+to+Install+and+Remove+Expansion+Cards/492?lang=en"
+              }
+            ],
+            "image": "/handbook/desktop-2-0.avif"
+          },
+          {
+            "title": "Tiles",
+            "body": "Transform and personalize your device with our customizable Tile options.",
+            "links": [
+              {
+                "label": "Pick up new Tiles",
+                "href": "/marketplace"
+              },
+              {
+                "label": "Swap your Tiles",
+                "href": "https://guides.frame.work/Guide/Front+Panel+Tiles/505?lang=en"
+              }
+            ],
+            "image": "/handbook/desktop-2-1.avif"
+          }
+        ]
+      },
+      {
+        "title": "Developer resources",
+        "cards": [
+          {
+            "title": "Hardware development",
+            "body": "Open source CAD and reference designs to get started on 3D printing or building custom modules.",
+            "links": [
+              {
+                "label": "Go to GitHub repository",
+                "href": "https://github.com/FrameworkComputer/Framework-Desktop"
+              }
+            ],
+            "image": "/handbook/laptop12-3-0.avif"
+          },
+          {
+            "title": "Developer community forum",
+            "body": "Share projects and ideas to create new modules and re-use Framework parts.",
+            "links": [
+              {
+                "label": "Go to Community",
+                "href": "https://community.frame.work/c/developer-program/85"
+              }
+            ],
+            "image": "/handbook/laptop12-3-1.avif"
+          },
+          {
+            "title": "Software development",
+            "body": "Open source embedded controller firmware and utilities to customize and extend on.",
+            "links": [
+              {
+                "label": "Go to GitHub repository",
+                "href": "https://github.com/FrameworkComputer/EmbeddedController"
+              }
+            ],
+            "image": "/handbook/laptop12-3-2.avif"
+          }
+        ]
+      },
+      {
+        "title": "Stay connected",
+        "cards": [
+          {
+            "title": "Our blog",
+            "body": "Product updates and news about new launches and initiatives.",
+            "links": [
+              {
+                "label": "Go to blog",
+                "href": "/blog"
+              }
+            ],
+            "image": "/handbook/laptop12-4-0.avif"
+          },
+          {
+            "title": "Learn more about Framework",
+            "body": "Meet the team and learn about our mission to remake consumer electronics.",
+            "links": [
+              {
+                "label": "Learn more",
+                "href": "/about"
+              }
+            ],
+            "image": "/handbook/laptop12-4-1.avif"
+          },
+          {
+            "title": "See what others are saying",
+            "body": "Read some of our reviews and customer testimonials.",
+            "links": [
+              {
+                "label": "Go to reviews",
+                "href": "/blog/category/reviews"
+              }
+            ],
+            "image": "/handbook/laptop12-4-2.avif"
+          },
+          {
+            "title": "Sustainability",
+            "body": "Learn about our commitment to reducing environmental impact and our initiatives to redefine the industry.",
+            "links": [
+              {
+                "label": "Learn more",
+                "href": "/sustainability"
+              }
+            ],
+            "image": "/handbook/laptop12-4-3.avif"
+          }
+        ]
+      },
+      {
+        "title": "Need help?",
+        "cards": [
+          {
+            "title": "Knowledge Base",
+            "body": "A collection of frequently asked questions around Framework products.",
+            "links": [
+              {
+                "label": "Go to Knowledge Base",
+                "href": "https://knowledgebase.frame.work/"
+              }
+            ]
+          },
+          {
+            "title": "Community",
+            "body": "Online forum for questions, projects, support help, and more.",
+            "links": [
+              {
+                "label": "Go to Community",
+                "href": "https://community.frame.work/"
+              }
+            ]
+          },
+          {
+            "title": "Framework for Business",
+            "body": "Volume ordering and support for businesses.",
+            "links": [
+              {
+                "label": "Connect with the Business team",
+                "href": "/framework-for-business"
+              }
+            ]
+          },
+          {
+            "title": "Safety & compliance manual",
+            "body": "",
+            "links": [
+              {
+                "label": "Download",
+                "href": "https://downloads.frame.work/manuals/Framework-Online-User-Manual-Desktop.pdf"
+              }
+            ]
+          },
+          {
+            "title": "Still have questions?",
+            "body": "We're here to help!",
+            "links": [
+              {
+                "label": "Submit support request",
+                "href": "/support"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "title": "Framework Desktop (AMD Ryzen™ AI Max PRO 400 Series) Compatibility",
+        "support": "Kernel support Minimum: 7.3 | Recommended: 7.3+ | Best Experience: Latest",
+        "groups": [
+          {
+            "title": "Officially supported",
+            "distros": [
+              {
+                "name": "Fedora 44 KDE Plasma OEM",
+                "ratings": [
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Fedora+44+KDE+Plasma+Desktop+Installation+on+the+Framework+Desktop+400+Series/877?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/fedora-44-kde-plasma-on-the-framework-desktop-400-series/86249"
+                  }
+                ],
+                "image": "/handbook/fedora-44-kde-plasma-oem.svg"
+              },
+              {
+                "name": "Fedora 45 KDE Plasma",
+                "ratings": [
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Fedora+45+KDE+Plasma+Desktop+on+the+Framework+Desktop/878?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/fedora-45-kde-plasma-on-the-framework-desktop/86244"
+                  }
+                ],
+                "image": "/handbook/fedora-44-kde-plasma-oem.svg"
+              },
+              {
+                "name": "Fedora 45",
+                "ratings": [
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Fedora+45+Workstation+on+a+Framework+Desktop/866?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/fedora-45-on-the-framework-desktop/86246"
+                  }
+                ],
+                "image": "/handbook/fedora-44-kde-plasma-oem.svg"
+              },
+              {
+                "name": "Ubuntu 26.10",
+                "ratings": [
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Ubuntu+26.10+Installation+on+the+Framework+Desktop/870?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/ubuntu-26-10-on-the-framework-desktop/86247"
+                  }
+                ],
+                "image": "/handbook/ubuntu-26-10.svg"
+              }
+            ]
+          },
+          {
+            "title": "Compatible community supported",
+            "distros": [
+              {
+                "name": "Arch Linux",
+                "ratings": [
+                  "Works out of the box",
+                  "Some Risk",
+                  "Medium difficulty"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Arch+Linux+on+the+Framework+Desktop/416?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/arch-linux-on-the-framework-desktop/66983"
+                  }
+                ],
+                "image": "/handbook/arch-linux.avif"
+              },
+              {
+                "name": "CachyOS",
+                "ratings": [
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/CachyOS+Installation+on+the+Framework+Desktop/819?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/cachyos-on-the-framework-desktop/86248"
+                  }
+                ],
+                "image": "/handbook/cachyos.svg"
+              },
+              {
+                "name": "Bazzite",
+                "ratings": [
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Bazzite+Installation+on+the+Framework+Desktop/415?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/bazzite-on-the-framework-desktop/66980"
+                  }
+                ],
+                "image": "/handbook/bazzite.svg"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Framework Desktop (AMD Ryzen™ AI Max 300 Series) Compatibility",
+        "support": "Kernel support Minimum: 6.11 | Recommended: 6.15+ | Best Experience: Latest",
+        "groups": [
+          {
+            "title": "Officially supported",
+            "distros": [
+              {
+                "name": "Fedora 44",
+                "ratings": [
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Fedora+44+Workstation+Installation+on+the+Framework+Desktop/728?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/fedora-44-on-the-framework-desktop/86238"
+                  }
+                ],
+                "image": "/handbook/fedora-44-kde-plasma-oem.svg"
+              },
+              {
+                "name": "Fedora 45",
+                "ratings": [
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Fedora+45+Workstation+on+a+Framework+Desktop/866"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/fedora-45-on-the-framework-desktop/86246"
+                  }
+                ],
+                "image": "/handbook/fedora-44-kde-plasma-oem.svg"
+              },
+              {
+                "name": "Ubuntu 26.04 LTS",
+                "ratings": [
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Ubuntu+26.04+LTS+Installation+on+the+Framework+Desktop/743?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/ubuntu-26-04-on-the-framework-desktop/86240"
+                  }
+                ],
+                "image": "/handbook/ubuntu-26-10.svg"
+              },
+              {
+                "name": "Ubuntu 26.10",
+                "ratings": [
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Ubuntu+26.10+Installation+on+the+Framework+Desktop/870?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/ubuntu-26-10-on-the-framework-desktop/86247"
+                  }
+                ],
+                "image": "/handbook/ubuntu-26-10.svg"
+              }
+            ]
+          },
+          {
+            "title": "Compatible community supported",
+            "distros": [
+              {
+                "name": "Arch Linux",
+                "ratings": [
+                  "Requires setup",
+                  "Some Risk",
+                  "Medium difficulty"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Arch+Linux+on+the+Framework+Desktop/416"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/arch-linux-on-the-framework-desktop/66983"
+                  }
+                ],
+                "image": "/handbook/arch-linux.avif"
+              },
+              {
+                "name": "NixOS 26.05",
+                "ratings": [
+                  "Works out of the box",
+                  "Stable",
+                  "Medium difficulty"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/NixOS+on+the+Framework+Desktop/417"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/nixos-on-the-framework-desktop/66984"
+                  }
+                ],
+                "image": "/handbook/nixos-26-05.avif"
+              },
+              {
+                "name": "CachyOS",
+                "ratings": [
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/CachyOS+Installation+on+the+Framework+Desktop/819?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/cachyos-on-the-framework-desktop/86248"
+                  }
+                ],
+                "image": "/handbook/cachyos.svg"
+              },
+              {
+                "name": "Bazzite",
+                "ratings": [
+                  "Works out of the box",
+                  "Stable",
+                  "Easy"
+                ],
+                "links": [
+                  {
+                    "label": "Setup Guide",
+                    "href": "https://guides.frame.work/Guide/Bazzite+Installation+on+the+Framework+Desktop/415?lang=en"
+                  },
+                  {
+                    "label": "Community Forum",
+                    "href": "https://community.frame.work/t/bazzite-on-the-framework-desktop/66980"
+                  }
+                ],
+                "image": "/handbook/bazzite.svg"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "keyboard",
+    "guides": [
+      {
+        "title": "Getting started",
+        "cards": [
+          {
+            "title": "Know your keyboard",
+            "body": "It comes paired to its Dongle and ready to use out of the box. A USB-C cable isn't included.\nCharging Indicator: Amber while charging, white when full, blinks red when the battery is low.\nWireless On/Off Switch: On for the Dongle or Bluetooth. Off for wired with a USB-C Cable plugged in.\nUSB-C Port: Charge, or connect with a cable (not included).\nUSB-A Dongle: Plug it in to connect on Channel 1.\nChannel Indicators: Show which channel you’re on. Channel 1 is the Dongle, and Channels 2-4 are Bluetooth.\nChannel Switch Button: Short-press to change channels. Hold for 3+ seconds to enter pairing mode on Channels 2-4.",
+            "links": [],
+            "image": "/handbook/keyboard-0-0.avif"
+          }
+        ]
+      },
+      {
+        "title": "Using your keyboard",
+        "cards": [
+          {
+            "title": "Switching between devices",
+            "body": "Pair the Dongle plus up to three Bluetooth devices. Short-press the Channel Switch Button to move between them, or press Fn + 1, 2, 3, or 4.\nPairing or connection trouble? Coming soon",
+            "links": [],
+            "image": "/models/keyboard/guides.avif"
+          },
+          {
+            "title": "Using it with a Mac",
+            "body": "Fn + O for 3 seconds to enter Mac mode(Back to PC mode: Fn + P for 3 seconds)Framework key: ⌥Alt key: ⌘Fn key: Can be used with most Fn key combosMost macOS touchpad gestures work",
+            "links": []
+          },
+          {
+            "title": "Key shortcuts",
+            "body": "Fn Lock on or off: Fn + EscHome / End: Fn + Left / RightPage Up / Page Down: Fn + Up / DownRestart the keyboard: hold Fn + J + Z for 4 secondsUnlock ZMK Studio: Fn + `\nAll keyboard shortcuts Coming soon",
+            "links": []
+          },
+          {
+            "title": "Update firmware",
+            "body": "Use the Framework web updater to get the latest ZMK firmware for new features and fixes. Works in Chrome and Edge.\nUse Framework web updater Coming soon",
+            "links": [],
+            "image": "/handbook/keyboard-2-3.avif"
+          }
+        ]
+      },
+      {
+        "title": "Customize",
+        "cards": [
+          {
+            "title": "Remap your keyboard",
+            "body": "Built on open-source ZMK, so you can change any key with ZMK Studio. No coding or reflashing needed. Works in Chrome or Edge.",
+            "links": [
+              {
+                "label": "Go to ZMK Studio",
+                "href": "https://zmk.studio/"
+              }
+            ],
+            "image": "/handbook/keyboard-3-0.avif"
+          },
+          {
+            "title": "Default keymap",
+            "body": "A printable reference of every key and layer as it ships, so you know where you're starting from.\nDownload default keymap Coming soon",
+            "links": []
+          }
+        ]
+      },
+      {
+        "title": "Developer resources",
+        "cards": [
+          {
+            "title": "Software development",
+            "body": "Open-source ZMK firmware and config to inspect, remap, and extend. Want to go further than ZMK Studio? Edit the config files directly.",
+            "links": [
+              {
+                "label": "Go to GitHub repository",
+                "href": "https://github.com/FrameworkComputer/EmbeddedController"
+              }
+            ],
+            "image": "/handbook/laptop12-3-2.avif"
+          },
+          {
+            "title": "Hardware development",
+            "body": "Open-source CAD to design accessories, mounts, or a custom keyboard from the ground up.",
+            "links": [
+              {
+                "label": "Go to GitHub repository",
+                "href": "https://github.com/FrameworkComputer/Framework-Laptop-13"
+              }
+            ],
+            "image": "/handbook/laptop12-3-0.avif"
+          },
+          {
+            "title": "Control Board",
+            "body": "The brain of the keyboard, sold on its own with breakout pinouts ready for DIY builds.",
+            "links": [
+              {
+                "label": "Pinout reference",
+                "href": "https://github.com/FrameworkComputer"
+              },
+              {
+                "label": "Buy the Control Board",
+                "href": "/marketplace"
+              }
+            ],
+            "image": "/handbook/keyboard-4-2.avif"
+          },
+          {
+            "title": "Developer community forum",
+            "body": "Share projects and ideas, from custom keymaps to entirely new builds around the Control Board.",
+            "links": [
+              {
+                "label": "Go to Community",
+                "href": "https://community.frame.work/c/developer-program/85"
+              }
+            ],
+            "image": "/handbook/laptop12-3-1.avif"
+          }
+        ]
+      },
+      {
+        "title": "Add-ons, upgrades and repairs",
+        "cards": [
+          {
+            "title": "Framework Marketplace",
+            "body": "Join the waitlist for other Framework Wireless Touchpad Keyboard accessories and repair parts.",
+            "links": [
+              {
+                "label": "Go to Marketplace",
+                "href": "/marketplace"
+              }
+            ],
+            "image": "/handbook/keyboard-5-0.avif"
+          },
+          {
+            "title": "USB-A Adapter Expansion Card",
+            "body": "Using it with a Framework Laptop? Keep the Dongle flush inside your laptop instead of sticking out of a port. It works with many other brands' USB-A Dongles too.",
+            "links": [
+              {
+                "label": "Get the USB-A Adapter Expansion Card",
+                "href": "/marketplace"
+              },
+              {
+                "label": "Installing your Expansion Cards",
+                "href": "https://guides.frame.work/Guide/Installing+Expansion+Cards/303"
+              }
+            ],
+            "image": "/handbook/keyboard-5-1.avif"
+          },
+          {
+            "title": "Step-by-step guides",
+            "body": "Find a guide to replace any user-replaceable part.\nSwap your battery Coming soon\nReplace your Control Board Coming soon",
+            "links": [],
+            "image": "/handbook/keyboard-5-2.avif"
+          }
+        ]
+      },
+      {
+        "title": "Stay connected",
+        "cards": [
+          {
+            "title": "Our Blog",
+            "body": "Read the launch story and the latest product updates.",
+            "links": [
+              {
+                "label": "Go to blog",
+                "href": "/blog"
+              }
+            ],
+            "image": "/handbook/laptop12-4-0.avif"
+          },
+          {
+            "title": "See what others are saying",
+            "body": "Read some of our reviews and customer testimonials.",
+            "links": [
+              {
+                "label": "Go to reviews",
+                "href": "/blog/category/reviews"
+              }
+            ],
+            "image": "/handbook/laptop12-4-2.avif"
+          },
+          {
+            "title": "Learn more about Framework",
+            "body": "Meet the team and learn about our mission to remake consumer electronics.",
+            "links": [
+              {
+                "label": "Learn more",
+                "href": "/about"
+              }
+            ],
+            "image": "/handbook/laptop12-4-1.avif"
+          },
+          {
+            "title": "Sustainability",
+            "body": "Learn about our commitment to reducing environmental impact and our initiatives to redefine the industry.",
+            "links": [
+              {
+                "label": "Learn more",
+                "href": "/blog/we-are-not-sustainable"
+              }
+            ],
+            "image": "/handbook/laptop12-4-3.avif"
+          }
+        ]
+      },
+      {
+        "title": "Need help?",
+        "cards": [
+          {
+            "title": "Knowledge Base",
+            "body": "Answers to common questions, including pairing and connectivity troubleshooting.",
+            "links": [
+              {
+                "label": "Go to Knowledge Base",
+                "href": "https://knowledgebase.frame.work/"
+              }
+            ]
+          },
+          {
+            "title": "Still have questions?",
+            "body": "We're here to help!",
+            "links": [
+              {
+                "label": "Submit support request",
+                "href": "/support"
+              }
+            ]
+          },
+          {
+            "title": "Community",
+            "body": "Online forum for questions, projects, support help, and more.",
+            "links": [
+              {
+                "label": "Go to Community",
+                "href": "https://community.frame.work/"
+              }
+            ]
+          },
+          {
+            "title": "Framework for Business",
+            "body": "Volume ordering and support for businesses or schools.",
+            "links": [
+              {
+                "label": "Connect with the Business team",
+                "href": "/framework-for-business"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "linux": []
+  }
+]

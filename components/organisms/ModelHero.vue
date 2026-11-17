@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { ComputerModel } from '~/types/model'
 
-defineProps<{ model: ComputerModel }>()
+defineProps<{ model: ComputerModel; configurationLink: string }>()
 </script>
 
 <template>
@@ -25,7 +25,7 @@ defineProps<{ model: ComputerModel }>()
         <h1>{{ model.title }} <span v-if="model.accent">{{ model.accent }}</span></h1>
         <p v-if="model.slug !== 'laptop12'">{{ model.description }}</p>
         <slot v-if="model.slug === 'keyboard'" />
-        <NuxtLink v-else class="btn" :to="'/configure/' + model.slug">Configure now</NuxtLink>
+        <NuxtLink v-else class="btn" :to="configurationLink">Configure now</NuxtLink>
       </div>
     </div>
     <p v-if="model.slug === 'laptop12'" class="description">{{ model.description }}</p>

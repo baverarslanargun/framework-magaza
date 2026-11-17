@@ -62,9 +62,39 @@ export interface PortOption {
   product: Product
 }
 
+export interface ResourceLink {
+  label: string
+  href: string
+}
+
+export interface GuideGroup {
+  title: string
+  cards: { title: string; body: string; image?: string; links: ResourceLink[] }[]
+}
+
+export interface Distribution {
+  name: string
+  image?: string
+  ratings: string[]
+  links: ResourceLink[]
+}
+
+export interface LinuxSystem {
+  title: string
+  support: string
+  groups: { title: string; distros: Distribution[] }[]
+}
+
+export interface ModelResources {
+  slug: string
+  guides: GuideGroup[]
+  linux: LinuxSystem[]
+}
+
 export interface ModelDetail {
   model: ComputerModel
   versions: (Edition & { product: Product })[]
   features: ModelFeature[]
   ports: PortOption[]
+  resources: ModelResources
 }

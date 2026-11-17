@@ -9,6 +9,14 @@
         ]
       },
       {
+        "label": "Assembly",
+        "lines": [
+          "Build it yourself",
+          "Setup Time: 10 - 20 minutes",
+          "Difficulty: Moderate"
+        ]
+      },
+      {
         "label": "Processor options",
         "lines": [
           "Intel® Core™ Ultra 5 325",
@@ -64,6 +72,14 @@
           "Up to 50 TOPS",
           "Intel® Core™ Ultra X9 388H",
           "Up to 50 TOPS"
+        ]
+      },
+      {
+        "label": "Thermals",
+        "lines": [
+          "65 x 5.5mm cooling fan",
+          "Single 10mm heat pipe",
+          "Honeywell PTM7958 phase change thermal interface material"
         ]
       },
       {
@@ -147,6 +163,12 @@
         ]
       },
       {
+        "label": "Interfaces",
+        "lines": [
+          "Supports Thunderbolt 4, DisplayPort 2.1, and USB-PD power input (up to 140W) on all 4 slots"
+        ]
+      },
+      {
         "label": "Battery",
         "lines": [
           "74.45Wh",
@@ -168,6 +190,13 @@
         ]
       },
       {
+        "label": "Power Adapter",
+        "lines": [
+          "100W GaN USB-C",
+          "None (bring your own)"
+        ]
+      },
+      {
         "label": "Keyboard",
         "lines": [
           "White backlit keyboard with 1.5mm key travel",
@@ -179,6 +208,66 @@
         "label": "Touchpad",
         "lines": [
           "Piezo-based haptic touchpad, 123.7mm × 76.7mm, utilizing four piezoelectric haptic elements driven by Boréas piezo drivers; uniform full-surface response with adjustable feedback strength."
+        ]
+      },
+      {
+        "label": "Mechanical",
+        "lines": [
+          "Top Cover - Fully CNC machined 6063 aluminum",
+          "Input Cover - Fully CNC machined 6063 aluminum",
+          "Bottom Cover - Fully CNC machined 6063 aluminum",
+          "Hinge Kit - New Hinge with improved mechanical design"
+        ]
+      },
+      {
+        "label": "Sustainability",
+        "lines": [
+          "75% pre-consumer recycled aluminum top cover",
+          "75% pre-consumer recycled aluminum input cover frame",
+          "75% pre-consumer recycled aluminum bottom cover",
+          "35% post-consumer recycled plastic bezel",
+          "Fully carbon-offset shipping",
+          "100% recyclable packaging",
+          "Carbon capture available in the Framework Marketplace"
+        ]
+      },
+      {
+        "label": "In the box",
+        "lines": [
+          "Framework Laptop 13 Pro DIY Edition",
+          "Input Cover",
+          "Bezel",
+          "Memory (optional)",
+          "Storage (optional)",
+          "Expansion Cards (customizable)",
+          "Power Adapter (optional)",
+          "Framework Screwdriver"
+        ]
+      },
+      {
+        "label": "Regulatory",
+        "lines": [
+          "⚠️ WARNING: This product can expose you to chemicals including Nickel (Metallic), which is known to the State of California to cause cancer, and Bisphenol A (BPA), which is known to the State of California to cause birth defects or other reproductive harm. For more information go to",
+          "www.P65Warnings.ca.gov"
+        ]
+      },
+      {
+        "label": "Repairability",
+        "lines": [
+          "Easy to repair with replacement parts available in the Framework Marketplace.",
+          "Explore our marketplace"
+        ]
+      },
+      {
+        "label": "Warranty",
+        "lines": [
+          "1 Year Framework Limited Warranty"
+        ]
+      },
+      {
+        "label": "Extended warranty",
+        "lines": [
+          "3-year extended limited warranty available for select products and regions"
         ]
       }
     ],
@@ -199,6 +288,14 @@
         "label": "Release Year",
         "lines": [
           "2026"
+        ]
+      },
+      {
+        "label": "Assembly",
+        "lines": [
+          "Ready to use",
+          "Setup Time: 2 - 5 minutes",
+          "Difficulty: Very easy"
         ]
       },
       {
@@ -238,6 +335,14 @@
           "Up to 47 TOPS",
           "Intel® Core™ Ultra X7 358H",
           "Up to 50 TOPS"
+        ]
+      },
+      {
+        "label": "Thermals",
+        "lines": [
+          "65 x 5.5mm cooling fan",
+          "Single 10mm heat pipe",
+          "Honeywell PTM7958 phase change thermal interface material"
         ]
       },
       {
@@ -320,6 +425,12 @@
         ]
       },
       {
+        "label": "Interfaces",
+        "lines": [
+          "Supports Thunderbolt 4, DisplayPort 2.1, and USB-PD power input (up to 140W) on all 4 slots"
+        ]
+      },
+      {
         "label": "Battery",
         "lines": [
           "74.45Wh",
@@ -341,6 +452,12 @@
         ]
       },
       {
+        "label": "Power Adapter",
+        "lines": [
+          "100W GaN USB-C"
+        ]
+      },
+      {
         "label": "Keyboard",
         "lines": [
           "White backlit keyboard with 1.5mm key travel",
@@ -352,6 +469,62 @@
         "label": "Touchpad",
         "lines": [
           "Piezo-based haptic touchpad, 123.7mm × 76.7mm, utilizing four piezoelectric haptic elements driven by Boréas piezo drivers; uniform full-surface response with adjustable feedback strength."
+        ]
+      },
+      {
+        "label": "Mechanical",
+        "lines": [
+          "Top Cover - Fully CNC machined 6063 aluminum",
+          "Input Cover - Fully CNC machined 6063 aluminum",
+          "Bottom Cover - Fully CNC machined 6063 aluminum",
+          "Hinge Kit - New Hinge with improved mechanical design"
+        ]
+      },
+      {
+        "label": "Sustainability",
+        "lines": [
+          "75% pre-consumer recycled aluminum top cover",
+          "75% pre-consumer recycled aluminum input cover frame",
+          "75% pre-consumer recycled aluminum bottom cover",
+          "35% post-consumer recycled plastic bezel",
+          "Fully carbon-offset shipping",
+          "100% recyclable packaging",
+          "Carbon capture available in the Framework Marketplace"
+        ]
+      },
+      {
+        "label": "In the box",
+        "lines": [
+          "Framework Laptop 13 Pro",
+          "Power Adapter",
+          "Expansion Cards (customizable)",
+          "Framework Screwdriver"
+        ]
+      },
+      {
+        "label": "Regulatory",
+        "lines": [
+          "⚠️ WARNING: This product can expose you to chemicals including Nickel (Metallic), which is known to the State of California to cause cancer, and Bisphenol A (BPA), which is known to the State of California to cause birth defects or other reproductive harm. For more information go to",
+          "www.P65Warnings.ca.gov"
+        ]
+      },
+      {
+        "label": "Repairability",
+        "lines": [
+          "Easy to repair with replacement parts available in the Framework Marketplace.",
+          "Explore our marketplace"
+        ]
+      },
+      {
+        "label": "Warranty",
+        "lines": [
+          "1 Year Framework Limited Warranty"
+        ]
+      },
+      {
+        "label": "Extended Warranty",
+        "lines": [
+          "3-year extended limited warranty available for select products and regions"
         ]
       }
     ],
@@ -371,6 +544,14 @@
         "label": "Release Year",
         "lines": [
           "2026"
+        ]
+      },
+      {
+        "label": "Assembly",
+        "lines": [
+          "Build it yourself",
+          "Setup Time: 10 - 20 minutes",
+          "Difficulty: Moderate"
         ]
       },
       {
@@ -411,6 +592,14 @@
         "label": "NPU",
         "lines": [
           "Up to 50 TOPS"
+        ]
+      },
+      {
+        "label": "Thermals",
+        "lines": [
+          "65 x 5.5mm cooling fan",
+          "Single 10mm heat pipe",
+          "Honeywell PTM7958 phase change thermal interface material"
         ]
       },
       {
@@ -483,6 +672,13 @@
         ]
       },
       {
+        "label": "Interfaces",
+        "lines": [
+          "Supports USB4 with DisplayPort output and USB-PD power input on the rear two slots",
+          "Supports USB 3.2 with DisplayPort output and USB-PD power input on the front two slots"
+        ]
+      },
+      {
         "label": "Battery",
         "lines": [
           "74.45Wh",
@@ -504,6 +700,13 @@
         ]
       },
       {
+        "label": "Power Adapter",
+        "lines": [
+          "100W GaN USB-C",
+          "None (bring your own)"
+        ]
+      },
+      {
         "label": "Keyboard",
         "lines": [
           "White backlit keyboard with 1.5mm key travel",
@@ -515,6 +718,66 @@
         "label": "Touchpad",
         "lines": [
           "Piezo-based haptic touchpad, 123.7mm × 76.7mm, utilizing four piezoelectric haptic elements driven by Boréas piezo drivers; uniform full-surface response with adjustable feedback strength."
+        ]
+      },
+      {
+        "label": "Mechanical",
+        "lines": [
+          "Top Cover - Fully CNC machined 6063 aluminum",
+          "Input Cover - Fully CNC machined 6063 aluminum",
+          "Bottom Cover - Fully CNC machined 6063 aluminum",
+          "Hinge Kit - New Hinge with improved mechanical design"
+        ]
+      },
+      {
+        "label": "Sustainability",
+        "lines": [
+          "75% pre-consumer recycled aluminum top cover",
+          "75% pre-consumer recycled aluminum input cover frame",
+          "75% pre-consumer recycled aluminum bottom cover",
+          "35% post-consumer recycled plastic bezel",
+          "Fully carbon-offset shipping",
+          "100% recyclable packaging",
+          "Carbon capture available in the Framework Marketplace"
+        ]
+      },
+      {
+        "label": "In the box",
+        "lines": [
+          "Framework Laptop 13 Pro DIY Edition",
+          "Input Cover",
+          "Bezel",
+          "Memory (optional)",
+          "Storage (optional)",
+          "Expansion Cards (customizable)",
+          "Power Adapter (optional)",
+          "Framework Screwdriver"
+        ]
+      },
+      {
+        "label": "Regulatory",
+        "lines": [
+          "⚠️ WARNING: This product can expose you to chemicals including Nickel (Metallic), which is known to the State of California to cause cancer, and Bisphenol A (BPA), which is known to the State of California to cause birth defects or other reproductive harm. For more information go to",
+          "www.P65Warnings.ca.gov"
+        ]
+      },
+      {
+        "label": "Repairability",
+        "lines": [
+          "Easy to repair with replacement parts available in the Framework Marketplace.",
+          "Explore our marketplace"
+        ]
+      },
+      {
+        "label": "Warranty",
+        "lines": [
+          "1 Year Framework Limited Warranty"
+        ]
+      },
+      {
+        "label": "Extended warranty",
+        "lines": [
+          "3-year extended limited warranty available for select products and regions"
         ]
       }
     ],
@@ -535,6 +798,14 @@
         "label": "Release Year",
         "lines": [
           "2026"
+        ]
+      },
+      {
+        "label": "Assembly",
+        "lines": [
+          "Ready to use",
+          "Setup Time: 2 - 5 minutes",
+          "Difficulty: Very easy"
         ]
       },
       {
@@ -571,6 +842,14 @@
         "label": "NPU",
         "lines": [
           "Up to 50 TOPS"
+        ]
+      },
+      {
+        "label": "Thermals",
+        "lines": [
+          "65 x 5.5mm cooling fan",
+          "Single 10mm heat pipe",
+          "Honeywell PTM7958 phase change thermal interface material"
         ]
       },
       {
@@ -648,6 +927,13 @@
         ]
       },
       {
+        "label": "Interfaces",
+        "lines": [
+          "Supports USB4 with DisplayPort output and USB-PD power input on the rear two slots",
+          "Supports USB 3.2 with DisplayPort output and USB-PD power input on the front two slots"
+        ]
+      },
+      {
         "label": "Battery",
         "lines": [
           "74.45Wh",
@@ -669,6 +955,12 @@
         ]
       },
       {
+        "label": "Power Adapter",
+        "lines": [
+          "100W GaN USB-C"
+        ]
+      },
+      {
         "label": "Keyboard",
         "lines": [
           "White backlit keyboard with 1.5mm key travel",
@@ -680,6 +972,62 @@
         "label": "Touchpad",
         "lines": [
           "Piezo-based haptic touchpad, 123.7mm × 76.7mm, utilizing four piezoelectric haptic elements driven by Boréas piezo drivers; uniform full-surface response with adjustable feedback strength"
+        ]
+      },
+      {
+        "label": "Mechanical",
+        "lines": [
+          "Top Cover - Fully CNC machined 6063 aluminum",
+          "Input Cover - Fully CNC machined 6063 aluminum",
+          "Bottom Cover - Fully CNC machined 6063 aluminum",
+          "Hinge Kit - New Hinge with improved mechanical design"
+        ]
+      },
+      {
+        "label": "Sustainability",
+        "lines": [
+          "75% pre-consumer recycled aluminum top cover",
+          "75% pre-consumer recycled aluminum input cover frame",
+          "75% pre-consumer recycled aluminum bottom cover",
+          "35% post-consumer recycled plastic bezel",
+          "Fully carbon-offset shipping",
+          "100% recyclable packaging",
+          "Carbon capture available in the Framework Marketplace"
+        ]
+      },
+      {
+        "label": "In the box",
+        "lines": [
+          "Framework Laptop 13 Pro",
+          "Power Adapter",
+          "Expansion Cards (customizable)",
+          "Framework Screwdriver"
+        ]
+      },
+      {
+        "label": "Regulatory",
+        "lines": [
+          "⚠️ WARNING: This product can expose you to chemicals including Nickel (Metallic), which is known to the State of California to cause cancer, and Bisphenol A (BPA), which is known to the State of California to cause birth defects or other reproductive harm. For more information go to",
+          "www.P65Warnings.ca.gov"
+        ]
+      },
+      {
+        "label": "Repairability",
+        "lines": [
+          "Easy to repair with replacement parts available in the Framework Marketplace.",
+          "Explore our marketplace"
+        ]
+      },
+      {
+        "label": "Warranty",
+        "lines": [
+          "1 Year Framework Limited Warranty"
+        ]
+      },
+      {
+        "label": "Extended Warranty",
+        "lines": [
+          "3-year extended limited warranty available for select products and regions"
         ]
       }
     ],
@@ -699,6 +1047,14 @@
         "label": "Release Year",
         "lines": [
           "2026"
+        ]
+      },
+      {
+        "label": "Assembly",
+        "lines": [
+          "Build it yourself",
+          "Setup Time: 10 - 20 minutes",
+          "Difficulty: Moderate"
         ]
       },
       {
@@ -727,6 +1083,14 @@
           "Performance mode - 15W sustained 35W boost",
           "Balanced mode - 15W sustained 35W boost",
           "Efficiency mode - 15W sustained 20W boost"
+        ]
+      },
+      {
+        "label": "Thermals",
+        "lines": [
+          "64 x 5.5mm cooling fan",
+          "Single 8mm heat pipe",
+          "Honeywell PTM7958 thermal paste"
         ]
       },
       {
@@ -809,6 +1173,15 @@
         ]
       },
       {
+        "label": "Interfaces",
+        "lines": [
+          "Upper right & left:",
+          "Thunderbolt 4, USB 3.2 Gen 2, USB-PD, DisplayPort Alt Mode",
+          "Lower right & left:",
+          "USB 3.2 Gen 2, USB-PD"
+        ]
+      },
+      {
         "label": "Audio",
         "lines": [
           "Stereo 2W speakers, dual high-sensitivity 67dBA SNR MEMS microphones with hardware privacy switch",
@@ -831,6 +1204,12 @@
         "label": "Biometrics",
         "lines": [
           "Optional Fingerprint Reader. Compatible with Windows Hello on Windows 11 and libfprint on Linux (with libfprint 1.94.100 or newer, available now on some distros with more coming soon)"
+        ]
+      },
+      {
+        "label": "Power Adapter",
+        "lines": [
+          "60W GaN USB-C (optional, bring your own)"
         ]
       },
       {
@@ -857,6 +1236,63 @@
           "Supporting USI 2.0",
           "2 programmable buttons"
         ]
+      },
+      {
+        "label": "Mechanical",
+        "lines": [
+          "360-degree hinge",
+          "Chassis made of overmolded shock-absorbing TPU over plastic with an inner metal structure"
+        ]
+      },
+      {
+        "label": "Sustainability",
+        "lines": [
+          "30% Post-consumer recycled plastic resin: Top Cover, Input Cover, Bottom Cover, Hinge Cap",
+          "35% Post-consumer recycled plastic resin: Display Cover, Camera/Mic Button, Expansion Card Latch",
+          "Fully carbon-offset shipping",
+          "100% recyclable packaging",
+          "Carbon capture available in the Framework Marketplace"
+        ]
+      },
+      {
+        "label": "In the box",
+        "lines": [
+          "Framework Laptop 12 DIY Edition",
+          "Input Cover",
+          "Memory (optional)",
+          "Storage (optional)",
+          "Expansion Cards (customizable)",
+          "Power Adapter (optional)",
+          "Stylus (optional)",
+          "Framework Screwdriver"
+        ]
+      },
+      {
+        "label": "Regulatory",
+        "lines": [
+          "⚠️ WARNING: This product can expose you to chemicals including Nickel (Metallic), which is known to the State of California to cause cancer, and Bisphenol A (BPA), which is known to the State of California to cause birth defects or other reproductive harm. For more information go to",
+          "www.P65Warnings.ca.gov"
+        ]
+      },
+      {
+        "label": "Repairability",
+        "lines": [
+          "Easy to repair with replacement parts available in the Framework Marketplace.",
+          "Explore our marketplace"
+        ]
+      },
+      {
+        "label": "Warranty",
+        "lines": [
+          "1 Year Framework Limited Warranty"
+        ]
+      },
+      {
+        "label": "Extended warranty",
+        "lines": [
+          "2-year extended limited warranty available for select products and regions",
+          "3-year extended limited warranty available for select products and regions"
+        ]
       }
     ],
     "gallery": [
@@ -878,6 +1314,14 @@
         "label": "Release Year",
         "lines": [
           "2026"
+        ]
+      },
+      {
+        "label": "Assembly",
+        "lines": [
+          "Ready to use",
+          "Setup Time: 2 - 5 minutes",
+          "Difficulty: Very easy"
         ]
       },
       {
@@ -906,6 +1350,14 @@
           "Performance mode - 15W sustained 35W boost",
           "Balanced mode - 15W sustained 35W boost",
           "Efficiency mode - 15W sustained 20W boost"
+        ]
+      },
+      {
+        "label": "Thermals",
+        "lines": [
+          "64 x 5.5mm cooling fan",
+          "Single 8mm heat pipe",
+          "Honeywell PTM7958 thermal paste"
         ]
       },
       {
@@ -994,6 +1446,15 @@
         ]
       },
       {
+        "label": "Interfaces",
+        "lines": [
+          "Upper right & left:",
+          "Thunderbolt 4, USB 3.2 Gen 2, USB-PD, DisplayPort Alt Mode",
+          "Lower right & left:",
+          "USB 3.2 Gen 2, USB-PD"
+        ]
+      },
+      {
         "label": "Audio",
         "lines": [
           "Stereo 2W speakers, dual high-sensitivity 67dBA SNR MEMS microphones with hardware privacy switch",
@@ -1016,6 +1477,12 @@
         "label": "Biometrics",
         "lines": [
           "Optional Fingerprint Reader. Compatible with Windows Hello on Windows 11 and libfprint on Linux (with libfprint 1.94.100 or newer, available now on some distros with more coming soon)"
+        ]
+      },
+      {
+        "label": "Power Adapter",
+        "lines": [
+          "60W GaN USB-C (included)"
         ]
       },
       {
@@ -1042,6 +1509,60 @@
           "Supporting USI 2.0",
           "2 programmable buttons"
         ]
+      },
+      {
+        "label": "Mechanical",
+        "lines": [
+          "360-degree hinge",
+          "Chassis made of overmolded shock-absorbing TPU over plastic with an inner metal structure"
+        ]
+      },
+      {
+        "label": "Sustainability",
+        "lines": [
+          "30% Post-consumer recycled plastic resin: Top Cover, Input Cover, Bottom Cover, Hinge Cap",
+          "35% Post-consumer recycled plastic resin: Display Cover, Camera/Mic Button, Expansion Card Latch",
+          "Fully carbon-offset shipping",
+          "100% recyclable packaging",
+          "Carbon capture available in the Framework Marketplace"
+        ]
+      },
+      {
+        "label": "In the box",
+        "lines": [
+          "Framework Laptop 12",
+          "Power Adapter",
+          "Expansion Cards (customizable)",
+          "Stylus (optional)",
+          "Framework Screwdriver"
+        ]
+      },
+      {
+        "label": "Regulatory",
+        "lines": [
+          "⚠️ WARNING: This product can expose you to chemicals including Nickel (Metallic), which is known to the State of California to cause cancer, and Bisphenol A (BPA), which is known to the State of California to cause birth defects or other reproductive harm. For more information go to",
+          "www.P65Warnings.ca.gov"
+        ]
+      },
+      {
+        "label": "Repairability",
+        "lines": [
+          "Easy to repair with replacement parts available in the Framework Marketplace.",
+          "Explore our marketplace"
+        ]
+      },
+      {
+        "label": "Warranty",
+        "lines": [
+          "1 Year Framework Limited Warranty"
+        ]
+      },
+      {
+        "label": "Extended warranty",
+        "lines": [
+          "2-year extended limited warranty available for select products and regions",
+          "3-year extended limited warranty available for select products and regions"
+        ]
       }
     ],
     "gallery": [
@@ -1065,6 +1586,14 @@
         ]
       },
       {
+        "label": "Assembly",
+        "lines": [
+          "Build it yourself",
+          "Setup Time: 10 - 20 minutes",
+          "Difficulty: Moderate"
+        ]
+      },
+      {
         "label": "Processor Options",
         "lines": [
           "i3-1315U",
@@ -1085,6 +1614,14 @@
           "Performance mode - 15W sustained 40W boost",
           "Balanced mode - 15W sustained 40W boost",
           "Efficiency mode - 15W sustained 20W boost"
+        ]
+      },
+      {
+        "label": "Thermals",
+        "lines": [
+          "Thermals 64 x 5.5mm cooling fan",
+          "Single 8mm heat pipe",
+          "PTM7958 Thermal Pad - Size B"
         ]
       },
       {
@@ -1158,6 +1695,12 @@
         ]
       },
       {
+        "label": "Interfaces",
+        "lines": [
+          "Supporting USB 3.2, USB-PD, DisplayPort Alt Mode"
+        ]
+      },
+      {
         "label": "Audio",
         "lines": [
           "Stereo 2W speakers, dual high-sensitivity 67dBA SNR MEMS microphones with hardware privacy switch",
@@ -1180,6 +1723,12 @@
         "label": "Biometrics",
         "lines": [
           "None"
+        ]
+      },
+      {
+        "label": "Power Adapter",
+        "lines": [
+          "60W GaN USB-C (optional, bring your own)"
         ]
       },
       {
@@ -1208,6 +1757,57 @@
           "Buttons:",
           "2 programmable buttons"
         ]
+      },
+      {
+        "label": "Mechanical",
+        "lines": [
+          "360-degree hinge",
+          "Chassis made of overmolded shock-absorbing TPU over plastic with an inner metal structure"
+        ]
+      },
+      {
+        "label": "Sustainability",
+        "lines": [
+          "30% Post-consumer recycled plastic resin: Top Cover, Input Cover, Bottom Cover, Hinge Cap",
+          "35% Post-consumer recycled plastic resin: Display Cover, Camera/Mic Button, Expansion Card Latch",
+          "Fully carbon-offset shipping",
+          "100% recyclable packaging",
+          "Carbon capture available in the Framework Marketplace"
+        ]
+      },
+      {
+        "label": "In the box",
+        "lines": [
+          "Framework Laptop 12 DIY Edition",
+          "Input Cover",
+          "Memory (optional)",
+          "Storage (optional)",
+          "Expansion Cards (customizable)",
+          "Power Adapter (optional)",
+          "Stylus (optional)",
+          "Framework Screwdriver"
+        ]
+      },
+      {
+        "label": "Regulatory",
+        "lines": [
+          "⚠️ WARNING: This product can expose you to chemicals including Nickel (Metallic), which is known to the State of California to cause cancer, and Bisphenol A (BPA), which is known to the State of California to cause birth defects or other reproductive harm. For more information go to",
+          "www.P65Warnings.ca.gov"
+        ]
+      },
+      {
+        "label": "Repairability",
+        "lines": [
+          "Easy to repair with replacement parts available in the Framework Marketplace",
+          "Explore our marketplace"
+        ]
+      },
+      {
+        "label": "Warranty",
+        "lines": [
+          "2 Year Limited Warranty for UK and EU",
+          "3 Year Limited Warranty for Spain"
+        ]
       }
     ],
     "gallery": [
@@ -1232,6 +1832,14 @@
         ]
       },
       {
+        "label": "Assembly",
+        "lines": [
+          "Ready to use",
+          "Setup Time: 2 - 5 minutes",
+          "Difficulty: Very easy"
+        ]
+      },
+      {
         "label": "Processor Options",
         "lines": [
           "Base",
@@ -1246,6 +1854,14 @@
           "Performance mode - 15W sustained 40W boost",
           "Balanced mode - 15W sustained 40W boost",
           "Efficiency mode - 15W sustained 20W boost"
+        ]
+      },
+      {
+        "label": "Thermals",
+        "lines": [
+          "Thermals 64 x 5.5mm cooling fan",
+          "Single 8mm heat pipe",
+          "PTM7958 Thermal Pad - Size B"
         ]
       },
       {
@@ -1325,6 +1941,12 @@
         ]
       },
       {
+        "label": "Interfaces",
+        "lines": [
+          "Supporting USB 3.2, USB-PD, DisplayPort Alt Mode"
+        ]
+      },
+      {
         "label": "Audio",
         "lines": [
           "Stereo 2W speakers, dual high-sensitivity 67dBA SNR MEMS microphones with hardware privacy switch",
@@ -1347,6 +1969,12 @@
         "label": "Biometrics",
         "lines": [
           "None"
+        ]
+      },
+      {
+        "label": "Power Adapter",
+        "lines": [
+          "60W GaN USB-C (included)"
         ]
       },
       {
@@ -1375,6 +2003,54 @@
           "Buttons:",
           "2 programmable buttons"
         ]
+      },
+      {
+        "label": "Mechanical",
+        "lines": [
+          "360-degree hinge",
+          "Chassis made of overmolded shock-absorbing TPU over plastic with an inner metal structure"
+        ]
+      },
+      {
+        "label": "Sustainability",
+        "lines": [
+          "30% Post-consumer recycled plastic resin: Top Cover, Input Cover, Bottom Cover, Hinge Cap",
+          "35% Post-consumer recycled plastic resin: Display Cover, Camera/Mic Button, Expansion Card Latch",
+          "Fully carbon-offset shipping",
+          "100% recyclable packaging",
+          "Carbon capture available in the Framework Marketplace"
+        ]
+      },
+      {
+        "label": "In the box",
+        "lines": [
+          "Framework Laptop 12",
+          "Power Adapter",
+          "Expansion Cards (customizable)",
+          "Stylus (optional)",
+          "Framework Screwdriver"
+        ]
+      },
+      {
+        "label": "Regulatory",
+        "lines": [
+          "⚠️ WARNING: This product can expose you to chemicals including Nickel (Metallic), which is known to the State of California to cause cancer, and Bisphenol A (BPA), which is known to the State of California to cause birth defects or other reproductive harm. For more information go to",
+          "www.P65Warnings.ca.gov"
+        ]
+      },
+      {
+        "label": "Repairability",
+        "lines": [
+          "Easy to repair with replacement parts available in the Framework Marketplace",
+          "Explore our marketplace"
+        ]
+      },
+      {
+        "label": "Warranty",
+        "lines": [
+          "2 Year Limited Warranty for UK and EU",
+          "3 Year Limited Warranty for Spain"
+        ]
       }
     ],
     "gallery": [
@@ -1394,6 +2070,14 @@
         "label": "Release Year",
         "lines": [
           "2025"
+        ]
+      },
+      {
+        "label": "Assembly",
+        "lines": [
+          "Build it yourself",
+          "Setup Time: 10 - 20 minutes",
+          "Difficulty: Moderate"
         ]
       },
       {
@@ -1442,6 +2126,14 @@
         "label": "NPU",
         "lines": [
           "Up to 50 TOPS"
+        ]
+      },
+      {
+        "label": "Thermals",
+        "lines": [
+          "65 x 5.5 mm cooling fan",
+          "Single 10mm heat pipe",
+          "Honeywell PTM7958 phase change thermal interface material"
         ]
       },
       {
@@ -1515,6 +2207,13 @@
         ]
       },
       {
+        "label": "Interfaces",
+        "lines": [
+          "Supports USB4 with DisplayPort output and USB-PD power input on the rear two slots",
+          "Supports USB 3.2 with DisplayPort output and USB-PD power input on the front two slots"
+        ]
+      },
+      {
         "label": "Battery",
         "lines": [
           "61Wh"
@@ -1533,9 +2232,69 @@
         ]
       },
       {
+        "label": "Power Adapter",
+        "lines": [
+          "60W GaN USB-C",
+          "None (bring your own)"
+        ]
+      },
+      {
         "label": "Keyboard",
         "lines": [
           "Keyboard (2nd Gen) with 1.5mm key travel and reduced resonance at high speaker volume. New artwork in a range of layout and language options."
+        ]
+      },
+      {
+        "label": "Mechanical",
+        "lines": [
+          "Top Cover - CNC",
+          "Aluminum formed Input Cover and Bottom Cover",
+          "Hinge Kit (2nd Gen) - 3.5kg"
+        ]
+      },
+      {
+        "label": "Sustainability",
+        "lines": [
+          "75% pre-consumer recycled aluminum top cover",
+          "50% post-consumer recycled aluminum housing",
+          "30% post-consumer recycled plastic content",
+          "Fully carbon-offset shipping",
+          "100% recyclable packaging",
+          "Carbon capture available in the Framework Marketplace"
+        ]
+      },
+      {
+        "label": "In the box",
+        "lines": [
+          "Framework Laptop 13 DIY Edition",
+          "Input cover",
+          "Bezel",
+          "Memory (optional)",
+          "Storage (optional)",
+          "Expansion Cards (customizable)",
+          "Power Adapter (optional)",
+          "Framework Screwdriver"
+        ]
+      },
+      {
+        "label": "Regulatory",
+        "lines": [
+          "⚠️ WARNING: This product can expose you to chemicals including Nickel (Metallic), which is known to the State of California to cause cancer, and Bisphenol A (BPA), which is known to the State of California to cause birth defects or other reproductive harm. For more information go to",
+          "www.P65Warnings.ca.gov"
+        ]
+      },
+      {
+        "label": "Repairability",
+        "lines": [
+          "Easy to repair with replacement parts available in the Framework Marketplace.",
+          "Explore our marketplace"
+        ]
+      },
+      {
+        "label": "Warranty",
+        "lines": [
+          "2 Year Limited Warranty for UK and EU",
+          "3 Year Limited Warranty for Spain"
         ]
       }
     ],
@@ -1555,6 +2314,14 @@
         "label": "Release Year",
         "lines": [
           "2025"
+        ]
+      },
+      {
+        "label": "Assembly",
+        "lines": [
+          "Ready to use",
+          "Setup Time: 2 - 5 minutes",
+          "Difficulty: Very easy"
         ]
       },
       {
@@ -1609,6 +2376,14 @@
         "label": "NPU",
         "lines": [
           "Up to 50 TOPS"
+        ]
+      },
+      {
+        "label": "Thermals",
+        "lines": [
+          "65 x 5.5 mm cooling fan",
+          "Single 10mm heat pipe",
+          "Honeywell PTM7958 phase change thermal interface material"
         ]
       },
       {
@@ -1701,6 +2476,13 @@
         ]
       },
       {
+        "label": "Interfaces",
+        "lines": [
+          "Supports USB4 with DisplayPort output and USB-PD power input on the rear two slots",
+          "Supports USB 3.2 with DisplayPort output and USB-PD power input on the front two slots"
+        ]
+      },
+      {
         "label": "Battery",
         "lines": [
           "61Wh"
@@ -1719,9 +2501,70 @@
         ]
       },
       {
+        "label": "Power Adapter",
+        "lines": [
+          "60W GaN USB-C"
+        ]
+      },
+      {
         "label": "Keyboard",
         "lines": [
           "Keyboard (2nd Gen) with 1.5mm key travel and reduced resonance at high speaker volume. New artwork in a range of layout and language options."
+        ]
+      },
+      {
+        "label": "Mechanical",
+        "lines": [
+          "Top Cover - CNC",
+          "Aluminum formed Input Cover and Bottom Cover",
+          "Hinge Kit (2nd Gen) - 3.5kg"
+        ]
+      },
+      {
+        "label": "Sustainability",
+        "lines": [
+          "75% pre-consumer recycled aluminum top cover",
+          "50% post-consumer recycled aluminum housing",
+          "30% post-consumer recycled plastic content",
+          "Fully carbon-offset shipping",
+          "100% recyclable packaging",
+          "Carbon capture available in the Framework Marketplace"
+        ]
+      },
+      {
+        "label": "In the box",
+        "lines": [
+          "Framework Laptop 13",
+          "Power Adapter",
+          "Expansion Cards (customizable)",
+          "Framework Screwdriver"
+        ]
+      },
+      {
+        "label": "Regulatory",
+        "lines": [
+          "⚠️ WARNING: This product can expose you to chemicals including Nickel (Metallic), which is known to the State of California to cause cancer, and Bisphenol A (BPA), which is known to the State of California to cause birth defects or other reproductive harm. For more information go to",
+          "www.P65Warnings.ca.gov"
+        ]
+      },
+      {
+        "label": "Repairability",
+        "lines": [
+          "Easy to repair with replacement parts available in the Framework Marketplace.",
+          "Explore our marketplace"
+        ]
+      },
+      {
+        "label": "Warranty",
+        "lines": [
+          "2 Year Limited Warranty for UK and EU",
+          "3 Year Limited Warranty for Spain"
+        ]
+      },
+      {
+        "label": "Extended Warranty",
+        "lines": [
+          "3-year extended limited warranty available for select products and regions"
         ]
       }
     ],
@@ -1740,6 +2583,15 @@
         "label": "Release Year",
         "lines": [
           "2024"
+        ]
+      },
+      {
+        "label": "Assembly",
+        "lines": [
+          "Build it yourself",
+          "Setup Time: 10 - 20 minutes",
+          "Difficulty: Moderate",
+          "View Guide"
         ]
       },
       {
@@ -1768,6 +2620,14 @@
           "Performance mode - 30W sustained 60W boost",
           "Balanced mode - 25W sustained 60W boost",
           "Efficiency mode - 15W sustained 60W boost"
+        ]
+      },
+      {
+        "label": "Thermals",
+        "lines": [
+          "65 x 5.5mm cooling fan",
+          "Single 10mm heat pipes",
+          "Shin-Etsu 8117 thermal paste"
         ]
       },
       {
@@ -1852,6 +2712,12 @@
         ]
       },
       {
+        "label": "Interfaces",
+        "lines": [
+          "Supporting USB4, USB-PD, DisplayPort Alt Mode"
+        ]
+      },
+      {
         "label": "Audio",
         "lines": [
           "Stereo 2W speakers, dual high-sensitivity 67dBA SNR MEMS microphones with hardware privacy switch"
@@ -1876,10 +2742,56 @@
         ]
       },
       {
+        "label": "Power Adapter",
+        "lines": [
+          "None (bring your own)",
+          "60W GaN USB-C"
+        ]
+      },
+      {
         "label": "Keyboard",
         "lines": [
           "1.5mm key travel",
           "Backlit"
+        ]
+      },
+      {
+        "label": "Mechanical",
+        "lines": [
+          "Top Cover - CNC",
+          "Aluminum formed Input Cover and Bottom Cover",
+          "Hinge Kit (2nd Gen) - 3.5kg"
+        ]
+      },
+      {
+        "label": "Sustainability",
+        "lines": [
+          "75% pre-consumer recycled aluminum top cover",
+          "50% post-consumer recycled aluminum housing",
+          "30% post-consumer recycled plastic content",
+          "Fully carbon-offset shipping",
+          "100% recyclable packaging",
+          "Carbon capture available in the Framework Marketplace"
+        ]
+      },
+      {
+        "label": "Regulatory",
+        "lines": [
+          "⚠️ WARNING: This product can expose you to chemicals including Nickel (Metallic), which is known to the State of California to cause cancer, and Bisphenol A (BPA), which is known to the State of California to cause birth defects or other reproductive harm. For more information go to",
+          "www.P65Warnings.ca.gov"
+        ]
+      },
+      {
+        "label": "Repairability",
+        "lines": [
+          "Easy to repair with replacement parts available in the Framework Marketplace.",
+          "Explore our marketplace"
+        ]
+      },
+      {
+        "label": "Warranty",
+        "lines": [
+          "1 Year Framework Limited Warranty"
         ]
       }
     ],
@@ -1903,6 +2815,15 @@
         ]
       },
       {
+        "label": "Assembly",
+        "lines": [
+          "Ready to use",
+          "Setup Time: 2 - 5 minutes",
+          "Difficulty: Very Easy",
+          "View Guide"
+        ]
+      },
+      {
         "label": "Processor options",
         "lines": [
           "Base",
@@ -1923,6 +2844,14 @@
           "Performance mode - 30W sustained 60W boost",
           "Balanced mode - 25W sustained 60W boost",
           "Efficiency mode - 15W sustained 60W boost"
+        ]
+      },
+      {
+        "label": "Thermals",
+        "lines": [
+          "65 x 5.5mm cooling fan",
+          "Single 10mm heat pipes",
+          "Shin-Etsu 8117 thermal paste"
         ]
       },
       {
@@ -2034,6 +2963,12 @@
         ]
       },
       {
+        "label": "Interfaces",
+        "lines": [
+          "Supporting USB4, USB-PD, DisplayPort Alt Mode"
+        ]
+      },
+      {
         "label": "Audio",
         "lines": [
           "Stereo 2W speakers, dual high-sensitivity 67dBA SNR MEMS microphones with hardware privacy switch"
@@ -2058,10 +2993,56 @@
         ]
       },
       {
+        "label": "Power Adapter",
+        "lines": [
+          "60W GaN USB-C"
+        ]
+      },
+      {
         "label": "Keyboard",
         "lines": [
           "1.5mm key travel",
           "Backlit"
+        ]
+      },
+      {
+        "label": "Mechanical",
+        "lines": [
+          "Top Cover - CNC",
+          "Aluminum formed Input Cover and Bottom Cover",
+          "Hinge Kit (2nd Gen) - 3.5kg"
+        ]
+      },
+      {
+        "label": "Sustainability",
+        "lines": [
+          "75% pre-consumer recycled aluminum top cover",
+          "50% post-consumer recycled aluminum housing",
+          "30% post-consumer recycled plastic content",
+          "Fully carbon-offset shipping",
+          "100% recyclable packaging",
+          "Carbon capture available in the Framework Marketplace"
+        ]
+      },
+      {
+        "label": "Regulatory",
+        "lines": [
+          "⚠️ WARNING: This product can expose you to chemicals including Nickel (Metallic), which is known to the State of California to cause cancer, and Bisphenol A (BPA), which is known to the State of California to cause birth defects or other reproductive harm. For more information go to",
+          "www.P65Warnings.ca.gov"
+        ]
+      },
+      {
+        "label": "Repairability",
+        "lines": [
+          "Easy to repair with replacement parts available in the Framework Marketplace.",
+          "Explore our marketplace"
+        ]
+      },
+      {
+        "label": "Warranty",
+        "lines": [
+          "1 Year Framework Limited Warranty",
+          "3-year extended limited warranty available for select products and regions"
         ]
       }
     ],
@@ -2074,6 +3055,14 @@
         "label": "Release Year",
         "lines": [
           "2025"
+        ]
+      },
+      {
+        "label": "Assembly",
+        "lines": [
+          "Build it yourself",
+          "Setup Time: 10-20 minutes",
+          "Difficulty: Moderate"
         ]
       },
       {
@@ -2105,6 +3094,20 @@
           "Performance - 45W sustained, 54W boost",
           "Balanced - 40W sustained, 48W boost",
           "Efficiency - 30W sustained, 36W boost"
+        ]
+      },
+      {
+        "label": "Thermals",
+        "lines": [
+          "Mainboard:",
+          "Honeywell PTM7958 phase change thermal interface for processor",
+          "Two 6.0mm and one 8.0mm heatpipes",
+          "Expansion Bay Shell:",
+          "75.0 × 75.0 × 8.5mm dual fans",
+          "Graphics Module:",
+          "Honeywell PTM7958 phase change thermal interface",
+          "Four 10mm heatpipes",
+          "75.0 × 75.0 × 11.5mm dual fans"
         ]
       },
       {
@@ -2210,6 +3213,14 @@
         ]
       },
       {
+        "label": "Mechanical",
+        "lines": [
+          "CNC aluminum Top Cover",
+          "Magnesium alloy thixomolded Bottom Cover",
+          "155° Hinges with 6.1kg force profile"
+        ]
+      },
+      {
         "label": "Display",
         "lines": [
           "16\" 16:10 anti-glare matte display (2560x1600)",
@@ -2230,9 +3241,48 @@
         ]
       },
       {
+        "label": "Interfaces",
+        "lines": [
+          "6x user-selectable Expansion Cards",
+          "Slot 1 and 4:",
+          "USB 4",
+          "Display Output (DP 2.1 UHBR10)",
+          "Up to 240W charging",
+          "USB-A (Higher power consumption)",
+          "Slot 2 :",
+          "USB 3.2",
+          "Display Output (DP 2.1 UHBR10)",
+          "Up to 240W charging",
+          "USB-A",
+          "Slot 3 and 6:",
+          "USB 3.2",
+          "USB-A",
+          "Slot 5 :",
+          "USB 3.2",
+          "Display Output (DP 1.4 HBR3)",
+          "Up to 240W charging",
+          "USB-A",
+          "---",
+          "Framework Laptop 16 Graphics Module (NVIDIA® GeForce RTX™ 5070 Laptop GPU) USB-C port capabilities",
+          "USB 2.0",
+          "Display Output (DP 2.1)",
+          "Up to 240W charging",
+          "---",
+          "Framework Laptop 16 Graphics Module (Radeon™ RX 7700S) USB-C port capabilities",
+          "USB 2.0",
+          "Display Output (DP 2.1)"
+        ]
+      },
+      {
         "label": "Ports",
         "lines": [
           "6x user-selectable Expansion Cards: USB-C, USB-A, HDMI, DP, Ethernet, 250GB, 1TB, MicroSD, SD, Audio"
+        ]
+      },
+      {
+        "label": "Expansion Bay Interface",
+        "lines": [
+          "PCIe x8 interface enables a range of graphic and non-graphics use cases that need both high power and high speed"
         ]
       },
       {
@@ -2255,6 +3305,29 @@
         ]
       },
       {
+        "label": "Power Adapter",
+        "lines": [
+          "Choose between 240W GaN USB-C, 100W GaN USB-C or bring your own power adapter (we recommend a minimum of 100W with Expansion Bay Shell or 180W with a Graphics Module)",
+          "240W Power Adapter includes detachable USB-C (2 meters) and AC (1 meter) cables",
+          "Dimensions : 150 x 58.2 x 27mm",
+          "Weight : 400g",
+          "Fixed Output Voltage: 5V@3A / 9V@3A / 15V@3A / 20V@5A / 28V@5A / 36V@5A / 48V@5A",
+          "AVS Output Voltage: 15V-48V",
+          "100W Power Adapter includes detachable USB-C (2 meters) and AC (1 meter) cables",
+          "Dimensions : 80 x 58.2 x 27mm",
+          "Weight : 160g",
+          "Fixed Output Voltage: 5V@3A / 9V@3A / 15V@3A / 20V@5A"
+        ]
+      },
+      {
+        "label": "Bezel",
+        "lines": [
+          "Black",
+          "Orange",
+          "Lavender"
+        ]
+      },
+      {
         "label": "Keyboard",
         "lines": [
           "All Keyboards are hot-swappable, backlit with 1.5mm key travel, run QMK firmware, and support NKRO",
@@ -2266,6 +3339,53 @@
         "lines": [
           "122.6mm x 76.6mm Windows Precision Touchpad with matte glass surface",
           "124.0mm x 77.0mm Haptic Touchpad with matte glass surface"
+        ]
+      },
+      {
+        "label": "Sustainability",
+        "lines": [
+          "75% post-industrial recycled aluminum top cover",
+          "90% post-industrial recycled magnesium aluminum bottom cover",
+          "30-35% post-consumer recycled plastic content",
+          "Fully carbon-offset shipping",
+          "100% recyclable packaging",
+          "Carbon capture available in the Framework Marketplace"
+        ]
+      },
+      {
+        "label": "In the box",
+        "lines": [
+          "Framework Laptop 16 DIY Edition",
+          "Keyboard",
+          "Spacers, Numpad, or Macropad",
+          "Bezel",
+          "Touchpad (customizable)",
+          "Memory (optional)",
+          "Storage (optional)",
+          "Expansion Cards (customizable)",
+          "Power Adapter (optional)",
+          "Framework Screwdriver"
+        ]
+      },
+      {
+        "label": "Regulatory",
+        "lines": [
+          "⚠️ WARNING: This product can expose you to chemicals including Nickel (Metallic), which is known to the State of California to cause cancer, and Bisphenol A (BPA), which is known to the State of California to cause birth defects or other reproductive harm. For more information go to",
+          "www.P65Warnings.ca.gov",
+          "."
+        ]
+      },
+      {
+        "label": "Repairability",
+        "lines": [
+          "Easy to repair with replacement parts available in the Framework Marketplace",
+          "Explore our Marketplace"
+        ]
+      },
+      {
+        "label": "Warranty",
+        "lines": [
+          "1-year limited warranty"
         ]
       }
     ],
@@ -2288,6 +3408,14 @@
         "label": "Release Year",
         "lines": [
           "2025"
+        ]
+      },
+      {
+        "label": "Assembly",
+        "lines": [
+          "Ready to use",
+          "Setup time: 5-10 minutes",
+          "Difficulty: Easy"
         ]
       },
       {
@@ -2319,6 +3447,20 @@
           "Performance - 45W sustained, 54W boost",
           "Balanced - 40W sustained, 48W boost",
           "Efficiency - 30W sustained, 36W boost"
+        ]
+      },
+      {
+        "label": "Thermals",
+        "lines": [
+          "Mainboard",
+          "Honeywell PTM7958 phase change thermal interface for processor",
+          "Two 6.0mm and one 8.0mm heatpipes",
+          "Expansion Bay Shell",
+          "75.0 × 75.0 × 8.5mm dual fans",
+          "Graphics Module",
+          "Honeywell PTM7958 phase change thermal interface",
+          "Four 10mm heatpipes",
+          "75.0 × 75.0 × 11.5mm dual fans"
         ]
       },
       {
@@ -2449,6 +3591,14 @@
         ]
       },
       {
+        "label": "Mechanical",
+        "lines": [
+          "CNC aluminum Top Cover",
+          "Magnesium alloy thixomolded Bottom Cover",
+          "155° Hinges with 6.1kg force profile"
+        ]
+      },
+      {
         "label": "Display",
         "lines": [
           "16\" 16:10 anti-glare matte display (2560x1600)",
@@ -2469,9 +3619,48 @@
         ]
       },
       {
+        "label": "Interfaces",
+        "lines": [
+          "6x user-selectable Expansion Cards",
+          "Slot 1 and 4:",
+          "USB 4",
+          "Display Output (DP 2.1 UHBR10)",
+          "Up to 240W charging",
+          "USB-A (Higher power consumption)",
+          "Slot 2 :",
+          "USB 3.2",
+          "Display Output (DP 2.1 UHBR10)",
+          "Up to 240W charging",
+          "USB-A",
+          "Slot 3 and 6:",
+          "USB 3.2",
+          "USB-A",
+          "Slot 5 :",
+          "USB 3.2",
+          "Display Output (DP 1.4 HBR3)",
+          "Up to 240W charging",
+          "USB-A",
+          "---",
+          "Framework Laptop 16 Graphics Module (NVIDIA® GeForce RTX™ 5070 Laptop GPU) USB-C port capabilities",
+          "USB 2.0",
+          "Display Output (DP 2.1)",
+          "Up to 240W charging",
+          "---",
+          "Framework Laptop 16 Graphics Module (Radeon™ RX 7700S) USB-C port capabilities",
+          "USB 2.0",
+          "Display Output (DP 2.1)"
+        ]
+      },
+      {
         "label": "Ports",
         "lines": [
           "6x user-selectable Expansion Cards: USB-C, USB-A, HDMI, DP, Ethernet, 250GB, 1TB, MicroSD, SD, Audio"
+        ]
+      },
+      {
+        "label": "Expansion Bay Interface",
+        "lines": [
+          "PCIe x8 interface enables a range of graphic and non-graphics use cases that need both high power and high speed"
         ]
       },
       {
@@ -2494,6 +3683,21 @@
         ]
       },
       {
+        "label": "Power Adapter",
+        "lines": [
+          "Base",
+          "100W GaN USB-C",
+          "Performance / Performance Pro / Overkill",
+          "240W GaN USB-C"
+        ]
+      },
+      {
+        "label": "Bezel",
+        "lines": [
+          "Black"
+        ]
+      },
+      {
         "label": "Keyboard",
         "lines": [
           "All Keyboards are hot-swappable, backlit with 1.5mm key travel, run QMK firmware, and support NKRO",
@@ -2506,6 +3710,50 @@
         "lines": [
           "122.6mm x 76.6mm Windows Precision Touchpad with matte glass surface",
           "124.0mm x 77.0mm Haptic Touchpad with matte glass surface"
+        ]
+      },
+      {
+        "label": "Sustainability",
+        "lines": [
+          "75% post-industrial recycled aluminum top cover",
+          "90% post-industrial recycled magnesium aluminum bottom cover",
+          "30-35% post-consumer recycled plastic content",
+          "Fully carbon-offset shipping",
+          "100% recyclable packaging",
+          "Carbon capture available in the Framework Marketplace"
+        ]
+      },
+      {
+        "label": "In the box",
+        "lines": [
+          "Framework Laptop 16",
+          "Keyboard (customizable)",
+          "Touchpad (customizable)",
+          "Spacers, Numpad, or Macropad",
+          "Power Adapter",
+          "Expansion Cards (customizable)",
+          "Framework Screwdriver"
+        ]
+      },
+      {
+        "label": "Regulatory",
+        "lines": [
+          "⚠️ WARNING: This product can expose you to chemicals including Nickel (Metallic), which is known to the State of California to cause cancer, and Bisphenol A (BPA), which is known to the State of California to cause birth defects or other reproductive harm. For more information go to",
+          "www.P65Warnings.ca.gov",
+          "."
+        ]
+      },
+      {
+        "label": "Repairability",
+        "lines": [
+          "Easy to repair with replacement parts available in the Framework Marketplace",
+          "Explore our Marketplace"
+        ]
+      },
+      {
+        "label": "Warranty",
+        "lines": [
+          "1-year limited warranty"
         ]
       }
     ],
@@ -2531,6 +3779,15 @@
         ]
       },
       {
+        "label": "Assembly",
+        "lines": [
+          "Build it yourself",
+          "Setup Time: 10-20 minutes",
+          "Difficulty: Moderate",
+          "View guide"
+        ]
+      },
+      {
         "label": "Processor options",
         "lines": [
           "AMD Ryzen™ 7 7840HS",
@@ -2549,6 +3806,13 @@
         "label": "Processor power",
         "lines": [
           "45W continuous processor power"
+        ]
+      },
+      {
+        "label": "Thermals",
+        "lines": [
+          "(current production) Honeywell PTM7958 phase change thermal interface for processor",
+          "(earlier production) Liquid metal thermal interface for processor"
         ]
       },
       {
@@ -2619,6 +3883,14 @@
         ]
       },
       {
+        "label": "Mechanical",
+        "lines": [
+          "CNC aluminum Top Cover",
+          "Magnesium alloy thixomolded Bottom Cover",
+          "155° Hinges with 6.1kg force profile"
+        ]
+      },
+      {
         "label": "Display",
         "lines": [
           "16\" 16:1- Anti-glare matte display (2560x1600)",
@@ -2639,9 +3911,38 @@
         ]
       },
       {
+        "label": "Interfaces",
+        "lines": [
+          "6x user-selectable Expansion Cards",
+          "Slot 1 and 4:",
+          "USB 4",
+          "Display Output",
+          "Up to 240W charging",
+          "USB-A (Higher power consumption)",
+          "Slot 2:",
+          "USB 3.2",
+          "Display Output",
+          "Up to 240W charging",
+          "USB-A",
+          "Slot 3 and 6:",
+          "USB 3.2",
+          "USB-A",
+          "Slot 5:",
+          "USB 3.2",
+          "Up to 240W charging",
+          "USB-A"
+        ]
+      },
+      {
         "label": "Ports",
         "lines": [
           "6x user-selectable Expansion Cards: USB-C, USB-A, HDMI, DP, Ethernet, 250GB, 1TB, MicroSD, SD, Audio"
+        ]
+      },
+      {
+        "label": "Expansion Bay Interface",
+        "lines": [
+          "PCIe x8 interface enables a range of graphic and non-graphics use cases that need both high power and high speed"
         ]
       },
       {
@@ -2664,6 +3965,20 @@
         ]
       },
       {
+        "label": "Power Adapter",
+        "lines": [
+          "180W GaN USB-C"
+        ]
+      },
+      {
+        "label": "Bezel",
+        "lines": [
+          "Black",
+          "Orange",
+          "Lavender"
+        ]
+      },
+      {
         "label": "Keyboard",
         "lines": [
           "All Keyboards are backlit with 1.5mm key travel, run QMK firmware and support NKRO"
@@ -2673,6 +3988,52 @@
         "label": "Touchpad",
         "lines": [
           "122.6mm x 76.6mm Windows Precision Touchpad with matte glass surface"
+        ]
+      },
+      {
+        "label": "Sustainability",
+        "lines": [
+          "75% post-industrial recycled aluminum top cover",
+          "90% post-industrial recycled magnesium aluminum bottom cover",
+          "30-35% post-consumer recycled plastic content",
+          "Fully carbon-offset shipping",
+          "100% recyclable packaging",
+          "Carbon capture available in the Framework Marketplace"
+        ]
+      },
+      {
+        "label": "In the box",
+        "lines": [
+          "Framework Laptop 16 DIY Edition",
+          "Keyboard",
+          "Spacers, Numpad, or Macropad",
+          "Bezel",
+          "Memory (optional)",
+          "Storage (optional)",
+          "Expansion Cards (customizable)",
+          "Power Adapter (optional)",
+          "Framework Screwdriver"
+        ]
+      },
+      {
+        "label": "Regulatory",
+        "lines": [
+          "⚠️ WARNING: This product can expose you to chemicals including Nickel (Metallic), which is known to the State of California to cause cancer, and Bisphenol A (BPA), which is known to the State of California to cause birth defects or other reproductive harm. For more information go to",
+          "www.P65Warnings.ca.gov",
+          "."
+        ]
+      },
+      {
+        "label": "Repairability",
+        "lines": [
+          "Easy to repair with replacement parts available in the Framework Marketplace.",
+          "Explore our marketplace"
+        ]
+      },
+      {
+        "label": "Warranty",
+        "lines": [
+          "1-year limited warranty"
         ]
       }
     ],
@@ -2688,6 +4049,15 @@
         "label": "Release Year",
         "lines": [
           "2023"
+        ]
+      },
+      {
+        "label": "Assembly",
+        "lines": [
+          "Ready to use",
+          "Setup time: 5-10 minutes",
+          "Difficulty: Easy",
+          "View guide"
         ]
       },
       {
@@ -2708,6 +4078,13 @@
         "label": "Processor power",
         "lines": [
           "45W continuous processor power"
+        ]
+      },
+      {
+        "label": "Thermals",
+        "lines": [
+          "(current production) Honeywell PTM7958 phase change thermal interface for processor",
+          "(earlier production) Liquid metal thermal interface for processor"
         ]
       },
       {
@@ -2786,6 +4163,14 @@
         ]
       },
       {
+        "label": "Mechanical",
+        "lines": [
+          "CNC aluminum Top Cover",
+          "Magnesium alloy thixomolded Bottom Cover",
+          "155° Hinges with 6.1kg force profile"
+        ]
+      },
+      {
         "label": "Display",
         "lines": [
           "16\" 16:1- Anti-glare matte display (2560x1600)",
@@ -2805,9 +4190,38 @@
         ]
       },
       {
+        "label": "Interfaces",
+        "lines": [
+          "6x user-selectable Expansion Cards",
+          "Slot 1 and 4:",
+          "USB 4",
+          "Display Output",
+          "Up to 240W charging",
+          "USB-A (Higher power consumption)",
+          "Slot 2:",
+          "USB 3.2",
+          "Display Output",
+          "Up to 240W charging",
+          "USB-A",
+          "Slot 3 and 6:",
+          "USB 3.2",
+          "USB-A",
+          "Slot 5:",
+          "USB 3.2",
+          "Up to 240W charging",
+          "USB-A"
+        ]
+      },
+      {
         "label": "Ports",
         "lines": [
           "6x user-selectable Expansion Cards: USB-C, USB-A, HDMI, DP, Ethernet, 250GB, 1TB, MicroSD, SD, Audio"
+        ]
+      },
+      {
+        "label": "Expansion Bay Interface",
+        "lines": [
+          "PCIe x8 interface enables a range of graphic and non-graphics use cases that need both high power and high speed"
         ]
       },
       {
@@ -2830,6 +4244,18 @@
         ]
       },
       {
+        "label": "Power Adapter",
+        "lines": [
+          "180W GaN USB-C"
+        ]
+      },
+      {
+        "label": "Bezel",
+        "lines": [
+          "Black"
+        ]
+      },
+      {
         "label": "Keyboard",
         "lines": [
           "All Keyboards are backlit with 1.5mm key travel, run QMK firmware and support NKRO"
@@ -2839,6 +4265,49 @@
         "label": "Touchpad",
         "lines": [
           "122.6mm x 76.6mm Windows Precision Touchpad with matte glass surface"
+        ]
+      },
+      {
+        "label": "Sustainability",
+        "lines": [
+          "75% post-industrial recycled aluminum top cover",
+          "90% post-industrial recycled magnesium aluminum bottom cover",
+          "30-35% post-consumer recycled plastic content",
+          "Fully carbon-offset shipping",
+          "100% recyclable packaging",
+          "Carbon capture available in the Framework Marketplace"
+        ]
+      },
+      {
+        "label": "In the box",
+        "lines": [
+          "Framework Laptop 16",
+          "Keyboard",
+          "Spacers, Numpad, or Macropad",
+          "Power Adapter",
+          "Expansion Cards (customizable)",
+          "Framework Screwdriver"
+        ]
+      },
+      {
+        "label": "Regulatory",
+        "lines": [
+          "⚠️ WARNING: This product can expose you to chemicals including Nickel (Metallic), which is known to the State of California to cause cancer, and Bisphenol A (BPA), which is known to the State of California to cause birth defects or other reproductive harm. For more information go to",
+          "www.P65Warnings.ca.gov",
+          "."
+        ]
+      },
+      {
+        "label": "Repairability",
+        "lines": [
+          "Easy to repair with replacement parts available in the Framework Marketplace.",
+          "Explore our marketplace"
+        ]
+      },
+      {
+        "label": "Warranty",
+        "lines": [
+          "1-year limited warranty"
         ]
       }
     ],
@@ -2851,6 +4320,14 @@
         "label": "Release Year",
         "lines": [
           "2026"
+        ]
+      },
+      {
+        "label": "Assembly",
+        "lines": [
+          "Build it yourself",
+          "Setup Time: 5 minutes",
+          "Difficulty: Easy"
         ]
       },
       {
@@ -2868,6 +4345,26 @@
         "label": "NPU",
         "lines": [
           "Up to 55 TOPS"
+        ]
+      },
+      {
+        "label": "Fan",
+        "lines": [
+          "Noctua CPU Fan - NF-A12x25 HS-PWM (installed)",
+          "Size: 120 x 120 x 25mm",
+          "Connector & pin-configuration: 4-pin PWM",
+          "Rotational speed: 2400RPM",
+          "Acoustical noise: 28.8dBA",
+          "Airflow: 117.6 m³/h (69.25 CFM)"
+        ]
+      },
+      {
+        "label": "Heatsink",
+        "lines": [
+          "123.75 x 123.15 x 54.58mm",
+          "6x copper heatpipes",
+          "Aluminum fins",
+          "Honeywell PTM7958 thermal interface"
         ]
       },
       {
@@ -2942,6 +4439,12 @@
         ]
       },
       {
+        "label": "Mainboard Dimensions",
+        "lines": [
+          "Mini-ITX"
+        ]
+      },
+      {
         "label": "Audio",
         "lines": [
           "Realtek ALC623",
@@ -2971,6 +4474,65 @@
           "2x USB-A - USB 3.2 Gen 2",
           "1x 3.5mm Combo"
         ]
+      },
+      {
+        "label": "Additional Mainboard Connectors",
+        "lines": [
+          "3x Standard 4-pin fan header (Standard PWM)",
+          "1x Standard 9-pin header (Front Panel Header)",
+          "2x 20-pin USB Type-E header (Front panel USB header)",
+          "1x Standard 9-pin header (Front panel audio header)",
+          "1x Standard 4-pin header with 3 signals (ARGB header)",
+          "1x RTC Battery connector (Molex 51021-8602, RTC Battery is preinstalled)",
+          "1 x Open ended PCIe x4 slot (not exposed on default case)",
+          "-",
+          "Max Power Output of 25W"
+        ]
+      },
+      {
+        "label": "Sustainability",
+        "lines": [
+          "30% post-consumer recycled plastic content",
+          "50% post-consumer-recycled aluminum",
+          "Energy Star 9.0 certification",
+          "80 Plus Gold (110V) and 80 Plus Silver (230V) certifications for the Power Supply",
+          "100% recyclable packaging",
+          "Carbon capture available in the Framework Marketplace"
+        ]
+      },
+      {
+        "label": "In the box",
+        "lines": [
+          "Framework Desktop DIY Edition",
+          "Left Panel",
+          "CPU Fan Mounting Kit (pre-assmbled)",
+          "CPU Fan (pre-assembled)",
+          "Storage (optional)",
+          "Tiles (customizable)",
+          "Expansion Cards (customizable)",
+          "Screwdriver"
+        ]
+      },
+      {
+        "label": "Regulatory",
+        "lines": [
+          "⚠️ WARNING: This product can expose you to chemicals including Nickel (Metallic), which is known to the State of California to cause cancer, and Bisphenol A (BPA), which is known to the State of California to cause birth defects or other reproductive harm. For more information go to",
+          "www.P65Warnings.ca.gov"
+        ]
+      },
+      {
+        "label": "Repairability",
+        "lines": [
+          "Easy to repair with replacement parts available in the Framework Marketplace.",
+          "Explore our Marketplace"
+        ]
+      },
+      {
+        "label": "Warranty",
+        "lines": [
+          "1 Year Framework Limited Warranty",
+          "3 Year Optional Warranty"
+        ]
       }
     ],
     "gallery": [
@@ -2995,6 +4557,14 @@
         ]
       },
       {
+        "label": "Assembly",
+        "lines": [
+          "Ready to use",
+          "Setup Time: 2 - 5 minutes",
+          "Difficulty: Very easy"
+        ]
+      },
+      {
         "label": "Processor",
         "lines": [
           "AMD Ryzen™ AI Max+ PRO 495 (soldered)",
@@ -3009,6 +4579,26 @@
         "label": "NPU",
         "lines": [
           "Up to 55 TOPS"
+        ]
+      },
+      {
+        "label": "Fan",
+        "lines": [
+          "Noctua CPU Fan - NF-A12x25 HS-PWM (installed)",
+          "Size: 120 x 120 x 25mm",
+          "Connector & pin-configuration: 4-pin PWM",
+          "Rotational speed: 2400RPM",
+          "Acoustical noise: 28.8dBA",
+          "Airflow: 117.6 m³/h (69.25 CFM)"
+        ]
+      },
+      {
+        "label": "Heatsink",
+        "lines": [
+          "123.75 x 123.15 x 54.58mm",
+          "6x copper heatpipes",
+          "Aluminum fins",
+          "Honeywell PTM7958 thermal interface"
         ]
       },
       {
@@ -3083,6 +4673,12 @@
         ]
       },
       {
+        "label": "Mainboard Dimensions",
+        "lines": [
+          "Mini-ITX"
+        ]
+      },
+      {
         "label": "Audio",
         "lines": [
           "Realtek ALC623",
@@ -3112,6 +4708,63 @@
           "2x USB-A - USB 3.2 Gen 2",
           "1x 3.5mm Combo"
         ]
+      },
+      {
+        "label": "Additional Mainboard Connectors",
+        "lines": [
+          "3x Standard 4-pin fan header (Standard PWM)",
+          "1x Standard 9-pin header (Front Panel Header)",
+          "2x 20-pin USB Type-E header (Front panel USB header)",
+          "1x Standard 9-pin header (Front panel audio header)",
+          "1x Standard 4-pin header with 3 signals (ARGB header)",
+          "1x RTC Battery connector (Molex 51021-8602, RTC Battery is preinstalled)",
+          "1 x Open ended PCIe x4 slot (not exposed on default case) - Max Power Output of 25W"
+        ]
+      },
+      {
+        "label": "Sustainability",
+        "lines": [
+          "30% post-consumer recycled plastic content",
+          "50% post-consumer-recycled aluminum",
+          "Energy Star 9.0 certification",
+          "80 Plus Gold (110V) and 80 Plus Silver (230V) certifications for the Power Supply",
+          "100% recyclable packaging",
+          "Carbon capture available in the Framework Marketplace"
+        ]
+      },
+      {
+        "label": "In the box",
+        "lines": [
+          "Framework Desktop",
+          "Black Left Panel",
+          "CPU Fan Mounting Kit (pre-assembled)",
+          "CPU Fan (pre-assembled)",
+          "Storage",
+          "21x Black Straight Tiles",
+          "Expansion Cards (customizable)",
+          "Screwdriver"
+        ]
+      },
+      {
+        "label": "Regulatory",
+        "lines": [
+          "⚠️ WARNING: This product can expose you to chemicals including Nickel (Metallic), which is known to the State of California to cause cancer, and Bisphenol A (BPA), which is known to the State of California to cause birth defects or other reproductive harm. For more information go to",
+          "www.P65Warnings.ca.gov"
+        ]
+      },
+      {
+        "label": "Repairability",
+        "lines": [
+          "Easy to repair with replacement parts available in the Framework Marketplace.",
+          "Explore our Marketplace"
+        ]
+      },
+      {
+        "label": "Warranty",
+        "lines": [
+          "1 Year Framework Limited Warranty",
+          "3 Year Optional Warranty"
+        ]
       }
     ],
     "gallery": [
@@ -3133,6 +4786,14 @@
         ]
       },
       {
+        "label": "Assembly",
+        "lines": [
+          "Build it yourself",
+          "Setup Time: 10 minutes",
+          "Difficulty: Moderate"
+        ]
+      },
+      {
         "label": "Processor",
         "lines": [
           "AMD Ryzen™ AI Max 385 (soldered)",
@@ -3150,10 +4811,55 @@
         ]
       },
       {
+        "label": "Integrated GPU",
+        "lines": [
+          "AMD Ryzen™ AI Max 385",
+          "Up to 2.8GHz",
+          "32 Compute Units",
+          "32MB MALL Cache",
+          "AMD Ryzen™ AI Max+ 395",
+          "Up to 2.9GHz",
+          "40 Compute Units",
+          "32MB MALL Cache"
+        ]
+      },
+      {
         "label": "NPU",
         "lines": [
           "32 Tiles",
           "Up to 50 TOPS"
+        ]
+      },
+      {
+        "label": "Fan Options",
+        "lines": [
+          "Noctua CPU Fan - NF-A12x25 HS-PWM",
+          "Size: 120x120x25mm",
+          "Connector & pin-configuration: 4-pin PWM",
+          "Rotational speed: 2400RPM",
+          "Acoustical noise: 28.8dBA",
+          "Airflow: 117.6 m³/h (69.25 CFM)",
+          "Cooler Master CPU Fan - Mobius 120p ARGB (Customized)",
+          "Size: 120x120x25mm",
+          "Connector & pin-configuration: 4-pin PWM + 3-pin ARGB",
+          "Rotational speed: 2400 RPM",
+          "Acoustical noise: 30dBA (max. 34)",
+          "Max. airflow at rated voltage: 68.4 CFM (max 75.2)",
+          "Cooler Master CPU Fan - Mobius 120 (Customized)",
+          "Size: 120x120x25mm",
+          "Connector & pin-configuration: 4-pin PWM",
+          "Rotational speed: 2400RPM",
+          "Acoustical noise: 30 dBA (max. 34)",
+          "Max. airflow at rated voltage: 68.4 CFM (max 75.2)"
+        ]
+      },
+      {
+        "label": "Heatsink",
+        "lines": [
+          "123.75 x 123.15 x 54.58mm",
+          "6x copper heatpipes",
+          "Aluminum fins",
+          "Honeywell PTM7958 thermal interface"
         ]
       },
       {
@@ -3233,6 +4939,12 @@
         ]
       },
       {
+        "label": "Mainboard Dimensions",
+        "lines": [
+          "Mini-ITX"
+        ]
+      },
+      {
         "label": "Audio",
         "lines": [
           "Realtek ALC623",
@@ -3261,6 +4973,63 @@
           "1x RJ45 - 5Gbit Ethernet",
           "2x USB-A - USB 3.2 Gen 2",
           "1x 3.5mm Combo"
+        ]
+      },
+      {
+        "label": "Additional Mainboard Connectors",
+        "lines": [
+          "3x Standard 4-pin fan header (Standard PWM)",
+          "1x Standard 9-pin header (Front Panel Header)",
+          "2x 20-pin USB Type-E header (Front panel USB header)",
+          "1x Standard 9-pin header (Front panel audio header)",
+          "1x Standard 4-pin header with 3 signals (ARGB header)",
+          "1x RTC Battery connector (Molex 51021-8602, RTC Battery is preinstalled)",
+          "1 x PCle x4 slot (not exposed on default case)"
+        ]
+      },
+      {
+        "label": "Sustainability",
+        "lines": [
+          "30% post-consumer recycled plastic content",
+          "50% post-consumer-recycled aluminum",
+          "Energy Star 9.0 certification",
+          "80 Plus Gold (110V) and 80 Plus Silver (230V) certifications for the Power Supply",
+          "100% recyclable packaging",
+          "Carbon capture available in the Framework Marketplace"
+        ]
+      },
+      {
+        "label": "In the box",
+        "lines": [
+          "Framework Desktop DIY Edition",
+          "Left Panel",
+          "CPU Fan Mounting Kit",
+          "CPU Fan (optional)",
+          "Storage (optional)",
+          "Tiles (customizable)",
+          "Expansion Cards (customizable)",
+          "Screwdriver"
+        ]
+      },
+      {
+        "label": "Regulatory",
+        "lines": [
+          "⚠️ WARNING: This product can expose you to chemicals including Nickel (Metallic), which is known to the State of California to cause cancer, and Bisphenol A (BPA), which is known to the State of California to cause birth defects or other reproductive harm. For more information go to",
+          "www.P65Warnings.ca.gov"
+        ]
+      },
+      {
+        "label": "Repairability",
+        "lines": [
+          "Easy to repair with replacement parts available in the Framework Marketplace.",
+          "Explore our Marketplace"
+        ]
+      },
+      {
+        "label": "Warranty",
+        "lines": [
+          "2 Year Limited Warranty for UK and EU",
+          "3 Year Limited Warranty for Spain"
         ]
       }
     ],

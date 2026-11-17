@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import ModelGuides from '~/components/organisms/ModelGuides.vue'
+import ModelLinux from '~/components/organisms/ModelLinux.vue'
 import type { ModelDetail } from '~/types/model'
 
 const api = useCatalogApi()
@@ -17,13 +19,36 @@ const tab = computed(() => {
   const name = String(route.query.tab || '')
   return data.value?.model.tabs.includes(name) ? name : 'overview'
 })
-watch(tab, () => window.scrollTo(0, 0), { flush: 'post' })
+const configurationLink = computed(() => {
+  const product = route.query.slug
+  const path = '/configure/' + slug
+  return typeof product === 'string' && data.value?.model.editions.includes(product)
+    ? path + '?product=' + product
+    : path
+})
+
+function showTab() {
+  const section = hero.value
+  if (!section) return
+  const bar = document.querySelector('header')?.offsetHeight ?? 0
+  window.scrollTo({ top: window.scrollY + section.getBoundingClientRect().bottom - bar })
+}
+
+function switchTab(next: string) {
+  if (next === tab.value) showTab()
+  else navigateTo({ path: route.path, query: { tab: next } })
+}
+
+onMounted(() => {
+  if (route.query.tab) requestAnimationFrame(showTab)
+})
+watch(tab, showTab, { flush: 'post' })
 watch(hero, (element, _, cleanup) => {
   pinned.value = false
   if (!element) return
   const observer = new IntersectionObserver(([entry]) => {
     pinned.value = !entry.isIntersecting && entry.boundingClientRect.top < 0
-  }, { rootMargin: '-48px 0px 0px' })
+  }, { rootMargin: '-64px 0px 0px' })
   observer.observe(element)
   cleanup(() => observer.disconnect())
 })
@@ -38,19 +63,22 @@ usePageMeta(
   <main>
     <DataStatus :pending="status === 'pending'" :error="!!error" :empty="!data" @retry="refresh()">
       <template v-if="data">
-        <div v-if="tab === 'overview'" ref="hero">
-          <ModelHero :model="data.model">
+        <div ref="hero">
+          <ModelHero :model="data.model" :configuration-link="configurationLink">
             <KeyboardOffer v-if="slug === 'keyboard'" v-model="quantity" :product="data.versions[0].product" />
           </ModelHero>
         </div>
-        <ModelTabs :model="data.model" :active="tab" :pinned="pinned">
+        <ModelTabs :model="data.model" :active="tab" @select="switchTab">
+          <NuxtLink v-if="slug !== 'keyboard'" :to="configurationLink" class="btn configure" :class="{ pinned }">Configure now</NuxtLink>
           <KeyboardOffer
             v-if="slug === 'keyboard' && (pinned || tab !== 'overview')"
             v-model="quantity" compact :product="data.versions[0].product"
           />
         </ModelTabs>
         <ModelOverview v-if="tab === 'overview'" :detail="data" />
-        <ModelSpecs v-else-if="tab === 'specs'" :detail="data" />
+        <ModelSpecs v-else-if="tab === 'specs'" :detail="data" :configuration-link="configurationLink" />
+        <ModelGuides v-else-if="tab === 'downloads-and-guides'" :groups="data.resources.guides" :slug="slug" />
+        <ModelLinux v-else-if="tab === 'linux'" :systems="data.resources.linux" :model="data.model" />
         <ModelResources v-else :model="data.model" :tab="tab" />
         <ProductReviews
           v-if="slug === 'keyboard' && tab === 'overview'"
@@ -60,3 +88,15 @@ usePageMeta(
     </DataStatus>
   </main>
 </template>
+
+<style scoped>
+.configure { margin-right: 40px; flex-shrink: 0; }
+@media (max-width: 1023px) {
+  .configure { display: none; }
+  .configure.pinned {
+    display: inline-flex; position: fixed; bottom: max(16px, env(safe-area-inset-bottom));
+    left: 50%; transform: translateX(-50%); margin: 0; white-space: nowrap;
+    box-shadow: 0 2px 6px rgb(0 0 0 / 15%);
+  }
+}
+</style>
