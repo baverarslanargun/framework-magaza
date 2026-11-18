@@ -1,0 +1,63 @@
+[
+  {
+    "heading": "Article 1: Introduction and Agreement",
+    "paragraphs": [
+      "1.1 Entity Information. We are Framework Computer B.V., a company incorporated in The Netherlands, with its registered office at Flight Forum 40 Ground Floor, 5657 DB Eindhoven, Netherlands (\"Framework\", \"we\", \"us\").",
+      "1.2 Agreement to Terms. By using your Framework product, you agree to be bound by the terms of the Framework Limited Warranty (\"Warranty\") below.",
+      "1.3Terms of Sale. This Warranty is incorporated into and forms part of the Terms of Sale. All capitalized terms used in this Warranty without definition will have the same meanings set forth in the Terms of Sale.",
+      "1.4 Acceptance. If you do not agree to the terms of the Warranty, please return the Product within the return period stated in the Terms of Sale."
+    ]
+  },
+  {
+    "heading": "Article 2: Scope and Applicability",
+    "paragraphs": [
+      "2.1 Geographic Coverage. This Warranty applies to Framework-branded products purchased from Framework or an authorized reseller, and applies only in countries to which Framework ships and supports.",
+      "2.2 Limited Warranty. Framework warrants that Framework branded products, parts, and modules (\"Product\") when used in accordance with Framework documentation and guidance, are free from defects in materials and workmanship for the following periods from the date of delivery:",
+      "• Two (2) Years for Customers in all EU Member States (except where a longer period is specified below).",
+      "• Three (3) Years for Customers in Spain and Portugal.",
+      "• Five (5) Years for Customers in Norway.",
+      "This Warranty is a voluntary commercial guarantee. It does not replace, limit, or exclude any mandatory statutory rights you have under your local consumer law, which may provide for longer periods of coverage based on the nature of the Product and its expected reasonable life."
+    ]
+  },
+  {
+    "heading": "Article 3: Method of Warranty Service",
+    "paragraphs": [
+      "3.1 Claim submission. To submit a Warranty claim, contact Framework Support at support@frame.work. If Framework determines in its sole discretion that the Product has a defect or malfunction that is covered under the Warranty, we will determine in our sole discretion whether to repair, replace, or refund the Product to resolve the issue.",
+      "3.2 Self-Service Repair. If possible, Framework will provide replacement parts or modules and repair guides to enable you to self-service your Product. Framework is not responsible for any labor or equipment costs you incur self-servicing your repair.",
+      "3.3 Replacement Standards. In some cases, Framework may determine that a full Product replacement is required. The replacement Product, parts, or modules may be new or refurbished items that are equivalent in performance and reliability to the original.",
+      "3.4 Return of Parts. If Framework determines that a Product, part, or module needs to be replaced, we will provide instructions for return of the replaced item. Framework may require a credit card authorization for the retail price of the replacement item, which is released when Framework receives the replaced item.",
+      "3.5 Non-Return Fees. If Framework does not receive the replaced item as instructed or the replaced item is ineligible for Warranty service, Framework will charge your card for the authorized amount.",
+      "3.6 Full Unit Repair. If Framework determines full unit repair is required rather than field replacement, we will provide a prepaid mailing label and, if necessary, packaging material and instructions. Framework will perform repair on the Product, or, if necessary, issue an equivalent replacement Product.",
+      "3.7 Transfer of Property. All returned Framework Products, parts, or modules become Framework’s property.",
+      "3.8 Continued Coverage. Any Product, part, or module repaired or replaced under this Warranty will continue to be covered by the Warranty for the greater of the remainder of the original Warranty period or (90) days following your receipt of the repaired or replacement Product, part, or module.",
+      "3.9 Repair Extension. In accordance with EU Directive 2024/1799, if you choose to have your Product repaired rather than replaced under this Warranty, the Warranty Period for the entire Product will be extended by an additional twelve (12) months from the date the repaired Product is returned to you."
+    ]
+  },
+  {
+    "heading": "Article 4: Limitations and Disclaimers",
+    "paragraphs": [
+      "4.1 Exclusions. This Warranty does not apply to:",
+      "1. Normal wear and tear.",
+      "2. On products marked Refurbished or Factory Seconds, cosmetic issues that do not impact product functionality.",
+      "3. Damage caused by misuse, accident, neglect, or abuse.",
+      "4. Damage caused by repair that does not follow Framework-published repair guides.",
+      "5. Damage caused by third-party parts or modules not tested and certified by Framework.",
+      "6. Framework-branded products and parts purchased from unauthorized sources.",
+      "7. Non-Framework-branded products or parts. Third-party manufacturers and sellers may provide their own warranties.",
+      "8. Software or services, including the operating system. See the software or service license terms for details on the applicable software or service.",
+      "4.2 Performance. Products are not guaranteed to be error-free or offer uninterrupted functionality.",
+      "4.3 “As Is” Sales. Prototypes, samples, and products or parts sold \"AS IS\" are not covered by the Warranty.",
+      "4.4 Limited Warranty Disclaimer. This Warranty is a voluntary commercial guarantee and is provided in addition to, and does not affect, your statutory rights under applicable national laws relating to the sale of consumer goods. To the extent permitted by law, all other warranties, conditions, or terms that might be implied into this Warranty by statute or common law are excluded. No Framework employee, reseller, or agent is authorized to make any representation, warranty, or modification to this Warranty."
+    ]
+  },
+  {
+    "heading": "Article 5: Data and General Provisions",
+    "paragraphs": [
+      "5.1 Data Responsibility. This Warranty does not cover data loss. The Customer should back up all data and programs before performing repairs or returning a Product, as repair service may require reformatting storage or re-installing an operating system.",
+      "5.2 Modification. No Framework employee, reseller, or other agent is authorized to make any modification, extension, or addition to this Warranty.",
+      "5.3 Severability. If any term in this Warranty is held to be illegal or unenforceable, the legality or enforceability of the remaining terms shall not be affected or impaired.",
+      "5.4 Legal Rights. THIS WARRANTY GIVES YOU SPECIFIC LEGAL RIGHTS. IT IS A VOLUNTARY COMMERCIAL GUARANTEE AND IS PROVIDED IN ADDITION TO, AND DOES NOT AFFECT, YOUR STATUTORY RIGHTS UNDER APPLICABLE NATIONAL LAWS RELATING TO THE SALE OF CONSUMER GOODS. YOU MAY HAVE OTHER RIGHTS WHICH VARY FROM COUNTRY TO COUNTRY WITHIN THE EUROPEAN ECONOMIC AREA.",
+      "5.5 Governing Law. This Warranty is governed by the laws of the Netherlands. If you are a consumer, you will also benefit from any mandatory provisions of the law of the country in which you are resident."
+    ]
+  }
+]

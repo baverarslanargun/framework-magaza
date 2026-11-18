@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import archive from '~/data/notices/sale.json'
 usePageMeta('Framework Terms of Sale', 'See how order totals and simulated purchases work.')
 const sections = [
   ['Orders', 'Placing a demo order saves a record in your account. No purchase agreement, payment or delivery is created.'],
@@ -8,7 +9,7 @@ const sections = [
 </script>
 
 <template>
-  <PolicyPage title="Framework Terms of Sale" :sections="sections">
+  <PolicyPage title="Framework Terms of Sale" :sections="sections" :archive="archive">
     <NuxtLink class="link" to="/returns">Returns and exchanges</NuxtLink>
   </PolicyPage>
 </template>

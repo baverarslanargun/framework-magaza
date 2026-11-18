@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import archive from '~/data/notices/warranty.json'
 usePageMeta('Framework Computer B.V. Limited Warranty', 'Find support resources for a computer or a replacement part.')
 const sections = [
   ['Identify the product', 'Start with the model, processor generation and order details. Your account shows the configuration recorded when you placed the demo order.'],
@@ -8,7 +9,7 @@ const sections = [
 </script>
 
 <template>
-  <PolicyPage title="Framework Computer B.V. Limited Warranty" :sections="sections">
+  <PolicyPage title="Framework Computer B.V. Limited Warranty" :sections="sections" :archive="archive">
     <NuxtLink class="link" to="/your-europe-guarantee-rights">Your Europe Guarantee Rights</NuxtLink>
   </PolicyPage>
 </template>
