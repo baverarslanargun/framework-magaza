@@ -1,0 +1,184 @@
+{
+  "testimonials": [
+    {
+      "name": "Deskpro",
+      "quote": "“The things we really like about Framework is the ability to mix/match ports to suit employees preferences (we have a box of spare ones, so people can change themselves), good Linux support for developers using it and simple, static, fair pricing.”",
+      "url": "https://www.deskpro.com/"
+    },
+    {
+      "name": "Elanco",
+      "quote": "“I am excited by the work we are doing with Framework, looking to understand how open electronics, with a focus on the \"right to repair/upgrade\" can be adopted within an enterprise business.”",
+      "url": "https://www.elanco.com/en-us"
+    },
+    {
+      "name": "EveryStep Care & Support Services",
+      "quote": "“We are very impressed with the build quality and support guides. We especially appreciate having the drivers ready to go out of the box.”",
+      "url": "https://www.everystep.org/"
+    },
+    {
+      "name": "KickTech",
+      "quote": "“Framework allows us to keep a broader array of memory and ram while keeping stock of a single machine. This allowed us to streamline our inventory process and keep costs down.”",
+      "url": "https://www.kicktech.com/"
+    },
+    {
+      "name": "CML Security",
+      "quote": "\"The repairability of the Framework laptop and the library of pre-written guides has been invaluable in keeping a workforce spread throughout the country up and running. Shipping a single part, instead of an entire laptop back and forth, and having an easy to follow guide keeps shipping & IT costs down, while keeping user uptime as high as possible.\"",
+      "url": "https://cmlsecurity.us/"
+    },
+    {
+      "name": "Watch Communications",
+      "quote": "“Framework has revolutionized our departments’ repairability standards and the interchangeability of crucial components in users’ laptops. This has enabled us to reduce costs while simultaneously achieving a higher level of user satisfaction, particularly in terms of minimizing device downtime.”",
+      "url": "https://watchcomm.net/"
+    }
+  ],
+  "press": [
+    {
+      "quote": "\"Exceedingly rare 10/10 Repairability Score\"",
+      "url": "https://www.youtube.com/watch?v=AV2umY3R0vw",
+      "image": "/info/details/review-0.avif"
+    },
+    {
+      "quote": "“The 2023 Framework Laptop 13 has a new AMD option, and it’s a stellar performer.”",
+      "url": "https://www.theverge.com/23911664/framework-laptop-13-2023-amd-review",
+      "image": "/info/details/review-1.avif"
+    },
+    {
+      "quote": "“The Framework Laptop is the best-and so far only-option if you want a laptop you can easily upgrade and repair.”",
+      "url": "https://www.nytimes.com/wirecutter/reviews/best-laptops/#the-most-repairable-laptop",
+      "image": "/info/details/review-2.avif"
+    }
+  ],
+  "benefits": [
+    {
+      "title": "Maximize budget, minimize waste",
+      "copy": "Framework presents a strategic solution for optimizing IT budgets. The longevity of our devices leads to extended depreciation periods, reducing spend on new hardware. Using electronics products for longer is the single best way to reduce their environmental footprint too.",
+      "image": "/info/details/benefit-0.avif",
+      "to": "https://downloads.frame.work/resources/Framework-Life-Cycle-Report.pdf",
+      "link": "View lifecycle assessment report"
+    },
+    {
+      "title": "Enabling OS selection",
+      "copy": "Available pre-loaded with Windows 11 Pro, certified Ubuntu 24.04 LTS, or with no OS, enabling you to bring your company’s preferred Linux distribution.",
+      "image": "/info/details/benefit-1.avif",
+      "to": "/linux",
+      "link": "View Linux support"
+    },
+    {
+      "title": "In-house repairs and maintenance made easy",
+      "copy": "Framework makes maintenance and repair seamless. With easy access to key components like battery, keyboard, display, and ports, your IT team can perform quick, on-site fixes. We also offer long-term parts availability through our Marketplace, unprecedented access to documentation, repair guides, and built-in diagnostics to make maintenance easy for in-house IT or Managed Service Providers. Framework Laptops allow you to reduce downtime.",
+      "image": "/info/details/benefit-2.avif",
+      "to": "/marketplace",
+      "link": "Explore Marketplace"
+    },
+    {
+      "title": "Custom Solutions",
+      "copy": "We’ve open sourced the module systems across Framework products, allowing application-specific hardware customization beyond what’s possible in typical notebooks. We’re happy to work with you and connect you with our engineering partners like Open Visions to develop custom solutions that serve your business’s needs.",
+      "image": "/info/details/benefit-3.avif",
+      "to": "https://www.open-visions.com/services",
+      "link": "Open Visions"
+    }
+  ],
+  "topics": [
+    {
+      "title": "Ordering & shipping",
+      "items": [
+        {
+          "question": "Can my company receive a test laptop?",
+          "answer": "At the moment, Framework does not provide demo or test laptops. We recommend purchasing one or two laptops as the best way to start the process of evaluating Framework Laptops for your organization."
+        },
+        {
+          "question": "Can I purchase with a PO?",
+          "answer": "Yes, please reach out to business@frame.work for more information."
+        },
+        {
+          "question": "How do I receive an invoice for an order I’ve already placed?",
+          "answer": "Invoices are accessible directly from your user account using the following instructions: How do I obtain an invoice for my fully paid Framework order? For any additional questions regarding invoices, please reach out to the framework for business team at business@frame.work.",
+          "to": "https://knowledgebase.frame.work/en_us/invoice-request-H1AVfv5Ip",
+          "link": "How do I obtain an invoice for my fully paid Framework order?"
+        },
+        {
+          "question": "Where can I find information to add Framework as a vendor?",
+          "answer": "For business customers who need to establish Framework as an approved vendor before making a purchase: Company Name: Framework Computer Inc Headquarters Address: 447 Sutter St PMB 135 San Francisco, CA, 94108-4618 United States Purchase Terms: prepaid by Credit Card, ACH or Wire Primary Contact: Framework Business Team Primary Contact Email : business@frame.work Phone Number: 415-475-3769 For additional information, please contact our business team using the above form or by email at business@frame.work."
+        },
+        {
+          "question": "How do we order as a tax-exempt organization?",
+          "answer": "For US organizations ordering in bulk, we can support tax exemptions. Please send us a tax exempt letter and our service team will update your account. Please make sure you have an account created in our marketplace ahead of your request. For organizations located outside of the United States, VAT will be included on the order and must be paid in full. We will provide an invoice with your VAT ID and the relevant Framework VAT ID, however we cannot remove VAT from your invoice at the time of order.",
+          "to": "/sign-up",
+          "link": "account created"
+        },
+        {
+          "question": "Where can I find replacement parts?",
+          "answer": "We highly recommend utilizing our marketplace for replacement part orders. If a product is out of stock, please contact business@frame.work for more information on lead times.",
+          "to": "/marketplace",
+          "link": "marketplace"
+        },
+        {
+          "question": "What countries does Framework ship to?",
+          "answer": "The most up-to-date list of countries Framework currently supports can be found here. We aren't able to share specific timelines beyond that, but you can sign up to be notified when your region is added.",
+          "to": "https://knowledgebase.frame.work/what-countries-and-regions-do-you-ship-to-r1899ikiO",
+          "link": "here"
+        }
+      ]
+    },
+    {
+      "title": "Program & services",
+      "items": [
+        {
+          "question": "Does Framework support Windows AutoPilot?",
+          "answer": "Yes, for U.S.-based customers."
+        },
+        {
+          "question": "Does Framework support Ubuntu and Linux deployments?",
+          "answer": "Yes. Framework Laptop 13 Pro is the first Framework laptop certified by Canonical against Ubuntu 24.04 LTS, with continuous testing across the lifetime of the release. Pre-built Ubuntu configurations ship with Ubuntu pre-loaded and ready for fleet deployment. Firmware updates are delivered through LVFS, so your IT team can roll out BIOS and EC updates through the same tooling as the rest of your Ubuntu fleet, with no Windows-only flashing utilities. For teams running other distributions, the DIY Edition lets you install Fedora, Debian, NixOS, or whichever distro your developers prefer, on hardware that contributes upstream to the Linux kernel."
+        },
+        {
+          "question": "Does Framework sell to resellers or distributors?",
+          "answer": "Yes. Please reach out to business@frame.work."
+        },
+        {
+          "question": "Does Framework offer support for business?",
+          "answer": "We have a dedicated business support channel. If you are registered as a business customer then you will be routed to our business support team. Our goal is to respond within 24 hours."
+        },
+        {
+          "question": "Does Framework offer Educational discounts?",
+          "answer": "At this time, Framework does not offer any discount programs."
+        },
+        {
+          "question": "Does Framework offer volume discounts?",
+          "answer": "At this time, Framework does not offer any discount programs for volume purchases."
+        },
+        {
+          "question": "Where can my IT team find resources for drivers and replacement part guides?",
+          "answer": "The most up-to-date Framework driver links can be found in the Framework Knowledge Base located at https://knowledgebase.frame.work and step-by-step guides are located at https://guides.frame.work.",
+          "to": "https://knowledgebase.frame.work",
+          "link": "https://knowledgebase.frame.work"
+        }
+      ]
+    },
+    {
+      "title": "Product",
+      "items": [
+        {
+          "question": "Should my business order the DIY Edition or Pre Built configuration of the Framework Laptop?",
+          "answer": "This depends on the needs of the business. Pre-built configurations cannot be customized beyond the listed CPU/Mainboard/SSD/RAM configuration, and only Expansion Cards selection can be made. Pre-built Framework Laptops also include an OEM Microsoft Windows license attached to the mainboard. If customization of components is required, mainboard upgrades are expected regularly, and either Linux or a Microsoft Windows retail license will be utilized, a DIY Framework Laptop will be a better option. If you are a customer in the U.S., the Pre-built options are required to use Autopilot."
+        },
+        {
+          "question": "Does Framework offer an extended warranty?",
+          "answer": "In the United States, Framework offers a 3-year warranty on all products."
+        },
+        {
+          "question": "Can my business order pre-built Framework Laptops without an OS pre-installed?",
+          "answer": "Laptops without OS pre-installed are only available via the DIY Edition version."
+        },
+        {
+          "question": "Can I order a customized configuration?",
+          "answer": "For large volume orders, with enough lead time, we can work with you to define custom configurations of CPU, memory, storage, and operating system."
+        },
+        {
+          "question": "Can I develop custom modules or modify the hardware?",
+          "answer": "We’ve opened up design documentation for the various module systems that are part of Framework products, enabling you to develop custom modules to serve your business’s needs. We also have engineering design firms in our network with familiarity with these systems who you can contract for custom development work."
+        }
+      ]
+    }
+  ]
+}

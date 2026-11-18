@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import business from '~/data/business.json'
 usePageMeta('Framework for business', 'Compare modular computers for your organization and contact the business team.', '/info/framework-for-business/0.avif')
 const sections = ['Framework Products', 'Testimonials', 'Press reviews', 'Value propositions', 'Support', 'FAQs']
 const active = ref(0)
@@ -10,17 +11,12 @@ const products = [
   ['Laptop 12', 'laptop12', 'A convertible touchscreen and stylus support for classrooms and mobile work.'],
   ['Wireless Touchpad Keyboard', 'keyboard', 'A keyboard and trackpad for shared displays, meetings and labs.'],
 ]
-const faq = [
-  { question: 'Can I request a quote for multiple devices?', answer: 'Choose Business sales on the contact form and list the models, delivery country and approximate quantities.', to: '/contact-us?topic=business', link: 'Open the form' },
-  { question: 'Where can I order replacement parts?', answer: 'Filter the Marketplace by the model in your fleet and choose the part category.', to: '/marketplace', link: 'Browse parts' },
-  { question: 'Can we use Linux?', answer: 'Use each product’s Linux tab to check support for your hardware generation.', to: '/linux', link: 'Explore Linux' },
-]
-const useCases = [
-  ['Testimonials', 'Deskpro keeps spare Expansion Cards so staff can change their port selection. KickTech describes how common components simplify spare inventory.'],
-  ['Press reviews', 'Explore hardware reviews, including hands-on reports on the convertible Laptop 12.'],
-  ['Value propositions', 'Standardize on a chassis and replace individual keyboards, displays or mainboards. Move a working component to another device when the team’s needs change.'],
-  ['Support', 'Start with setup instructions, find compatible parts or contact the support team for help with a fleet.'],
-]
+const slide = ref(0)
+const reference = computed(() => business.testimonials[slide.value])
+function move(direction: number) {
+  const count = business.testimonials.length
+  slide.value = (slide.value + direction + count) % count
+}
 </script>
 
 <template>
@@ -51,17 +47,54 @@ const useCases = [
         </article>
       </div>
     </section>
-    <section v-for="([title, copy], i) in useCases" :id="'section-' + (i + 1)" :key="title" class="wrap section detail">
-      <h2>{{ title }}</h2>
+    <section id="section-1" class="wrap section detail">
+      <h2>Testimonials</h2>
       <div class="stack">
-        <p>{{ copy }}</p>
-        <NuxtLink v-if="i === 1" to="/blog/category/reviews">Read reviews</NuxtLink>
-        <NuxtLink v-if="i === 3" to="/support">Visit the support center</NuxtLink>
+        <blockquote aria-live="polite">{{ reference.quote }}</blockquote>
+        <a class="link" :href="reference.url">{{ reference.name }}</a>
+        <div class="row">
+          <IconButton label="Previous testimonial" icon="chevron_left" @click="move(-1)" />
+          <span>{{ slide + 1 }} / {{ business.testimonials.length }}</span>
+          <IconButton label="Next testimonial" icon="chevron_right" @click="move(1)" />
+        </div>
       </div>
     </section>
-    <section id="section-5" class="wrap section detail">
+    <section id="section-2" class="wrap section">
+      <h2>Press reviews</h2>
+      <div class="grid press">
+        <a v-for="item in business.press" :key="item.url" :href="item.url" class="stack">
+          <img :src="item.image" alt="" loading="lazy">
+          {{ item.quote }}
+        </a>
+      </div>
+    </section>
+    <section id="section-3" class="wrap section">
+      <h2>Value propositions</h2>
+      <div class="grid benefits">
+        <article v-for="item in business.benefits" :key="item.title" class="stack">
+          <img :src="item.image" :alt="item.title" loading="lazy">
+          <h3>{{ item.title }}</h3>
+          <p>{{ item.copy }}</p>
+          <NuxtLink class="link" :to="item.to">{{ item.link }}</NuxtLink>
+        </article>
+      </div>
+    </section>
+    <section id="section-4" class="wrap section detail">
+      <div class="stack">
+        <h2>Connect with our business team</h2>
+        <NuxtLink class="btn" to="/contact-us?topic=business">Contact Business team</NuxtLink>
+      </div>
+      <div class="stack">
+        <h2>Contact support</h2>
+        <NuxtLink class="link" to="/support">Visit the support center</NuxtLink>
+      </div>
+    </section>
+    <section id="section-5" class="wrap section stack">
       <h2>Frequently asked questions</h2>
-      <QuestionList :items="faq" />
+      <div v-for="group in business.topics" :key="group.title" class="stack">
+        <h3>{{ group.title }}</h3>
+        <QuestionList :items="group.items" />
+      </div>
     </section>
   </main>
 </template>
@@ -75,7 +108,11 @@ nav { position: sticky; top: var(--nav-height); z-index: 20; display: flex; padd
 nav a { display: flex; min-height: 56px; align-items: center; text-decoration: none; font-weight: 500; }
 nav a:hover, nav a.active { box-shadow: inset 0 -6px #eb6534; }
 nav a:focus-visible { outline-offset: -3px; }
-.wrap { scroll-margin-top: 92px; }
+.wrap { scroll-margin-top: calc(var(--nav-height) + 88px); }
+.press img { height: 84px; object-fit: contain; }
+.press a, blockquote { font-size: 1.25rem; line-height: 1.6; }
+.detail .btn { align-self: flex-start; text-align: center; white-space: normal; }
+.benefits { grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
 .grid { margin-top: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 356px), 1fr)); gap: 40px 24px; }
 .grid img { border-radius: 12px; }
 .detail { display: grid; gap: 32px; border-top: 1px solid #ccc; }

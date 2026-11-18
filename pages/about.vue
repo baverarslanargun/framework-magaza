@@ -1,4 +1,8 @@
 <script setup lang="ts">
+import type { PostList } from '~/types/blog'
+
+const api = useCatalogApi()
+const { data: updates } = await useAsyncData('about:posts', () => api<PostList>('/blog'))
 usePageMeta('About', 'Why Framework builds products you can repair, upgrade and customize.', '/info/about/0.jpg')
 const years = [
   'Framework started in the San Francisco Bay Area and opened a second office in Taiwan.',
@@ -33,10 +37,22 @@ const years = [
       </picture>
     </section>
     <CompanyTeam />
+    <section v-if="updates?.items.length" class="wrap section stack">
+      <div class="row"><h2>Latest Updates</h2><NuxtLink class="link" to="/blog">View More Posts</NuxtLink></div>
+      <div class="updates">
+        <NuxtLink v-for="post in updates.items.slice(0, 3)" :key="post.slug" :to="'/blog/' + post.slug" class="stack">
+          <img :src="post.image" alt="" loading="lazy">
+          {{ post.title }}
+        </NuxtLink>
+      </div>
+    </section>
   </main>
 </template>
 
 <style scoped>
+.row { justify-content: space-between; }
+.updates { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
+.updates img { aspect-ratio: 3/2; width: 100%; object-fit: cover; border-radius: 12px; }
 main { color: #141d2a; padding-top: 48px; }
 h1 { font-size: clamp(2.5rem, 12.3vw, 8rem); line-height: 1; text-align: center; width: min(100% - var(--gutter) * 2, 1360px); margin: auto; }
 .globe { width: min(100% - var(--gutter) * 2, 440px); aspect-ratio: 1920 / 986; margin: 64px auto 36px; }

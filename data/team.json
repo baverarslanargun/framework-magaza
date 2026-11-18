@@ -106,7 +106,7 @@
   },
   {
     "name": "Matt H",
-    "role": "Linux Support Lead mastodon",
+    "role": "Linux Support Lead",
     "image": "/info/about/team/30.jpg"
   },
   {
@@ -271,7 +271,7 @@
   },
   {
     "name": "Michael T",
-    "role": "Sr. Marketing Manager - Linux mastodon",
+    "role": "Sr. Marketing Manager - Linux",
     "image": "/info/about/team/63.png"
   },
   {
@@ -363,5 +363,20 @@
     "name": "Pearl Y.",
     "role": "Senior Manager, Consumer & B2B Marketing",
     "image": "/info/about/team/81.png"
+  },
+  {
+    "name": "You!",
+    "role": "Senior Hardware Product Manager",
+    "image": "/info/details/person-73.svg"
+  },
+  {
+    "name": "You!",
+    "role": "Senior Hardware Product Manager",
+    "image": "/info/details/person-74.svg"
+  },
+  {
+    "name": "You!",
+    "role": "People Ops & Office Coordinator (Fixed-Term Contract)",
+    "image": "/info/details/person-75.svg"
   }
 ]

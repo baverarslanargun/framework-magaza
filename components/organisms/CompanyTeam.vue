@@ -1,27 +1,20 @@
 <script setup lang="ts">
 import team from '~/data/team.json'
-const expanded = ref(false)
-const visible = computed(() => expanded.value ? team : team.slice(0, 12))
+import photos from '~/data/gatherings.json'
 const slide = ref(0)
-const photos = [
-  'Framework team photo', 'The team together outdoors', 'Electronics at the office', 'A team member at work',
-]
 </script>
 
 <template>
   <section class="wrap section stack">
     <h2>Who we are</h2>
     <div class="people">
-      <figure v-for="person in visible" :key="person.image">
+      <figure v-for="person in team" :key="person.image">
         <img :src="person.image" alt="" width="160" height="160" loading="lazy">
         <figcaption><strong>{{ person.name }}</strong><br>{{ person.role }}</figcaption>
       </figure>
     </div>
-    <AppButton variant="outline" :aria-expanded="expanded" @click="expanded = !expanded">
-      {{ expanded ? 'Show fewer people' : 'Meet the whole team' }}
-    </AppButton>
     <div class="gallery">
-      <img :src="'/info/about/group-' + (85 + slide) + '.avif'" :alt="photos[slide]" loading="lazy">
+      <img :src="photos[slide]" :alt="'Framework team photo ' + (slide + 1)" loading="lazy">
       <div class="row">
         <IconButton icon="arrow_back" label="Previous team photo" @click="slide = (slide + photos.length - 1) % photos.length" />
         <span aria-live="polite">{{ slide + 1 }} / {{ photos.length }}</span>

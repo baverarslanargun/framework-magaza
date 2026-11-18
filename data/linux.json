@@ -1,0 +1,147 @@
+{
+  "partners": [
+    "We design our systems for Linux from the start, working upstream to ensure support lands in the mainline kernel and reaches distributions naturally.",
+    "We collaborate across three levels: deep partnerships with select distros, support for widely used community projects, and hardware seeding to expand compatibility over time.",
+    "The goal is simple: a Linux experience that works reliably across as many distributions as possible.",
+    "Ubuntu and Fedora are officially supported Linux distros where we have deep engineering collaboration in place with partners who have the structural stability and resourcing to enable a robust and reliable experience on Framework hardware. For these distros, Framework provides official customer support. We use shared checklists and validations plans and have technical escalation paths available to prevent and resolve regressions and ensure stable kernel driver support. On some of our products, we also participate in the Ubuntu Certified and Fedora Ready programs."
+  ],
+  "community": [
+    "This tier offers a formal path for community-driven distributions that are widely used by Framework customers but may not meet the size or structural requirements of official partnership. Community supported distros commit to testing their distros on Framework hardware, self-validating with compatibility checklists, and publicly documenting known issues. While we don’t perform internal validation, we support these distros through hardware seeding and community programs and maintain open lines of communication for issue escalation."
+  ],
+  "seeding": [
+    "We also seed hardware to a range of emerging and relevant distros to encourage compatibility testing and open source innovation, even if they don’t fall into a formal partnership tier."
+  ],
+  "distros": [
+    "AerynOS",
+    "Arch Linux",
+    "Bazzite",
+    "blendOS",
+    "Bluefin",
+    "Void Linux",
+    "CachyOS",
+    "EndeavourOS",
+    "Fedora",
+    "Garuda",
+    "Gentoo",
+    "KDE Linux",
+    "Linux Mint",
+    "Manjaro",
+    "NixOS",
+    "Nobara",
+    "Omarchy",
+    "openSUSE",
+    "PikaOS",
+    "RakuOS",
+    "Rhino Linux",
+    "Ubuntu",
+    "FreeBSD*(not linux)"
+  ],
+  "sponsors": [
+    "We’ve always believed that open source moves forward fastest when the people and companies who benefit from it actively give back. That's why we’ve continued to invest in the Linux ecosystem, not just in building support for Framework hardware but in sustaining projects that make that support possible. So far, that has taken the form of monetary and hardware sponsorships across distributions, drivers, tools, and infrastructure that the Framework community depends on. You can find a list of the open source projects we’ve partnered with over on our blog."
+  ],
+  "sponsorLink": {
+    "to": "/blog/framework-sponsorships",
+    "link": "our blog"
+  },
+  "models": [
+    {
+      "title": "Framework Laptop 13 Pro",
+      "image": "/info/details/linux-0.avif",
+      "links": [
+        {
+          "to": "/laptop13pro?tab=linux",
+          "link": "Compatibility chart"
+        }
+      ]
+    },
+    {
+      "title": "Framework Laptop 13",
+      "image": "/info/details/linux-1.avif",
+      "links": [
+        {
+          "to": "https://guides.frame.work/c/Framework_Laptop#Section_Installation",
+          "link": "Install guide"
+        },
+        {
+          "to": "/laptop13?tab=linux",
+          "link": "Compatibility chart"
+        }
+      ]
+    },
+    {
+      "title": "Framework Laptop 16",
+      "image": "/info/details/linux-2.avif",
+      "links": [
+        {
+          "to": "https://guides.frame.work/c/Framework_Laptop_16#Section_Installation",
+          "link": "Install guide"
+        },
+        {
+          "to": "/laptop16?tab=linux",
+          "link": "Compatibility chart"
+        }
+      ]
+    },
+    {
+      "title": "Framework Desktop",
+      "image": "/info/details/linux-3.avif",
+      "links": [
+        {
+          "to": "https://guides.frame.work/c/Framework_Desktop#Section_Installation",
+          "link": "Install guide"
+        },
+        {
+          "to": "/desktop?tab=linux",
+          "link": "Compatibility chart"
+        }
+      ]
+    },
+    {
+      "title": "Framework Laptop 12",
+      "image": "/info/details/linux-4.avif",
+      "links": [
+        {
+          "to": "https://guides.frame.work/c/Framework_Laptop_12#Section_Installation",
+          "link": "Install guide"
+        },
+        {
+          "to": "/laptop12?tab=linux",
+          "link": "Compatibility chart"
+        }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "quote": "\"For those looking at a well-built, upgradeable, and all-around dependable mini Linux laptop or convertible tablet ... the Framework Laptop 12 is another great addition to the Framework Computer family.\"",
+      "to": "https://www.phoronix.com/review/framework-laptop-12",
+      "link": "Read article"
+    },
+    {
+      "quote": "\"The Framework Laptop 16 offers users a high-performance, fully-repairable desktop-quality laptop with support up to four external displays. I highly recommend it to developers and enthusiasts who run Linux and tinker with upgradeable modules, or anyone who wants a sustainable laptop to escape the technology upgrade rat race.\"",
+      "to": "https://www.zdnet.com/article/not-enough-people-are-talking-about-this-windows-laptop-beast-that-i-assembled-in-just-minutes/",
+      "link": "Read article"
+    },
+    {
+      "quote": "\"This is exactly the kind of setup that I want personally for personal AI. Think Poe from Altered Carbon meets Home Assistant, without ridiculous heat and power requirements.\"",
+      "to": "https://www.youtube.com/watch?v=ziZDzrDI7AM",
+      "link": "Watch video"
+    }
+  ],
+  "resources": [
+    {
+      "title": "Community",
+      "image": "/info/details/resource-18.avif",
+      "copy": "The Framework Forum is where Linux users share setup tips, troubleshoot issues, and help each other get the most out of their laptops Whether you’re installing your first distro or tweaking your system into perfection, you’ll find real answers from people running Framework products every day.",
+      "to": "https://community.frame.work/",
+      "link": "Forum"
+    },
+    {
+      "title": "Knowledge Base",
+      "image": "/info/details/resource-19.avif",
+      "copy": "The Knowledge Base is your go-to source for answers to common questions and troubleshooting tips, our articles written to be easy to follow and quick to reference, if you need it.",
+      "to": "https://knowledgebase.frame.work/",
+      "link": "Knowledge Base"
+    }
+  ]
+}
