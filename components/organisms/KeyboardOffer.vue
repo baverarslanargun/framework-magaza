@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import questions from '~/data/preorder.json'
 import type { Product } from '~/types/catalog'
 import { useCartStore } from '~/stores/cart'
 import { useUiStore } from '~/stores/ui'
@@ -11,6 +12,7 @@ const ui = useUiStore()
 const favorites = useFavoritesStore()
 const quantity = defineModel<number>({ required: true })
 const help = ref(false)
+const timeline = ref(false)
 const remaining = computed(() => cart.remaining(props.product.sku, props.product.stock))
 
 function reserve() {
@@ -28,7 +30,7 @@ function reserve() {
       <span>Deposit</span>
       <strong><PriceText :amount="50 * quantity" :region="region" cents /> <AppIcon name="info_outline" :size="16" /></strong>
     </button>
-    <div><span>Batch 16</span><strong>Ships Q2</strong></div>
+    <button aria-haspopup="dialog" @click="timeline = true"><span>Batch 16</span><strong>Ships Q2</strong></button>
     <AppButton :disabled="remaining < quantity" @click="reserve">
       {{ remaining ? 'Add pre-order to bag' : 'All available units are in your bag' }}
     </AppButton>
@@ -49,7 +51,7 @@ function reserve() {
       <FavoriteButton :title="product.title" :saved="favorites.skus.includes(product.sku)" @toggle="favorites.toggle(product.sku)" />
       <div class="row small">
         <button class="link" @click="help = true">How do pre-orders work?</button>
-        <span>Batch 16 / Ships Q2</span>
+        <button class="link" aria-haspopup="dialog" @click="timeline = true">Batch 16 - Ships Q2</button>
       </div>
     </div>
     <p class="row small"><AppIcon name="info" :size="18" />Cancel your pre-order before shipment for a full refund.</p>
@@ -59,10 +61,25 @@ function reserve() {
     <h3>How much is the deposit?</h3>
     <p>The estimate includes a deposit of <PriceText :amount="50" :region="region" cents /> per keyboard. The deposit counts toward the total.</p>
     <p class="small muted">This is a store demo. No payment is taken and nothing will be shipped.</p>
+    <h3>FAQs</h3>
+    <QuestionList :items="questions" />
+    <template #footer><AppButton @click="help = false">Close</AppButton></template>
+  </PanelShell>
+  <PanelShell v-if="timeline" title="Batch timelines" @close="timeline = false">
+    <ol class="batches">
+      <li v-for="n in 17" :key="n" :aria-current="n === 16 ? 'step' : undefined">
+        <strong>Batch {{ n }}</strong>
+        <span>Ships {{ n <= 10 ? 'Q1' : 'Q2' }}{{ n < 16 ? ' - Sold Out' : '' }}</span>
+      </li>
+    </ol>
+    <template #footer><AppButton @click="timeline = false">Close</AppButton></template>
   </PanelShell>
 </template>
 
 <style scoped>
+.batches { padding: 0; margin: 0; list-style: none; }
+.batches li { display: flex; gap: 12px; justify-content: space-between; padding: 14px 8px; border-bottom: 1px solid var(--line); }
+.batches li[aria-current] { background: #ffe7d9; color: #25140b; }
 .offer { margin-top: 40px; }
 .compact { display: flex; align-items: center; gap: 24px; padding-right: var(--gutter); flex-shrink: 0; }
 .compact > :not(.btn) { font-size: .75rem; }

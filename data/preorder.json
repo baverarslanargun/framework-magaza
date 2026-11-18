@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What happens after I place my pre-order?",
+    "answer": "The demo records your order in your account. You can open the order to review the items and totals. It does not send an email or reserve stock."
+  },
+  {
+    "question": "When will my pre-order ship?",
+    "answer": "Open Batch timelines to see the estimated quarter for each batch. The demo does not dispatch orders."
+  },
+  {
+    "question": "Why does my pre-order show a quarter instead of a specific month?",
+    "answer": "A quarter is a three-month window. Q1 covers January through March. Q2 covers April through June."
+  },
+  {
+    "question": "When will I be charged?",
+    "answer": "The deposit is part of the estimated total. No money is charged in this demo."
+  },
+  {
+    "question": "Can I cancel my pre-order?",
+    "answer": "Remove the item from your bag before checkout. Orders already saved in this demo are kept as examples."
+  },
+  {
+    "question": "Can I change my shipping address or payment method?",
+    "answer": "You can change the address and simulated payment method during checkout. Never enter real card details."
+  },
+  {
+    "question": "What if my payment for the remaining balance doesn’t go through?",
+    "answer": "There is no second charge here. If the simulated checkout fails, go back to payment and choose another demo method."
+  },
+  {
+    "question": "Can I add in-stock items to my pre-order?",
+    "answer": "You can add other products to your bag and review them together before checkout."
+  },
+  {
+    "question": "What if my pre-order is delayed?",
+    "answer": "Dates in the batch list are estimates from the archived product page. The demo has no live delivery updates."
+  },
+  {
+    "question": "Will my pre-order arrive before the holidays?",
+    "answer": "The batch window is an estimate, not a guaranteed delivery date."
+  }
+]
