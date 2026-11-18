@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 import { existsSync } from 'node:fs'
 import { test } from 'vitest'
+import { products } from '../server-api/catalog.ts'
 import { modelDetail, models } from '../server-api/models.ts'
 
 test('her model kendi kılavuzlarını ve sürüme ait teknik özellikleri gösterir', () => {
@@ -37,6 +38,34 @@ test('Linux tablolarında sürüm, donanım ve destek bağlantıları eksiksiz g
           assert.equal(distro.ratings.length, group.distros[0].ratings.length)
           assert.equal(distro.links.length, 2)
           if (distro.image) assert.ok(existsSync('public' + distro.image))
+        }
+      }
+    }
+  }
+})
+
+test('her model sekmesi içerik, resim ve geçerli parça bağlantısı sunar', () => {
+  const common = ['overview', 'specs', 'linux', 'downloads-and-guides']
+  for (const model of models) {
+    const { explore } = modelDetail(model)
+    const tabs = model.tabs.filter(name => !common.includes(name))
+    assert.deepEqual(explore.map(page => page.tab).sort(), tabs.sort())
+    for (const { sections } of explore) {
+      assert.ok(sections.length)
+      for (const section of sections) {
+        for (const file of [section.video, section.mobileVideo, section.chart]) {
+          if (file) assert.ok(existsSync('public' + file))
+        }
+        for (const item of [section, ...section.cards ?? []]) {
+          assert.ok(item.title)
+          if (item.image) assert.ok(existsSync('public' + item.image))
+          for (const link of item.links ?? []) {
+            if (!link.href.startsWith('/products/')) continue
+            assert.ok(products.some(product => '/products/' + product.slug === link.href), link.href)
+          }
+        }
+        if (section.format === 'benchmark') {
+          assert.ok(section.cards?.every(row => Number(row.body) > 0))
         }
       }
     }

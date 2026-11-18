@@ -51,7 +51,7 @@ export interface FeatureCard {
 }
 
 export interface ModelFeature extends FeatureCard {
-  format?: 'split' | 'reverse' | 'ports' | 'editions' | 'gallery' | 'uses' | 'numbers' | 'icons'
+  format?: 'split' | 'reverse' | 'ports' | 'editions' | 'gallery' | 'uses' | 'numbers' | 'icons' | 'highlights' | 'press'
   accent?: string
   dark?: boolean
   cards?: FeatureCard[]
@@ -85,6 +85,28 @@ export interface LinuxSystem {
   groups: { title: string; distros: Distribution[] }[]
 }
 
+export interface ExploreCard {
+  title: string
+  body: string
+  image?: string
+  links?: ResourceLink[]
+  cards?: { title: string; body: string }[]
+}
+
+export interface ExploreSection extends ExploreCard {
+  video?: string
+  mobileVideo?: string
+  chart?: string
+  format?: 'slides' | 'year' | 'grid' | 'table' | 'benchmark'
+  cards?: ExploreCard[]
+}
+
+export interface ExploreTab {
+  slug: string
+  tab: string
+  sections: ExploreSection[]
+}
+
 export interface ModelResources {
   slug: string
   guides: GuideGroup[]
@@ -97,4 +119,5 @@ export interface ModelDetail {
   features: ModelFeature[]
   ports: PortOption[]
   resources: ModelResources
+  explore: ExploreTab[]
 }

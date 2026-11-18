@@ -3,6 +3,46 @@
     "slug": "laptop13pro",
     "features": [
       {
+        "title": "",
+        "body": "",
+        "cards": [
+          {
+            "title": "20 hours of battery",
+            "body": "We paired the efficiency gains of Intel® Core™ Ultra Series 3 processors with a 21% increase in battery capacity and higher energy density cells. The result is battery life that actually lasts through the day.",
+            "media": {
+              "image": "/stories/laptop13pro/battery.jpg",
+              "width": 1440,
+              "height": 1440,
+              "alt": "20 hours of battery",
+              "video": "/models/laptop13pro/feature.mp4"
+            }
+          },
+          {
+            "title": "Fully CNC aluminum chassis",
+            "body": "The new graphite-anondized aluminum chassis is CNC machined from a raw block of 6000-series aluminum, bringing added durability without breaking compatibility. It works with every Framework Laptop 13 Mainboard, from earlier generations to what’s next.",
+            "media": {
+              "image": "/highlights/laptop13pro-highlight-1.jpg",
+              "width": 1440,
+              "height": 1440,
+              "alt": "Fully CNC aluminum chassis",
+              "video": "/highlights/laptop13pro-highlight-1.mp4"
+            }
+          },
+          {
+            "title": "Linux first",
+            "body": "Available with Ubuntu pre-loaded and certified out of the box, or bring your own OS with community support for Fedora, Bazzite, NixOS, Linux Mint, CachyOS, and more.",
+            "media": {
+              "image": "/highlights/laptop13pro-highlight-2.jpg",
+              "width": 1440,
+              "height": 1440,
+              "alt": "Linux first",
+              "video": "/highlights/laptop13pro-highlight-2.mp4"
+            }
+          }
+        ],
+        "format": "highlights"
+      },
+      {
         "title": "Finally, great battery life in a Framework Laptop",
         "body": "Framework tested the Intel edition at 250 nits and 30% volume on Windows 11. Standby was measured with Wi-Fi on in Ubuntu. Your results will vary.",
         "media": {
@@ -34,8 +74,51 @@
         "dark": true
       },
       {
+        "title": "",
+        "body": "",
+        "cards": [
+          {
+            "title": "Marques Brownlee - MKBHD",
+            "body": "“This is their best build yet. They're finally doing what people have been asking for, a premium modular laptop.”",
+            "media": {
+              "image": "/highlights/laptop13pro-source-4.svg",
+              "width": 480,
+              "height": 120,
+              "alt": "Marques Brownlee - MKBHD"
+            },
+            "href": "https://www.youtube.com/watch?v=_xjxwl1zLMc",
+            "action": "Read review"
+          },
+          {
+            "title": "Michael Larabel - Phoronix",
+            "body": "\"The Framework Laptop 13 Pro delivers up to 20 hours of 4K Netflix streaming. That’s battery performance that rivals the 14-inch MacBook Pro. And unlike Apple’s sealed-in pack, our battery is fully user-replaceable, keeping your device running like new for years.\"",
+            "media": {
+              "image": "/highlights/laptop13pro-source-45.svg",
+              "width": 480,
+              "height": 72,
+              "alt": "Michael Larabel - Phoronix"
+            },
+            "href": "https://www.phoronix.com/review/framework-laptop-13-pro",
+            "action": "Read review"
+          },
+          {
+            "title": "Mark Hachman - PCWorld",
+            "body": "“With a 74 watt-hour battery inside of it and a rather conservative processor, you’d expect that battery life would be a standout… and it is! The laptop lasted 22 hours and eight minutes.”",
+            "media": {
+              "image": "/highlights/laptop13pro-source-8.svg",
+              "width": 480,
+              "height": 72,
+              "alt": "Mark Hachman - PCWorld"
+            },
+            "href": "https://www.pcworld.com/article/3199054/framework-laptop-13-pro-review.html",
+            "action": "Read review"
+          }
+        ],
+        "format": "press"
+      },
+      {
         "title": "Intel® Core™ Ultra Series 3 processors",
-        "body": "Run a build, start a virtual machine and keep your editor open. Pair an Intel processor with up to 64GB of LPCAMM2 and an 8TB PCIe Gen 5 SSD.",
+        "body": "The Framework Laptop 13 Pro runs on Intel® Core™ Ultra Series 3 processors, unlocking 20 hours of battery ϟ life, up to 64GB of LPCAMM2 LPDDR5X memory, and support for up to 8TB of PCIe Gen 5.0 NVMe storage. It’s designed to stay responsive under sustained, heavy workloads.",
         "media": {
           "image": "/models/laptop13pro/feature.avif",
           "alt": "Laptop 13 Pro with the Framework gear on screen",
@@ -48,7 +131,7 @@
       },
       {
         "title": "Power-efficient memory, made upgradeable",
-        "body": "LPCAMM2 puts low-power memory on a removable module. Replace it separately from the mainboard when a project needs more RAM.",
+        "body": "We’re among the first to pair Intel® Core™ Ultra Series 3 with LPCAMM2. A high-density interposer enables LPDDR5X in a modular form, delivering 7467 MT/s and high performance per watt without soldering it down.",
         "media": {
           "image": "/stories/laptop13pro/memory.avif",
           "alt": "A hand installing an LPCAMM2 module",
@@ -61,7 +144,7 @@
       },
       {
         "title": "A laptop that you own",
-        "body": "Lift the input cover to reach the battery, mainboard and SSD. Each part can be replaced on its own. If you have an earlier Laptop 13, check what you can bring to the Pro.",
+        "body": "Pick your ports with the Framework Expansion Card system and install them directly into your laptop without relying on external adapters. The magnet-attach Bezel lets you customize with bold or translucent color options.",
         "media": {
           "image": "/models/laptop13pro/upgrade.avif",
           "alt": "Mainboard, SSD and battery inside Laptop 13 Pro",
@@ -70,8 +153,17 @@
         },
         "action": "Upgrade to Pro",
         "href": "/laptop13pro?tab=upgrade-to-pro",
-        "format": "split",
-        "dark": true
+        "dark": true,
+        "cards": [
+          {
+            "title": "repair it,",
+            "body": "A truly easy-to-repair laptop that’s built to respect your rights. Just scan the QR codes, follow the guides, and replace any part with a single tool that’s included in the box."
+          },
+          {
+            "title": "upgrade it.",
+            "body": "When you're ready for more performance, you can upgrade individual components instead of replacing your entire laptop. Install a new Mainboard for generational processor upgrades, add memory to handle heavier workloads, or expand your storage to increase capacity or enable dual booting. The Framework Marketplace makes it easy to find the compatible parts you need."
+          }
+        ]
       },
       {
         "title": "Pick your ports",
@@ -88,7 +180,7 @@
       },
       {
         "title": "Runs Linux. Really well.",
-        "body": "Choose your distribution before you build. Check the kernel and firmware for your specific mainboard in the compatibility guide.",
+        "body": "We don’t just support Linux; we live in it. Framework Laptop 13 Pro with Intel® Core™ Ultra Series 3 is our first Ubuntu Certified system. We seed development hardware and provide funding to a range of other distros like Fedora, Bazzite, NixOS, CachyOS, and more to ensure reliable support.",
         "media": {
           "image": "/stories/laptop13pro/linux.jpg",
           "alt": "A pixel-art penguin",
@@ -101,53 +193,162 @@
         "dark": true
       },
       {
-        "title": "A sensory upgrade",
+        "title": "",
         "body": "",
         "cards": [
           {
-            "title": "13.5-inch touchscreen",
-            "body": "A 2880 × 1920 panel with a 3:2 aspect ratio fits more lines of code on screen.",
+            "title": "Wendell Wilson - Level1Techs",
+            "body": "“This feels like one of the most premium laptops for Linux that I have ever used.”",
             "media": {
-              "image": "/stories/laptop13pro/touchscreen.jpg",
-              "alt": "Opening the touchscreen at an angle",
-              "width": 1984,
-              "height": 1116,
-              "video": "/stories/laptop13pro/touchscreen.mp4"
-            }
+              "image": "/highlights/laptop13pro-source-30.svg",
+              "width": 480,
+              "height": 78,
+              "alt": "Wendell Wilson - Level1Techs"
+            },
+            "href": "https://www.youtube.com/watch?v=m4x12nhRGdY",
+            "action": "Read review"
           },
           {
-            "title": "A haptic touchpad",
-            "body": "Four piezo actuators give you a click across the entire glass surface.",
+            "title": "Michael Larabel - Phoronix",
+            "body": "“The Framework Laptop 13 Pro is designed with great Linux compatibility in mind.”",
             "media": {
-              "image": "/stories/laptop13pro/touchpad.avif",
-              "alt": "Using the large glass touchpad",
-              "width": 1280,
-              "height": 640
-            }
-          },
-          {
-            "title": "A familiar keyboard",
-            "body": "Each key has 1.5mm of travel. Choose the language and layout that fit your desk.",
-            "media": {
-              "image": "/stories/laptop13pro/keyboard.jpg",
-              "alt": "Keyboard and function row seen from above",
-              "width": 1904,
-              "height": 1470,
-              "video": "/stories/laptop13pro/keyboard.mp4"
-            }
-          },
-          {
-            "title": "Dolby Atmos® audio",
-            "body": "Side-firing speakers direct sound out of the chassis. Plug in headphones with an Audio Expansion Card.",
-            "media": {
-              "image": "/stories/laptop13pro/speakers.avif",
-              "alt": "Side view of the aluminum chassis",
-              "width": 1280,
-              "height": 426,
-              "mobile": "/stories/laptop13pro/speakers-mobile.avif"
-            }
+              "image": "/highlights/laptop13pro-source-45.svg",
+              "width": 480,
+              "height": 72,
+              "alt": "Michael Larabel - Phoronix"
+            },
+            "href": "https://www.phoronix.com/review/framework-laptop-13-pro",
+            "action": "Read review"
           }
         ],
+        "format": "press"
+      },
+      {
+        "title": "13.5\" 2880x1920 Touchscreen Display",
+        "body": "A custom 13.5\" 3:2 touchscreen display with sharp 2880×1920 resolution gives you the vertical space you need for coding and productivity. A 30-120Hz variable refresh rate keeps motion smooth while optimizing power, and with up to 700nits of brightness and a matte surface, it stays clear across a wide range of lighting conditions.",
+        "media": {
+          "image": "/stories/laptop13pro/touchscreen.jpg",
+          "width": 1984,
+          "height": 1116,
+          "alt": "13.5\" 2880x1920 Touchscreen Display",
+          "video": "/stories/laptop13pro/touchscreen.mp4"
+        },
+        "dark": true,
+        "accent": ""
+      },
+      {
+        "title": "",
+        "body": "",
+        "cards": [
+          {
+            "title": "Andrew E. Freedman - Tom’s Hardware",
+            "body": "“The panel measured an astounding 709 nits on our light meter, handily surpassing the MacBook Pro's mini LED screen (558 nits) and the OLED panels on the Asus Zenbook Duo (456 nits) and HP OmniBook Ultra 14 (414 nits).”",
+            "media": {
+              "image": "/highlights/laptop13pro-source-37.svg",
+              "width": 480,
+              "height": 70,
+              "alt": "Andrew E. Freedman - Tom’s Hardware"
+            },
+            "href": "https://www.tomshardware.com/laptops/framework-laptop-13-pro-review",
+            "action": "Read review"
+          }
+        ],
+        "format": "press"
+      },
+      {
+        "title": "A haptic touchpad that beats your expectations",
+        "body": "The large 123.7mm × 76.7mm Haptic Touchpad, powered by four piezoelectric actuators, delivers consistent, high-quality clicks across the surface. Feedback and gestures are fully tunable, so you can set it up exactly how you want.",
+        "media": {
+          "image": "/stories/laptop13pro/touchpad.avif",
+          "width": 1280,
+          "height": 640,
+          "alt": "A haptic touchpad that beats your expectations"
+        },
+        "dark": true
+      },
+      {
+        "title": "",
+        "body": "",
+        "cards": [
+          {
+            "title": "Joe Osborne, PCMag",
+            "body": "“Framework also updated its laptop’s touchpad this year with its first haptic motor... It feels just as smooth and responsive as the top flagship laptops I've laid hands on.”",
+            "media": {
+              "image": "/highlights/laptop13pro-source-41.svg",
+              "width": 480,
+              "height": 104,
+              "alt": "Joe Osborne, PCMag"
+            },
+            "href": "https://www.pcmag.com/reviews/framework-laptop-13-pro",
+            "action": "Read review"
+          }
+        ],
+        "format": "press"
+      },
+      {
+        "title": "The keyboard you love, now even better",
+        "body": "With 1.5mm of key travel, the keyboard delivers deeper, more tactile feedback than most modern laptops without increasing noise. A CNC aluminum Input Cover Frame reduces deck flex for a more solid and consistent feel. Available in multiple ANSI and ISO layouts, in black, black with lavender, and black with gray and orange.",
+        "media": {
+          "image": "/stories/laptop13pro/keyboard.jpg",
+          "width": 1904,
+          "height": 1470,
+          "alt": "The keyboard you love, now even better",
+          "video": "/stories/laptop13pro/keyboard.mp4"
+        },
+        "dark": true
+      },
+      {
+        "title": "",
+        "body": "",
+        "cards": [
+          {
+            "title": "Michael Larabel - Phoronix",
+            "body": "“The keyboard, as mentioned, is pleasantly crunchy and I'm a big fan of the haptic touchpad, which really does feel like it came from a MacBook.”",
+            "media": {
+              "image": "/highlights/laptop13pro-source-45.svg",
+              "width": 480,
+              "height": 72,
+              "alt": "Michael Larabel - Phoronix"
+            },
+            "href": "https://www.phoronix.com/review/framework-laptop-13-pro",
+            "action": "Read review"
+          },
+          {
+            "title": "Kyle Barr - Gizmodo",
+            "body": "“The new, fully backlit keyboard has a 1.5mm key travel, but more than that, the key presses have a pleasant bouncy feel.”",
+            "media": {
+              "image": "/highlights/laptop13pro-source-47.svg",
+              "width": 480,
+              "height": 76,
+              "alt": "Kyle Barr - Gizmodo"
+            },
+            "href": "https://gizmodo.com/framework-laptop-13-pro-review-the-best-modular-laptop-ever-made-2000791804",
+            "action": "Read review"
+          },
+          {
+            "title": "@svpino",
+            "body": "“The Framework 13 Pro keyboard is better than both my MacBook Pro 16 and my MacBook Air keyboards. I honestly don't want to go back. MacBook keyboards are amazing, but the 13 Pro keyboard has more travel, and that makes it feel much nicer when typing.”",
+            "media": {
+              "image": "/highlights/laptop13pro-source-49.svg",
+              "width": 480,
+              "height": 112,
+              "alt": "@svpino"
+            },
+            "href": "https://x.com/svpino/status/2053462675527700513",
+            "action": "Read review"
+          }
+        ],
+        "format": "press"
+      },
+      {
+        "title": "Dolby Atmos® audio",
+        "body": "The side-firing speakers are tuned with Dolby Atmos® to deliver clear, balanced audio on Windows, ideal for calls or music while you work.",
+        "media": {
+          "image": "/stories/laptop13pro/speakers.avif",
+          "width": 1280,
+          "height": 426,
+          "alt": "Dolby Atmos® audio"
+        },
         "dark": true
       },
       {
@@ -324,6 +525,29 @@
         "dark": true
       },
       {
+        "title": "Popular open models you can run A snapshot of popular open-weight models running on Framework Desktop, measured on our reference configuration. Full methodology, runtime versions, and reproducible configs are published on the Framework Blog [1][2], GitHub, and YouTube channel.",
+        "body": "*Reference configuration: measured on Framework Desktop with the AMD Ryzen™ AI Max+ PRO 495 and 192GB LPDDR5X-8533. Generation tokens per second at 2048-token context, batch size 1. Your numbers will vary with quantization, context length, and runtime.",
+        "format": "uses",
+        "cards": [
+          {
+            "title": "AMD Ryzen™ AI Max 385 - 32GB",
+            "body": "Qwen3.8-27B / UD-Q4_K_XL / 17.6GB used"
+          },
+          {
+            "title": "AMD Ryzen™ AI Max+ 395 - 64GB",
+            "body": "Qwen3.5-122B-A10B / Q3_K_S / 52.5GB used"
+          },
+          {
+            "title": "AMD Ryzen™ AI Max+ 395 - 128GB",
+            "body": "DeepSeek V4 Flash 0731 / UD-IQ2_XXS / 90.9GB used"
+          },
+          {
+            "title": "AMD Ryzen™ AI Max+ PRO 495 - 192GB",
+            "body": "DeepSeek V4.1 Flash Q2 / Q2 / 163GB used"
+          }
+        ]
+      },
+      {
         "title": "It’s a workstation too!",
         "body": "Compile code, edit a timeline, render scenes in Blender or connect a controller for a game.",
         "media": {
@@ -459,8 +683,46 @@
     "slug": "laptop16",
     "features": [
       {
+        "title": "",
+        "body": "",
+        "cards": [
+          {
+            "title": "Desktop-like reconfigurability",
+            "body": "With an upgradeable Mainboard and Graphics Module, dual DDR5 SO-DIMM slots, and two standard M.2 storage slots, the Framework Laptop 16 is built for performance and flexibility. Every component is accessible with a single screwdriver, making repairs and upgrades fast and easy.",
+            "media": {
+              "image": "/highlights/laptop16-highlight-0.avif",
+              "width": 1440,
+              "height": 1440,
+              "alt": "Desktop-like reconfigurability"
+            }
+          },
+          {
+            "title": "Next-gen performance",
+            "body": "With up to 12 cores and boost speeds of up to 5.1 GHz, the Ryzen AI 9 HX 370 compiles a Linux kernel in just 84.63 seconds-25% faster than the previous-generation Ryzen 9 7940HS. The Ryzen AI 9 HX 370 also delivers a 22% improvement in Geekbench 6 multi-core performance on Windows 11.",
+            "media": {
+              "image": "/highlights/laptop16-highlight-1.jpg",
+              "width": 842,
+              "height": 842,
+              "alt": "Next-gen performance",
+              "video": "/highlights/laptop16-highlight-1.mp4"
+            }
+          },
+          {
+            "title": "Swap your GPU. No soldering required.",
+            "body": "Go from integrated to powerful discrete GPUs from AMD or NVIDIA® with a single tool. Whether you're gaming, creating, or inferencing, the Expansion Bay lets you choose the performance you need.",
+            "media": {
+              "image": "/stories/laptop16/graphics.avif",
+              "width": 1440,
+              "height": 1440,
+              "alt": "Swap your GPU. No soldering required."
+            }
+          }
+        ],
+        "format": "highlights"
+      },
+      {
         "title": "Customize it, like you own it",
-        "body": "Place the keyboard on the left, right or in the center. Fill the space beside it with a Numpad, RGB Macropad or spacers. Rearrange the modules as your desk changes.",
+        "body": "Framework Laptop 16 is a playground for those who want full control over their machine. With hot-swappable Input Modules, you can choose a Numpad, RGB Macropad, LED Matrix Module, or Spacers in a range of colors. Select your Keyboard from a variety of languages and layouts, including RGB, and place it exactly where you want. Our Expansion Card system lets you decide what ports you need and where they go, while color options like lavender and orange Bezels let you add your own personal touch.",
         "media": {
           "image": "/stories/laptop16/layout.jpg",
           "alt": "Rearranging keyboard, touchpad and spacers",
@@ -475,7 +737,7 @@
       },
       {
         "title": "Upgradeable graphics",
-        "body": "Remove the Expansion Bay Shell and slide in a Graphics Module for games, editing or 3D rendering. Leave the lighter shell in place when you travel.",
+        "body": "Finally, a graphics upgrade in a laptop. You can now choose between NVIDIA® GeForce RTX™ 5070 Laptop GPU or AMD Radeon™ RX 7700S graphics. Swap in under 5 minutes with the one tool we include in the box.",
         "media": {
           "image": "/stories/laptop16/graphics.avif",
           "alt": "Inserting a Graphics Module at the rear of the laptop",
@@ -594,107 +856,159 @@
         "body": "",
         "cards": [
           {
-            "title": "Battery",
-            "body": "Replace the 85Wh battery separately when its capacity drops.",
+            "title": "Expansion Cards",
+            "body": "External adapters are a thing of the past. The Framework Expansion Card system lets you choose exactly the ports you want and where you want them. Framework Laptop 16 comes with 6 Expansion Card slots, now with simultaneous display output supported on four slots.",
+            "media": {
+              "image": "/stories/laptop16/size.avif",
+              "width": 1280,
+              "height": 1280,
+              "alt": "Expansion Cards"
+            }
+          },
+          {
+            "title": "Privacy",
+            "body": "Your privacy is protected at the hardware level, with physical switches that electrically cut off the webcam and microphones whenever you need.",
             "media": {
               "image": "/stories/laptop16/battery.jpg",
-              "alt": "Pixel art battery",
               "width": 1262,
               "height": 1262,
+              "alt": "Privacy",
               "video": "/stories/laptop16/battery.mp4"
             }
           },
           {
             "title": "Display",
-            "body": "The 16-inch panel combines a 2560 × 1600 resolution with a 165Hz refresh rate.",
+            "body": "The Framework Laptop 16 features a vibrant 2560×1600 display with 100% DCI-P3 color, up to 165Hz variable refresh rate, 9ms response time, and a sharp 1500:1 contrast ratio, all topped off with an impressive 500nit brightness. The second-generation panel also supports G-Sync for ultra-smooth gameplay.",
             "media": {
               "image": "/stories/laptop16/screen.jpg",
-              "alt": "Pixel art display",
               "width": 1262,
               "height": 1262,
+              "alt": "Display",
               "video": "/stories/laptop16/screen.mp4"
             }
           },
           {
             "title": "Keyboard",
-            "body": "Choose a layout and position it above the touchpad.",
+            "body": "Choose from a range of layouts and languages. Most include a Framework logo super key-no Windows logo in sight. Every Framework Laptop 16 Keyboard features per-key RGB lighting, 1.5mm key travel, and open-source QMK firmware for full reprogrammability.",
             "media": {
               "image": "/stories/laptop16/keys.jpg",
-              "alt": "Keyboard with 1.5mm travel",
               "width": 1262,
               "height": 1262,
+              "alt": "Keyboard",
               "video": "/stories/laptop16/keys.mp4"
             }
           },
           {
-            "title": "Privacy",
-            "body": "Disconnect the webcam and microphone with separate switches.",
+            "title": "Speakers",
+            "body": "Stereo bi-amp speakers deliver clear, balanced sound, powered by a smart amp for an enhanced audio experience.",
             "media": {
               "image": "/stories/laptop16/privacy.jpg",
-              "alt": "Webcam switch",
               "width": 1262,
               "height": 1262,
+              "alt": "Speakers",
               "video": "/stories/laptop16/privacy.mp4"
             }
           },
           {
-            "title": "Charging",
-            "body": "Power the system with USB-C.",
+            "title": "Battery",
+            "body": "The 85Wh battery is designed to retain 80% capacity at 1,000 cycles, and you can replace it whenever you choose.",
             "media": {
               "image": "/stories/laptop16/power.jpg",
-              "alt": "USB-C power symbol",
               "width": 1262,
               "height": 1262,
+              "alt": "Battery",
               "video": "/stories/laptop16/power.mp4"
             }
           },
           {
             "title": "Networking",
-            "body": "Change the wireless card separately from the mainboard.",
+            "body": "Connectivity is faster than ever with an AMD RZ717 Wi-Fi 7 module, delivering next-gen speed and reliability.",
             "media": {
               "image": "/stories/laptop16/network.jpg",
-              "alt": "Wi-Fi signal",
               "width": 1262,
               "height": 1262,
+              "alt": "Networking",
               "video": "/stories/laptop16/network.mp4"
             }
           }
         ],
-        "format": "icons"
+        "format": "gallery"
       },
       {
         "title": "Open source ecosystems",
+        "body": "This product isn’t ours, it’s yours. We’ve opened design files and documentation on GitHub for Input Modules (powered by QMK firmware on the Raspberry Pi RP2040), the Expansion Bay system, Expansion Cards, embedded controller firmware, and more, all under open source licenses.",
+        "media": {
+          "image": "/explore/ecosystem.jpg",
+          "width": 2000,
+          "height": 1000,
+          "alt": "Open source ecosystems",
+          "video": "/explore/ecosystem.mp4",
+          "mobileVideo": "/explore/ecosystem-mobile.mp4"
+        }
+      },
+      {
+        "title": "Community projects",
         "body": "The input deck gives community projects room to experiment. See how other builders have used the space next to the keyboard.",
         "cards": [
           {
-            "title": "LED matrix",
-            "body": "Display a custom pattern beside your keys.",
+            "title": "LED battery monitor (with Spotify compatibility)",
+            "body": "",
             "media": {
               "image": "/stories/laptop16/matrix.avif",
-              "alt": "A backlit keyboard with LED modules",
               "width": 1280,
-              "height": 720
-            }
+              "height": 720,
+              "alt": "LED battery monitor (with Spotify compatibility)"
+            },
+            "href": "https://github.com/ctsdownloads/led-battery-monitor/tree/main?tab=readme-ov-file#led-battery-monitor-with-spotify-compatibility",
+            "action": "View project"
           },
           {
-            "title": "E-ink",
-            "body": "Put a custom display within reach.",
+            "title": "E-Ink module prototype",
+            "body": "",
             "media": {
               "image": "/stories/laptop16/ink.avif",
-              "alt": "An e-ink display beside the keyboard",
               "width": 1280,
-              "height": 1280
-            }
+              "height": 1280,
+              "alt": "E-Ink module prototype"
+            },
+            "href": "https://github.com/arthomnix/FW16_EPD",
+            "action": "View project"
           },
           {
-            "title": "Printed parts",
-            "body": "Choose a spacer color or print one of your own.",
+            "title": "Custom 3D printed spacers",
+            "body": "",
             "media": {
               "image": "/stories/laptop16/print.avif",
-              "alt": "A pink custom spacer",
               "width": 1280,
-              "height": 1600
-            }
+              "height": 1600,
+              "alt": "Custom 3D printed spacers"
+            },
+            "href": "https://github.com/FrameworkComputer/InputModules",
+            "action": "View documentation"
+          },
+          {
+            "title": "LED Matrix desktop app",
+            "body": "",
+            "media": {
+              "image": "/highlights/laptop16-project-3.avif",
+              "width": 1280,
+              "height": 1280,
+              "alt": "LED Matrix desktop app"
+            },
+            "href": "https://github.com/Neotech3000/led-matrix",
+            "action": "View project"
+          },
+          {
+            "title": "Piano keyboard input module!",
+            "body": "",
+            "media": {
+              "image": "/highlights/laptop16-project-4.avif",
+              "width": 1280,
+              "height": 800,
+              "alt": "Piano keyboard input module!"
+            },
+            "href": "https://community.frame.work/t/piano-keyboard-framework-16-input-module-video/68572",
+            "action": "View project"
           }
         ],
         "format": "gallery"
@@ -762,46 +1076,83 @@
     "slug": "laptop12",
     "features": [
       {
-        "title": "It’s a real computer",
-        "body": "Use a full desktop operating system and your regular apps. Replace memory and storage independently of the processor.",
+        "title": "",
+        "body": "",
+        "cards": [
+          {
+            "title": "Unusually capable for its size",
+            "body": "Intel® Core™ Series 3 brings up to 70% longer battery lifeϟ streaming Netflix 4k than the previous generation, plus 2x Thunderbolt 4 ports for high-speed peripherals, display, and data.",
+            "media": {
+              "image": "/stories/laptop12/chip.avif",
+              "width": 1440,
+              "height": 1440,
+              "alt": "Unusually capable for its size"
+            }
+          },
+          {
+            "title": "Linux that works out of the box",
+            "body": "Pre-built with Fedora pre-installed, or DIY Edition with your distro of choice. Upstream support means it just works.",
+            "media": {
+              "image": "/stories/laptop12/tent.avif",
+              "width": 1440,
+              "height": 1440,
+              "alt": "Linux that works out of the box"
+            }
+          },
+          {
+            "title": "You don’t own it until you can repair it",
+            "body": "Swap the memory, storage, ports, even the Mainboard for a new processor. iFixit gave it a perfect 10/10. It's built to be opened, and tested to MIL-STD-810 to survive any accidents that happen along the way.",
+            "media": {
+              "image": "/stories/laptop12/memory.avif",
+              "width": 1440,
+              "height": 1440,
+              "alt": "You don’t own it until you can repair it"
+            }
+          }
+        ],
+        "format": "highlights"
+      },
+      {
+        "title": "It's a real computer Intel® Core™ Series 3 delivers up to 70% longer battery lifeϟ streaming Netflix 4K than the previous generation, all while running cool and quiet. Packed into a 12.2\" convertible body, it brings the full power of a lightweight Intel processor alongside dual Thunderbolt™ 4 ports for high-speed peripherals, 4K displays, and external GPU expansion.",
+        "body": "",
         "action": "See specs",
         "href": "/laptop12?tab=specs",
         "cards": [
           {
-            "title": "Processor",
-            "body": "Choose between Intel® Core™ Series 3 and 13th Gen Intel® Core™.",
-            "media": {
-              "image": "/stories/laptop12/chip.avif",
-              "alt": "Intel processor on a green mainboard",
-              "width": 1440,
-              "height": 1440
-            }
+            "title": "Display",
+            "body": "12.2\" touchscreen, 1920x1200 resolution, >400nit brightness for outdoor use, with USI 2.0 stylus support."
           },
           {
-            "title": "Touchscreen",
-            "body": "Write and draw on a 12.2-inch touchscreen.",
-            "media": {
-              "image": "/stories/laptop12/tent.avif",
-              "alt": "Lavender Laptop 12 in tent mode",
-              "width": 1440,
-              "height": 1440
-            }
+            "title": "CPU",
+            "body": "Intel® Core™ Series 3 processors up to 4.8GHz, with 2P + 4 LPE cores, and Intel® Graphics."
           },
           {
-            "title": "Storage and memory",
-            "body": "Open the input cover to reach the SSD and memory module.",
-            "media": {
-              "image": "/stories/laptop12/memory.avif",
-              "alt": "Inside the Laptop 12",
-              "width": 1440,
-              "height": 1440
-            }
+            "title": "Memory",
+            "body": "Up to 64GB of high-speed upgradeable DDR5 with a single SO-DIMM slot."
+          },
+          {
+            "title": "Storage",
+            "body": "Up to 2TB M.2 2230 NVMe™ SSDs, easy to swap when you need more space."
+          },
+          {
+            "title": "I/O",
+            "body": "4 slots for the Framework Expansion Card system, including 2x Thunderbolt 4 ports and a 3.5mm audio jack."
+          },
+          {
+            "title": "Wi-Fi",
+            "body": "Supports Wi-Fi 7 Multi-Link Operation, including 2.4GHz, 5GHz, and 6GHz network bands, with an upgradeable Intel® BE213 card."
           }
-        ]
+        ],
+        "media": {
+          "image": "/models/laptop12/feature.avif",
+          "width": 2720,
+          "height": 2040,
+          "alt": "Framework Laptop 12"
+        }
       },
       {
-        "title": "Linux on Laptop 12",
-        "body": "Pick a distribution and check the kernel for your processor. Fold the screen back to try touch and pen input in tablet mode.",
+        "title": "We don't just support Linux, we live in it",
+        "body": "Choose a pre-built system with Fedora pre-installed or bring your own OS with the DIY Edition. Both run clamshell, tent, and tablet modes on officially supported Linux, with fwupd BIOS updates, fingerprint reader, and stylus support. We seed hardware to Fedora, Bazzite, CachyOS, and more for reliable support.",
         "media": {
           "image": "/models/laptop12/feature.avif",
           "alt": "A Linux desktop running on a Sage Laptop 12",
@@ -821,12 +1172,47 @@
           "width": 1959,
           "height": 1635
         },
-        "action": "Browse guides",
-        "href": "/guides?model=laptop12"
+        "action": "Learn more about how to upgrade",
+        "href": "/laptop12?tab=whats-new",
+        "cards": [
+          {
+            "title": "1",
+            "body": "Your favorite consumer electronics team cheering you on. <3"
+          },
+          {
+            "title": "2",
+            "body": "Orange tabs tell you where to pull."
+          },
+          {
+            "title": "3",
+            "body": "QR codes connect you to repair guides."
+          },
+          {
+            "title": "4",
+            "body": "Spring-loaded pogo pins for Input Cover connection."
+          },
+          {
+            "title": "5",
+            "body": "Extra screws conveniently stored away, just in case!"
+          },
+          {
+            "title": "6",
+            "body": "Swap your storage, without any additional tools."
+          },
+          {
+            "title": "7",
+            "body": "Captive screws that don’t get lost."
+          },
+          {
+            "title": "8",
+            "body": "Screwdriver has a built-in spudger tip for prying and routing cables during repairs."
+          }
+        ],
+        "format": "uses"
       },
       {
         "title": "Hard to break",
-        "body": "A soft outer layer wraps around a reinforced frame. Framework tested the case, buttons and screen for everyday wear.",
+        "body": "We overmolded shock-absorbing TPU over plastic with an inner metal structure to meet MIL-STD-810 durability standards. To prove its strength, we put it through rigorous testing:",
         "cards": [
           {
             "title": "48 inches",
@@ -845,7 +1231,7 @@
       },
       {
         "title": "One laptop, every angle",
-        "body": "Fold the screen back to take notes with a stylus. Stand it in a tent to watch a film or turn it back into a laptop at your desk.",
+        "body": "Framework Laptop 12 is a true convertible. The 360-degree hinge moves through three modes: clamshell for daily work, tent for watching and presenting (or as a second screen when docked), and tablet for sketching and marking up directly on the 12.2\" touchscreen. Touch input and USI 2.0 stylus support mean you can work the way you want, in any mode.",
         "media": {
           "image": "/stories/laptop12/hinge.jpg",
           "alt": "A convertible screen rotating on its 360-degree hinge",
@@ -998,46 +1384,46 @@
     "slug": "laptop13",
     "features": [
       {
-        "title": "A 13.5-inch notebook you can rebuild",
+        "title": "Framework Laptop 13 is a thin, light, and fast 13.5” notebook that is simple to customize, upgrade, and repair, so it stays yours for longer.",
         "body": "",
         "action": "Browse guides",
         "href": "/guides?model=laptop13",
         "cards": [
           {
             "title": "Customize",
-            "body": "Pick the connections that work with your setup.",
+            "body": "Expansion Cards, keyboard languages, Bezel colors. It’s yours to choose.",
             "media": {
               "image": "/stories/laptop13/customize.avif",
-              "alt": "Choosing Expansion Cards",
               "width": 1440,
-              "height": 1440
+              "height": 1440,
+              "alt": "Customize"
             }
           },
           {
             "title": "Upgrade",
-            "body": "Swap in a compatible mainboard and keep your screen and keyboard.",
+            "body": "Upgrade your processor generation-over-generation, and add more memory and storage whenever you need.",
             "media": {
               "image": "/stories/laptop13/upgrade.avif",
-              "alt": "An owner replacing the mainboard",
               "width": 1440,
-              "height": 1440
+              "height": 1440,
+              "alt": "Upgrade"
             }
           },
           {
             "title": "Repair",
-            "body": "Fit a replacement screen with a screwdriver and a step-by-step guide.",
+            "body": "Every part is replaceable with just the one tool that comes in the box.",
             "media": {
               "image": "/stories/laptop13/display.avif",
-              "alt": "A replacement display above the chassis",
               "width": 1440,
-              "height": 1440
+              "height": 1440,
+              "alt": "Repair"
             }
           }
         ]
       },
       {
         "title": "Storage and memory",
-        "body": "Use a standard M.2 SSD for up to 8TB of storage. The latest boards have two slots for up to 96GB of DDR5 memory.",
+        "body": "",
         "media": {
           "image": "/models/laptop13/feature.avif",
           "alt": "The SSD and memory slots under the input cover",
@@ -1045,7 +1431,17 @@
           "height": 1530
         },
         "action": "Shop storage and memory",
-        "href": "/marketplace/memory-storage"
+        "href": "/marketplace/memory-storage",
+        "cards": [
+          {
+            "title": "Storage",
+            "body": "Never worry about running out of space. With standard M.2 SSDs, you can swap out your storage for high-capacity drives up to 8TB."
+          },
+          {
+            "title": "Memory",
+            "body": "You can upgrade your RAM whenever you need to unlock higher performance. Our latest generation supports up to a massive 96GB of high-speed DDR5."
+          }
+        ]
       },
       {
         "title": "Pick your ports",
@@ -1065,44 +1461,44 @@
         "cards": [
           {
             "title": "Battery",
-            "body": "Replace the battery when it wears out.",
+            "body": "61Wh for all-day battery life, maintaining 80% capacity after 1,000 cycles.",
             "media": {
               "image": "/stories/laptop13/battery.jpg",
-              "alt": "Animated battery level",
               "width": 1440,
               "height": 1440,
+              "alt": "Battery",
               "video": "/stories/laptop13/battery.mp4"
             }
           },
           {
             "title": "Screen",
-            "body": "The 3:2 display fits more of a document on screen.",
+            "body": "A 13.5” screen in a taller 3:2 aspect ratio for more efficient browsing, coding, writing, and more - now available in 2.2K (2256x1504, matte surface) and 2.8K (2880x1920, matte surface) offerings for improved visibility.",
             "media": {
               "image": "/stories/laptop13/screen.avif",
-              "alt": "The 3:2 display showing a landscape",
               "width": 1280,
-              "height": 1280
+              "height": 1280,
+              "alt": "Screen"
             }
           },
           {
             "title": "Webcam",
-            "body": "Switch the camera on for a call and disconnect it afterward.",
+            "body": "An 80°+ field of view degree field of view makes you look great at any angle, and 1080p image and video keep you sharp.",
             "media": {
               "image": "/stories/laptop13/webcam.jpg",
-              "alt": "Webcam field of view",
               "width": 1320,
               "height": 1320,
+              "alt": "Webcam",
               "video": "/stories/laptop13/webcam.mp4"
             }
           },
           {
             "title": "Keyboard",
-            "body": "The backlit keyboard has 1.5mm of travel.",
+            "body": "Comfortable and responsive with 1.5mm key travel, an adjustable backlight, and a wide range of language and layout options.",
             "media": {
               "image": "/stories/laptop13/keys.jpg",
-              "alt": "A close view of the keyboard",
               "width": 1920,
               "height": 1920,
+              "alt": "Keyboard",
               "video": "/stories/laptop13/keys.mp4"
             }
           }
@@ -1114,22 +1510,22 @@
         "cards": [
           {
             "title": "Privacy switches",
-            "body": "Two physical switches control the camera and microphone separately.",
+            "body": "Your privacy is protected at a hardware level, with physical switches that electrically cut off the webcam and microphones whenever you need.",
             "media": {
               "image": "/stories/laptop13/privacy.avif",
-              "alt": "A hand sliding a privacy switch",
               "width": 1280,
-              "height": 1280
+              "height": 1280,
+              "alt": "Privacy switches"
             }
           },
           {
-            "title": "A clean install",
-            "body": "Choose your own operating system on the DIY Edition.",
+            "title": "No crapware",
+            "body": "We hate software bloat as much as you do. Our pre-builts ship with stock Windows 11 plus the necessary drivers, and our DIY Edition lets you bring whichever operating system you’d like.",
             "media": {
               "image": "/stories/laptop13/software.jpg",
-              "alt": "Removing unwanted apps",
               "width": 1440,
               "height": 1440,
+              "alt": "No crapware",
               "video": "/stories/laptop13/software.mp4"
             }
           }

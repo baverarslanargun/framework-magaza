@@ -1,8 +1,9 @@
-import type { ComputerModel, Edition, ModelDetail, ModelFeature, ModelResources } from '../types/model.ts'
+import type { ComputerModel, Edition, ExploreTab, ModelDetail, ModelFeature, ModelResources } from '../types/model.ts'
 import { products, readData } from './catalog.ts'
 
 export const models = readData<ComputerModel>('models')
 const editions = readData<Edition>('editions')
+const tabs = readData<ExploreTab>('explore')
 const handbooks = readData<ModelResources>('resources')
 const stories = readData<{ slug: string; features: ModelFeature[] }>('features')
 
@@ -38,5 +39,6 @@ export function modelDetail(model: ComputerModel): ModelDetail {
   const ports = features.some(item => item.format === 'ports') ? compatiblePorts(model.slug) : []
   const resources = handbooks.find(item => item.slug === model.slug)
   if (!resources) throw new Error('Model rehberi eksik')
-  return { model, versions, features, ports, resources }
+  const explore = tabs.filter(item => item.slug === model.slug)
+  return { model, versions, features, ports, resources, explore }
 }

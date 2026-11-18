@@ -7,11 +7,11 @@ defineProps<{ detail: ModelDetail }>()
 <template>
   <div class="overview" :class="detail.model.slug">
     <section
-      v-for="feature in detail.features" :key="feature.title"
+      v-for="(feature, index) in detail.features" :key="index"
       class="section" :class="[feature.format, { dark: feature.dark }]"
     >
       <div class="wrap story">
-        <h2>{{ feature.title }} <span v-if="feature.accent">{{ feature.accent }}</span></h2>
+        <h2 v-if="feature.title">{{ feature.title }} <span v-if="feature.accent">{{ feature.accent }}</span></h2>
         <FeaturePicture v-if="feature.media" class="hero" :media="feature.media" />
         <p v-if="feature.body">{{ feature.body }}</p>
         <ExpansionPreview v-if="feature.format === 'ports'" :options="detail.ports" />
@@ -19,8 +19,8 @@ defineProps<{ detail: ModelDetail }>()
           <article v-for="card in feature.cards" :key="card.title">
             <FeaturePicture v-if="card.media" :media="card.media" />
             <h3>{{ card.title }}</h3>
-            <p>{{ card.body }}</p>
-            <NuxtLink v-if="card.href" class="btn" :to="card.href">{{ card.action }}</NuxtLink>
+            <p v-if="card.body">{{ card.body }}</p>
+            <NuxtLink v-if="card.href" :class="feature.format === 'press' ? 'link' : 'btn'" :to="card.href">{{ card.action }}</NuxtLink>
           </article>
         </div>
         <NuxtLink v-if="feature.href" class="btn outline" :to="feature.href">{{ feature.action }}</NuxtLink>
@@ -58,6 +58,22 @@ article h3 { font-size: clamp(1.25rem, 1.6vw, 1.5rem); line-height: 1.15; }
 .numbers .count-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .uses article { border-top: 1px solid var(--line); padding-top: 20px; }
 .uses h3 { font-size: 1rem; }
+.laptop13 section:first-child h2 { max-width: 40ch; font-size: clamp(1.6rem, 3.5vw, 3.125rem); }
+.highlights { background: white; padding-block: 40px; }
+.highlights .cards { gap: 32px; }
+.highlights article :deep(img), .highlights article :deep(video) { object-fit: contain; max-height: 276px; }
+.highlights article > .clip { aspect-ratio: 1; max-height: 276px; }
+.laptop13pro .highlights, .laptop13pro .press { background: black; color: white; }
+.laptop13pro :is(.press, .highlights) article p { color: #eee; }
+.press { padding-block: 32px; }
+.press .cards { justify-content: center; }
+.press .count-1 { max-width: 680px; grid-template-columns: 1fr; }
+.press article { align-items: center; text-align: center; }
+.press article > picture { max-width: 136px; margin: 0; border-radius: 0; }
+.press article :deep(img) { height: 48px; object-fit: contain; filter: brightness(0) invert(1); }
+.press article h3 { order: 1; font-size: 1rem; }
+.press article a { order: 2; }
+.press article p { font-size: 1.1rem; margin: auto 0; }
 .keyboard .wrap { max-width: 1140px; }
 .keyboard .story > h2, .laptop16 .story > h2 { font-size: 1.875rem; max-width: 100%; }
 .laptop16 section:not(.editions) .story { text-align: left; justify-items: start; }
@@ -73,7 +89,7 @@ article h3 { font-size: clamp(1.25rem, 1.6vw, 1.5rem); line-height: 1.15; }
 }
 @media (min-width: 900px) {
   .story { gap: 44px; }
-  .count-6 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .count-5, .count-6, .count-7 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .numbers .count-4, .uses .cards { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .split .story, .reverse .story, .ports .story {
     grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 6%; align-content: center;

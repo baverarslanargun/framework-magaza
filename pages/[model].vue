@@ -79,7 +79,10 @@ usePageMeta(
         <ModelSpecs v-else-if="tab === 'specs'" :detail="data" :configuration-link="configurationLink" />
         <ModelGuides v-else-if="tab === 'downloads-and-guides'" :groups="data.resources.guides" :slug="slug" />
         <ModelLinux v-else-if="tab === 'linux'" :systems="data.resources.linux" :model="data.model" />
-        <ModelResources v-else :model="data.model" :tab="tab" />
+        <ModelResources
+          v-else :key="tab" :model="data.model" :tab="tab"
+          :sections="data.explore.find(item => item.tab === tab)?.sections ?? []"
+        />
         <ProductReviews
           v-if="slug === 'keyboard' && tab === 'overview'"
           id="reviews" class="wrap section" :product="data.versions[0].product"

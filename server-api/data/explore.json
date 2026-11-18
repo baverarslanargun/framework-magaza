@@ -1,0 +1,1124 @@
+[
+  {
+    "slug": "laptop12",
+    "tab": "whats-new",
+    "sections": [
+      {
+        "title": "Generational upgrades on the Framework Laptop 12",
+        "body": "In 2025, we introduced the Framework Laptop 12, a 12.2” convertible built to be repairable, upgradeable, and durable for everyday use. With the 2026 refresh, we’ve upgraded the processor lineup, graphics, connectivity, and biometrics, while keeping the same repairable, family-friendly design."
+      },
+      {
+        "title": "2026",
+        "body": "",
+        "cards": [
+          {
+            "title": "Processor upgrades",
+            "body": "",
+            "cards": [
+              {
+                "title": "Intel® Core™ 3 304",
+                "body": "Up to 4.3GHz 1 Performance-core 4 Low Power Efficient-cores 5 total threads"
+              },
+              {
+                "title": "Intel® Core™ 5 320",
+                "body": "Up to 4.6GHz 2 Performance-cores 4 Low Power Efficient-cores 6 total threads"
+              },
+              {
+                "title": "Intel® Core™ 7 350",
+                "body": "Up to 4.8GHz 2 Performance-cores 4 Low Power Efficient-cores 6 total threads"
+              }
+            ],
+            "format": "grid"
+          },
+          {
+            "title": "Module upgrades",
+            "body": "",
+            "cards": [
+              {
+                "title": "Intel® BE213 Wi-Fi 7 module",
+                "body": "Wi-Fi 7 (802.11be) standard Upgraded from Intel AX211 Wi-Fi 6E"
+              },
+              {
+                "title": "Optional Fingerprint Reader",
+                "body": "Works with Windows Hello on Windows 11 and libfprint on Linux (with libfprint 1.94.10 or newer, available now on some distros with more coming soon)"
+              },
+              {
+                "title": "2nd Gen Input Cover (Keyboard)",
+                "body": "Open-source ZMK firmware enabled by STM32 keyboard controller"
+              },
+              {
+                "title": "Optional Backlit Input Cover",
+                "body": "One-zone backlit keyboard in US English"
+              }
+            ],
+            "format": "grid"
+          },
+          {
+            "title": "Other upgrades",
+            "body": "",
+            "cards": [
+              {
+                "title": "Intel® Graphics with Xe3 cores",
+                "body": "Up to 2 Xe cores (up from Intel UHD Graphics)"
+              },
+              {
+                "title": "Increased Memory Performance",
+                "body": "Up to 64GB DDR5-6400 (up from 64GB DDR5-5200)"
+              },
+              {
+                "title": "Thunderbolt 4 Support",
+                "body": "Upper right & left ports now support Thunderbolt 4 Previously USB 3.2, USB-PD, and DisplayPort Alt Mode only"
+              }
+            ],
+            "format": "grid"
+          }
+        ],
+        "format": "year"
+      },
+      {
+        "title": "2025",
+        "body": "",
+        "cards": [
+          {
+            "title": "Processor options",
+            "body": "",
+            "cards": [
+              {
+                "title": "Intel® Core™ i3-1315U",
+                "body": "Up to 4.5GHz 2 Performance-cores 4 Efficient-cores 8 total threads"
+              },
+              {
+                "title": "Intel® Core™ i5-1334U",
+                "body": "Up to 4.6GHz 2 Performance-cores 8 Efficient-cores 12 total threads"
+              }
+            ],
+            "format": "grid"
+          }
+        ],
+        "format": "year"
+      }
+    ]
+  },
+  {
+    "slug": "laptop13",
+    "tab": "upgrades",
+    "sections": [
+      {
+        "title": "The evolution of the Framework Laptop 13",
+        "body": "In 2021, we introduced the Framework Laptop 13, a thin-and-light notebook built to be repairable, upgradeable, and customizable. From the start, our goal was to build high-performance hardware that stays yours. Seven generations later, we’ve continued to push performance forward while rethinking nearly every subsystem.",
+        "cards": [
+          {
+            "title": "Performance",
+            "body": "We’ve shipped multiple generations of Intel® Core™ and AMD Ryzen™ Mainboards, alongside battery options at 55Wh and 61Wh.",
+            "image": "/explore/evolution-0.avif"
+          },
+          {
+            "title": "Chassis",
+            "body": "Evolved from formed aluminium to high-rigidity CNC manufacturing.",
+            "image": "/explore/evolution-1.avif"
+          },
+          {
+            "title": "Display",
+            "body": "Expanded options to include 2.2K or 2.8K Matte displays.",
+            "image": "/explore/evolution-2.avif"
+          },
+          {
+            "title": "Daily experience",
+            "body": "Reengineered hinges, louder 80dB speakers, updated webcam, new keyboard languages and layouts.",
+            "image": "/explore/evolution-3.avif"
+          },
+          {
+            "title": "Customization",
+            "body": "Released 10 bezel colors and 14 Expansion Card colors.",
+            "image": "/explore/evolution-4.avif"
+          }
+        ],
+        "format": "slides"
+      },
+      {
+        "title": "2025",
+        "body": "",
+        "cards": [
+          {
+            "title": "Processor upgrades (3)",
+            "body": "",
+            "cards": [
+              {
+                "title": "AMD Ryzen™ AI 5 340",
+                "body": "Up to 4.8 GHz 6 CPU cores/12 threads 4 Graphics cores"
+              },
+              {
+                "title": "AMD Ryzen™ AI 7 350",
+                "body": "Up to 5.0 GHz 8 CPU cores/16 threads 8 Graphics cores"
+              },
+              {
+                "title": "AMD Ryzen™ AI 9 HX 370",
+                "body": "Up to 5.1 GHz 12 CPU cores/24 threads 16 Graphics cores"
+              }
+            ],
+            "format": "grid"
+          },
+          {
+            "title": "Module upgrades (2)",
+            "body": "",
+            "cards": [
+              {
+                "title": "Keyboard (2nd gen)",
+                "body": "New artwork and improved structure"
+              },
+              {
+                "title": "AMD RZ717 Wi-Fi module",
+                "body": "Wi-Fi 7 (802.11be) standard Supports 6GHz networks with 160 MHz channel width."
+              }
+            ],
+            "format": "grid"
+          }
+        ],
+        "format": "year"
+      },
+      {
+        "title": "2024",
+        "body": "",
+        "cards": [
+          {
+            "title": "Processor upgrades (3)",
+            "body": "",
+            "cards": [
+              {
+                "title": "Intel® Core™ Ultra 5 125H",
+                "body": "Up to 4.5GHz 4 Performance cores 8 Efficient cores 18 total threads"
+              },
+              {
+                "title": "Intel® Core™ Ultra 7 155H",
+                "body": "Up to 4.8GHz 6 Performance cores 8 Efficient cores 22 total threads"
+              },
+              {
+                "title": "Intel® Core™ Ultra 7 165H",
+                "body": "Up to 5.0GHz 6 Performance cores 8 Efficient cores 22 total threads"
+              }
+            ],
+            "format": "grid"
+          },
+          {
+            "title": "Module upgrades (2)",
+            "body": "",
+            "cards": [
+              {
+                "title": "2.8K Display (optional)",
+                "body": "256 PPI pixel density 120 Hz refresh rate 500 nit brightness 3:2 aspect ratio"
+              },
+              {
+                "title": "Webcam (2nd Gen) Module",
+                "body": "4K image sensor 1080p video Dual high-sensitivity microphones"
+              }
+            ],
+            "format": "grid"
+          }
+        ],
+        "format": "year"
+      },
+      {
+        "title": "2023",
+        "body": "",
+        "cards": [
+          {
+            "title": "Processor upgrades (AMD) (2)",
+            "body": "",
+            "cards": [
+              {
+                "title": "AMD Ryzen™ 5 7640U",
+                "body": "Up to 4.6GHz 6 cores 12 threads"
+              },
+              {
+                "title": "AMD Ryzen™ 7 7840U",
+                "body": "Up to 5.1GHz 8 cores 16 threads"
+              }
+            ],
+            "format": "grid"
+          },
+          {
+            "title": "Processor upgrades (Intel) (3)",
+            "body": "",
+            "cards": [
+              {
+                "title": "13th Gen Intel® Core™ - i5-1340P",
+                "body": "Up to 4.6GHz 4 Performance cores 8 Efficient cores"
+              },
+              {
+                "title": "13th Gen Intel® Core™ - i7-1360P",
+                "body": "Up to 5.0GHz 4 Performance cores 8 Efficient cores"
+              },
+              {
+                "title": "13th Gen Intel® Core™ - i7-1370P",
+                "body": "Up to 5.2GHz 6 Performance cores 8 Efficient cores"
+              }
+            ],
+            "format": "grid"
+          },
+          {
+            "title": "Module upgrades (4)",
+            "body": "",
+            "cards": [
+              {
+                "title": "2.2K Display",
+                "body": "60Hz refresh rate 400nit brightness 3:2 aspect ratio"
+              },
+              {
+                "title": "Hinge Kit - 3.5kg",
+                "body": "3.5kg force profile provides more stability than previous 3.0kg hinges."
+              },
+              {
+                "title": "Speaker Kit - 80dB",
+                "body": "Louder sound than original speakers."
+              },
+              {
+                "title": "Battery - 61Wh",
+                "body": "11% higher capacity than previous 55Wh battery."
+              }
+            ],
+            "format": "grid"
+          }
+        ],
+        "format": "year"
+      },
+      {
+        "title": "2022",
+        "body": "",
+        "cards": [
+          {
+            "title": "Processor upgrades (3)",
+            "body": "",
+            "cards": [
+              {
+                "title": "12th Gen Intel® Core™ - i5-1240P",
+                "body": "Up to 4.4GHz 4 Performance cores 8 Efficient cores"
+              },
+              {
+                "title": "12th Gen Intel® Core™ - i7-1260P",
+                "body": "Up to 4.7GHz 4 Performance cores 8 Efficient cores"
+              },
+              {
+                "title": "12th Gen Intel® Core™ - i7-1280P",
+                "body": "Up to 4.8GHz 6 Performance cores 8 Efficient cores"
+              }
+            ],
+            "format": "grid"
+          },
+          {
+            "title": "Module upgrades (1)",
+            "body": "",
+            "cards": [
+              {
+                "title": "Top Cover Kit - CNC",
+                "body": "Precision-machined to improve rigidity."
+              }
+            ],
+            "format": "grid"
+          }
+        ],
+        "format": "year"
+      },
+      {
+        "title": "2021",
+        "body": "",
+        "cards": [
+          {
+            "title": "Processor upgrades (3)",
+            "body": "",
+            "cards": [
+              {
+                "title": "11th Gen Intel® Core™ - i5-1135G7",
+                "body": "Up to 4.20GHz 8M Cache 4 cores"
+              },
+              {
+                "title": "11th Gen Intel® Core™ - i7-1165G7",
+                "body": "Up to 4.70GHz 12M Cache 4 cores"
+              },
+              {
+                "title": "11th Gen Intel® Core™ - i7-1185G7",
+                "body": "Up to 4.80GHz 12M Cache 4 cores"
+              }
+            ],
+            "format": "grid"
+          }
+        ],
+        "format": "year"
+      },
+      {
+        "title": "Upgrade with Framework Laptop 13 Pro parts",
+        "body": "Framework Laptop 13 Pro is a new system built on what we’ve learned from Framework Laptop 13. It brings performance and refinement improvements driven by community feedback, while maintaining compatibility where possible. Many upgrades are available for existing systems, with some requiring bundled components due to internal changes.",
+        "image": "/explore/upgrade-parts.avif"
+      },
+      {
+        "title": "Framework Laptop 13 & 13 Pro part compatibility",
+        "body": "I want to upgrade my current Framework Laptop 13 to Pro.",
+        "cards": [
+          {
+            "title": "Mainboard",
+            "body": "Yes. The Intel® Core™ Ultra Series 3 Mainboard fits into all previous Framework Laptop 13 generations. Note: the Mainboard uses LPCAMM2 as the memory form factor."
+          },
+          {
+            "title": "Display Kit",
+            "body": "Yes. The Touchscreen Display is a drop-in replacement for any Framework Laptop 13."
+          },
+          {
+            "title": "Input Cover Kit",
+            "body": "Yes. Purchase the Framework Laptop 13 Pro Input Cover Kit to add the haptic touchpad and reinforced unibody deck. Note: Framework Laptop 13 Input Covers cannot be used on a Framework Laptop 13 Pro due to geometry differences. Risk of battery damage."
+          },
+          {
+            "title": "Battery / Speakers",
+            "body": "Yes (bundle required). Due to new internal geometry, these require the Framework Laptop 13 Pro Bottom Cover Upgrade Kit or a full Framework Laptop 13 Pro Chassis."
+          },
+          {
+            "title": "Chassis",
+            "body": "Yes. To upgrade your full exterior, purchase the Framework Laptop 13 Pro Chassis Kit, which includes the new fully CNC-machined enclosure."
+          },
+          {
+            "title": "Top Cover Kit",
+            "body": "Yes. The Framework Laptop 13 Pro Top Cover Kit is a drop-in replacement for any Framework Laptop 13."
+          },
+          {
+            "title": "Bottom Cover",
+            "body": "Yes (bundle required). To use the CNC-machined Bottom Cover, you must use the Framework Laptop 13 Pro Bottom Cover Upgrade Kit, which includes new Speakers, Battery, and Input Cover Kit."
+          },
+          {
+            "title": "Keyboard / Touchpad / Fingerprint Reader",
+            "body": "Yes (bundle required). To upgrade these individual items, you must purchase the Framework Laptop 13 Pro Input Cover Kit."
+          },
+          {
+            "title": "Power Adapter",
+            "body": "Yes. Both 60W and 100W Power Adapters are compatible."
+          },
+          {
+            "title": "Expansion Cards",
+            "body": "Yes. All Expansion Cards are compatible."
+          },
+          {
+            "title": "Heatsink & Fan",
+            "body": "No. These are specific to each Mainboard generation. A new Fan Kit is included with the Pro Mainboard."
+          }
+        ],
+        "format": "table",
+        "links": [
+          {
+            "label": "Knowledgebase article",
+            "href": "https://fr.mw/13_13Pro_Compatibility"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "laptop13pro",
+    "tab": "upgrade-to-pro",
+    "sections": [
+      {
+        "title": "Upgrade to the next generation",
+        "body": "Since 2021, Framework Laptop 13 has evolved through seven generations of upgrades across Mainboards, Displays, and more. With Framework Laptop 13 Pro, you can upgrade to the latest Intel® Core™ Ultra Series 3 Mainboard and bring new performance to your system. There are a wide range of performance and functional upgrades available depending on your configuration. See the table below for details on compatible parts.",
+        "image": "/models/tabs/pro-upgrade.avif"
+      },
+      {
+        "title": "Framework Laptop 13 & 13 Pro part compatibility",
+        "body": "I want to upgrade my current Framework Laptop 13 to Pro.",
+        "cards": [
+          {
+            "title": "Mainboard",
+            "body": "Yes. The Intel® Core™ Ultra Series 3 Mainboard fits into all previous Framework Laptop 13 generations. Note: the Mainboard uses LPCAMM2 as the memory form factor."
+          },
+          {
+            "title": "Display Kit",
+            "body": "Yes. The Touchscreen Display is a drop-in replacement for any Framework Laptop 13."
+          },
+          {
+            "title": "Input Cover Kit",
+            "body": "Yes. Purchase the Framework Laptop 13 Pro Input Cover Kit to add the haptic touchpad and reinforced unibody deck. Note: Framework Laptop 13 Input Covers cannot be used on a Framework Laptop 13 Pro due to geometry differences. Risk of battery damage."
+          },
+          {
+            "title": "Battery / Speakers",
+            "body": "Yes (bundle required). Due to new internal geometry, these require the Framework Laptop 13 Pro Bottom Cover Upgrade Kit or a full Framework Laptop 13 Pro Chassis."
+          },
+          {
+            "title": "Chassis",
+            "body": "Yes. To upgrade your full exterior, purchase the Framework Laptop 13 Pro Chassis Kit, which includes the new fully CNC-machined enclosure."
+          },
+          {
+            "title": "Top Cover Kit",
+            "body": "Yes. The Framework Laptop 13 Pro Top Cover Kit is a drop-in replacement for any Framework Laptop 13."
+          },
+          {
+            "title": "Bottom Cover",
+            "body": "Yes (bundle required). To use the CNC-machined Bottom Cover, you must use the Framework Laptop 13 Pro Bottom Cover Upgrade Kit, which includes new Speakers, Battery, and Input Cover Kit."
+          },
+          {
+            "title": "Keyboard / Touchpad / Fingerprint Reader",
+            "body": "Yes (bundle required). To upgrade these individual items, you must purchase the Framework Laptop 13 Pro Input Cover Kit."
+          },
+          {
+            "title": "Power Adapter",
+            "body": "Yes. Both 60W and 100W Power Adapters are compatible."
+          },
+          {
+            "title": "Expansion Cards",
+            "body": "Yes. All Expansion Cards are compatible."
+          },
+          {
+            "title": "Heatsink & Fan",
+            "body": "No. These are specific to each Mainboard generation. A new Fan Kit is included with the Pro Mainboard."
+          }
+        ],
+        "format": "table",
+        "links": [
+          {
+            "label": "Knowledgebase article",
+            "href": "https://fr.mw/13_13Pro_Compatibility"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "laptop16",
+    "tab": "whats-new",
+    "sections": [
+      {
+        "title": "Framework Laptop 16. Upgraded! (Again)",
+        "body": "Featuring a new AMD Ryzen™ 5 340 processor option, Smoke Gray Bezel, as well as optional One Piece Haptic Touchpad and One Piece Keyboard modules.",
+        "image": "/explore/laptop16-0.jpg",
+        "video": "/explore/modules-2026.mp4"
+      },
+      {
+        "title": "Introducing NVIDIA® GeForce RTX™ 5070 Laptop GPU graphics",
+        "body": "12GB GDDR7 memory\n798 AI TOPS performance\n2.0GHz base clock, up to 2.4GHz boost.\nUSB-C and display output charging now supported via rear USB-C port.\nCUDA enabled\nG-SYNC support",
+        "image": "/explore/rtx-0.avif",
+        "links": [
+          {
+            "label": "View Graphics Module",
+            "href": "/products/laptop16-graphics-module-nvidia-geforce-rtx-5070"
+          }
+        ]
+      },
+      {
+        "title": "New modules",
+        "body": "",
+        "cards": [
+          {
+            "title": "One Piece Haptic Touchpad Module",
+            "body": "We’ve redesigned the touchpad on Framework Laptop 16 with a new optional One Piece Haptic Touchpad, featuring haptic feedback and a full-width CNC aluminum palmrest structure. Four piezo haptic elements deliver precise, adjustable click force and feedback across a 124.0 × 77.0mm touch surface, for consistent response edge to edge.",
+            "image": "/explore/module-5.avif"
+          },
+          {
+            "title": "One Piece Keyboard",
+            "body": "For a more seamless input experience, install the One Piece Keyboard in your Framework Laptop 16. It uses the same great feeling key structure with 1.5mm key travel, but eliminates the need for spacers by covering the full width of the input area with a black anodized aluminum lattice. Available in US English only.",
+            "image": "/explore/module-6.avif"
+          },
+          {
+            "title": "Translucent Bezel",
+            "body": "The Smoke Gray Translucent Bezel features a semi-transparent finish that reveals a hint of the display structure beneath.",
+            "image": "/explore/module-7.avif"
+          }
+        ],
+        "format": "grid"
+      },
+      {
+        "title": "Framework Laptop 16. Upgraded!",
+        "body": "Featuring new AMD Ryzen™ AI 300 Series processors, NVIDIA® GeForce RTX™ 5070 Laptop GPU graphics, Wi-Fi 7, and so much more.",
+        "image": "/explore/laptop16-8.jpg",
+        "video": "/explore/modules-2025.mp4"
+      },
+      {
+        "title": "Introducing NVIDIA® GeForce RTX™ 5070 Laptop GPU graphics",
+        "body": "8GB GDDR7 memory\n798 AI TOPS performance\n2.0GHz base clock, up to 2.4GHz boost.\nUSB-C and display output charging now supported via rear USB-C port.\nCUDA enabled\nG-SYNC support",
+        "image": "/explore/rtx-8.avif",
+        "links": [
+          {
+            "label": "View Graphics Module",
+            "href": "/products/laptop16-graphics-module-nvidia-geforce-rtx-5070"
+          }
+        ]
+      },
+      {
+        "title": "Updated 2nd Gen Radeon™ RX 7700S graphics also available",
+        "body": "32 compute units 100W TGP performance 8GB 18Gbps GDDR6 memory USB-C port with DP Alt Mode",
+        "links": [
+          {
+            "label": "View Graphics Module",
+            "href": "/products/16-graphics-module-amd-radeon-rx-7700s"
+          }
+        ]
+      },
+      {
+        "title": "Latest generation AMD CPUs",
+        "body": "",
+        "cards": [
+          {
+            "title": "Ryzen™ AI 5 340",
+            "body": "Up to 4.8GHz 6 CPU cores/12 threads 4 graphics cores"
+          },
+          {
+            "title": "AMD Ryzen™ AI 7 350",
+            "body": "Up to 5.0GHz 8 CPU cores/16 threads 8 graphics cores"
+          },
+          {
+            "title": "AMD Ryzen™ AI 9 HX 370",
+            "body": "Up to 5.1GHz 12 CPU cores/24 threads 16 graphics cores"
+          }
+        ],
+        "format": "grid"
+      },
+      {
+        "title": "More upgrades",
+        "body": "",
+        "cards": [
+          {
+            "title": "More powerful charging",
+            "body": "One of the first 240W USB-C adapters available, designed to support maximum system load while charging the battery. View details",
+            "image": "/explore/upgrade-15.avif",
+            "links": [
+              {
+                "label": "View details",
+                "href": "/products/power-adapter-240w"
+              }
+            ]
+          },
+          {
+            "title": "Faster networking",
+            "body": "Now with Wi-Fi 7 through AMD's RZ717 wireless module, supporting 6GHz networks with 160MHz channel width. Works out of the box on Linux.",
+            "image": "/explore/upgrade-16.avif"
+          },
+          {
+            "title": "Revamped thermal system",
+            "body": "The Framework Laptop 16 features a fully redesigned thermal system with a new heatsink, redesigned fans, and Honeywell phase change thermal material, resulting in cooler, quieter performance and high sustained CPU + GPU power.",
+            "image": "/explore/upgrade-17.avif"
+          },
+          {
+            "title": "Built to last, not flex",
+            "body": "With a new CNC aluminum structure, the Framework Laptop 16 has a redesigned top cover for improved rigidity.",
+            "image": "/explore/upgrade-18.avif"
+          },
+          {
+            "title": "Choose your ports",
+            "body": "External adapters are a thing of the past. The Framework Expansion Card system lets you choose exactly the ports you want and where you want them. Now supporting display output on four of the six slots.",
+            "image": "/explore/upgrade-19.avif"
+          },
+          {
+            "title": "Improved Webcam Module",
+            "body": "The Webcam Module (2nd Gen) now includes a built-in microphone and a large, high-resolution 1080p OmniVision sensor for clearer video across a wide range of angles and lighting.",
+            "image": "/explore/upgrade-20.avif"
+          },
+          {
+            "title": "Refreshed design. Smarter firmware.",
+            "body": "The 2nd Gen Keyboard retains the same hardware as the 1st Gen but introduces refreshed artwork and updated firmware, which includes a fix to prevent the system from waking while carried in a bag. If you already have a 1st Gen Keyboard, we will release a firmware update to enable the same functionality.",
+            "image": "/explore/upgrade-21.avif"
+          },
+          {
+            "title": "G-SYNC enabled",
+            "body": "The Framework Laptop 16 Display now includes updated firmware for NVIDIA G-SYNC. G-SYNC works by synchronizing the display’s refresh rate with your NVIDIA Graphics Module, eliminating screen tearing and minimizing stutter and input lag for sharper visuals, smoother gameplay, and a better overall experience.",
+            "image": "/explore/upgrade-22.avif"
+          }
+        ],
+        "format": "grid"
+      },
+      {
+        "title": "Already an owner? Do it yourself.",
+        "body": "Pick up all these upgrades from our Marketplace to extend the life of your existing Framework Laptop 16.",
+        "image": "/explore/owner.avif",
+        "links": [
+          {
+            "label": "Shop Marketplace",
+            "href": "/marketplace"
+          }
+        ]
+      },
+      {
+        "title": "Original generation",
+        "body": "",
+        "cards": [
+          {
+            "title": "Processor",
+            "body": "AMD Ryzen™ 7 7840HS Up to 5.1GHz 8 cores/16 threads 24MB cache\nAMD Ryzen™ 9 7940HS Up to 5.2GHz 8 cores/16 threads 24MB cache"
+          },
+          {
+            "title": "Graphics Module",
+            "body": "Radeon™ RX 7700S (1st Gen) 32 compute units 100W TGP 8GB 18Gbps GDDR6 memory USB-C port with DP Alt Mode"
+          },
+          {
+            "title": "Power Adapter",
+            "body": "180W GaN USB-C"
+          },
+          {
+            "title": "Connectivity",
+            "body": "AMD RZ616 Wi-Fi 6E"
+          },
+          {
+            "title": "Webcam (1st Gen)",
+            "body": "1080p 60fps webcam with hardware privacy switch"
+          }
+        ],
+        "format": "grid"
+      }
+    ]
+  },
+  {
+    "slug": "laptop16",
+    "tab": "modules",
+    "sections": [
+      {
+        "title": "Built to be taken apart",
+        "body": "Framework Laptop 16 is built like a desktop, giving you full control, from Expansion Cards to core components.",
+        "image": "/models/laptop16/modules.jpg",
+        "video": "/explore/assembly.mp4"
+      },
+      {
+        "title": "Expansion Bay Modules",
+        "body": "They said we couldn't do it, but we did it anyway! The Framework Laptop 16 now offers two Graphics Module options: AMD Radeon™ RX 7700S (2nd Gen) and NVIDIA® GeForce RTX™ 5070 Laptop GPU.\nUnlock serious performance and flexibility with Expansion Bay Modules. Slot them into the rear Expansion Bay to add high-performance upgrades like discrete Graphics Modules. The interface is open source too, giving developers the freedom to build and push the hardware even further.",
+        "image": "/models/tabs/expansion-bay.svg",
+        "cards": [
+          {
+            "title": "Graphics Module",
+            "body": "Graphics Modules bring desktop-like upgradability to your laptop. Slide a Graphics Module into your Expansion Bay to unlock serious performance gains for gaming, creating, machine learning, and simulation. This module increases the rear height to 21.95mm.\nChoose between AMD Radeon™ RX 7700S (2nd Gen) and NVIDIA® GeForce RTX™ 5070 Laptop GPU options.",
+            "image": "/explore/part-3-0.avif",
+            "links": [
+              {
+                "label": "AMD Radeon™ RX 7700S (2nd Gen)",
+                "href": "/products/16-graphics-module-amd-radeon-rx-7700s"
+              },
+              {
+                "label": "NVIDIA® GeForce RTX™ 5070 Laptop GPU",
+                "href": "/products/laptop16-graphics-module-nvidia-geforce-rtx-5070"
+              }
+            ]
+          },
+          {
+            "title": "Expansion Bay Shell",
+            "body": "The default Expansion Bay Module keeps things slim and light, featuring dual 75mm x 8.2mm Cooler Master fans. For developers and hardware hackers, the Expansion Bay Shell offers over 35cc of open space and access to the PCIe x8 interface, ideal for building your own high-power modules. Explore our GitHub to get started.",
+            "image": "/explore/part-3-1.avif",
+            "links": [
+              {
+                "label": "Explore our GitHub",
+                "href": "https://github.com/FrameworkComputer/ExpansionBay"
+              },
+              {
+                "label": "View details",
+                "href": "/products/16-expansion-bay-shell"
+              }
+            ]
+          },
+          {
+            "title": "Dual M.2 Adapter",
+            "body": "Upgrade your Framework Laptop 16 with two additional M-key M.2 modules in any of these sizes: 2230, 2242, 2260, 2280. The most common use case for this is adding NVMe SSDs, letting you load up to an additional 16TB of storage.",
+            "image": "/explore/part-3-2.avif",
+            "links": [
+              {
+                "label": "View details",
+                "href": "/products/dual-m-2-adapter-bundle"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Expansion Cards",
+        "body": "Choose what ports and functionality you want in each of the 6 slots: USB-C, USB-A, HDMI, DP, Ethernet, 250GB, 1TB, MicroSD, SD, Audio. Learn more on Knowledge Base",
+        "image": "/explore/section-4.svg",
+        "links": [
+          {
+            "label": "Learn more on Knowledge Base",
+            "href": "https://knowledgebase.frame.work/expansion-card-slot-functionality-on-framework-laptop-16-amd-ryzen-ai-300-series-r1ikPxZKxg"
+          }
+        ],
+        "cards": [
+          {
+            "title": "USB-C",
+            "body": "The default card, supporting USB4, 48V/5A charging, and DisplayPort Alt Mode for connecting monitors, all on either side of the notebook.",
+            "image": "/explore/part-5-0.avif",
+            "links": [
+              {
+                "label": "View details",
+                "href": "/products/usb-c-expansion-card"
+              }
+            ]
+          },
+          {
+            "title": "USB-A",
+            "body": "Giving you access to the broad range of USB-A devices in the world at up to USB 3.2 Gen 2 speeds.",
+            "image": "/explore/part-5-1.avif",
+            "links": [
+              {
+                "label": "View details",
+                "href": "/products/usb-a-expansion-card"
+              }
+            ]
+          },
+          {
+            "title": "HDMI",
+            "body": "Supporting HDMI 2.0b, for up to four monitors and TVs at up to 4K 60Hz using four Expansion Cards.",
+            "image": "/explore/part-5-2.avif",
+            "links": [
+              {
+                "label": "View details",
+                "href": "/products/hdmi-expansion-card-3rd-gen"
+              }
+            ]
+          },
+          {
+            "title": "DisplayPort",
+            "body": "Supporting display output based on the capabilities of the slot noted in the knowledge base.",
+            "image": "/explore/part-5-3.avif",
+            "links": [
+              {
+                "label": "knowledge base",
+                "href": "https://knowledgebase.frame.work/expansion-card-slot-functionality-on-framework-laptop-16-amd-ryzen-ai-300-series-r1ikPxZKxg"
+              },
+              {
+                "label": "View details",
+                "href": "/products/displayport-2nd-gen-expansion-card"
+              }
+            ]
+          },
+          {
+            "title": "Audio",
+            "body": "The Audio Expansion Card enables 3.5mm headphones on Framework Laptop 16.",
+            "image": "/explore/part-5-4.avif",
+            "links": [
+              {
+                "label": "View details",
+                "href": "/products/audio-expansion-card"
+              }
+            ]
+          },
+          {
+            "title": "Storage",
+            "body": "Ultra high-speed storage, available in two capacities. With a USB 3.2 Gen 2 interface supporting 1000 MB/s read rates and 375MB/s and 1000MB/s write rates for 250GB and 1TB respectively.",
+            "image": "/explore/part-6-0.avif",
+            "links": [
+              {
+                "label": "View details",
+                "href": "/products/storage-expansion-card-2nd-gen"
+              }
+            ]
+          },
+          {
+            "title": "MicroSD",
+            "body": "The MicroSD (2nd Gen) Expansion Card supports MicroSD UHS-I and UHS-II cards. Designed to reduce power consumption when a card is not inserted.",
+            "image": "/explore/part-6-1.avif",
+            "links": [
+              {
+                "label": "View details",
+                "href": "/products/microsd-2nd-gen-expansion-card"
+              }
+            ]
+          },
+          {
+            "title": "SD",
+            "body": "The SD Expansion Card supports UHS-I and UHS-II, letting you transfer data to and from SD cards of all available capacities.",
+            "image": "/explore/part-6-2.avif",
+            "links": [
+              {
+                "label": "View details",
+                "href": "/products/sd-expansion-card"
+              }
+            ]
+          },
+          {
+            "title": "Ethernet",
+            "body": "Supporting 2.5Gbit/s and 10/100/1000Mbit/s Ethernet, the Ethernet Expansion Card gives you ultra fast and reliable networking over an RJ45 jack. The clear housing lets you peek at the RTL8156 controller that powers it.",
+            "image": "/explore/part-6-3.avif",
+            "links": [
+              {
+                "label": "View details",
+                "href": "/products/ethernet-expansion-card"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Keyboards",
+        "body": "All Framework Laptop 16 keyboards feature 1.5mm key travel and offer your choice of white backlighting or per-key RGB. Built for both flexibility and performance, they support NKRO and run on open source QMK firmware powered by a Raspberry Pi RP2040 microcontroller. The keycaps are made from 30% post-consumer recycled plastics and use a water-based paint process to reduce environmental impact.",
+        "image": "/explore/section-7.svg",
+        "cards": [
+          {
+            "title": "Keyboard",
+            "body": "Supports both ANSI and ISO layouts with a toggleable white backlight. Available in 18 languages, with more on the way!",
+            "image": "/explore/part-8-0.avif",
+            "links": [
+              {
+                "label": "View details",
+                "href": "/products/keyboard-module"
+              }
+            ]
+          },
+          {
+            "title": "RGB Keyboard",
+            "body": "US English keys with an RGB backlight. Use hotkeys or QMK utilities to cycle through lighting effects.",
+            "image": "/explore/part-8-1.avif",
+            "links": [
+              {
+                "label": "View details",
+                "href": "/products/keyboard-module"
+              }
+            ]
+          },
+          {
+            "title": "Clear Keyboard",
+            "body": "Clear keys in an ANSI layout with an RGB backlight. Use hotkeys or QMK utilities to cycle through lighting effects.",
+            "image": "/explore/part-9-0.avif",
+            "links": [
+              {
+                "label": "View details",
+                "href": "/products/keyboard-module"
+              }
+            ]
+          },
+          {
+            "title": "One Piece Keyboard",
+            "body": "One module that covers the entire top deck for a streamlined feel. Available only in US English.",
+            "image": "/explore/part-9-1.avif",
+            "links": [
+              {
+                "label": "View details",
+                "href": "/products/laptop16-keyboard-module"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Input Modules",
+        "body": "Want a Numpad? It’s yours. Prefer no Numpad? Use two Spacers instead. It's up to you. The Input Deck supports one Keyboard plus either one medium or two small Input Modules at a time. Medium modules can be positioned on either the left or right side of the keyboard, while small modules can be placed both on the left, both on the right, or one on each side.",
+        "image": "/explore/section-10.svg",
+        "cards": [
+          {
+            "title": "Numpad",
+            "body": "Black keys with a toggleable white backlight. 1.5 mm key travel and NKRO support. Runs QMK firmware, enabling you to configure to any layout. Medium-sized Input Module.",
+            "image": "/explore/part-11-0.avif",
+            "links": [
+              {
+                "label": "View details",
+                "href": "/products/16-numpad"
+              }
+            ]
+          },
+          {
+            "title": "RGB Macropad",
+            "body": "Clear keys with a RGB backlight. 1.5mm key travel and NKRO support. Use hotkeys or QMK utilities to cycle through lighting effects. Runs QMK firmware, enabling you to configure it to any layout. Medium-sized Input Module.",
+            "image": "/explore/part-11-1.avif",
+            "links": [
+              {
+                "label": "View details",
+                "href": "/products/16-rgb-macropad"
+              }
+            ]
+          },
+          {
+            "title": "Spacers",
+            "body": "Cosmetic spacers may not add functionality, but they sure look cool. Pick your favorite colors, match your Bezel, or choose alternative materials. Small-sized Input Module.",
+            "image": "/explore/part-11-2.avif",
+            "links": [
+              {
+                "label": "View details",
+                "href": "/products/16-spacer"
+              }
+            ]
+          },
+          {
+            "title": "LED Matrix",
+            "body": "The LED Matrix Input Module can be endlessly customized: track your battery life levels, set a timer, have a flashing notification alert, scroll text, or even play a game of Snake. The open source firmware and interface APIs make it easy for you to personalize and create your own features.",
+            "image": "/explore/part-11-3.avif",
+            "links": [
+              {
+                "label": "View details",
+                "href": "/products/16-led-matrix"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Touchpad Modules",
+        "body": "All Framework Laptop 16 Touchpads are designed for precision, responsiveness, and flexibility. Choose between a modular three-piece Touchpad that can be positioned on the left, right, or center, or a full-width One Piece Haptic design that spans the entire lower midplate without spacers.",
+        "image": "/explore/section-12.svg",
+        "cards": [
+          {
+            "title": "Three Piece Touchpad",
+            "body": "Features a 122.6 × 76.6mm matte glass surface for durability and a smooth feel. Installed with two aluminum spacers, it can be positioned on the left, right, or center.",
+            "image": "/explore/part-13-0.avif"
+          },
+          {
+            "title": "One Piece Haptic Touchpad",
+            "body": "A full-width haptic touchpad with a CNC aluminum palmrest structure and a 124.0 × 77.0mm touchpad. Four piezo elements deliver precise, adjustable feedback, with a centered design that spans the entire lower midplate and installs without spacers.",
+            "image": "/explore/part-13-1.avif",
+            "links": [
+              {
+                "label": "View details",
+                "href": "/products/laptop16-touchpad-module-haptic"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Bezels",
+        "body": "Thanks to the Bezel’s magnetic attachment system, you can access the screen for replacements and swap in new Bezel colors in a matter of seconds.",
+        "image": "/explore/section-14.svg",
+        "cards": [
+          {
+            "title": "Solid colored Bezels",
+            "body": "Easily swap between Framework's classic Orange, Lavender, or Black.",
+            "image": "/explore/part-15-0.avif",
+            "links": [
+              {
+                "label": "View details",
+                "href": "/products/16-bezel"
+              }
+            ]
+          },
+          {
+            "title": "Translucent Bezels",
+            "body": "The Smoke Gray Translucent Bezel features a semi-transparent finish that reveals a hint of the display structure beneath.",
+            "image": "/explore/part-15-1.avif",
+            "links": [
+              {
+                "label": "View details",
+                "href": "/products/16-bezel"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Open source ecosystems",
+        "body": "This product isn’t ours, it’s yours. We’ve opened design files and documentation on GitHub for Input Modules (powered by QMK firmware on Raspberry Pi RP2040), the Expansion Bay system, Expansion Cards, embedded controller firmware, and more under open source licenses.",
+        "image": "/explore/ecosystem.jpg",
+        "links": [
+          {
+            "label": "Explore on GitHub",
+            "href": "https://github.com/FrameworkComputer/Framework-Laptop-16"
+          }
+        ],
+        "video": "/explore/ecosystem.mp4",
+        "mobileVideo": "/explore/ecosystem-mobile.mp4"
+      }
+    ]
+  },
+  {
+    "slug": "laptop16",
+    "tab": "gaming",
+    "sections": [
+      {
+        "title": "Your game, your build",
+        "image": "/models/laptop16/gaming.avif",
+        "body": "Equipped with the NVIDIA® GeForce RTX™ 5070 Laptop GPU Graphics Module, unlocking exceptional gaming performance and visual fidelity.\nFeatures a 165Hz display with support for both FreeSync and NVIDIA G-SYNC, ensuring smooth, tear-free gameplay.\nDesigned to deliver 45W to the CPU and 100W to the GPU simultaneously, maintaining stable performance during demanding gaming sessions.\nWorks seamlessly with popular gaming Linux distros like Arch Linux and Bazzite, plus full support for Windows 11, ready for whatever environment you game in.\nOptional RGB Keyboard, perfect for channeling that classic gaming aesthetic."
+      },
+      {
+        "title": "Monster Hunter Wilds",
+        "body": "Res: 2560x1600, Quality: High, FG: Disable, Ray Tracing: Disable",
+        "cards": [
+          {
+            "title": "Ryzen™ AI 7 350 + NVIDIA® GeForce RTX™ 5070",
+            "body": "68.98"
+          },
+          {
+            "title": "Ryzen™ AI 7 350 + AMD Radeon™ RX 7700S",
+            "body": "54.95"
+          }
+        ],
+        "format": "benchmark"
+      },
+      {
+        "title": "Cyberpunk 2077",
+        "body": "Res: 2560x1600, Quality: High, FG: Disable, Ray Tracing: Disable",
+        "cards": [
+          {
+            "title": "Ryzen™ AI 7 350 + NVIDIA® GeForce RTX™ 5070",
+            "body": "96.76"
+          },
+          {
+            "title": "Ryzen™ AI 7 350 + AMD Radeon™ RX 7700S",
+            "body": "69.68"
+          }
+        ],
+        "format": "benchmark"
+      },
+      {
+        "title": "Microsoft Flight Simulator",
+        "body": "Res: 1920x1200, Quality: High, FG: Disable, Ray Tracing: Disable",
+        "cards": [
+          {
+            "title": "Ryzen™ AI 7 350 + NVIDIA® GeForce RTX™ 5070",
+            "body": "54.00"
+          },
+          {
+            "title": "Ryzen™ AI 7 350 + AMD Radeon™ RX 7700S",
+            "body": "30.00"
+          }
+        ],
+        "format": "benchmark"
+      },
+      {
+        "title": "Fortnite",
+        "body": "Res: 2560x1600, Vsync: Off, Frame Rate: Unlimited, Render: DX12, Ray Tracing: Off",
+        "cards": [
+          {
+            "title": "Ryzen™ AI 7 350 + NVIDIA® GeForce RTX™ 5070 (Quality: High)",
+            "body": "118.00"
+          },
+          {
+            "title": "Ryzen™ AI 7 350 + AMD Radeon™ RX 7700S (Quality: High)",
+            "body": "90.00"
+          },
+          {
+            "title": "Ryzen™ AI 7 350 (Integrated graphics only) (Quality: Medium)",
+            "body": "61.00"
+          }
+        ],
+        "format": "benchmark"
+      }
+    ]
+  },
+  {
+    "slug": "desktop",
+    "tab": "gaming",
+    "sections": [
+      {
+        "title": "Optimized for the most demanding titles",
+        "body": "Framework Desktop’s APU delivers solid frame rates on the hardest and heaviest games.",
+        "image": "/models/desktop/gaming.avif"
+      },
+      {
+        "title": "Gaming benchmarks",
+        "body": "",
+        "image": "/explore/game-chart.avif"
+      },
+      {
+        "title": "An APU that punches above its weight",
+        "body": "At the heart of it all is the AMD Ryzen™ AI Max+, an unprecedented processor with an integrated GPU as powerful as discrete graphics.\nFPS in Cyberpunk 2077 at 1080p Ultra with FSR and FG off.",
+        "image": "/explore/setup.jpg",
+        "video": "/explore/setup.mp4",
+        "chart": "/explore/apu.svg"
+      },
+      {
+        "title": "A DIY gaming rig without the pain",
+        "body": "Full desktop power without the cable management headaches. You can put the Framework Desktop together in 5 minutes. It's perfect if you're building your very first rig or trying to recapture that classic weekend LAN party magic.",
+        "image": "/explore/diy.jpg",
+        "video": "/explore/desktop.mp4",
+        "mobileVideo": "/explore/desktop-mobile.mp4"
+      },
+      {
+        "title": "All peripherals are welcome here",
+        "body": "Whatever config you like to run, Framework Desktop can do it.",
+        "image": "/explore/peripherals.jpg"
+      },
+      {
+        "title": "The year of the Linux gaming desktop",
+        "body": "Framework Desktop is optimized for the most popular distros like Fedora, Arch Linux, and gaming-focused ones like Bazzite too.",
+        "image": "/explore/games-linux.svg"
+      },
+      {
+        "title": "Your game, play where you want",
+        "body": "We don’t preload any crapware on our hardware. You have the freedom to choose your own OS, and you can play on any platform you choose: Steam, GOG, Epic, and more.",
+        "image": "/explore/desk-gaming.avif"
+      }
+    ]
+  }
+]
