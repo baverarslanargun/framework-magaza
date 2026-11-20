@@ -6,7 +6,7 @@ const props = defineProps<{ data: Configurator; version: Version; region: Region
 const emit = defineEmits<{ select: [version: Version] }>()
 const diy = (item: Version) => item.slug.includes('-diy-')
 const sameEdition = computed(() => props.data.versions.filter(item => diy(item) === diy(props.version)))
-const other = computed(() => props.data.versions.filter(item => diy(item) !== diy(props.version)))
+const other = computed(() => oppositeEdition(props.data.versions, props.version))
 const editions = [
   { title: 'DIY Edition', subtitle: 'Build it yourself and bring your OS, including Linux.' },
   { title: 'Pre-built', subtitle: 'Ready to use with OS pre-installed.' },
@@ -14,8 +14,7 @@ const editions = [
 
 function selectEdition(wantsDIY: boolean) {
   if (wantsDIY === diy(props.version)) return
-  const matching = other.value.find(item => item.product.stock > 0) ?? other.value[0]
-  if (matching) emit('select', matching)
+  if (other.value) emit('select', other.value)
 }
 
 function processor(item: Version) {
@@ -30,7 +29,7 @@ function processor(item: Version) {
         {{ model === 'laptop13pro' ? 'Laptop 13 Pro' : 'Laptop 13' }}
       </NuxtLink>
     </div>
-    <div v-if="other.length" class="pair" role="group" aria-label="Edition">
+    <div v-if="other" class="pair" role="group" aria-label="Edition">
       <button
         v-for="(item, index) in editions" :key="item.title"
         :aria-pressed="diy(version) === (index === 0)" @click="selectEdition(index === 0)"

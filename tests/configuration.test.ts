@@ -5,7 +5,20 @@ import { models } from '../server-api/models.ts'
 import { readData } from '../server-api/catalog.ts'
 import { questionGroups } from '../data/questionGroups.ts'
 import type { HelpItem } from '../types/configurator.ts'
-import { defaultBuild, priceBuild, startingVersion } from '../utils/configuration.ts'
+import { defaultBuild, oppositeEdition, priceBuild, startingVersion } from '../utils/configuration.ts'
+
+test('hazır ve DIY sürümleri arasında işlemci nesli korunur', () => {
+  for (const model of models.filter(item => item.slug.startsWith('laptop'))) {
+    const { versions } = configurator(model)
+    for (const current of versions) {
+      const other = oppositeEdition(versions, current)
+      assert.ok(other)
+      assert.notEqual(other.slug, current.slug)
+      assert.equal(other.slug.replace('-diy-', '-'), current.slug.replace('-diy-', '-'))
+      assert.equal(oppositeEdition(versions, other)?.slug, current.slug)
+    }
+  }
+})
 
 const pro = configurator(models.find(item => item.slug === 'laptop13pro')!)
 const intel = startingVersion(pro, 'laptop13pro-diy-intel-ultra-3')

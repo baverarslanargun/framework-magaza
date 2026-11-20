@@ -19,13 +19,11 @@ const tab = computed(() => {
   const name = String(route.query.tab || '')
   return data.value?.model.tabs.includes(name) ? name : 'overview'
 })
-const configurationLink = computed(() => {
-  const product = route.query.slug
-  const path = '/configure/' + slug
-  return typeof product === 'string' && data.value?.model.editions.includes(product)
-    ? path + '?product=' + product
-    : path
+const selected = computed(() => {
+  const slug = route.query.slug
+  return typeof slug === 'string' && data.value?.model.editions.includes(slug) ? slug : undefined
 })
+const configurationLink = computed(() => '/configure/' + slug + (selected.value ? '?product=' + selected.value : ''))
 
 function showTab() {
   const section = hero.value
@@ -36,7 +34,7 @@ function showTab() {
 
 function switchTab(next: string) {
   if (next === tab.value) showTab()
-  else navigateTo({ path: route.path, query: { tab: next } })
+  else navigateTo({ path: route.path, query: { tab: next, slug: selected.value } })
 }
 
 onMounted(() => {
@@ -68,7 +66,7 @@ usePageMeta(
             <KeyboardOffer v-if="slug === 'keyboard'" v-model="quantity" :product="data.versions[0].product" />
           </ModelHero>
         </div>
-        <ModelTabs :model="data.model" :active="tab" @select="switchTab">
+        <ModelTabs :model="data.model" :active="tab" :selected="selected" @select="switchTab">
           <NuxtLink v-if="slug !== 'keyboard'" :to="configurationLink" class="btn configure" :class="{ pinned }">Configure now</NuxtLink>
           <KeyboardOffer
             v-if="slug === 'keyboard' && (pinned || tab !== 'overview')"

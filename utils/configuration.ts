@@ -7,6 +7,14 @@ export function startingVersion(data: Configurator, slug?: string) {
     ?? data.versions[0]
 }
 
+export function oppositeEdition(versions: Version[], current: Version) {
+  const series = (item: Version) => item.slug.replace('-diy-', '-')
+  const candidates = versions.filter(item => item.slug.includes('-diy-') !== current.slug.includes('-diy-'))
+  return candidates.find(item => series(item) === series(current))
+    ?? candidates.find(item => item.product.stock > 0)
+    ?? candidates[0]
+}
+
 export function defaultBuild(version: Version): SavedBuild {
   const choices: Record<string, string> = {}
   for (const group of version.groups) {
@@ -23,7 +31,7 @@ export function activeGroups(version: Version, keyboard?: string) {
 
 export function priceBuild(data: Configurator, build: SavedBuild): Configuration | null {
   const version = data.versions.find(item => item.slug === build.slug)
-  if (!version) return null
+  if (!version || !build.choices || !Array.isArray(build.extras)) return null
   let total = version.product.price
   const labels: string[] = []
   const choices: Record<string, string> = {}

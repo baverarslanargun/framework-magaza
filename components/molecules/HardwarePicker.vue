@@ -8,7 +8,7 @@ defineEmits<{ 'update:modelValue': [option: string]; help: [] }>()
 
 <template>
   <div class="picker">
-    <details :class="{ 'has-help': hasHelp }">
+    <details :open="group.name === 'System'" :class="{ 'has-help': hasHelp }">
       <summary>
         <div><h3>{{ group.name }}</h3><span class="small">{{ modelValue }}</span></div>
         <AppIcon name="expand_more" />

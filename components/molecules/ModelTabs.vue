@@ -1,13 +1,19 @@
 <script setup lang="ts">
 import type { ComputerModel } from '~/types/model'
 
-const props = defineProps<{ model: ComputerModel; active: string }>()
+const props = defineProps<{ model: ComputerModel; active: string; selected?: string }>()
 const emit = defineEmits<{ select: [tab: string] }>()
 const tabs = ref<HTMLElement>()
 const names: Record<string, string> = {
   overview: 'Overview', specs: 'Specs', 'upgrade-to-pro': 'Upgrade to Pro',
   linux: 'Linux', gaming: 'Gaming', 'downloads-and-guides': 'Downloads and guides',
   'whats-new': 'Upgrades', upgrades: 'Upgrades', modules: 'Modules',
+}
+
+function linkTo(tab: string) {
+  const query = new URLSearchParams({ tab })
+  if (props.selected) query.set('slug', props.selected)
+  return '/' + props.model.slug + '?' + query
 }
 
 function select(event: MouseEvent, tab: string) {
@@ -34,7 +40,7 @@ watch(() => props.active, reveal, { flush: 'post' })
 <template>
   <nav :aria-label="model.name">
     <div ref="tabs" class="tabs">
-      <a v-for="tab in model.tabs" :key="tab" :href="'/' + model.slug + '?tab=' + tab"
+      <a v-for="tab in model.tabs" :key="tab" :href="linkTo(tab)"
         :aria-current="active === tab ? 'page' : undefined" @click="select($event, tab)">
         {{ names[tab] }}
       </a>
