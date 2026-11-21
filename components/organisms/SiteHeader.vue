@@ -79,7 +79,7 @@ watch(() => route.fullPath, close)
           </template>
         </div>
       </nav>
-      <div class="tools" @mouseenter="close">
+      <div class="tools" @pointerenter="active !== 'profile' && close()">
         <NuxtLink v-if="auth.signedIn" class="account" to="/account" aria-label="My account"><AppIcon name="account_circle" /></NuxtLink>
         <div v-else class="profile" @pointerenter="showAccount" @mouseleave="close" @focusout="leave">
           <button
@@ -155,6 +155,10 @@ nav + nav { margin-left: auto; }
   nav { gap: 14px; }
   .logo { margin-right: 4px; width: 132px; }
   .tools { padding-left: 8px; }
+}
+@media (min-width: 1024px) and (max-width: 1100px) {
+  .bar { gap: 10px; padding-inline: 16px; }
+  nav { gap: 11px; }
 }
 @media (max-width: 1023px) {
   .bar { display: grid; grid-template-columns: 1fr auto 1fr; gap: 0; padding: 0 18px; }

@@ -9,7 +9,7 @@ defineProps<{ items: HelpItem[] }>()
     <details v-for="item in items" :key="item.question">
       <summary>{{ item.question }} <AppIcon name="add" :size="20" /><AppIcon name="remove" :size="20" /></summary>
       <p>{{ item.answer }}</p>
-      <NuxtLink v-if="item.to" :to="item.to" class="link">{{ item.link }}</NuxtLink>
+      <NuxtLink v-if="item.to" :to="item.to" :aria-label="item.link + ', ' + item.question" class="link">{{ item.link }}</NuxtLink>
     </details>
   </div>
 </template>

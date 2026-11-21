@@ -10,7 +10,7 @@ const { region, locationLink } = useRegion()
 </template>
 
 <style scoped>
-.locale { display: flex; align-items: center; gap: 8px; color: var(--ink); border-radius: 24px; background: var(--wash); padding: 8px 12px; margin-left: 10px; text-decoration: none; }
+.locale { display: flex; flex-shrink: 0; white-space: nowrap; align-items: center; gap: 8px; color: var(--ink); border-radius: 24px; background: var(--wash); padding: 8px 12px; margin-left: 10px; text-decoration: none; }
 img { height: 17px; width: 24px; object-fit: cover; }
 .locale:hover { background: #e3e3e3; }
 @media (max-width: 1023px) { .locale { display: none; } }

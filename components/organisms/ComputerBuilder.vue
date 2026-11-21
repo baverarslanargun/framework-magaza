@@ -132,7 +132,8 @@ function add() {
             v-model="build.choices[group.name]" :group="group" :region="region"
             :has-help="!!version.questions?.[group.name] || !!data.help[group.name]" @help="help = group.name"
           >
-            <button v-if="group.name === 'Input Modules' && moduleGuide" class="link" aria-haspopup="dialog" @click="details = moduleGuide">
+            <button v-if="group.name === 'Input Modules' && moduleGuide" class="link" aria-haspopup="dialog"
+              :aria-label="moduleGuide.name + ' details'" @click="details = moduleGuide">
               <AppIcon name="info" :size="18" /> {{ moduleGuide.name }} details
             </button>
           </HardwarePicker>

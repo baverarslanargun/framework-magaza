@@ -7,12 +7,7 @@ const { region } = useRegion()
 const current = computed(() =>
   props.detail.versions.find(v => v.slug === route.query.slug) ?? props.detail.versions[0])
 const product = computed(() => current.value.product)
-const descriptions: Record<string, string> = {
-  laptop12: 'Available in Intel® Core™ processors.',
-  laptop13: 'Available with the latest AMD Ryzen™ AI 300 Series processors.',
-  laptop16: 'Available with the latest AMD Ryzen™ AI 300 Series processors.',
-  desktop: 'Available with the latest AMD Ryzen™ AI Max PRO 400 Series processors.',
-}
+const series = computed(() => product.value.title.match(/\(([^()]+)\)$/)?.[1])
 
 function select(event: Event) {
   const slug = (event.target as HTMLSelectElement).value
@@ -25,7 +20,7 @@ function select(event: Event) {
     <div class="wrap layout">
       <figure>
         <img :src="detail.model.specImage" :alt="detail.model.name">
-        <figcaption>{{ descriptions[detail.model.slug] }}</figcaption>
+        <figcaption v-if="series">{{ series }}</figcaption>
       </figure>
       <div>
         <h2>Specs</h2>

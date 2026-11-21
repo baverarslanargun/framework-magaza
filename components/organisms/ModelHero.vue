@@ -77,13 +77,16 @@ defineProps<{ model: ComputerModel; configurationLink: string }>()
   .words { padding: 0; grid-column: 1 / 6; pointer-events: auto; }
   .laptop13pro .picture { aspect-ratio: 2; }
   .laptop13pro .words { grid-column: 8 / 13; }
-  .laptop13 .picture { aspect-ratio: auto; height: calc(100svh - 48px); min-height: 540px; }
-  .laptop13 .picture img { object-position: right center; }
+  .laptop13 .picture { aspect-ratio: auto; height: clamp(530px, 100svh - var(--nav-height), 56vw); }
+  .laptop13 .picture img { object-position: 80% center; }
+  .laptop13 .words { max-width: 33vw; }
   .desktop .picture { aspect-ratio: 16 / 9; }
   .movie { aspect-ratio: 1.92; }
   .laptop16 .position { padding-bottom: 96px; }
-  .laptop16 .words { grid-column: 1 / 7; }
-  .laptop16 .words { padding-top: 0; }
+  .laptop16 .movie { width: 86%; justify-self: end; align-self: center; }
+  .laptop16 .words { grid-column: 1 / 6; max-width: 35vw; padding-top: 0; }
+  .laptop16 .position { min-height: 52vw; }
+  .laptop16 h1 { font-size: clamp(1.8rem, 2.7vw, 2.4rem); }
   .laptop12 h1 { font-size: clamp(3rem, 5vw, 4.5rem); line-height: 1; }
   .laptop12 .position { display: block; padding: 33px 40px 0; }
   .description { padding-bottom: 80px; }
