@@ -17,7 +17,26 @@ export interface SystemComparison {
   rows: { label: string; values: string[] }[]
 }
 
+export interface ConfigurationSlide {
+  src: string
+  poster?: string
+  section?: string
+  color?: string
+}
+
+export interface ConfigurationMedia {
+  name: string
+  title?: string
+  thumbnail: string
+  badge?: string
+  locked?: boolean
+  previous?: number
+  switchTo?: string
+  slides: ConfigurationSlide[]
+}
+
 export interface Version extends HardwareOptions {
+  media?: ConfigurationMedia
   comparison?: SystemComparison
   questions: Record<string, HelpItem[]>
   product: Product

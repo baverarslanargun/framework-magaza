@@ -3,75 +3,109 @@ import type { Configurator, Version } from '~/types/configurator'
 import type { Region } from '~/types/region'
 
 const props = defineProps<{ data: Configurator; version: Version; region: Region }>()
-const emit = defineEmits<{ select: [version: Version] }>()
+const emit = defineEmits<{ select: [version: Version]; family: [model: string, ready: boolean] }>()
 const diy = (item: Version) => item.slug.includes('-diy-')
 const sameEdition = computed(() => props.data.versions.filter(item => diy(item) === diy(props.version)))
 const other = computed(() => oppositeEdition(props.data.versions, props.version))
+const model = computed(() => props.data.model.slug)
 const editions = [
-  { title: 'DIY Edition', subtitle: 'Build it yourself and bring your OS, including Linux.' },
-  { title: 'Pre-built', subtitle: 'Ready to use with OS pre-installed.' },
+  { title: 'DIY Edition', subtitle: 'Build it yourself and bring your OS, including Linux.', colors: ['Black', 'Gray', 'Lavender', 'Bubblegum', 'Sage'] },
+  { title: 'Pre-built', subtitle: 'Ready to use with OS pre-installed.', colors: ['Sage'] },
 ]
+const family = [{ id: 'laptop13pro', name: 'Laptop 13 Pro' }, { id: 'laptop13', name: 'Laptop 13' }]
+const unavailable = (id: string) => id === 'laptop13' && !diy(props.version)
 
-function selectEdition(wantsDIY: boolean) {
-  if (wantsDIY === diy(props.version)) return
-  if (other.value) emit('select', other.value)
+function chooseEdition(wantsDIY: boolean) {
+  if (other.value && wantsDIY !== diy(props.version)) emit('select', other.value)
 }
 
 function processor(item: Version) {
-  return item.product.title.split('(').pop()?.replace(')', '')
+  return item.media?.name || item.product.title.split('(').pop()?.replace(')', '')
 }
 </script>
 
 <template>
-  <div class="stack">
-    <div v-if="data.model.slug.startsWith('laptop13')" class="pair family">
-      <NuxtLink v-for="model in ['laptop13pro', 'laptop13']" :key="model" :to="'/configure/' + model" :class="{ active: model === data.model.slug }">
-        {{ model === 'laptop13pro' ? 'Laptop 13 Pro' : 'Laptop 13' }}
-      </NuxtLink>
-    </div>
-    <div v-if="other" class="pair" role="group" aria-label="Edition">
+  <div class="stack versions">
+    <div v-if="model.startsWith('laptop13')" class="pair" role="group" aria-label="Laptop model">
       <button
-        v-for="(item, index) in editions" :key="item.title"
-        :aria-pressed="diy(version) === (index === 0)" @click="selectEdition(index === 0)"
+        v-for="item in family" :key="item.id" type="button"
+        :disabled="unavailable(item.id)" :aria-pressed="item.id === model"
+        @click="item.id !== model && emit('family', item.id, !diy(version))"
+      >
+        <strong>{{ item.name }}</strong>
+        <span v-if="unavailable(item.id)" class="small extra">Out of stock</span>
+      </button>
+    </div>
+    <div v-if="model.startsWith('laptop')" class="pair" :class="{ side: model.startsWith('laptop13') }" role="group" aria-label="DIY or Pre-built Selection">
+      <button
+        v-for="(item, index) in editions" :key="item.title" type="button"
+        :aria-pressed="diy(version) === (index === 0)" :disabled="index === 1 && model === 'laptop13'"
+        @click="chooseEdition(index === 0)"
       >
         <strong>{{ item.title }}</strong>
         <span class="small">{{ item.subtitle }}</span>
+        <template v-if="model === 'laptop12'">
+          <span class="small extra">{{ index ? 'Available in Sage.' : 'Available in multiple colors.' }}</span>
+          <span class="samples"><CaseSwatch v-for="color in item.colors" :key="color" :color="color" /></span>
+        </template>
+        <span v-else-if="index === 1 && model === 'laptop13'" class="small extra">Out of stock</span>
       </button>
     </div>
-    <div class="pair systems" role="group" aria-label="Processor series">
-      <button v-for="item in sameEdition" :key="item.slug" :aria-pressed="item.slug === version.slug" @click="$emit('select', item)">
-        <StockBadge :status="item.product.status" />
-        <img :src="item.gallery[0]" alt="" width="80" height="100">
+    <div class="systems" :class="{ pro: model === 'laptop13pro' }" role="group" aria-label="Processor Generation Selection">
+      <button
+        v-for="item in sameEdition" :key="item.slug" type="button" :disabled="item.media?.locked"
+        :aria-pressed="item.slug === version.slug" @click="emit('select', item)"
+      >
+        <span v-if="item.media?.badge" class="badge" :class="{ preorder: item.media.badge === 'Pre-order' }">{{ item.media.badge }}</span>
+        <img :src="item.media?.thumbnail || item.gallery[0]" alt="" width="80" height="98">
         <strong>{{ processor(item) }}</strong>
-        <span>Starting at</span>
-        <PriceText :amount="item.product.price" :region="region" cents />
+        <span class="from">Starting at</span>
+        <PriceText class="price" :amount="item.product.price" :region="region" cents />
+        <span v-if="item.media?.previous" class="previous">was: <s><PriceText :amount="item.media.previous" :region="region" /></s></span>
       </button>
     </div>
   </div>
 </template>
 
 <style scoped>
-.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.pair > * { background: white; border-radius: 8px; border: 1px solid #bbb; padding: 17px; display: flex; flex-direction: column; justify-content: flex-start; text-decoration: none; }
-.family a { font-weight: 600; }
-.pair:not(.systems) > :first-child { border-radius: 8px 0 0 8px; }
-.pair:not(.systems) > :last-child { border-radius: 0 8px 8px 0; }
-.pair > :is([aria-pressed=true], .active) { box-shadow: inset 0 0 0 2px var(--blue); border-color: var(--blue); background: var(--paper); }
-.pair > :hover { border-color: var(--blue); }
-.systems { gap: 8px; }
-.systems button { min-height: 252px; padding: 10px 8px 18px; text-align: center; align-items: center; gap: 8px; }
-.systems img { height: 100px; object-fit: cover; }
-.systems :deep(.preorder) { background: #426866; color: white; }
-.systems strong + span { font-size: .75rem; }
-@media (max-width: 767px) {
-  .systems {
-    grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: min(252px, 86%);
-    overflow-x: auto; overscroll-behavior-inline: contain; scroll-snap-type: x mandatory;
-    padding-block: 2px 8px;
-  }
-  .systems button { scroll-snap-align: start; }
-  .family { grid-template-columns: auto; gap: 0; }
-  .pair.family > :first-child { border-radius: 8px 8px 0 0; }
-  .pair.family > :last-child { border-radius: 0 0 8px 8px; }
+.pair, .systems { display: grid; grid-template-columns: minmax(0, 1fr); align-items: stretch; }
+button {
+  background: white; border-radius: 8px; border: 1px solid #bdbdbd;
+  padding: 16px; display: flex; flex-direction: column; min-width: 0;
+  color: #1f1f1f; line-height: 1.5;
+}
+.pair button:first-child { border-radius: 8px 8px 0 0; }
+.pair button:last-child { border-radius: 0 0 8px 8px; }
+button:disabled { background: #e5e5e5; color: #5a5554; opacity: 1; }
+button:disabled img { opacity: .9; }
+button:hover:enabled { border-color: #1f1f1f; }
+button[aria-pressed=true]:enabled { background: var(--paper); border: 3px solid #1169e6; }
+button:focus-visible { z-index: 1; outline-color: #202020; }
+.small { line-height: 20px; }
+.extra { margin-top: 16px; }
+.samples { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
+.systems { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.systems button { position: relative; align-items: center; padding: 40px 10px 10px; text-align: center; min-height: 253px; }
+.systems img { width: 80px; height: 98px; object-fit: cover; }
+.systems strong { margin: 8px 0 4px; }
+.badge { position: absolute; top: 10px; padding: 4px 8px; border-radius: 4px; color: #365755; background: #ecf5f5; font-weight: 500; font-size: .75rem; line-height: 16px; }
+.badge.preorder { background: #466c6b; color: white; }
+.from, .previous { font-size: .75rem; line-height: 16px; color: #5d5857; }
+.price { margin-top: 6px; font-size: .875rem; line-height: 20px; font-weight: 500; }
+.previous { margin-top: 2px; }
+s { text-decoration-color: #ad3124; }
+@media (max-width: 1023px) {
+  .pair.side { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pair.side button:first-child { border-radius: 8px 0 0 8px; }
+  .pair.side button:last-child { border-radius: 0 8px 8px 0; }
+}
+@media (max-width: 520px) { .systems.pro button { min-height: 277px; } }
+@media (min-width: 768px) {
+  .systems button { padding-inline: 14px; }
+}
+@media (min-width: 1024px) {
+  .pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pair button:first-child { border-radius: 8px 0 0 8px; }
+  .pair button:last-child { border-radius: 0 8px 8px 0; }
 }
 </style>

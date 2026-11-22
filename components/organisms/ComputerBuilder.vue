@@ -72,6 +72,11 @@ function chooseSystem(name: string) {
   panel.value = undefined
 }
 
+function switchFamily(model: string, ready: boolean) {
+  const product = ready && model === 'laptop13pro' ? 'laptop13pro-amd-ai300' : undefined
+  return navigateTo({ path: '/configure/' + model, query: { product } })
+}
+
 function select(next: Version) {
   if (next.slug !== build.value.slug) updateAddress(next.slug)
   else panel.value = undefined
@@ -112,15 +117,17 @@ function add() {
       </button>
     </BuildBar>
     <main id="content" tabindex="-1">
-      <ConfigurationGallery :key="version.slug" :images="version.gallery" :title="data.model.name" />
+      <ConfigurationGallery :key="version.slug" :images="version.gallery" :title="data.model.name"
+        :compact="['laptop12', 'laptop13', 'laptop13pro'].includes(data.model.slug)" :slides="version.media?.slides" :color="build.choices.Color"
+      />
       <div class="options">
         <h1>{{ data.model.name }}</h1>
-        <p>{{ product.title }}</p>
+        <p>{{ version.media?.title || product.title }}</p>
         <p v-if="editId && !editing" role="alert">This item isn't in your bag. <NuxtLink to="/cart">Check your bag</NuxtLink></p>
-        <EditionSelector :data="data" :version="version" :region="region" @select="select" />
+        <EditionSelector :data="data" :version="version" :region="region" @select="select" @family="switchFamily" />
         <div class="row links">
-          <NuxtLink class="link" :to="'/' + data.model.slug + '?tab=specs&slug=' + version.slug">View product details <AppIcon name="open_in_new" :size="18" /></NuxtLink>
-          <button class="link" @click="showInfo = true">Ordering more than 1 computer? <AppIcon name="info" :size="18" /></button>
+          <NuxtLink class="link" target="_blank" :to="'/' + data.model.slug + '?tab=specs&slug=' + version.slug">View product details <AppIcon name="open_in_new" :size="20" /></NuxtLink>
+          <button class="link" @click="showInfo = true">Ordering more than 1 computer? <AppIcon name="info" :size="22" /></button>
         </div>
         <section v-for="section in sections" :key="section.title">
           <div class="row heading">
@@ -169,30 +176,35 @@ function add() {
 
 <style scoped>
 .questions, .guide { --panel-width: 760px; }
-.options { width: min(100% - 40px, 512px); padding: 56px 0 80px; margin-inline: auto; }
-.options > p { margin: 4px 0 24px; }
+main { padding-top: var(--bar); }
+.options { width: calc(100% - 40px); padding: 16px 0 128px; margin-inline: auto; }
+.options > p { margin: 2px 0 24px; }
 .guide-photo { width: 100%; height: min(32dvh, 300px); object-fit: contain; margin-bottom: 20px; }
-.links { justify-content: space-between; margin-block: 24px; }
-h1 { font-size: 1.5rem; line-height: 32px; }
-section:not(:first-child) { margin-top: 56px; }
-h2 { margin-bottom: 24px; font-size: 1.625rem; }
-.heading { justify-content: space-between; margin-bottom: 24px; }
+.links { gap: 16px 20px; margin-top: 16px; }
+.links .link { display: flex; align-items: center; gap: 6px; min-height: 28px; font-weight: 600; text-underline-offset: 6px; }
+.links button.link { min-height: 32px; }
+h1, h2 { font-size: 1.5rem; line-height: 32px; }
+section:not(:first-child) { margin-top: 64px; }
+h2 { margin-bottom: 16px; }
+.heading { justify-content: space-between; margin-bottom: 16px; }
 .heading h2 { margin: 0; }
-.save { display: flex; align-items: center; padding: 6px 12px; font-weight: 500; border: 1px solid; border-radius: 20px; font-size: .875rem; }
-.save :deep(.icon) { margin-right: 4px; }
+.heading .btn { border: 1px solid; box-shadow: none; }
+.save { display: flex; align-items: center; justify-content: center; width: 80px; min-height: 33px; font-weight: 600; border: 1px solid; border-radius: 20px; font-size: .875rem; }
+.save :deep(.icon) { margin-right: 4px; font-size: 16px !important; }
 .save span:last-child { display: none; }
 ul { padding-left: 20px; }
-@media (max-width: 360px) {
-  .options { padding-bottom: 132px; }
-}
 @media (min-width: 1024px) {
-  main { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .options { padding-block: 64px 100px; width: min(100% - 80px, 512px); }
+  .options { padding-block: 64px 144px; max-width: 768px; }
   h1 { font-size: 2.25rem; line-height: 40px; }
-  h2 { font-size: 1.875rem; }
-  section:not(:first-child) { margin-top: 68px; }
-  .links { margin-top: 32px; }
-  .save { border: 0; border-radius: 0; font-size: 1rem; text-decoration: underline; text-underline-offset: 6px; }
+  h2 { font-size: 1.875rem; line-height: 36px; margin-bottom: 24px; }
+  .heading { margin-bottom: 24px; }
+  .links { margin-top: 24px; column-gap: 40px; }
+}
+@media (min-width: 1280px) {
+  main { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); padding-top: 64px; }
+  .options { padding-block: 80px 96px; max-width: 512px; transform: translateX(-8px); }
+  .save { width: 205px; height: 40px; border: 0; border-radius: 0; font-size: 1rem; text-decoration: underline; text-underline-offset: 6px; }
+  .save :deep(.icon) { font-size: 22px !important; }
   .save span:last-child { display: inline; white-space: pre; }
 }
 </style>

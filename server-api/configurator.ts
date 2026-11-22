@@ -1,10 +1,11 @@
 import type { ComputerModel } from '../types/model.ts'
-import type { Configurator, HardwareOptions, HelpTopic, HelpItem, SystemComparison } from '../types/configurator.ts'
+import type { ConfigurationMedia, Configurator, HardwareOptions, HelpTopic, HelpItem, SystemComparison } from '../types/configurator.ts'
 import { products, readData, readRecord } from './catalog.ts'
 import { modelDetail } from './models.ts'
 
 import { questionGroups } from '../data/questionGroups.ts'
 
+const media = readRecord<ConfigurationMedia>('configurationMedia')
 const comparisons = readRecord<SystemComparison>('comparisons')
 const questions = readData<{ slug: string; id: number; items: HelpItem[] }>('frequent')
 const hardware = readData<HardwareOptions>('options')
@@ -20,7 +21,7 @@ export function configurator(model: ComputerModel): Configurator {
       const name = Object.keys(questionGroups).find(key => questionGroups[key].includes(section.id))
       if (name) help[name] = section.items
     }
-    return { slug, product, gallery, groups, comparison: comparisons[slug], questions: help }
+    return { slug, product, gallery, media: media[slug], groups, comparison: comparisons[slug], questions: help }
   })
 
   const compatible = products.filter(item =>

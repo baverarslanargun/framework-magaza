@@ -8,6 +8,7 @@ export function startingVersion(data: Configurator, slug?: string) {
 }
 
 export function oppositeEdition(versions: Version[], current: Version) {
+  if (current.media) return versions.find(item => item.slug === current.media?.switchTo)
   const series = (item: Version) => item.slug.replace('-diy-', '-')
   const candidates = versions.filter(item => item.slug.includes('-diy-') !== current.slug.includes('-diy-'))
   return candidates.find(item => series(item) === series(current))

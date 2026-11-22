@@ -1,0 +1,846 @@
+{
+  "laptop13pro-diy-intel-ultra-3": {
+    "title": "Framework Laptop 13 Pro DIY Edition (Intel® Core™ Ultra Series 3)",
+    "name": "Intel Core™ Ultra Series 3",
+    "thumbnail": "/configure/series-9d319f03b706.jpg",
+    "badge": "Pre-order",
+    "switchTo": "laptop13pro-amd-ai300",
+    "slides": [
+      {
+        "src": "/models/gallery/bb6b76e3dfa338.jpg"
+      },
+      {
+        "src": "/models/gallery/061f07dbbd5a01.jpg"
+      },
+      {
+        "src": "/models/gallery/24400c40705ab7.jpg"
+      },
+      {
+        "src": "/models/gallery/ff134b44b6cd1b.jpg"
+      },
+      {
+        "src": "/models/gallery/2278ce22fa324f.jpg"
+      },
+      {
+        "src": "/models/gallery/e1d3f9216ca8a6.jpg"
+      },
+      {
+        "src": "/models/gallery/80243917646592.jpg",
+        "section": "Expansion Cards"
+      }
+    ]
+  },
+  "laptop13pro-intel-ultra-3": {
+    "title": "Framework Laptop 13 Pro (Intel® Core™ Ultra Series 3)",
+    "name": "Intel Core™ Ultra Series 3",
+    "thumbnail": "/configure/series-9cae65889f17.jpg",
+    "badge": "Pre-order",
+    "switchTo": "laptop13pro-diy-intel-ultra-3",
+    "slides": [
+      {
+        "src": "/models/gallery/ec7cb7210808cd.jpg"
+      },
+      {
+        "src": "/models/gallery/864bd549105d37.jpg"
+      },
+      {
+        "src": "/models/gallery/ff134b44b6cd1b.jpg"
+      },
+      {
+        "src": "/models/gallery/2278ce22fa324f.jpg"
+      },
+      {
+        "src": "/models/gallery/e1d3f9216ca8a6.jpg"
+      },
+      {
+        "src": "/models/gallery/80243917646592.jpg",
+        "section": "Expansion Cards"
+      }
+    ]
+  },
+  "laptop13pro-diy-amd-ai300": {
+    "title": "Framework Laptop 13 Pro DIY Edition (AMD Ryzen™ AI 300 Series)",
+    "name": "AMD Ryzen™ AI 300 Series",
+    "thumbnail": "/configure/series-9d319f03b706.jpg",
+    "badge": "Pre-order",
+    "switchTo": "laptop13pro-amd-ai300",
+    "slides": [
+      {
+        "src": "/models/gallery/bb6b76e3dfa338.jpg"
+      },
+      {
+        "src": "/models/gallery/061f07dbbd5a01.jpg"
+      },
+      {
+        "src": "/models/gallery/24400c40705ab7.jpg"
+      },
+      {
+        "src": "/models/gallery/ff134b44b6cd1b.jpg"
+      },
+      {
+        "src": "/models/gallery/2278ce22fa324f.jpg"
+      },
+      {
+        "src": "/models/gallery/e1d3f9216ca8a6.jpg"
+      },
+      {
+        "src": "/models/gallery/80243917646592.jpg",
+        "section": "Expansion Cards"
+      }
+    ]
+  },
+  "laptop13pro-amd-ai300": {
+    "title": "Framework Laptop 13 Pro (AMD Ryzen™ AI 300 Series)",
+    "name": "AMD Ryzen™ AI 300 Series",
+    "thumbnail": "/configure/series-9cae65889f17.jpg",
+    "badge": "Pre-order",
+    "switchTo": "laptop13pro-diy-amd-ai300",
+    "slides": [
+      {
+        "src": "/models/gallery/ec7cb7210808cd.jpg"
+      },
+      {
+        "src": "/models/gallery/864bd549105d37.jpg"
+      },
+      {
+        "src": "/models/gallery/ff134b44b6cd1b.jpg"
+      },
+      {
+        "src": "/models/gallery/2278ce22fa324f.jpg"
+      },
+      {
+        "src": "/models/gallery/e1d3f9216ca8a6.jpg"
+      },
+      {
+        "src": "/models/gallery/80243917646592.jpg",
+        "section": "Expansion Cards"
+      }
+    ]
+  },
+  "laptop12-diy-intel-series3": {
+    "title": "Framework Laptop 12 DIY Edition (Intel® Core™ Series 3)",
+    "name": "Series 3",
+    "thumbnail": "/configure/series-f5e23f50d2a7.jpg",
+    "badge": "Pre-order",
+    "switchTo": "laptop12-intel-series3",
+    "slides": [
+      {
+        "src": "/models/gallery/a8e4d7e74b0267.jpg",
+        "color": "Black"
+      },
+      {
+        "src": "/models/gallery/a31b0175cffc18.jpg",
+        "color": "Black"
+      },
+      {
+        "src": "/models/gallery/1e6425289736dd.jpg",
+        "color": "Black"
+      },
+      {
+        "src": "/models/gallery/54af6bbd052cd3.jpg",
+        "color": "Black"
+      },
+      {
+        "src": "/models/gallery/09739bddb46a98.jpg",
+        "color": "Black"
+      },
+      {
+        "src": "/models/gallery/10d30b2f4ef561.jpg",
+        "color": "Black"
+      },
+      {
+        "src": "/models/gallery/6a5a4539dbe370.jpg",
+        "color": "Black"
+      },
+      {
+        "src": "/models/gallery/19e3f8305ec18a.jpg",
+        "color": "Black"
+      },
+      {
+        "src": "/models/gallery/7d3e2e9bc64378.jpg",
+        "color": "Bubblegum"
+      },
+      {
+        "src": "/configure/slide-a45c54ff95e6.jpg",
+        "color": "Bubblegum"
+      },
+      {
+        "src": "/configure/slide-64f989eb1554.jpg",
+        "color": "Bubblegum"
+      },
+      {
+        "src": "/configure/slide-197ab8856885.jpg",
+        "color": "Bubblegum"
+      },
+      {
+        "src": "/configure/slide-6f8243f0b5c8.jpg",
+        "color": "Bubblegum"
+      },
+      {
+        "src": "/configure/slide-4f47002100a7.jpg",
+        "color": "Bubblegum"
+      },
+      {
+        "src": "/configure/slide-95dace29ac03.jpg",
+        "color": "Bubblegum"
+      },
+      {
+        "src": "/configure/slide-b3c88a47aab7.jpg",
+        "color": "Bubblegum"
+      },
+      {
+        "src": "/configure/slide-278f512c3232.jpg",
+        "color": "Gray"
+      },
+      {
+        "src": "/configure/slide-491bf913fd47.jpg",
+        "color": "Gray"
+      },
+      {
+        "src": "/configure/slide-d998ee86d46c.jpg",
+        "color": "Gray"
+      },
+      {
+        "src": "/configure/slide-6473fa4cfd19.jpg",
+        "color": "Gray"
+      },
+      {
+        "src": "/configure/slide-14eff08bd77d.jpg",
+        "color": "Gray"
+      },
+      {
+        "src": "/configure/slide-e3b93280f750.jpg",
+        "color": "Gray"
+      },
+      {
+        "src": "/configure/slide-d2bfe8ff59c2.jpg",
+        "color": "Gray"
+      },
+      {
+        "src": "/configure/slide-71969b2fe3a8.jpg",
+        "color": "Gray"
+      },
+      {
+        "src": "/configure/slide-c6922f361d40.jpg",
+        "color": "Lavender"
+      },
+      {
+        "src": "/configure/slide-7ca6f5eb7b7d.jpg",
+        "color": "Lavender"
+      },
+      {
+        "src": "/configure/slide-a03da9aa9ff5.jpg",
+        "color": "Lavender"
+      },
+      {
+        "src": "/configure/slide-ff8ed455c093.jpg",
+        "color": "Lavender"
+      },
+      {
+        "src": "/configure/slide-63b12b5930d8.jpg",
+        "color": "Lavender"
+      },
+      {
+        "src": "/configure/slide-41b997984888.jpg",
+        "color": "Lavender"
+      },
+      {
+        "src": "/configure/slide-7e1bb82fae1d.jpg",
+        "color": "Lavender"
+      },
+      {
+        "src": "/configure/slide-63dddefd8f27.jpg",
+        "color": "Lavender"
+      },
+      {
+        "src": "/configure/slide-09a36b700196.jpg",
+        "color": "Sage"
+      },
+      {
+        "src": "/configure/slide-208fec81c186.jpg",
+        "color": "Sage"
+      },
+      {
+        "src": "/configure/slide-e6650ec4dfc9.jpg",
+        "color": "Sage"
+      },
+      {
+        "src": "/configure/slide-200e6177767f.jpg",
+        "color": "Sage"
+      },
+      {
+        "src": "/models/gallery/d1604306081ed3.jpg",
+        "color": "Sage"
+      },
+      {
+        "src": "/models/gallery/0df92527580f6a.jpg",
+        "color": "Sage"
+      },
+      {
+        "src": "/models/gallery/de2816f7c148dc.jpg",
+        "color": "Sage"
+      },
+      {
+        "src": "/configure/slide-3e2b8b6052c2.jpg",
+        "color": "Sage"
+      },
+      {
+        "src": "/configure/slide-399765312d63.jpg",
+        "section": "System"
+      },
+      {
+        "src": "/configure/slide-b7f3f1e3dde0.jpg",
+        "section": "Storage"
+      },
+      {
+        "src": "/configure/slide-e979d65cd721.jpg",
+        "section": "Memory"
+      },
+      {
+        "src": "/configure/slide-98d369fd5cff.jpg"
+      },
+      {
+        "src": "/models/gallery/80243917646592.jpg",
+        "section": "Expansion Cards"
+      }
+    ]
+  },
+  "laptop12-intel-series3": {
+    "title": "Framework Laptop 12 (Intel® Core™ Series 3)",
+    "name": "Series 3",
+    "thumbnail": "/configure/series-635d92d460ab.jpg",
+    "badge": "Pre-order",
+    "switchTo": "laptop12-diy-intel-series3",
+    "slides": [
+      {
+        "src": "/models/gallery/8bb56f90be2890.jpg"
+      },
+      {
+        "src": "/models/gallery/afe7137e0d2165.jpg"
+      },
+      {
+        "src": "/models/gallery/992f53e0402443.jpg"
+      },
+      {
+        "src": "/models/gallery/905eaa06b99ce2.jpg"
+      },
+      {
+        "src": "/models/gallery/d1604306081ed3.jpg"
+      },
+      {
+        "src": "/models/gallery/0df92527580f6a.jpg"
+      },
+      {
+        "src": "/models/gallery/de2816f7c148dc.jpg"
+      },
+      {
+        "src": "/models/gallery/80243917646592.jpg",
+        "section": "Expansion Cards"
+      }
+    ]
+  },
+  "laptop12-diy-intel-13gen": {
+    "title": "Framework Laptop 12 DIY Edition (13th Gen Intel® Core™)",
+    "name": "13th Gen",
+    "thumbnail": "/configure/series-8a12be597a90.jpg",
+    "badge": "5% off",
+    "previous": 569,
+    "switchTo": "laptop12-intel-series3",
+    "slides": [
+      {
+        "src": "/models/gallery/0c70a3fd3eacc0.jpg",
+        "color": "Black"
+      },
+      {
+        "src": "/models/gallery/696e620f7275a6.jpg",
+        "color": "Bubblegum"
+      },
+      {
+        "src": "/models/gallery/ebb7fffb061074.jpg",
+        "color": "Sage"
+      },
+      {
+        "src": "/models/gallery/fcc6feeed0a4b2.jpg",
+        "color": "Gray"
+      },
+      {
+        "src": "/models/gallery/7526ded644613a.jpg",
+        "color": "Lavender"
+      },
+      {
+        "src": "/models/gallery/59abe73354c78b.jpg",
+        "color": "Gray"
+      },
+      {
+        "src": "/models/gallery/8edd09d9f8b50b.jpg",
+        "color": "Gray"
+      },
+      {
+        "src": "/models/gallery/5430c1f79aa6e1.jpg",
+        "color": "Gray"
+      },
+      {
+        "src": "/models/gallery/c54e795a453488.jpg",
+        "color": "Gray"
+      },
+      {
+        "src": "/configure/slide-14eff08bd77d.jpg",
+        "color": "Gray"
+      },
+      {
+        "src": "/configure/slide-e3b93280f750.jpg",
+        "color": "Gray"
+      },
+      {
+        "src": "/models/gallery/c84c097697f523.jpg",
+        "color": "Black"
+      },
+      {
+        "src": "/models/gallery/44be5808d2fe7f.jpg",
+        "color": "Black"
+      },
+      {
+        "src": "/models/gallery/f39c9abcc78ef8.jpg",
+        "color": "Black"
+      },
+      {
+        "src": "/models/gallery/008f36f6d15a4e.jpg",
+        "color": "Black"
+      },
+      {
+        "src": "/models/gallery/09739bddb46a98.jpg",
+        "color": "Black"
+      },
+      {
+        "src": "/models/gallery/10d30b2f4ef561.jpg",
+        "color": "Black"
+      },
+      {
+        "src": "/configure/slide-7442689744a8.jpg",
+        "color": "Sage"
+      },
+      {
+        "src": "/configure/slide-e89688f3c9a3.jpg",
+        "color": "Sage"
+      },
+      {
+        "src": "/configure/slide-a084b7b04c49.jpg",
+        "color": "Sage"
+      },
+      {
+        "src": "/configure/slide-b269e0e56f82.jpg",
+        "color": "Sage"
+      },
+      {
+        "src": "/models/gallery/d1604306081ed3.jpg",
+        "color": "Sage"
+      },
+      {
+        "src": "/models/gallery/0df92527580f6a.jpg",
+        "color": "Sage"
+      },
+      {
+        "src": "/configure/slide-3d746b1ad4d1.jpg",
+        "color": "Lavender"
+      },
+      {
+        "src": "/configure/slide-fd72f7dbb5d1.jpg",
+        "color": "Lavender"
+      },
+      {
+        "src": "/configure/slide-b82858cad850.jpg",
+        "color": "Lavender"
+      },
+      {
+        "src": "/configure/slide-5c4e58c13f6b.jpg",
+        "color": "Lavender"
+      },
+      {
+        "src": "/configure/slide-63b12b5930d8.jpg",
+        "color": "Lavender"
+      },
+      {
+        "src": "/configure/slide-41b997984888.jpg",
+        "color": "Lavender"
+      },
+      {
+        "src": "/configure/slide-3ab4c488bacf.jpg",
+        "color": "Bubblegum"
+      },
+      {
+        "src": "/configure/slide-8206760db180.jpg",
+        "color": "Bubblegum"
+      },
+      {
+        "src": "/configure/slide-b8aa2e409022.jpg",
+        "color": "Bubblegum"
+      },
+      {
+        "src": "/configure/slide-b53f98f4251b.jpg",
+        "color": "Bubblegum"
+      },
+      {
+        "src": "/configure/slide-6f8243f0b5c8.jpg",
+        "color": "Bubblegum"
+      },
+      {
+        "src": "/configure/slide-4f47002100a7.jpg",
+        "color": "Bubblegum"
+      },
+      {
+        "src": "/configure/slide-98d369fd5cff.jpg"
+      },
+      {
+        "src": "/models/gallery/80243917646592.jpg",
+        "section": "Expansion Cards"
+      }
+    ]
+  },
+  "laptop12-intel-13gen": {
+    "title": "Framework Laptop 12 (13th Gen Intel® Core™)",
+    "name": "13th Gen",
+    "thumbnail": "/configure/series-b17bf94a8b38.jpg",
+    "badge": "Out of stock",
+    "previous": 849,
+    "locked": true,
+    "switchTo": "laptop12-diy-intel-13gen",
+    "slides": [
+      {
+        "src": "/models/gallery/c84c097697f523.jpg"
+      },
+      {
+        "src": "/models/gallery/44be5808d2fe7f.jpg"
+      },
+      {
+        "src": "/models/gallery/f39c9abcc78ef8.jpg"
+      },
+      {
+        "src": "/models/gallery/008f36f6d15a4e.jpg"
+      },
+      {
+        "src": "/models/gallery/09739bddb46a98.jpg"
+      },
+      {
+        "src": "/models/gallery/10d30b2f4ef561.jpg"
+      },
+      {
+        "src": "/models/gallery/80243917646592.jpg",
+        "section": "Expansion Cards"
+      }
+    ]
+  },
+  "laptop13-diy-amd-ai300": {
+    "title": "Framework Laptop 13 DIY Edition (AMD Ryzen™ AI 300 Series)",
+    "name": "AI 300 Series",
+    "thumbnail": "/configure/series-7a55be4afef3.jpg",
+    "badge": "9% off",
+    "previous": 1059,
+    "slides": [
+      {
+        "src": "/models/gallery/89e2f8e8ce3f02.jpg",
+        "section": "System"
+      },
+      {
+        "src": "/models/gallery/cd23465bc9d53d.jpg",
+        "section": "System"
+      },
+      {
+        "src": "/models/gallery/c641909fc23bbc.jpg",
+        "section": "System"
+      },
+      {
+        "src": "/models/gallery/639f9b2e27dec8.jpg",
+        "section": "System"
+      },
+      {
+        "src": "/models/gallery/0dc5c162664611.jpg",
+        "section": "Display"
+      },
+      {
+        "src": "/models/gallery/80243917646592.jpg",
+        "section": "Expansion Cards"
+      }
+    ]
+  },
+  "laptop13-amd-ai300": {
+    "title": "Framework Laptop 13 (AMD Ryzen™ AI 300 Series)",
+    "name": "AI 300 Series",
+    "thumbnail": "/configure/series-58240e760569.jpg",
+    "badge": "Out of stock",
+    "previous": 1279,
+    "locked": true,
+    "switchTo": "laptop13-diy-amd-ai300",
+    "slides": [
+      {
+        "src": "/models/gallery/b89f5e3defc9cc.jpg",
+        "section": "System"
+      },
+      {
+        "src": "/models/gallery/440c2f025f4aaf.jpg",
+        "section": "System"
+      },
+      {
+        "src": "/models/gallery/c641909fc23bbc.jpg",
+        "section": "System"
+      },
+      {
+        "src": "/models/gallery/639f9b2e27dec8.jpg",
+        "section": "System"
+      },
+      {
+        "src": "/models/gallery/80243917646592.jpg",
+        "section": "Expansion Cards"
+      }
+    ]
+  },
+  "laptop13-diy-intel-ultra-1": {
+    "title": "Framework Laptop 13 DIY Edition (Intel® Core™ Ultra Series 1)",
+    "name": "Ultra Series 1",
+    "thumbnail": "/catalog/systems/p4011-1.jpg",
+    "badge": "Out of stock",
+    "previous": 1029,
+    "locked": true,
+    "slides": [
+      {
+        "src": "/models/gallery/cd23465bc9d53d.jpg"
+      },
+      {
+        "src": "/models/gallery/ea61c67acc784a.jpg"
+      },
+      {
+        "src": "/models/gallery/8e82f228d7623f.jpg"
+      },
+      {
+        "src": "/models/gallery/c641909fc23bbc.jpg"
+      },
+      {
+        "src": "/models/gallery/639f9b2e27dec8.jpg"
+      },
+      {
+        "src": "/models/gallery/7c3727fb3cc57d.jpg",
+        "section": "Display"
+      },
+      {
+        "src": "/models/gallery/80243917646592.jpg",
+        "section": "Expansion Cards"
+      }
+    ]
+  },
+  "laptop16-diy-amd-ai300": {
+    "title": "Framework Laptop 16 DIY Edition (AMD Ryzen™ AI 300 Series)",
+    "name": "AI 300 Series",
+    "thumbnail": "/catalog/systems/p9111-1.jpg",
+    "switchTo": "laptop16-amd-ai300",
+    "slides": [
+      {
+        "src": "/models/gallery/66480557d579b9.jpg",
+        "section": "System"
+      },
+      {
+        "src": "/models/gallery/f308b313f01220.jpg",
+        "section": "System"
+      },
+      {
+        "src": "/models/gallery/163ff6598b0f0c.jpg",
+        "section": "System"
+      },
+      {
+        "src": "/models/gallery/c8875a95812e1a.jpg",
+        "section": "System"
+      },
+      {
+        "src": "/models/gallery/7fe9b41864d2a7.jpg",
+        "section": "System"
+      },
+      {
+        "src": "/models/gallery/178821d1fc167f.jpg",
+        "section": "System"
+      },
+      {
+        "src": "/models/gallery/1cbd42217b09da.jpg",
+        "section": "System"
+      },
+      {
+        "src": "/models/gallery/52842a1a51bce2.jpg",
+        "section": "System"
+      },
+      {
+        "src": "/models/gallery/354325c84c93b0.jpg",
+        "section": "System"
+      },
+      {
+        "src": "/configure/slide-e38910e097d5.jpg",
+        "section": "System"
+      },
+      {
+        "src": "/configure/slide-9d5533a08a5c.mp4",
+        "section": "System",
+        "poster": "/configure/slide-1de5a2520a6a.jpg"
+      },
+      {
+        "src": "/configure/slide-5b4038cf9dba.jpg",
+        "section": "Expansion Bay Module"
+      },
+      {
+        "src": "/configure/slide-a2dd1999198a.jpg",
+        "section": "Memory"
+      },
+      {
+        "src": "/configure/slide-3ee0c5b4a537.jpg",
+        "section": "Primary Storage"
+      },
+      {
+        "src": "/configure/slide-1b83cacbe627.jpg",
+        "section": "Secondary Storage"
+      },
+      {
+        "src": "/configure/slide-6f08aa415278.jpg",
+        "section": "Expansion Cards"
+      }
+    ]
+  },
+  "laptop16-amd-ai300": {
+    "title": "Framework Laptop 16 (AMD Ryzen™ AI 300 Series)",
+    "name": "AI 300 Series",
+    "thumbnail": "/catalog/systems/p5111-1.png",
+    "switchTo": "laptop16-diy-amd-ai300",
+    "slides": [
+      {
+        "src": "/models/gallery/4fbec8282be089.jpg",
+        "section": "System"
+      },
+      {
+        "src": "/models/gallery/d2f2dcbf6cb888.jpg",
+        "section": "System"
+      },
+      {
+        "src": "/models/gallery/bb86f467e70d1f.jpg",
+        "section": "System"
+      },
+      {
+        "src": "/models/gallery/ee1c602edfd73b.jpg",
+        "section": "System"
+      },
+      {
+        "src": "/models/gallery/a294baa043e365.jpg",
+        "section": "System"
+      },
+      {
+        "src": "/models/gallery/8b3485b4589aa1.jpg",
+        "section": "System"
+      },
+      {
+        "src": "/models/gallery/b6784e31dba5e0.jpg",
+        "section": "System"
+      },
+      {
+        "src": "/models/gallery/dc2c56e6f310b8.jpg",
+        "section": "System"
+      },
+      {
+        "src": "/models/gallery/4f98e13b95053b.jpg",
+        "section": "System"
+      },
+      {
+        "src": "/configure/slide-9d5533a08a5c.mp4",
+        "section": "System",
+        "poster": "/configure/slide-1de5a2520a6a.jpg"
+      },
+      {
+        "src": "/configure/slide-8a730feedd5c.jpg",
+        "section": "Expansion Bay Module"
+      },
+      {
+        "src": "/models/gallery/80243917646592.jpg",
+        "section": "Expansion Cards"
+      }
+    ]
+  },
+  "laptop16-diy-amd-7040": {
+    "title": "Framework Laptop 16 DIY Edition (AMD Ryzen™ 7040 Series)",
+    "name": "7040 Series",
+    "thumbnail": "/catalog/systems/p9111-1.jpg",
+    "badge": "Out of stock",
+    "previous": 1579,
+    "locked": true,
+    "switchTo": "laptop16-amd-ai300",
+    "slides": [
+      {
+        "src": "/configure/slide-a90d2230bc33.mp4",
+        "section": "System",
+        "poster": "/configure/slide-1891b7ac34b7.jpg"
+      },
+      {
+        "src": "/configure/slide-48a55bbbbf01.mp4",
+        "section": "Memory",
+        "poster": "/configure/slide-d64befda6aa7.jpg"
+      },
+      {
+        "src": "/configure/slide-5f4486ca199f.mp4",
+        "section": "Primary Storage",
+        "poster": "/configure/slide-0843d1a30d4a.jpg"
+      },
+      {
+        "src": "/configure/slide-5cee933e09a8.mp4",
+        "section": "Secondary Storage",
+        "poster": "/configure/slide-84eb829340eb.jpg"
+      },
+      {
+        "src": "/models/gallery/b67e6842db58d6.png",
+        "section": "Operating System"
+      },
+      {
+        "src": "/configure/slide-e98b1979a7ea.mp4",
+        "section": "Keyboard",
+        "poster": "/configure/slide-91413f8fad13.jpg"
+      },
+      {
+        "src": "/configure/slide-447976b42290.mp4",
+        "section": "Input Modules",
+        "poster": "/configure/slide-70cc7ca0a3dc.jpg"
+      },
+      {
+        "src": "/configure/slide-6a93bb18efe1.mp4",
+        "section": "Bezel",
+        "poster": "/configure/slide-252effafd3fe.jpg"
+      },
+      {
+        "src": "/configure/slide-aa8ea79a3fc3.mp4",
+        "section": "Power Adapter",
+        "poster": "/configure/slide-ac2424a8729f.jpg"
+      },
+      {
+        "src": "/models/gallery/bf9d1cc2228bb9.jpg",
+        "section": "Expansion Cards"
+      },
+      {
+        "src": "/configure/slide-852dc8c578c7.mp4",
+        "section": "Expansion Cards",
+        "poster": "/configure/slide-8de889b12291.jpg"
+      },
+      {
+        "src": "/configure/slide-583e7342f1df.mp4",
+        "section": "Expansion Bay Module",
+        "poster": "/configure/slide-9aee3abe6cc5.jpg"
+      }
+    ]
+  },
+  "laptop13-intel-ultra-1": {
+    "name": "Ultra Series 1",
+    "thumbnail": "/catalog/systems/p4021-1.jpg",
+    "locked": true,
+    "badge": "Out of stock",
+    "previous": 1249,
+    "switchTo": "laptop13-diy-amd-ai300",
+    "slides": []
+  },
+  "laptop16-amd-7040": {
+    "name": "7040 Series",
+    "thumbnail": "/catalog/systems/p5111-1.png",
+    "locked": true,
+    "badge": "Out of stock",
+    "previous": 1919,
+    "switchTo": "laptop16-diy-amd-ai300",
+    "slides": []
+  }
+}

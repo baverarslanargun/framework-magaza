@@ -7,17 +7,21 @@ import { questionGroups } from '../data/questionGroups.ts'
 import type { HelpItem } from '../types/configurator.ts'
 import { defaultBuild, oppositeEdition, priceBuild, startingVersion } from '../utils/configuration.ts'
 
-test('hazır ve DIY sürümleri arasında işlemci nesli korunur', () => {
+test('sürüm değiştirme bağlantıları siparişe açık olan karşı sürümü gösterir', () => {
   for (const model of models.filter(item => item.slug.startsWith('laptop'))) {
     const { versions } = configurator(model)
     for (const current of versions) {
       const other = oppositeEdition(versions, current)
-      assert.ok(other)
-      assert.notEqual(other.slug, current.slug)
-      assert.equal(other.slug.replace('-diy-', '-'), current.slug.replace('-diy-', '-'))
-      assert.equal(oppositeEdition(versions, other)?.slug, current.slug)
+      if (!other) {
+        assert.equal(model.slug, 'laptop13')
+        assert.ok(current.slug.includes('-diy-'))
+        continue
+      }
+      assert.notEqual(other.slug.includes('-diy-'), current.slug.includes('-diy-'))
+      assert.ok(other.product.stock > 0)
     }
   }
+  assert.equal(oppositeEdition(pro.versions, intel)?.slug, 'laptop13pro-amd-ai300')
 })
 
 const pro = configurator(models.find(item => item.slug === 'laptop13pro')!)

@@ -15,17 +15,17 @@ const button = computed(() => {
   if (props.editing) return 'Update Bag'
   if (props.product.status === 'coming-soon') return 'Coming soon'
   if (props.disabled) return 'Out of stock'
-  return preorder.value ? 'Add pre-order to Bag' : 'Add to Bag'
+  return preorder.value ? 'Add pre-order to Bag' : 'Add To Bag'
 })
 </script>
 
 <template>
   <header>
     <NuxtLink to="/"><BrandLogo /></NuxtLink>
-    <div class="summary">
+    <div class="summary" :class="{ unavailable: disabled && !editing }">
       <button aria-label="Estimated price details" @click="$emit('showInfo')">
         <span>Est. Price</span>
-        <strong aria-live="polite"><PriceText :amount="total" :region="region" cents /><AppIcon name="info" :size="18" /></strong>
+        <strong aria-live="polite"><PriceText class="full-price" :amount="total" :region="region" cents /><PriceText class="short" :amount="total" :region="region" /><AppIcon name="info" :size="18" /></strong>
       </button>
       <button v-if="preorder" aria-label="Deposit details" @click="$emit('showInfo')">
         <span>Deposit</span>
@@ -43,42 +43,54 @@ const button = computed(() => {
 </template>
 
 <style scoped>
-header, .summary { display: flex; align-items: center; gap: 12px; }
-header { height: var(--bar); position: sticky; top: 0; z-index: 20; padding-inline: 40px; background: var(--paper); border-bottom: 1px solid #ddd; }
+header, .summary { display: flex; align-items: center; }
+header {
+  height: var(--bar); position: fixed; inset: 0 0 auto; z-index: 20; padding-inline: 24px;
+  background: rgb(250 250 249 / 97%); border-bottom: 1px solid #e6e5e4;
+}
 header > a:first-child { margin-right: auto; }
-.close { display: grid; width: 40px; height: 40px; place-items: center; }
-.summary { gap: 40px; }
-.short { display: none; }
-.summary > :not(.btn) > span { display: block; font-size: .75rem; }
-strong { display: flex; align-items: center; gap: 6px; font-size: 1.5rem; line-height: 1.35; }
-.batch strong { font-size: 1.125rem; }
+.close { display: grid; width: 24px; height: 40px; place-items: center; margin-left: 16px; }
+.summary {
+  position: fixed; inset: auto 0 0; gap: 16px; min-height: 57px;
+  padding: 8px 24px max(8px, env(safe-area-inset-bottom)); background: var(--paper); border-top: 1px solid #ddd;
+}
+.summary > .btn { flex: 1; padding-inline: 8px; }
+.summary > :not(.btn) > span { display: block; font-size: .625rem; line-height: 14px; }
+strong { display: flex; align-items: center; gap: 4px; font-size: .875rem; line-height: 24px; }
+strong :deep(.icon) { font-size: 16px !important; }
+.batch, .long, .full-price { display: none; }
+@media (max-width: 1279px) {
+  .summary.unavailable > :not(.btn) { display: none; }
+}
+@media (max-width: 374px) {
+  header, .summary { padding-inline: 12px; }
+  header > a:first-child { max-width: 42%; }
+  .summary { gap: 8px; }
+  .summary .btn { font-size: .875rem; }
+}
+@media (min-width: 768px) {
+  .summary { gap: 40px; padding-inline: max(24px, (100% - 720px) / 2); }
+  .summary > :not(.btn) > span { font-size: .75rem; line-height: 16px; }
+  strong { font-size: 1rem; }
+  .summary .btn { font-size: .875rem; }
+}
 @media (min-width: 1024px) {
+  header { padding-inline: 40px; }
+  .summary { padding-inline: max(24px, (100% - 976px) / 2); }
+  strong { font-size: 1.25rem; line-height: 28px; gap: 10px; }
+}
+@media (min-width: 1280px) {
+  header { padding-inline: max(40px, (100% - 1800px) / 2); }
   .summary { display: contents; }
-  .summary > button:not(.btn), .batch { margin-right: 32px; }
-  .summary > .btn { order: 2; }
-  .batch { margin-right: clamp(40px, 5.5vw, 100px); }
+  .summary > button:not(.btn) { margin-right: 48px; }
+  .summary > button:first-child:nth-last-child(2) { margin-right: 136px; }
+  .summary > .btn { flex: none; order: 2; margin-left: 8px; font-size: 1rem; padding-inline: 16px; color: black; }
+  .summary .long, .full-price, .batch { display: block; }
+  .summary .short { display: none; }
+  strong { font-size: 1.5rem; line-height: 32px; }
+  strong :deep(.icon) { font-size: 20px !important; }
+  .batch { margin-right: 88px; }
+  .batch strong { font-size: 1.25rem; }
   .close { order: 3; }
-}
-@media (max-width: 1200px) { strong { font-size: 1.125rem; } .batch { display: none; } }
-@media (max-width: 1023px) {
-  header { padding-inline: 24px 16px; }
-  .summary { position: fixed; inset: auto 0 0; background: var(--paper); border-top: 1px solid #ddd; padding: 8px 24px max(8px, env(safe-area-inset-bottom)); gap: 16px; }
-  .summary > .btn { margin-left: auto; flex: 1; max-width: 230px; }
-  .summary > :not(.btn) > span { font-size: .6875rem; }
-  strong { font-size: 1rem; gap: 4px; }
-}
-@media (max-width: 520px) {
-  .summary { gap: 12px; padding-inline: var(--gutter); justify-content: space-between; }
-  .summary > .btn { padding: 8px; font-size: 1rem; line-height: 1.2; max-width: 46%; }
-  .summary .long { display: none; }
-  .summary .short { display: inline; }
-  strong { font-size: .875rem; }
-  strong :deep(.icon) { font-size: 14px !important; }
-}
-@media (max-width: 380px) {
-  strong :deep(.icon) { display: none; }
-  .summary { flex-wrap: wrap; }
-  .summary > .btn { flex-basis: 100%; max-width: none; }
-  header > a:first-child { width: 120px; }
 }
 </style>

@@ -10,7 +10,6 @@ defineOptions({ name: 'ConfigurationLayout' })
 </template>
 
 <style scoped>
-.configuration { --bar: 56px; padding-bottom: 88px; }
-@media (max-width: 767px) { .configuration { --bar: 80px; } }
-@media (min-width: 1024px) { .configuration { --bar: 80px; padding-bottom: 0; } }
+.configuration { --bar: 56px; color: #1f1f1f; }
+@media (min-width: 1024px) { .configuration { --bar: 80px; } }
 </style>

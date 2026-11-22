@@ -1,65 +1,118 @@
 <script setup lang="ts">
-const props = defineProps<{ images: string[]; title: string }>()
+import type { ConfigurationSlide } from '~/types/configurator'
+
+const props = defineProps<{
+  images: string[]
+  title: string
+  compact?: boolean
+  slides?: ConfigurationSlide[]
+  color?: string
+  group?: string
+  preview?: string
+}>()
+const items = computed<ConfigurationSlide[]>(() => {
+  if (!props.slides?.length) return props.images.map(src => ({ src }))
+  return props.slides.filter(slide => !slide.color || slide.color === (props.color || 'Black'))
+})
 const current = ref(0)
+const custom = ref('')
+const slide = computed<ConfigurationSlide>(() => custom.value ? { src: custom.value } : items.value[current.value] ?? items.value[0])
+const clip = ref<HTMLVideoElement>()
+const playing = ref(false)
 let startX = 0
 
-function step(delta: number) {
-  current.value = (current.value + delta + props.images.length) % props.images.length
+function go(index: number) {
+  custom.value = ''
+  current.value = (index + items.value.length) % items.value.length
 }
 
 function swipe(event: TouchEvent) {
   const offset = event.changedTouches[0].clientX - startX
-  if (Math.abs(offset) > 48) step(offset < 0 ? 1 : -1)
+  if (Math.abs(offset) > 48) go(current.value + (offset < 0 ? 1 : -1))
 }
 
-watch(() => props.images, () => { current.value = 0 })
+function togglePlayback() {
+  const video = clip.value
+  if (!video) return
+  if (video.paused) video.play().catch(() => { playing.value = false })
+  else video.pause()
+}
+
+watch(() => props.color, () => go(0))
+watch(() => props.group, (group) => {
+  const index = items.value.map(item => item.section).lastIndexOf(group)
+  custom.value = ''
+  if (index >= 0) go(index)
+  if (props.preview) custom.value = props.preview
+})
+watch(() => props.preview, value => { custom.value = value || '' })
+watch(clip, (video) => {
+  playing.value = false
+  if (video && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    video.play().catch(() => { playing.value = false })
+  }
+})
 </script>
 
 <template>
   <section
-    aria-label="Configuration photos"
-    aria-roledescription="carousel"
-    @keydown.left.prevent="step(-1)"
-    @keydown.right.prevent="step(1)"
-    @touchstart.passive="startX = $event.touches[0].clientX"
-    @touchend.passive="swipe"
+    v-if="slide" :class="{ compact }" aria-label="Configuration photos" aria-roledescription="carousel"
+    @keydown.left.prevent="go(current - 1)" @keydown.right.prevent="go(current + 1)"
+    @touchstart.passive="startX = $event.touches[0].clientX" @touchend.passive="swipe"
   >
-    <img :src="images[current]" :alt="title + ', photo ' + (current + 1)" fetchpriority="high">
-    <template v-if="images.length > 1">
-      <button class="prev" aria-label="Previous photo" @click="step(-1)"><AppIcon name="chevron_left" /></button>
-      <button class="next" aria-label="Next photo" @click="step(1)"><AppIcon name="chevron_right" /></button>
-      <div class="dots">
-        <button
-          v-for="(_, index) in images" :key="index"
-          :aria-label="'Photo ' + (index + 1)"
-          :aria-pressed="current === index"
-          @click="current = index"
-        />
+    <template v-if="slide.src.endsWith('.mp4')">
+      <video :key="slide.src" ref="clip" :src="slide.src" :poster="slide.poster" :aria-label="title + ' assembly'" muted loop playsinline @play="playing = true" @pause="playing = false" />
+      <button class="play" :aria-label="playing ? 'Pause video' : 'Play video'" @click="togglePlayback">
+        <AppIcon :name="playing ? 'pause' : 'play_arrow'" />
+      </button>
+    </template>
+    <img v-else :src="slide.src" :alt="title + ', ' + (custom ? group : 'photo ' + (current + 1))" fetchpriority="high">
+    <template v-if="items.length > 1">
+      <button class="prev" aria-label="Previous slide" @click="go(current - 1)"><AppIcon name="chevron_left" /></button>
+      <button class="next" aria-label="Next slide" @click="go(current + 1)"><AppIcon name="chevron_right" /></button>
+      <div class="dots" role="group" aria-label="Slide navigation">
+        <button v-for="(_, index) in items" :key="index" :aria-label="'Slide ' + (index + 1)"
+          :aria-pressed="current === index && !custom" @click="go(index)" />
       </div>
-      <span class="sr-only" aria-live="polite">{{ current + 1 }} of {{ images.length }}</span>
+      <span class="sr-only" aria-live="polite">{{ current + 1 }} of {{ items.length }}</span>
     </template>
   </section>
 </template>
 
 <style scoped>
-section { position: relative; display: grid; place-items: center; height: min(44vw, 325px); touch-action: pan-y; background: white; overflow: hidden; }
-img { height: 100%; width: 100%; position: absolute; object-fit: contain; }
-.prev, .next { position: absolute; display: grid; place-items: center; border-radius: 50%; height: 40px; width: 40px; background: rgb(255 255 255 / 70%); }
-.prev { left: 4px; }
-@media (max-width: 767px) {
-  section { height: 38vw; }
-  img { top: -12vw; height: 50vw; }
-  .prev, .next { top: 8vw; }
+section {
+  position: sticky; top: var(--bar); z-index: 4; width: 100%; height: 25dvh; min-height: 100px;
+  touch-action: pan-y; background: white; overflow: hidden;
 }
+img, video { height: 100%; width: 100%; position: absolute; object-fit: contain; }
+.prev, .next, .play {
+  position: absolute; display: grid; place-items: center; border-radius: 50%;
+  height: 40px; width: 40px; background: rgb(255 255 255 / 60%); backdrop-filter: blur(6px);
+}
+.prev, .next { top: calc(50% - 20px); }
+.prev { left: 4px; }
 .next { right: 4px; }
-div { display: none; }
-@media (min-width: 1024px) {
-  section { position: sticky; top: var(--bar); height: calc(100dvh - var(--bar)); overflow: hidden; background: var(--wash); }
-  img { object-fit: cover; }
-  div { position: absolute; bottom: 16px; display: flex; padding: 0 8px; border-radius: 24px; background: var(--paper); }
+.play { bottom: 12px; right: 12px; color: white; background: rgb(32 32 32 / 65%); }
+.dots { display: none; }
+button:focus-visible { outline-offset: -3px; }
+@media (max-width: 1279px) {
+  img, video { width: 50%; left: 25%; }
+}
+@media (max-width: 1023px) {
+  .compact { top: 0; transform: translateY(-32px); }
+}
+@media (min-width: 1280px) {
+  section { top: 64px; height: calc(100dvh - 64px); }
+  img, video { height: 100dvh; object-fit: cover; }
+  .prev, .next { top: calc(50dvh - 20px); }
+  .play { right: 24px; bottom: 72px; }
+  .dots {
+    position: absolute; bottom: 16px; left: 50%; transform: translateX(-50%);
+    display: flex; padding: 0 5px; border-radius: 24px; background: var(--paper);
+  }
   .dots button { width: 30px; height: 40px; display: grid; place-items: center; }
-  .dots button::after { content: ''; width: 8px; height: 8px; border-radius: 50%; border: 1px solid #555; }
-  .dots button[aria-pressed=true]::after { background: black; }
+  .dots button::after { content: ''; width: 8px; height: 8px; border-radius: 50%; border: 1px solid #444; }
+  .dots button[aria-pressed=true]::after { background: #1f1f1f; }
   .prev:hover, .next:hover { background: white; }
 }
 </style>
