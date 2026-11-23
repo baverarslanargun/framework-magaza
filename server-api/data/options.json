@@ -7,15 +7,33 @@
         "options": [
           {
             "label": "Ultra 5 325",
-            "price": 0
+            "price": 0,
+            "details": [
+              "Up to 4.5GHz, 4+4 core",
+              "74Wh Battery",
+              "2.8K Touchscreen Display"
+            ],
+            "calendar": "Batch 26"
           },
           {
             "label": "Ultra X7 358H",
-            "price": 560
+            "price": 560,
+            "details": [
+              "Up to 4.8GHz, 4+8+4 core",
+              "74Wh Battery",
+              "2.8K Touchscreen Display"
+            ],
+            "calendar": "Batch 26"
           },
           {
             "label": "Ultra X9 388H",
-            "price": 790
+            "price": 790,
+            "details": [
+              "Up to 5.1GHz, 4+8+4 core",
+              "74Wh Battery",
+              "2.8K Touchscreen Display"
+            ],
+            "calendar": "Limited Batch 5"
           }
         ]
       },
@@ -103,43 +121,83 @@
         "options": [
           {
             "label": "Black",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/parts/francb0011-1.png",
+            "colors": [
+              "#000000"
+            ]
           },
           {
             "label": "Red",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/parts/francbcp07-1.png",
+            "colors": [
+              "#C8102E"
+            ]
           },
           {
             "label": "Translucent",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/parts/francb0014-1.jpg",
+            "colors": [
+              "#ffffff"
+            ]
           },
           {
             "label": "Orange",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/parts/francb0013-1.png",
+            "colors": [
+              "#f77245"
+            ]
           },
           {
             "label": "Lavender",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/parts/francbcp06-1.png",
+            "colors": [
+              "#CCBFD9"
+            ]
           },
           {
             "label": "Gray",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/parts/francb0012-1.png",
+            "colors": [
+              "#EDEDED"
+            ]
           },
           {
             "label": "Translucent Orange",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/parts/francb000c-1.jpg",
+            "colors": [
+              "#f77245"
+            ]
           },
           {
             "label": "Translucent Purple",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/parts/francb0009-1.jpg",
+            "colors": [
+              "#CCBFD9"
+            ]
           },
           {
             "label": "Translucent Green",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/parts/francb000d-1.jpg",
+            "colors": [
+              "#34855B"
+            ]
           },
           {
             "label": "Translucent Black",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/parts/francb000a-1.jpg",
+            "colors": [
+              "#000000"
+            ]
           }
         ]
       },
@@ -148,75 +206,93 @@
         "options": [
           {
             "label": "French - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00a6-1.jpg"
           },
           {
             "label": "US English - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00a1-1.jpg"
           },
           {
             "label": "US English - Graphite - Gray/Black",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/keyboards/franqv00a1-1.jpg"
           },
           {
             "label": "US English - Graphite - Lavender/Black",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/keyboards/franqx00a1-1.jpg"
           },
           {
             "label": "International English - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00a5-1.jpg"
           },
           {
             "label": "British English - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00a2-1.jpg"
           },
           {
             "label": "German - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00a7-1.jpg"
           },
           {
             "label": "Swedish/Finnish - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00as-1.jpg"
           },
           {
             "label": "Slovenian/Croatian - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00ba-1.jpg"
           },
           {
             "label": "Belgian - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00af-1.jpg"
           },
           {
             "label": "Hungarian - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00am-1.jpg"
           },
           {
             "label": "Swiss - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00az-1.jpg"
           },
           {
             "label": "Japanese - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00aj-1.jpg"
           },
           {
             "label": "Italian - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00a8-1.jpg"
           },
           {
             "label": "Portuguese - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00aq-1.jpg"
           },
           {
             "label": "Norwegian - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00an-1.jpg"
           },
           {
             "label": "Danish - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00av-1.jpg"
           },
           {
             "label": "Traditional Chinese - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00at-1.jpg"
           },
           {
             "label": "Czech/Slovak - Graphite",
@@ -224,31 +300,38 @@
           },
           {
             "label": "Spanish (Spain) - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00a4-1.jpg"
           },
           {
             "label": "French Canadian - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00a3-1.jpg"
           },
           {
             "label": "Spanish (Latin American) - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00ae-1.jpg"
           },
           {
             "label": "Blank ISO - Graphite",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/keyboards/frankk00ab-1.jpg"
           },
           {
             "label": "Clear ISO - Graphite",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/keyboards/frankk00ad-1.jpg"
           },
           {
             "label": "Blank ANSI - Graphite",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/keyboards/frankk00aa-1.jpg"
           },
           {
             "label": "Clear ANSI - Graphite",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/keyboards/frankk00ac-1.jpg"
           }
         ]
       },
@@ -257,7 +340,8 @@
         "options": [
           {
             "label": "Power Adapter - 100W - EU/KR",
-            "price": 65
+            "price": 65,
+            "preview": "/catalog/parts/frankdch0f-1.jpg"
           },
           {
             "label": "None (bring your own)",
@@ -265,7 +349,169 @@
           }
         ]
       }
-    ]
+    ],
+    "variants": [
+      {
+        "choices": {
+          "System": "Ultra 5 325"
+        },
+        "amount": 1349,
+        "dispatch": {
+          "batch": "Batch 26",
+          "ships": "Ships Feb"
+        }
+      },
+      {
+        "choices": {
+          "System": "Ultra X7 358H"
+        },
+        "amount": 1909,
+        "dispatch": {
+          "batch": "Batch 26",
+          "ships": "Ships Feb"
+        }
+      },
+      {
+        "choices": {
+          "System": "Ultra X9 388H"
+        },
+        "amount": 2139,
+        "dispatch": {
+          "batch": "Limited Batch 5",
+          "ships": "Ships Jan"
+        }
+      }
+    ],
+    "calendars": {
+      "Batch 26": [
+        [
+          "Batch 1",
+          "Shipped"
+        ],
+        [
+          "Batch 2",
+          "Shipped"
+        ],
+        [
+          "Batch 3",
+          "Shipped"
+        ],
+        [
+          "Batch 4",
+          "Shipped"
+        ],
+        [
+          "Batch 5",
+          "Shipped"
+        ],
+        [
+          "Batch 6",
+          "Shipped"
+        ],
+        [
+          "Batch 7",
+          "Shipped"
+        ],
+        [
+          "Batch 8",
+          "Shipped"
+        ],
+        [
+          "Batch 9",
+          "Shipped"
+        ],
+        [
+          "Batch 10",
+          "Shipped"
+        ],
+        [
+          "Batch 11",
+          "Shipped"
+        ],
+        [
+          "Batch 12",
+          "Shipped"
+        ],
+        [
+          "Batch 13",
+          "Shipped"
+        ],
+        [
+          "Batch 14",
+          "Shipped"
+        ],
+        [
+          "Batch 15",
+          "Shipped"
+        ],
+        [
+          "Batch 16",
+          "Shipped"
+        ],
+        [
+          "Batch 17",
+          "Shipped"
+        ],
+        [
+          "Batch 18",
+          "Shipped"
+        ],
+        [
+          "Batch 19",
+          "Shipped"
+        ],
+        [
+          "Batch 20",
+          "Shipped"
+        ],
+        [
+          "Batch 21",
+          "Shipped"
+        ],
+        [
+          "Batch 22",
+          "Ships Dec - Sold Out"
+        ],
+        [
+          "Batch 23",
+          "Ships Dec - Sold Out"
+        ],
+        [
+          "Batch 24",
+          "Ships Jan - Sold Out"
+        ],
+        [
+          "Batch 25",
+          "Ships Feb - Sold Out"
+        ],
+        [
+          "Batch 26",
+          "Ships Feb"
+        ]
+      ],
+      "Limited Batch 5": [
+        [
+          "Limited Batch 1",
+          "Shipped"
+        ],
+        [
+          "Limited Batch 2",
+          "Shipped"
+        ],
+        [
+          "Limited Batch 3",
+          "Ships Dec - Sold Out"
+        ],
+        [
+          "Limited Batch 4",
+          "Ships Jan - Sold Out"
+        ],
+        [
+          "Limited Batch 5",
+          "Ships Jan"
+        ]
+      ]
+    }
   },
   {
     "slug": "laptop13pro-intel-ultra-3",
@@ -275,11 +521,27 @@
         "options": [
           {
             "label": "Ultra 5 325",
-            "price": 0
+            "price": 0,
+            "details": [
+              "Up to 4.5GHz, 4+4 core",
+              "74Wh Battery",
+              "2.8K Touchscreen Display",
+              "16GB LPCAMM2 LPDDR5X Memory, running up to 6800MT/s speed",
+              "512GB PCIe® 4.0 NVMe™ Storage"
+            ],
+            "calendar": "Batch 25"
           },
           {
             "label": "Ultra X7 358H",
-            "price": 1250
+            "price": 1250,
+            "details": [
+              "Up to 4.8GHz, 4+8+4 core",
+              "74Wh Battery",
+              "2.8K Touchscreen Display",
+              "32GB LPCAMM2 LPDDR5X Memory, running up to 7467MT/s speed",
+              "1TB PCIe® 4.0 NVMe™ Storage"
+            ],
+            "calendar": "Batch 25"
           }
         ]
       },
@@ -288,11 +550,19 @@
         "options": [
           {
             "label": "Windows 11 Pro",
-            "price": 0
+            "price": 0,
+            "details": [
+              "With Windows Keyboard and Black Bezel"
+            ],
+            "calendar": "Batch 25"
           },
           {
             "label": "Ubuntu 24.04 LTS",
-            "price": 0
+            "price": 0,
+            "details": [
+              "With Translucent Black Bezel"
+            ],
+            "calendar": "Batch 25"
           }
         ]
       },
@@ -301,19 +571,23 @@
         "options": [
           {
             "label": "International English - Graphite",
-            "price": 0
+            "price": 0,
+            "calendar": "Batch 25"
           },
           {
             "label": "US English - Graphite",
-            "price": 0
+            "price": 0,
+            "calendar": "Batch 25"
           },
           {
             "label": "British English - Graphite",
-            "price": 0
+            "price": 0,
+            "calendar": "Batch 25"
           },
           {
             "label": "German - Graphite",
-            "price": 0
+            "price": 0,
+            "calendar": "Batch 25"
           }
         ]
       },
@@ -322,11 +596,248 @@
         "options": [
           {
             "label": "EU / KR",
-            "price": 0
+            "price": 0,
+            "selected": true
           }
         ]
       }
-    ]
+    ],
+    "variants": [
+      {
+        "choices": {
+          "System": "Ultra 5 325",
+          "Operating System": "Windows 11 Pro",
+          "Keyboard": "US English - Graphite"
+        },
+        "amount": 1979,
+        "soldOut": true,
+        "dispatch": {
+          "batch": "Batch Number",
+          "ships": "All batches sold out"
+        }
+      },
+      {
+        "choices": {
+          "System": "Ultra 5 325",
+          "Operating System": "Ubuntu 24.04 LTS",
+          "Keyboard": "US English - Graphite"
+        },
+        "amount": 1759,
+        "soldOut": true,
+        "dispatch": {
+          "batch": "Batch Number",
+          "ships": "All batches sold out"
+        }
+      },
+      {
+        "choices": {
+          "System": "Ultra X7 358H",
+          "Operating System": "Windows 11 Pro",
+          "Keyboard": "US English - Graphite"
+        },
+        "amount": 3229,
+        "soldOut": true,
+        "dispatch": {
+          "batch": "Batch Number",
+          "ships": "All batches sold out"
+        }
+      },
+      {
+        "choices": {
+          "System": "Ultra X7 358H",
+          "Operating System": "Ubuntu 24.04 LTS",
+          "Keyboard": "US English - Graphite"
+        },
+        "amount": 3009,
+        "soldOut": true,
+        "dispatch": {
+          "batch": "Batch Number",
+          "ships": "All batches sold out"
+        }
+      },
+      {
+        "choices": {
+          "System": "Ultra X7 358H",
+          "Operating System": "Windows 11 Pro",
+          "Keyboard": "German - Graphite"
+        },
+        "amount": 3229,
+        "soldOut": true,
+        "dispatch": {
+          "batch": "Batch Number",
+          "ships": "All batches sold out"
+        }
+      },
+      {
+        "choices": {
+          "System": "Ultra X7 358H",
+          "Operating System": "Ubuntu 24.04 LTS",
+          "Keyboard": "German - Graphite"
+        },
+        "amount": 3009,
+        "soldOut": true,
+        "dispatch": {
+          "batch": "Batch Number",
+          "ships": "All batches sold out"
+        }
+      },
+      {
+        "choices": {
+          "System": "Ultra X7 358H",
+          "Operating System": "Windows 11 Pro",
+          "Keyboard": "International English - Graphite"
+        },
+        "amount": 3229,
+        "soldOut": true,
+        "dispatch": {
+          "batch": "Batch Number",
+          "ships": "All batches sold out"
+        }
+      },
+      {
+        "choices": {
+          "System": "Ultra X7 358H",
+          "Operating System": "Ubuntu 24.04 LTS",
+          "Keyboard": "International English - Graphite"
+        },
+        "amount": 3009,
+        "soldOut": true,
+        "dispatch": {
+          "batch": "Batch Number",
+          "ships": "All batches sold out"
+        }
+      },
+      {
+        "choices": {
+          "System": "Ultra X7 358H",
+          "Operating System": "Windows 11 Pro",
+          "Keyboard": "British English - Graphite"
+        },
+        "amount": 3229,
+        "soldOut": true,
+        "dispatch": {
+          "batch": "Batch Number",
+          "ships": "All batches sold out"
+        }
+      },
+      {
+        "choices": {
+          "System": "Ultra X7 358H",
+          "Operating System": "Ubuntu 24.04 LTS",
+          "Keyboard": "British English - Graphite"
+        },
+        "amount": 3009,
+        "soldOut": true,
+        "dispatch": {
+          "batch": "Batch Number",
+          "ships": "All batches sold out"
+        }
+      }
+    ],
+    "calendars": {
+      "Batch 25": [
+        [
+          "Batch 1",
+          "Shipped"
+        ],
+        [
+          "Batch 2",
+          "Shipped"
+        ],
+        [
+          "Batch 3",
+          "Shipped"
+        ],
+        [
+          "Batch 4",
+          "Shipped"
+        ],
+        [
+          "Batch 5",
+          "Shipped"
+        ],
+        [
+          "Batch 6",
+          "Shipped"
+        ],
+        [
+          "Batch 7",
+          "Shipped"
+        ],
+        [
+          "Batch 8",
+          "Shipped"
+        ],
+        [
+          "Batch 9",
+          "Shipped"
+        ],
+        [
+          "Batch 10",
+          "Shipped"
+        ],
+        [
+          "Batch 11",
+          "Shipped"
+        ],
+        [
+          "Batch 12",
+          "Shipped"
+        ],
+        [
+          "Batch 13",
+          "Shipped"
+        ],
+        [
+          "Batch 14",
+          "Shipped"
+        ],
+        [
+          "Batch 15",
+          "Shipped"
+        ],
+        [
+          "Batch 16",
+          "Shipped"
+        ],
+        [
+          "Batch 17",
+          "Shipped"
+        ],
+        [
+          "Batch 18",
+          "Shipped"
+        ],
+        [
+          "Batch 19",
+          "Shipped"
+        ],
+        [
+          "Batch 20",
+          "Shipped"
+        ],
+        [
+          "Batch 21",
+          "Shipped"
+        ],
+        [
+          "Batch 22",
+          "Ships Dec - Sold Out"
+        ],
+        [
+          "Batch 23",
+          "Ships Dec - Sold Out"
+        ],
+        [
+          "Batch 24",
+          "Ships Jan - Sold Out"
+        ],
+        [
+          "Batch 25",
+          "Ships Feb - Sold Out"
+        ]
+      ]
+    }
   },
   {
     "slug": "laptop13pro-diy-amd-ai300",
@@ -336,11 +847,23 @@
         "options": [
           {
             "label": "Ryzen™ AI 7 350",
-            "price": 0
+            "price": 0,
+            "details": [
+              "Up to 5.0GHz, 8-core/16-thread",
+              "74Wh Battery",
+              "2.8K Touchscreen Display"
+            ],
+            "calendar": "Batch 15"
           },
           {
             "label": "Ryzen™ AI 9 HX 370",
-            "price": 280
+            "price": 280,
+            "details": [
+              "Up to 5.1GHz, 12-core/24-thread",
+              "74Wh Battery",
+              "2.8K Touchscreen Display"
+            ],
+            "calendar": "Batch 15"
           }
         ]
       },
@@ -448,43 +971,83 @@
         "options": [
           {
             "label": "Black",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/parts/francb0011-1.png",
+            "colors": [
+              "#000000"
+            ]
           },
           {
             "label": "Red",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/parts/francbcp07-1.png",
+            "colors": [
+              "#C8102E"
+            ]
           },
           {
             "label": "Translucent",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/parts/francb0014-1.jpg",
+            "colors": [
+              "#ffffff"
+            ]
           },
           {
             "label": "Orange",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/parts/francb0013-1.png",
+            "colors": [
+              "#f77245"
+            ]
           },
           {
             "label": "Lavender",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/parts/francbcp06-1.png",
+            "colors": [
+              "#CCBFD9"
+            ]
           },
           {
             "label": "Gray",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/parts/francb0012-1.png",
+            "colors": [
+              "#EDEDED"
+            ]
           },
           {
             "label": "Translucent Orange",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/parts/francb000c-1.jpg",
+            "colors": [
+              "#f77245"
+            ]
           },
           {
             "label": "Translucent Purple",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/parts/francb0009-1.jpg",
+            "colors": [
+              "#CCBFD9"
+            ]
           },
           {
             "label": "Translucent Green",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/parts/francb000d-1.jpg",
+            "colors": [
+              "#34855B"
+            ]
           },
           {
             "label": "Translucent Black",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/parts/francb000a-1.jpg",
+            "colors": [
+              "#000000"
+            ]
           }
         ]
       },
@@ -493,55 +1056,68 @@
         "options": [
           {
             "label": "French - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00a6-1.jpg"
           },
           {
             "label": "US English - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00a1-1.jpg"
           },
           {
             "label": "US English - Graphite - Lavender/Black",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/keyboards/franqx00a1-1.jpg"
           },
           {
             "label": "US English - Graphite - Gray/Black",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/keyboards/franqv00a1-1.jpg"
           },
           {
             "label": "International English - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00a5-1.jpg"
           },
           {
             "label": "British English - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00a2-1.jpg"
           },
           {
             "label": "German - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00a7-1.jpg"
           },
           {
             "label": "French Canadian - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00a3-1.jpg"
           },
           {
             "label": "Spanish (Latin American) - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00ae-1.jpg"
           },
           {
             "label": "Spanish (Spain) - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00a4-1.jpg"
           },
           {
             "label": "Italian - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00a8-1.jpg"
           },
           {
             "label": "Swedish/Finnish - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00as-1.jpg"
           },
           {
             "label": "Danish - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00av-1.jpg"
           },
           {
             "label": "Czech/Slovak - Graphite",
@@ -549,51 +1125,63 @@
           },
           {
             "label": "Belgian - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00af-1.jpg"
           },
           {
             "label": "Portuguese - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00aq-1.jpg"
           },
           {
             "label": "Slovenian/Croatian - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00ba-1.jpg"
           },
           {
             "label": "Hungarian - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00am-1.jpg"
           },
           {
             "label": "Norwegian - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00an-1.jpg"
           },
           {
             "label": "Swiss - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00az-1.jpg"
           },
           {
             "label": "Japanese - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00aj-1.jpg"
           },
           {
             "label": "Traditional Chinese - Graphite",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frankk00at-1.jpg"
           },
           {
             "label": "Blank ANSI - Graphite",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/keyboards/frankk00aa-1.jpg"
           },
           {
             "label": "Clear ANSI - Graphite",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/keyboards/frankk00ac-1.jpg"
           },
           {
             "label": "Blank ISO - Graphite",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/keyboards/frankk00ab-1.jpg"
           },
           {
             "label": "Clear ISO - Graphite",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/keyboards/frankk00ad-1.jpg"
           }
         ]
       },
@@ -602,7 +1190,8 @@
         "options": [
           {
             "label": "Power Adapter - 100W - EU/KR",
-            "price": 65
+            "price": 65,
+            "preview": "/catalog/parts/frankdch0f-1.jpg"
           },
           {
             "label": "None (bring your own)",
@@ -610,7 +1199,93 @@
           }
         ]
       }
-    ]
+    ],
+    "variants": [
+      {
+        "choices": {
+          "System": "Ryzen™ AI 7 350"
+        },
+        "amount": 1579,
+        "dispatch": {
+          "batch": "Batch 15",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "System": "Ryzen™ AI 9 HX 370"
+        },
+        "amount": 1859,
+        "dispatch": {
+          "batch": "Batch 15",
+          "ships": "Ships Jan"
+        }
+      }
+    ],
+    "calendars": {
+      "Batch 15": [
+        [
+          "Batch 1",
+          "Shipped"
+        ],
+        [
+          "Batch 2",
+          "Shipped"
+        ],
+        [
+          "Batch 3",
+          "Shipped"
+        ],
+        [
+          "Batch 4",
+          "Shipped"
+        ],
+        [
+          "Batch 5",
+          "Shipped"
+        ],
+        [
+          "Batch 6",
+          "Shipped"
+        ],
+        [
+          "Batch 7",
+          "Shipped"
+        ],
+        [
+          "Batch 8",
+          "Shipped"
+        ],
+        [
+          "Batch 9",
+          "Shipped"
+        ],
+        [
+          "Batch 10",
+          "Shipped"
+        ],
+        [
+          "Batch 11",
+          "Shipped"
+        ],
+        [
+          "Batch 12",
+          "Shipped"
+        ],
+        [
+          "Batch 13",
+          "Ships Dec - Sold Out"
+        ],
+        [
+          "Batch 14",
+          "Ships Jan - Sold Out"
+        ],
+        [
+          "Batch 15",
+          "Ships Jan"
+        ]
+      ]
+    }
   },
   {
     "slug": "laptop13pro-amd-ai300",
@@ -620,7 +1295,17 @@
         "options": [
           {
             "label": "Ryzen™ AI 9 HX 370",
-            "price": 0
+            "price": 0,
+            "details": [
+              "Up to 5.1GHz, 12-core/24-thread",
+              "74Wh Battery",
+              "2.8K Touchscreen display",
+              "64GB DDR5-5600 Memory",
+              "2TB Storage",
+              "Windows 11 Pro"
+            ],
+            "selected": true,
+            "calendar": "Batch 15"
           }
         ]
       },
@@ -629,15 +1314,18 @@
         "options": [
           {
             "label": "International English - Graphite",
-            "price": 0
+            "price": 0,
+            "calendar": "Batch 15"
           },
           {
             "label": "British English - Graphite",
-            "price": 0
+            "price": 0,
+            "calendar": "Batch 15"
           },
           {
             "label": "German - Graphite",
-            "price": 0
+            "price": 0,
+            "calendar": "Batch 15"
           }
         ]
       },
@@ -646,11 +1334,111 @@
         "options": [
           {
             "label": "EU / KR",
-            "price": 0
+            "price": 0,
+            "selected": true
           }
         ]
       }
-    ]
+    ],
+    "variants": [
+      {
+        "choices": {
+          "System": "Ryzen™ AI 9 HX 370",
+          "Keyboard": "German - Graphite"
+        },
+        "amount": 4119,
+        "dispatch": {
+          "batch": "Batch 15",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "System": "Ryzen™ AI 9 HX 370",
+          "Keyboard": "International English - Graphite"
+        },
+        "amount": 4119,
+        "dispatch": {
+          "batch": "Batch 15",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "System": "Ryzen™ AI 9 HX 370",
+          "Keyboard": "British English - Graphite"
+        },
+        "amount": 4119,
+        "dispatch": {
+          "batch": "Batch 15",
+          "ships": "Ships Jan"
+        }
+      }
+    ],
+    "calendars": {
+      "Batch 15": [
+        [
+          "Batch 1",
+          "Shipped"
+        ],
+        [
+          "Batch 2",
+          "Shipped"
+        ],
+        [
+          "Batch 3",
+          "Shipped"
+        ],
+        [
+          "Batch 4",
+          "Shipped"
+        ],
+        [
+          "Batch 5",
+          "Shipped"
+        ],
+        [
+          "Batch 6",
+          "Shipped"
+        ],
+        [
+          "Batch 7",
+          "Shipped"
+        ],
+        [
+          "Batch 8",
+          "Shipped"
+        ],
+        [
+          "Batch 9",
+          "Shipped"
+        ],
+        [
+          "Batch 10",
+          "Shipped"
+        ],
+        [
+          "Batch 11",
+          "Shipped"
+        ],
+        [
+          "Batch 12",
+          "Shipped"
+        ],
+        [
+          "Batch 13",
+          "Ships Dec - Sold Out"
+        ],
+        [
+          "Batch 14",
+          "Ships Jan - Sold Out"
+        ],
+        [
+          "Batch 15",
+          "Ships Jan"
+        ]
+      ]
+    }
   },
   {
     "slug": "laptop12-diy-intel-series3",
@@ -660,23 +1448,43 @@
         "options": [
           {
             "label": "Black",
-            "price": 0
+            "price": 0,
+            "colors": [
+              "#3c3c3e",
+              "#afb5b8"
+            ]
           },
           {
             "label": "Gray",
-            "price": 0
+            "price": 0,
+            "colors": [
+              "#e8e8e8",
+              "#616266"
+            ]
           },
           {
             "label": "Lavender",
-            "price": 0
+            "price": 0,
+            "colors": [
+              "#cdc6ef",
+              "#d9e0e0"
+            ]
           },
           {
             "label": "Bubblegum",
-            "price": 0
+            "price": 0,
+            "colors": [
+              "#f0cac8",
+              "#b0f9fa"
+            ]
           },
           {
             "label": "Sage",
-            "price": 0
+            "price": 0,
+            "colors": [
+              "#a9b99e",
+              "#505f5b"
+            ]
           }
         ]
       },
@@ -685,15 +1493,29 @@
         "options": [
           {
             "label": "Core 3 304",
-            "price": 0
+            "price": 0,
+            "details": [
+              "Up to 4.3GHz, 5 cores (1P + 4 LPE)"
+            ],
+            "calendar": "Batch 7"
           },
           {
             "label": "Core 5 320",
-            "price": 260
+            "price": 260,
+            "details": [
+              "Up to 4.6GHz, 6 cores (2P + 4 LPE)",
+              "Comes with Fingerprint Reader"
+            ],
+            "calendar": "Batch 7"
           },
           {
             "label": "Core 7 350",
-            "price": 510
+            "price": 510,
+            "details": [
+              "Up to 4.8GHz, 6 cores (2P + 4 LPE)",
+              "Comes with Fingerprint Reader"
+            ],
+            "calendar": "Batch 7"
           }
         ]
       },
@@ -761,87 +1583,108 @@
         "options": [
           {
             "label": "French - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm0006-1.jpg"
           },
           {
             "label": "US English - Gray - Backlit (2nd Gen)",
-            "price": 20
+            "price": 20,
+            "preview": "/catalog/keyboards/frapcp00a1-1.jpg"
           },
           {
             "label": "US English - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm0001-1.jpg"
           },
           {
             "label": "US English - Lavender (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbn0001-1.jpg"
           },
           {
             "label": "British English - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm0002-1.jpg"
           },
           {
             "label": "International English - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm0005-1.jpg"
           },
           {
             "label": "Belgian - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm000f-1.jpg"
           },
           {
             "label": "Czech/Slovak - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm000y-1.jpg"
           },
           {
             "label": "Danish - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm000v-1.jpg"
           },
           {
             "label": "French Canadian - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm0003-1.jpg"
           },
           {
             "label": "German - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm0007-1.jpg"
           },
           {
             "label": "Hungarian - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm000m-1.jpg"
           },
           {
             "label": "Italian - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm0008-1.jpg"
           },
           {
             "label": "Korean - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm000k-1.jpg"
           },
           {
             "label": "Portuguese - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm000q-1.jpg"
           },
           {
             "label": "Slovenian - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm00ba-1.jpg"
           },
           {
             "label": "Spanish (Latin America) - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm000e-1.jpg"
           },
           {
             "label": "Spanish (Spain) - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm0004-1.jpg"
           },
           {
             "label": "Swedish/Finnish - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm000s-1.jpg"
           },
           {
             "label": "Swiss - Gray (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapce00az-1.jpg"
           },
           {
             "label": "Traditional Chinese (Cangjie & Zhuyin) - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm000t-1.jpg"
           }
         ]
       },
@@ -862,7 +1705,206 @@
           }
         ]
       }
-    ]
+    ],
+    "variants": [
+      {
+        "choices": {
+          "Color": "Black",
+          "System": "Core 3 304"
+        },
+        "amount": 619,
+        "dispatch": {
+          "batch": "Batch 7",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "Color": "Gray",
+          "System": "Core 3 304"
+        },
+        "amount": 619,
+        "dispatch": {
+          "batch": "Batch 7",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "Color": "Bubblegum",
+          "System": "Core 3 304"
+        },
+        "amount": 619,
+        "dispatch": {
+          "batch": "Batch 7",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "Color": "Lavender",
+          "System": "Core 3 304"
+        },
+        "amount": 619,
+        "dispatch": {
+          "batch": "Batch 7",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "Color": "Sage",
+          "System": "Core 3 304"
+        },
+        "amount": 619,
+        "dispatch": {
+          "batch": "Batch 7",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "Color": "Black",
+          "System": "Core 5 320"
+        },
+        "amount": 879,
+        "dispatch": {
+          "batch": "Batch 7",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "Color": "Gray",
+          "System": "Core 5 320"
+        },
+        "amount": 879,
+        "dispatch": {
+          "batch": "Batch 7",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "Color": "Bubblegum",
+          "System": "Core 5 320"
+        },
+        "amount": 879,
+        "dispatch": {
+          "batch": "Batch 7",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "Color": "Lavender",
+          "System": "Core 5 320"
+        },
+        "amount": 879,
+        "dispatch": {
+          "batch": "Batch 7",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "Color": "Sage",
+          "System": "Core 5 320"
+        },
+        "amount": 879,
+        "dispatch": {
+          "batch": "Batch 7",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "Color": "Black",
+          "System": "Core 7 350"
+        },
+        "amount": 1129,
+        "dispatch": {
+          "batch": "Batch 7",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "Color": "Gray",
+          "System": "Core 7 350"
+        },
+        "amount": 1129,
+        "dispatch": {
+          "batch": "Batch 7",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "Color": "Bubblegum",
+          "System": "Core 7 350"
+        },
+        "amount": 1129,
+        "dispatch": {
+          "batch": "Batch 7",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "Color": "Lavender",
+          "System": "Core 7 350"
+        },
+        "amount": 1129,
+        "dispatch": {
+          "batch": "Batch 7",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "Color": "Sage",
+          "System": "Core 7 350"
+        },
+        "amount": 1129,
+        "dispatch": {
+          "batch": "Batch 7",
+          "ships": "Ships Jan"
+        }
+      }
+    ],
+    "calendars": {
+      "Batch 7": [
+        [
+          "Batch 1",
+          "Shipped"
+        ],
+        [
+          "Batch 2",
+          "Shipped"
+        ],
+        [
+          "Batch 3",
+          "Shipped"
+        ],
+        [
+          "Batch 4",
+          "Shipped"
+        ],
+        [
+          "Batch 5",
+          "Ships Dec - Sold Out"
+        ],
+        [
+          "Batch 6",
+          "Ships Dec - Sold Out"
+        ],
+        [
+          "Batch 7",
+          "Ships Jan"
+        ]
+      ]
+    }
   },
   {
     "slug": "laptop12-intel-series3",
@@ -872,7 +1914,12 @@
         "options": [
           {
             "label": "Sage",
-            "price": 0
+            "price": 0,
+            "selected": true,
+            "colors": [
+              "#a9b99e",
+              "#505f5b"
+            ]
           }
         ]
       },
@@ -881,23 +1928,67 @@
         "options": [
           {
             "label": "Core 3 304 - US English",
-            "price": 0
+            "price": 0,
+            "details": [
+              "Up to 4.3GHz, 5 cores (1P + 4 LPE)",
+              "Color: Sage",
+              "8GB Memory",
+              "512GB Storage",
+              "US English Keyboard (Non-backlit)"
+            ],
+            "calendar": "Batch 7"
           },
           {
             "label": "Core 5 320 - US English",
-            "price": 340
+            "price": 340,
+            "details": [
+              "Up to 4.6GHz, 6 cores (2P + 4 LPE)",
+              "Color: Sage",
+              "16GB Memory",
+              "512GB Storage",
+              "Fingerprint Reader",
+              "US English Keyboard (Backlit with Fedora only)"
+            ],
+            "calendar": "Batch 7"
           },
           {
             "label": "Core 5 320 - German",
-            "price": 320
+            "price": 320,
+            "details": [
+              "Up to 4.6GHz, 6 cores (2P + 4 LPE)",
+              "Color: Sage",
+              "16GB Memory",
+              "512GB Storage",
+              "Fingerprint Reader",
+              "German Keyboard (Non-backlit)"
+            ],
+            "calendar": "Batch 7"
           },
           {
             "label": "Core 5 320 - British English",
-            "price": 320
+            "price": 320,
+            "details": [
+              "Up to 4.6GHz, 6 cores (2P + 4 LPE)",
+              "Color: Sage",
+              "16GB Memory",
+              "512GB Storage",
+              "Fingerprint Reader",
+              "British English Keyboard (Non-backlit)"
+            ],
+            "calendar": "Batch 7"
           },
           {
             "label": "Core 7 350 - US English",
-            "price": 680
+            "price": 680,
+            "details": [
+              "Up to 4.8GHz, 6 cores (2P + 4 LPE)",
+              "Color: Sage",
+              "32GB Memory",
+              "512GB Storage",
+              "Fingerprint Reader",
+              "US English Keyboard (Backlit with Fedora only)"
+            ],
+            "calendar": "Batch 7"
           }
         ]
       },
@@ -906,15 +1997,30 @@
         "options": [
           {
             "label": "Fedora 44 KDE Plasma",
-            "price": 0
+            "price": 0,
+            "details": [
+              "Non-Windows Keyboard layout",
+              "Backlit keyboard included with Core 5 & Core 7 (Non-backlit on Core 3)"
+            ],
+            "calendar": "Batch 7"
           },
           {
             "label": "Windows 11 Home",
-            "price": 0
+            "price": 0,
+            "details": [
+              "Windows Keyboard layout",
+              "Non-backlit keyboard"
+            ],
+            "calendar": "Batch 7"
           },
           {
             "label": "Windows 11 Pro",
-            "price": 0
+            "price": 0,
+            "details": [
+              "Windows Keyboard layout",
+              "Non-backlit keyboard"
+            ],
+            "calendar": "Batch 7"
           }
         ]
       },
@@ -931,7 +2037,161 @@
           }
         ]
       }
-    ]
+    ],
+    "variants": [
+      {
+        "choices": {
+          "Color": "Sage",
+          "System": "Core 3 304 - US English",
+          "Operating System": "Fedora 44 KDE Plasma"
+        },
+        "amount": 859,
+        "dispatch": {
+          "batch": "Batch 7",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "Color": "Sage",
+          "System": "Core 3 304 - US English",
+          "Operating System": "Windows 11 Home"
+        },
+        "amount": 969,
+        "dispatch": {
+          "batch": "Batch 7",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "Color": "Sage",
+          "System": "Core 5 320 - US English",
+          "Operating System": "Fedora 44 KDE Plasma"
+        },
+        "amount": 1199,
+        "dispatch": {
+          "batch": "Batch 7",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "Color": "Sage",
+          "System": "Core 5 320 - US English",
+          "Operating System": "Windows 11 Home"
+        },
+        "amount": 1309,
+        "dispatch": {
+          "batch": "Batch 7",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "Color": "Sage",
+          "System": "Core 5 320 - German",
+          "Operating System": "Fedora 44 KDE Plasma"
+        },
+        "amount": 1179,
+        "dispatch": {
+          "batch": "Batch 7",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "Color": "Sage",
+          "System": "Core 5 320 - British English",
+          "Operating System": "Fedora 44 KDE Plasma"
+        },
+        "amount": 1179,
+        "dispatch": {
+          "batch": "Batch 7",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "Color": "Sage",
+          "System": "Core 5 320 - German",
+          "Operating System": "Windows 11 Home"
+        },
+        "amount": 1309,
+        "dispatch": {
+          "batch": "Batch 7",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "Color": "Sage",
+          "System": "Core 5 320 - British English",
+          "Operating System": "Windows 11 Home"
+        },
+        "amount": 1309,
+        "dispatch": {
+          "batch": "Batch 7",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "Color": "Sage",
+          "System": "Core 7 350 - US English",
+          "Operating System": "Fedora 44 KDE Plasma"
+        },
+        "amount": 1539,
+        "dispatch": {
+          "batch": "Batch 7",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "Color": "Sage",
+          "System": "Core 7 350 - US English",
+          "Operating System": "Windows 11 Pro"
+        },
+        "amount": 1699,
+        "dispatch": {
+          "batch": "Batch 7",
+          "ships": "Ships Jan"
+        }
+      }
+    ],
+    "calendars": {
+      "Batch 7": [
+        [
+          "Batch 1",
+          "Shipped"
+        ],
+        [
+          "Batch 2",
+          "Shipped"
+        ],
+        [
+          "Batch 3",
+          "Shipped"
+        ],
+        [
+          "Batch 4",
+          "Shipped"
+        ],
+        [
+          "Batch 5",
+          "Ships Dec - Sold Out"
+        ],
+        [
+          "Batch 6",
+          "Ships Dec - Sold Out"
+        ],
+        [
+          "Batch 7",
+          "Ships Jan"
+        ]
+      ]
+    }
   },
   {
     "slug": "laptop12-diy-intel-13gen",
@@ -941,23 +2201,43 @@
         "options": [
           {
             "label": "Black",
-            "price": 0
+            "price": 0,
+            "colors": [
+              "#3c3c3e",
+              "#afb5b8"
+            ]
           },
           {
             "label": "Gray",
-            "price": 0
+            "price": 0,
+            "colors": [
+              "#e8e8e8",
+              "#616266"
+            ]
           },
           {
             "label": "Lavender",
-            "price": 0
+            "price": 0,
+            "colors": [
+              "#cdc6ef",
+              "#d9e0e0"
+            ]
           },
           {
             "label": "Bubblegum",
-            "price": 0
+            "price": 0,
+            "colors": [
+              "#f0cac8",
+              "#b0f9fa"
+            ]
           },
           {
             "label": "Sage",
-            "price": 0
+            "price": 0,
+            "colors": [
+              "#a9b99e",
+              "#505f5b"
+            ]
           }
         ]
       },
@@ -966,11 +2246,17 @@
         "options": [
           {
             "label": "i3-1315U",
-            "price": 0
+            "price": 0,
+            "details": [
+              "Up to 4.5GHz, 2+4 cores"
+            ]
           },
           {
             "label": "i5-1334U",
-            "price": 120
+            "price": 120,
+            "details": [
+              "Up to 4.6GHz, 2+8 cores"
+            ]
           }
         ]
       },
@@ -1038,79 +2324,98 @@
         "options": [
           {
             "label": "French - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm0006-1.jpg"
           },
           {
             "label": "International English - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm0005-1.jpg"
           },
           {
             "label": "British English - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm0002-1.jpg"
           },
           {
             "label": "US English - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm0001-1.jpg"
           },
           {
             "label": "US English - Lavender (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbn0001-1.jpg"
           },
           {
             "label": "French Canadian - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm0003-1.jpg"
           },
           {
             "label": "Spanish (Spain) - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm0004-1.jpg"
           },
           {
             "label": "Spanish (Latin America) - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm000e-1.jpg"
           },
           {
             "label": "German - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm0007-1.jpg"
           },
           {
             "label": "Italian - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm0008-1.jpg"
           },
           {
             "label": "Belgian - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm000f-1.jpg"
           },
           {
             "label": "Korean - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm000k-1.jpg"
           },
           {
             "label": "Traditional Chinese (Cangjie & Zhuyin) - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm000t-1.jpg"
           },
           {
             "label": "Swedish/Finnish - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm000s-1.jpg"
           },
           {
             "label": "Danish - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm000v-1.jpg"
           },
           {
             "label": "Hungarian - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm000m-1.jpg"
           },
           {
             "label": "Slovenian - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm00ba-1.jpg"
           },
           {
             "label": "Czech/Slovak - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm000y-1.jpg"
           },
           {
             "label": "Portuguese - Gray (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frapbm000q-1.jpg"
           }
         ]
       },
@@ -1131,6 +2436,88 @@
           }
         ]
       }
+    ],
+    "variants": [
+      {
+        "choices": {
+          "System": "i3-1315U",
+          "Color": "Black"
+        },
+        "amount": 539,
+        "discount": "5% Off"
+      },
+      {
+        "choices": {
+          "System": "i3-1315U",
+          "Color": "Lavender"
+        },
+        "amount": 539,
+        "discount": "5% Off"
+      },
+      {
+        "choices": {
+          "System": "i3-1315U",
+          "Color": "Sage"
+        },
+        "amount": 539,
+        "discount": "5% Off"
+      },
+      {
+        "choices": {
+          "System": "i3-1315U",
+          "Color": "Bubblegum"
+        },
+        "amount": 539,
+        "discount": "5% Off"
+      },
+      {
+        "choices": {
+          "System": "i5-1334U",
+          "Color": "Black"
+        },
+        "amount": 659,
+        "discount": "11% Off"
+      },
+      {
+        "choices": {
+          "System": "i3-1315U",
+          "Color": "Gray"
+        },
+        "amount": 539,
+        "discount": "5% Off"
+      },
+      {
+        "choices": {
+          "System": "i5-1334U",
+          "Color": "Lavender"
+        },
+        "amount": 659,
+        "discount": "11% Off"
+      },
+      {
+        "choices": {
+          "System": "i5-1334U",
+          "Color": "Sage"
+        },
+        "amount": 659,
+        "discount": "11% Off"
+      },
+      {
+        "choices": {
+          "System": "i5-1334U",
+          "Color": "Bubblegum"
+        },
+        "amount": 659,
+        "discount": "11% Off"
+      },
+      {
+        "choices": {
+          "System": "i5-1334U",
+          "Color": "Gray"
+        },
+        "amount": 659,
+        "discount": "11% Off"
+      }
     ]
   },
   {
@@ -1141,7 +2528,12 @@
         "options": [
           {
             "label": "Black",
-            "price": 0
+            "price": 0,
+            "selected": true,
+            "colors": [
+              "#3c3c3e",
+              "#afb5b8"
+            ]
           }
         ]
       },
@@ -1150,11 +2542,27 @@
         "options": [
           {
             "label": "Base",
-            "price": 0
+            "price": 0,
+            "details": [
+              "i3-1315U (Up to 4.5GHz, 2+4 cores)",
+              "Color: Black",
+              "8GB Memory",
+              "512GB Storage",
+              "Windows 11 Home",
+              "2-year limited warranty"
+            ]
           },
           {
             "label": "Performance",
-            "price": 230
+            "price": 230,
+            "details": [
+              "i5-1334U (Up to 4.6GHz, 2+8 cores)",
+              "Color: Black",
+              "16GB Memory",
+              "512GB Storage",
+              "Windows 11 Home",
+              "2-year limited warranty"
+            ]
           }
         ]
       },
@@ -1184,6 +2592,66 @@
           }
         ]
       }
+    ],
+    "variants": [
+      {
+        "choices": {
+          "System": "Base",
+          "Color": "Black",
+          "Keyboard": "International English - Windows - Gray (1st Gen)"
+        },
+        "amount": 729,
+        "soldOut": true,
+        "discount": "9% Off"
+      },
+      {
+        "choices": {
+          "System": "Performance",
+          "Color": "Black",
+          "Keyboard": "International English - Windows - Gray (1st Gen)"
+        },
+        "amount": 959,
+        "soldOut": true,
+        "discount": "7% Off"
+      },
+      {
+        "choices": {
+          "System": "Base",
+          "Color": "Black",
+          "Keyboard": "German - Windows - Gray (1st Gen)"
+        },
+        "amount": 729,
+        "soldOut": true,
+        "discount": "9% Off"
+      },
+      {
+        "choices": {
+          "System": "Performance",
+          "Color": "Black",
+          "Keyboard": "German - Windows - Gray (1st Gen)"
+        },
+        "amount": 959,
+        "soldOut": true,
+        "discount": "7% Off"
+      },
+      {
+        "choices": {
+          "System": "Base",
+          "Color": "Black"
+        },
+        "amount": 729,
+        "soldOut": true,
+        "discount": "9% Off"
+      },
+      {
+        "choices": {
+          "System": "Performance",
+          "Color": "Black"
+        },
+        "amount": 959,
+        "soldOut": true,
+        "discount": "7% Off"
+      }
     ]
   },
   {
@@ -1194,15 +2662,24 @@
         "options": [
           {
             "label": "Ryzen™ AI 5 340",
-            "price": 0
+            "price": 0,
+            "details": [
+              "6-core/12-thread, up to 4.8GHz"
+            ]
           },
           {
             "label": "Ryzen™ AI 7 350",
-            "price": 310
+            "price": 310,
+            "details": [
+              "8-core/16-thread, up to 5.0GHz"
+            ]
           },
           {
             "label": "Ryzen™ AI 9 HX 370",
-            "price": 720
+            "price": 720,
+            "details": [
+              "12-core/24-thread, up to 5.1GHz"
+            ]
           }
         ]
       },
@@ -1211,11 +2688,18 @@
         "options": [
           {
             "label": "2.2K Display",
-            "price": 0
+            "price": 0,
+            "details": [
+              "13.5\" 2256 x 1504 60Hz 2.2K matte display"
+            ]
           },
           {
             "label": "2.8K Display",
-            "price": 0
+            "price": 0,
+            "details": [
+              "13.5\" 2880x1920 120Hz matte display",
+              "Note: display has rounded active area"
+            ]
           }
         ]
       },
@@ -1323,43 +2807,83 @@
         "options": [
           {
             "label": "Black",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/parts/francb0011-1.png",
+            "colors": [
+              "#000000"
+            ]
           },
           {
             "label": "Red",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/parts/francbcp07-1.png",
+            "colors": [
+              "#C8102E"
+            ]
           },
           {
             "label": "Translucent",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/parts/francb0014-1.jpg",
+            "colors": [
+              "#ffffff"
+            ]
           },
           {
             "label": "Orange",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/parts/francb0013-1.png",
+            "colors": [
+              "#f77245"
+            ]
           },
           {
             "label": "Lavender",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/parts/francbcp06-1.png",
+            "colors": [
+              "#CCBFD9"
+            ]
           },
           {
             "label": "Gray",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/parts/francb0012-1.png",
+            "colors": [
+              "#EDEDED"
+            ]
           },
           {
             "label": "Translucent Purple",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/parts/francb0009-1.jpg",
+            "colors": [
+              "#CCBFD9"
+            ]
           },
           {
             "label": "Translucent Orange",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/parts/francb000c-1.jpg",
+            "colors": [
+              "#f77245"
+            ]
           },
           {
             "label": "Translucent Green",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/parts/francb000d-1.jpg",
+            "colors": [
+              "#34855B"
+            ]
           },
           {
             "label": "Translucent Black",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/parts/francb000a-1.jpg",
+            "colors": [
+              "#000000"
+            ]
           }
         ]
       },
@@ -1368,83 +2892,115 @@
         "options": [
           {
             "label": "French (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/franhv0006-1.jpg"
           },
           {
             "label": "US English (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/franhv0001-1.jpg"
           },
           {
             "label": "International English (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/franhv0005-1.jpg"
+          },
+          {
+            "label": "Blank ANSI (2nd Gen)",
+            "price": 11,
+            "soldOut": true,
+            "preview": "/catalog/keyboards/franhv000a-1.png"
           },
           {
             "label": "Blank ISO (2nd Gen)",
-            "price": 11
+            "price": 11,
+            "preview": "/catalog/keyboards/franhv000b-1.png"
           },
           {
             "label": "Clear ANSI (2nd Gen)",
-            "price": 11
+            "price": 11,
+            "preview": "/catalog/keyboards/franhv000c-1.png"
           },
           {
             "label": "Clear ISO (2nd Gen)",
-            "price": 11
+            "price": 11,
+            "preview": "/catalog/keyboards/franhv000d-1.png"
           },
           {
             "label": "British English (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/franhv0002-1.jpg"
           },
           {
             "label": "Belgian (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/franhv000f-1.jpg"
           },
           {
             "label": "Czech/Slovak (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/franhv000y-1.jpg"
           },
           {
             "label": "Danish (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/franhv000v-1.jpg"
           },
           {
             "label": "French Canadian (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/franhv0003-1.jpg"
           },
           {
             "label": "German (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/franhv0007-1.jpg"
           },
           {
             "label": "Hungarian (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/franhv000m-1.jpg"
           },
           {
             "label": "Italian (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/franhv0008-1.jpg"
           },
           {
             "label": "Korean (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/franhv000k-1.jpg"
           },
           {
             "label": "Portuguese (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/franhv000q-1.jpg"
           },
           {
             "label": "Slovenian/Croatian (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/franhv00ba-1.jpg"
           },
           {
             "label": "Spanish (Latin American) (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/franhv000e-1.jpg"
           },
           {
             "label": "Spanish (Spain) (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/franhv0004-1.jpg"
           },
           {
             "label": "Swedish/Finnish (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/franhv000s-1.jpg"
+          },
+          {
+            "label": "Traditional Chinese (2nd Gen)",
+            "price": 0,
+            "soldOut": true,
+            "preview": "/catalog/keyboards/franhv000t-1.jpg"
           }
         ]
       },
@@ -1461,6 +3017,50 @@
           }
         ]
       }
+    ],
+    "variants": [
+      {
+        "choices": {
+          "Display": "2.8K Display",
+          "System": "Ryzen™ AI 9 HX 370"
+        },
+        "amount": 1679,
+        "discount": "13% Off"
+      },
+      {
+        "choices": {
+          "Display": "2.2K Display",
+          "System": "Ryzen™ AI 7 350"
+        },
+        "amount": 1269,
+        "discount": "13% Off"
+      },
+      {
+        "choices": {
+          "Display": "2.8K Display",
+          "System": "Ryzen™ AI 5 340"
+        },
+        "amount": 1089,
+        "soldOut": true,
+        "discount": "9% Off"
+      },
+      {
+        "choices": {
+          "Display": "2.8K Display",
+          "System": "Ryzen™ AI 7 350"
+        },
+        "amount": 1399,
+        "soldOut": true,
+        "discount": "13% Off"
+      },
+      {
+        "choices": {
+          "Display": "2.2K Display",
+          "System": "Ryzen™ AI 5 340"
+        },
+        "amount": 959,
+        "discount": "9% Off"
+      }
     ]
   },
   {
@@ -1471,7 +3071,17 @@
         "options": [
           {
             "label": "Extended Pro - DE",
-            "price": 0
+            "price": 0,
+            "listed": 2189,
+            "details": [
+              "Ryzen™ AI 9 HX 370 (12-core/24-thread, up to 5.1GHz)",
+              "13.5\" 2256x1504 60Hz 2.2K matte display",
+              "32GB Memory",
+              "1TB Storage",
+              "Windows 11 Pro",
+              "3-year extended limited warranty"
+            ],
+            "selected": true
           }
         ]
       },
@@ -1488,6 +3098,34 @@
           }
         ]
       }
+    ],
+    "variants": [
+      {
+        "choices": {
+          "System": "Extended Pro - DE",
+          "Keyboard": "German - Windows (2nd Gen)"
+        },
+        "amount": 2149,
+        "soldOut": true,
+        "discount": "10% Off"
+      },
+      {
+        "choices": {
+          "System": "Extended Pro - DE"
+        },
+        "amount": 2149,
+        "soldOut": true,
+        "discount": "10% Off"
+      },
+      {
+        "choices": {
+          "System": "Extended Pro - DE",
+          "Keyboard": "International English - Windows (2nd Gen)"
+        },
+        "amount": 2149,
+        "soldOut": true,
+        "discount": "10% Off"
+      }
     ]
   },
   {
@@ -1498,15 +3136,24 @@
         "options": [
           {
             "label": "Ultra 5 125H",
-            "price": 0
+            "price": 0,
+            "details": [
+              "Up to 4.5GHz, 4+8 cores"
+            ]
           },
           {
             "label": "Ultra 7 155H",
-            "price": 260
+            "price": 260,
+            "details": [
+              "Up to 4.8GHz, 6+8 cores"
+            ]
           },
           {
             "label": "Ultra 7 165H",
-            "price": 630
+            "price": 630,
+            "details": [
+              "Up to 5.0GHz, 6+8 cores"
+            ]
           }
         ]
       },
@@ -1515,11 +3162,18 @@
         "options": [
           {
             "label": "2.2K Display",
-            "price": 0
+            "price": 0,
+            "details": [
+              "13.5\" 2256 x 1504 60Hz 2.2K matte display"
+            ]
           },
           {
             "label": "2.8K Display",
-            "price": 0
+            "price": 0,
+            "details": [
+              "13.5\" 2880x1920 120Hz matte display",
+              "Note: display has rounded active area"
+            ]
           }
         ]
       },
@@ -1627,43 +3281,83 @@
         "options": [
           {
             "label": "Black",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/parts/francb0011-1.png",
+            "colors": [
+              "#000000"
+            ]
           },
           {
             "label": "Red",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/parts/francbcp07-1.png",
+            "colors": [
+              "#C8102E"
+            ]
           },
           {
             "label": "Translucent",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/parts/francb0014-1.jpg",
+            "colors": [
+              "#ffffff"
+            ]
           },
           {
             "label": "Gray",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/parts/francb0012-1.png",
+            "colors": [
+              "#EDEDED"
+            ]
           },
           {
             "label": "Orange",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/parts/francb0013-1.png",
+            "colors": [
+              "#f77245"
+            ]
           },
           {
             "label": "Lavender",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/parts/francbcp06-1.png",
+            "colors": [
+              "#CCBFD9"
+            ]
           },
           {
             "label": "Translucent Purple",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/parts/francb0009-1.jpg",
+            "colors": [
+              "#CCBFD9"
+            ]
           },
           {
             "label": "Translucent Orange",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/parts/francb000c-1.jpg",
+            "colors": [
+              "#f77245"
+            ]
           },
           {
             "label": "Translucent Green",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/parts/francb000d-1.jpg",
+            "colors": [
+              "#34855B"
+            ]
           },
           {
             "label": "Translucent Black",
-            "price": 10
+            "price": 10,
+            "preview": "/catalog/parts/francb000a-1.jpg",
+            "colors": [
+              "#000000"
+            ]
           }
         ]
       },
@@ -1672,15 +3366,23 @@
         "options": [
           {
             "label": "French (2nd Gen)",
-            "price": 20
+            "price": 20,
+            "preview": "/catalog/keyboards/franhv0006-1.jpg"
           },
           {
             "label": "US English (2nd Gen)",
-            "price": 20
+            "price": 20,
+            "preview": "/catalog/keyboards/franhv0001-1.jpg"
+          },
+          {
+            "label": "International English - Linux (1st Gen)",
+            "price": 0,
+            "soldOut": true
           },
           {
             "label": "International English (2nd Gen)",
-            "price": 20
+            "price": 20,
+            "preview": "/catalog/keyboards/franhv0005-1.jpg"
           },
           {
             "label": "Blank ANSI (1st Gen)",
@@ -1695,12 +3397,28 @@
             "price": 10
           },
           {
+            "label": "Clear ISO (1st Gen)",
+            "price": 10,
+            "soldOut": true
+          },
+          {
             "label": "British English (2nd Gen)",
-            "price": 20
+            "price": 20,
+            "preview": "/catalog/keyboards/franhv0002-1.jpg"
           },
           {
             "label": "Belgian (1st Gen)",
             "price": 0
+          },
+          {
+            "label": "Czech/Slovak (1st Gen)",
+            "price": 0,
+            "soldOut": true
+          },
+          {
+            "label": "Danish (1st Gen)",
+            "price": 0,
+            "soldOut": true
           },
           {
             "label": "French Canadian (1st Gen)",
@@ -1708,7 +3426,8 @@
           },
           {
             "label": "German (2nd Gen)",
-            "price": 20
+            "price": 20,
+            "preview": "/catalog/keyboards/franhv0007-1.jpg"
           },
           {
             "label": "Hungarian (1st Gen)",
@@ -1721,6 +3440,16 @@
           {
             "label": "Japanese (1st Gen)",
             "price": 0
+          },
+          {
+            "label": "Korean (1st Gen)",
+            "price": 0,
+            "soldOut": true
+          },
+          {
+            "label": "Norwegian (1st Gen)",
+            "price": 0,
+            "soldOut": true
           },
           {
             "label": "Portuguese (1st Gen)",
@@ -1741,6 +3470,11 @@
           {
             "label": "Swedish/Finnish (1st Gen)",
             "price": 0
+          },
+          {
+            "label": "Swiss (1st Gen)",
+            "price": 0,
+            "soldOut": true
           },
           {
             "label": "Traditional Chinese (Cangjie & Zhuyin) (1st Gen)",
@@ -1764,6 +3498,53 @@
             "price": 0
           }
         ]
+      }
+    ],
+    "variants": [
+      {
+        "choices": {
+          "Display": "2.2K Display",
+          "System": "Ultra 5 125H"
+        },
+        "amount": 899,
+        "soldOut": true,
+        "discount": "13% Off"
+      },
+      {
+        "choices": {
+          "System": "Ultra 5 125H",
+          "Display": "2.8K Display"
+        },
+        "amount": 999,
+        "soldOut": true,
+        "discount": "15% Off"
+      },
+      {
+        "choices": {
+          "Display": "2.2K Display",
+          "System": "Ultra 7 155H"
+        },
+        "amount": 1159,
+        "soldOut": true,
+        "discount": "19% Off"
+      },
+      {
+        "choices": {
+          "System": "Ultra 7 155H",
+          "Display": "2.8K Display"
+        },
+        "amount": 1289,
+        "soldOut": true,
+        "discount": "18% Off"
+      },
+      {
+        "choices": {
+          "System": "Ultra 7 165H",
+          "Display": "2.8K Display"
+        },
+        "amount": 1529,
+        "soldOut": true,
+        "discount": "20% Off"
       }
     ]
   },
@@ -1789,15 +3570,30 @@
         "options": [
           {
             "label": "Ryzen™ AI 5 340",
-            "price": 0
+            "price": 0,
+            "details": [
+              "6-core/12-thread",
+              "Up to 4.8GHz"
+            ],
+            "calendar": "Batch 10"
           },
           {
             "label": "Ryzen™ AI 7 350",
-            "price": 345
+            "price": 345,
+            "details": [
+              "8-core/16-thread",
+              "Up to 5.0GHz"
+            ],
+            "calendar": "Batch 10"
           },
           {
             "label": "Ryzen™ AI 9 HX 370",
-            "price": 685
+            "price": 685,
+            "details": [
+              "12-core/24-thread",
+              "Up to 5.1GHz"
+            ],
+            "calendar": "Batch 10"
           }
         ]
       },
@@ -1806,19 +3602,42 @@
         "options": [
           {
             "label": "Expansion Bay Shell",
-            "price": 0
+            "price": 0,
+            "details": [
+              "The default thin and light end cap for the Expansion Bay interface that includes system cooling. An ideal choice if you prioritize portability."
+            ],
+            "image": "/configure/preview-48c5627c0c17.png",
+            "calendar": "Batch 10"
           },
           {
             "label": "Graphics Module (NVIDIA® GeForce RTX™ 5070) - 8GB",
-            "price": 699
+            "price": 0,
+            "details": [
+              "Slide the Graphics Module in for a massive boost in gaming, creation, and simulation performance. Configured with 8GB of GDDR7",
+              "Increases the thickness of the rear section to 21.95mm"
+            ],
+            "image": "/configure/preview-6baff0395f1f.png",
+            "calendar": "Batch 10"
           },
           {
             "label": "Graphics Module (Nvidia GeForce RTX 5070) - 12GB",
-            "price": 699
+            "price": 0,
+            "details": [
+              "Slide the Graphics Module in for a massive boost in gaming, creation, and simulation performance. Configured with 12GB of GDDR7",
+              "Increases the thickness of the rear section to 21.95mm"
+            ],
+            "image": "/configure/preview-6baff0395f1f.png",
+            "calendar": "Batch 10"
           },
           {
             "label": "Graphics Module (AMD Radeon™ RX 7700S) (2nd Gen)",
-            "price": 449
+            "price": 0,
+            "details": [
+              "Slide the Graphics Module in for a massive boost in gaming, creation, and simulation performance. Configured with 8GB of GDDR6",
+              "Increases the thickness of the rear section to 21.95mm"
+            ],
+            "image": "/configure/preview-6baff0395f1f.png",
+            "calendar": "Batch 10"
           }
         ]
       },
@@ -1942,16 +3761,19 @@
         "name": "Power Adapter",
         "options": [
           {
+            "label": "Power Adapter - 100W - EU/KR",
+            "price": 65,
+            "preorder": true,
+            "preview": "/catalog/parts/frankdch0f-1.jpg"
+          },
+          {
             "label": "Power Adapter - 240W - EU/KR",
-            "price": 120
+            "price": 120,
+            "preview": "/configure/preview-11e391017872.jpg"
           },
           {
             "label": "None (bring your own)",
             "price": 0
-          },
-          {
-            "label": "Power Adapter - 100W - EU/KR",
-            "price": 65
           }
         ]
       },
@@ -1960,15 +3782,27 @@
         "options": [
           {
             "label": "Black",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/parts/fragcb0001-2.jpg",
+            "colors": [
+              "#000000"
+            ]
           },
           {
             "label": "Orange",
-            "price": 24
+            "price": 24,
+            "preview": "/catalog/parts/fragcb0003-2.jpg",
+            "colors": [
+              "#f77245"
+            ]
           },
           {
             "label": "Lavender",
-            "price": 24
+            "price": 24,
+            "preview": "/catalog/parts/fragcb0006-2.jpg",
+            "colors": [
+              "#CCBFD9"
+            ]
           }
         ]
       },
@@ -1990,91 +3824,119 @@
         "options": [
           {
             "label": "One Piece Keyboard Module - US English",
-            "price": 24
+            "price": 24,
+            "preorder": true
           },
           {
             "label": "French (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00a6-1.jpg"
           },
           {
             "label": "US English (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00a1-1.jpg"
+          },
+          {
+            "label": "RGB US English (2nd Gen)",
+            "price": 55,
+            "soldOut": true,
+            "preview": "/catalog/keyboards/frakeb00a1-1.jpg"
           },
           {
             "label": "RGB Clear ANSI (2nd Gen)",
-            "price": 55
+            "price": 55,
+            "preview": "/catalog/keyboards/frakeb00ac-1.jpg"
           },
           {
             "label": "Blank ISO (2nd Gen)",
-            "price": 14
+            "price": 14,
+            "preview": "/catalog/keyboards/frakea00ab-1.jpg"
           },
           {
             "label": "Blank ANSI (2nd Gen)",
-            "price": 14
+            "price": 14,
+            "preview": "/catalog/keyboards/frakea00aa-1.jpg"
           },
           {
             "label": "British English (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00a2-1.jpg"
           },
           {
             "label": "International English (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00a5-1.jpg"
           },
           {
             "label": "Belgian (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00af-1.jpg"
           },
           {
             "label": "Czech/Slovak (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00ay-1.jpg"
           },
           {
             "label": "Danish (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00av-1.jpg"
           },
           {
             "label": "French Canadian (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00a3-1.jpg"
           },
           {
             "label": "German (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00a7-1.jpg"
           },
           {
             "label": "Hungarian (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00am-1.jpg"
           },
           {
             "label": "Italian (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00a8-1.jpg"
           },
           {
             "label": "Korean (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00ak-1.jpg"
           },
           {
             "label": "Portuguese (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00aq-1.jpg"
           },
           {
             "label": "Slovenian/Croatian (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00ba-1.jpg"
           },
           {
             "label": "Spanish (Latin American) (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00ae-1.jpg"
           },
           {
             "label": "Spanish (Spain) (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00a4-1.jpg"
           },
           {
             "label": "Swedish/Finnish (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00as-1.jpg"
           },
           {
             "label": "Traditional Chinese (Cangjie & Zhuyin) (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00at-1.jpg"
           }
         ]
       },
@@ -2111,7 +3973,152 @@
           }
         ]
       }
-    ]
+    ],
+    "variants": [
+      {
+        "choices": {
+          "System": "Ryzen™ AI 9 HX 370",
+          "Expansion Bay Module": "Graphics Module (NVIDIA® GeForce RTX™ 5070) - 8GB"
+        },
+        "amount": 2745,
+        "hapticDispatch": {
+          "batch": "Batch 10",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "System": "Ryzen™ AI 7 350",
+          "Expansion Bay Module": "Graphics Module (AMD Radeon™ RX 7700S) (2nd Gen)"
+        },
+        "amount": 2065,
+        "dispatch": {
+          "batch": "Batch 10",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "System": "Ryzen™ AI 7 350",
+          "Expansion Bay Module": "Graphics Module (NVIDIA® GeForce RTX™ 5070) - 8GB"
+        },
+        "amount": 2405,
+        "dispatch": {
+          "batch": "Batch 10",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "Expansion Bay Module": "Expansion Bay Shell",
+          "System": "Ryzen™ AI 5 340"
+        },
+        "amount": 1385,
+        "dispatch": {
+          "batch": "Batch 10",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "Expansion Bay Module": "Expansion Bay Shell",
+          "System": "Ryzen™ AI 7 350"
+        },
+        "amount": 1665,
+        "dispatch": {
+          "batch": "Batch 10",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "Expansion Bay Module": "Graphics Module (AMD Radeon™ RX 7700S) (2nd Gen)",
+          "System": "Ryzen™ AI 5 340"
+        },
+        "amount": 1785,
+        "dispatch": {
+          "batch": "Batch 10",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "System": "Ryzen™ AI 9 HX 370",
+          "Expansion Bay Module": "Graphics Module (AMD Radeon™ RX 7700S) (2nd Gen)"
+        },
+        "amount": 2405,
+        "dispatch": {
+          "batch": "Batch 10",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "Expansion Bay Module": "Expansion Bay Shell",
+          "System": "Ryzen™ AI 9 HX 370"
+        },
+        "amount": 2005,
+        "dispatch": {
+          "batch": "Batch 10",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "System": "Ryzen™ AI 9 HX 370",
+          "Expansion Bay Module": "Graphics Module (Nvidia GeForce RTX 5070) - 12GB"
+        },
+        "amount": 3295,
+        "dispatch": {
+          "batch": "Batch 10",
+          "ships": "Ships Jan"
+        }
+      }
+    ],
+    "calendars": {
+      "Batch 10": [
+        [
+          "Batch 1",
+          "Shipped"
+        ],
+        [
+          "Batch 2",
+          "Shipped"
+        ],
+        [
+          "Batch 3",
+          "Shipped"
+        ],
+        [
+          "Batch 4",
+          "Shipped"
+        ],
+        [
+          "Batch 5",
+          "Shipped"
+        ],
+        [
+          "Batch 6",
+          "Shipped"
+        ],
+        [
+          "Batch 7",
+          "Shipped"
+        ],
+        [
+          "Batch 8",
+          "Shipped"
+        ],
+        [
+          "Batch 9",
+          "Ships Dec - Sold Out"
+        ],
+        [
+          "Batch 10",
+          "Ships Jan"
+        ]
+      ]
+    }
   },
   {
     "slug": "laptop16-amd-ai300",
@@ -2121,19 +4128,46 @@
         "options": [
           {
             "label": "Base",
-            "price": 0
+            "price": 0,
+            "details": [
+              "AMD Ryzen™ AI 5 340",
+              "16GB (2x8GB) Memory",
+              "512GB Storage",
+              "Windows 11 Pro"
+            ],
+            "calendar": "Batch 10"
           },
           {
             "label": "Performance",
-            "price": 25
+            "price": 25,
+            "details": [
+              "AMD Ryzen™ AI 7 350",
+              "16GB (2x8GB) Memory",
+              "512GB Storage",
+              "Windows 11 Home"
+            ]
           },
           {
             "label": "Performance Pro",
-            "price": 245
+            "price": 245,
+            "details": [
+              "AMD Ryzen™ AI 7 350",
+              "32GB (2x16GB) Memory",
+              "1TB Storage",
+              "Windows 11 Pro"
+            ],
+            "calendar": "Batch 10"
           },
           {
             "label": "Overkill",
-            "price": 1485
+            "price": 1485,
+            "details": [
+              "AMD Ryzen™ AI 9 HX 370",
+              "64GB (2x32GB) Memory",
+              "2TB Storage",
+              "Windows 11 Pro"
+            ],
+            "calendar": "Batch 10"
           }
         ]
       },
@@ -2142,15 +4176,31 @@
         "options": [
           {
             "label": "Expansion Bay Shell",
-            "price": 0
+            "price": 0,
+            "details": [
+              "The default thin and light end cap for the Expansion Bay interface that includes system cooling. An ideal choice if you prioritize portability."
+            ],
+            "calendar": "Batch 10"
           },
           {
             "label": "Graphics Module (NVIDIA® GeForce RTX™ 5070) - 8GB",
-            "price": 699
+            "price": 0,
+            "details": [
+              "Slide the Graphics Module in for a massive boost in gaming, creation, and simulation performance. Configured with 8GB of GDDR7",
+              "Increases the thickness of the rear section to 21.95mm"
+            ],
+            "image": "/configure/preview-6baff0395f1f.png",
+            "calendar": "Batch 10"
           },
           {
             "label": "Graphics Module (Nvidia GeForce RTX 5070) - 12GB",
-            "price": 699
+            "price": 0,
+            "details": [
+              "Slide the Graphics Module in for a massive boost in gaming, creation, and simulation performance. Configured with 12GB of GDDR7",
+              "Increases the thickness of the rear section to 21.95mm"
+            ],
+            "image": "/configure/preview-6baff0395f1f.png",
+            "calendar": "Batch 10"
           }
         ]
       },
@@ -2159,7 +4209,8 @@
         "options": [
           {
             "label": "EU / KR",
-            "price": 0
+            "price": 0,
+            "selected": true
           }
         ]
       },
@@ -2167,11 +4218,11 @@
         "name": "Touchpad",
         "options": [
           {
-            "label": "Three Piece Touchpad",
-            "price": 0
+            "label": "One Piece Haptic Touchpad",
+            "price": 80
           },
           {
-            "label": "One Piece Haptic Touchpad",
+            "label": "Three Piece Touchpad",
             "price": 0
           }
         ]
@@ -2181,95 +4232,124 @@
         "options": [
           {
             "label": "One Piece Keyboard Module - US English",
-            "price": 24
+            "price": 24,
+            "preorder": true
           },
           {
             "label": "French (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00a6-1.jpg"
           },
           {
             "label": "US English (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00a1-1.jpg"
           },
           {
             "label": "US English - Copilot (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakdy00bg-1.jpg"
+          },
+          {
+            "label": "RGB US English (2nd Gen)",
+            "price": 55,
+            "soldOut": true,
+            "preview": "/catalog/keyboards/frakeb00a1-1.jpg"
           },
           {
             "label": "RGB Clear ANSI (2nd Gen)",
-            "price": 55
+            "price": 55,
+            "preview": "/catalog/keyboards/frakeb00ac-1.jpg"
           },
           {
             "label": "Blank ISO (2nd Gen)",
-            "price": 14
+            "price": 14,
+            "preview": "/catalog/keyboards/frakea00ab-1.jpg"
           },
           {
             "label": "Blank ANSI (2nd Gen)",
-            "price": 14
+            "price": 14,
+            "preview": "/catalog/keyboards/frakea00aa-1.jpg"
           },
           {
             "label": "British English (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00a2-1.jpg"
           },
           {
             "label": "International English (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00a5-1.jpg"
           },
           {
             "label": "Belgian (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00af-1.jpg"
           },
           {
             "label": "Czech/Slovak (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00ay-1.jpg"
           },
           {
             "label": "Danish (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00av-1.jpg"
           },
           {
             "label": "French Canadian (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00a3-1.jpg"
           },
           {
             "label": "German (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00a7-1.jpg"
           },
           {
             "label": "Hungarian (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00am-1.jpg"
           },
           {
             "label": "Italian (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00a8-1.jpg"
           },
           {
             "label": "Korean (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00ak-1.jpg"
           },
           {
             "label": "Portuguese (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00aq-1.jpg"
           },
           {
             "label": "Slovenian/Croatian (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00ba-1.jpg"
           },
           {
             "label": "Spanish (Latin American) (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00ae-1.jpg"
           },
           {
             "label": "Spanish (Spain) (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00a4-1.jpg"
           },
           {
             "label": "Swedish/Finnish (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00as-1.jpg"
           },
           {
             "label": "Traditional Chinese (Cangjie & Zhuyin) (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00at-1.jpg"
           }
         ]
       },
@@ -2306,7 +4386,129 @@
           }
         ]
       }
-    ]
+    ],
+    "variants": [
+      {
+        "choices": {
+          "Expansion Bay Module": "Graphics Module (NVIDIA® GeForce RTX™ 5070) - 8GB",
+          "System": "Overkill"
+        },
+        "amount": 4145,
+        "hapticDispatch": {
+          "batch": "Batch 10",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "Expansion Bay Module": "Expansion Bay Shell",
+          "System": "Base"
+        },
+        "amount": 1985,
+        "dispatch": {
+          "batch": "Batch 10",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "Expansion Bay Module": "Graphics Module (NVIDIA® GeForce RTX™ 5070) - 8GB",
+          "System": "Performance Pro"
+        },
+        "amount": 2905,
+        "dispatch": {
+          "batch": "Batch 10",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "System": "Overkill",
+          "Expansion Bay Module": "Graphics Module (Nvidia GeForce RTX 5070) - 12GB"
+        },
+        "amount": 4695,
+        "dispatch": {
+          "batch": "Batch 10",
+          "ships": "Ships Jan"
+        }
+      },
+      {
+        "choices": {
+          "Expansion Bay Module": "Expansion Bay Shell",
+          "System": "Performance"
+        },
+        "amount": 2010,
+        "soldOut": true
+      },
+      {
+        "choices": {
+          "Expansion Bay Module": "Expansion Bay Shell",
+          "System": "Performance Pro"
+        },
+        "amount": 2230,
+        "soldOut": true
+      },
+      {
+        "choices": {
+          "Expansion Bay Module": "Expansion Bay Shell",
+          "System": "Overkill"
+        },
+        "amount": 3470,
+        "soldOut": true
+      },
+      {
+        "choices": {
+          "Expansion Bay Module": "Graphics Module (NVIDIA® GeForce RTX™ 5070) - 8GB",
+          "System": "Performance"
+        },
+        "amount": 2730,
+        "soldOut": true
+      }
+    ],
+    "calendars": {
+      "Batch 10": [
+        [
+          "Batch 1",
+          "Shipped"
+        ],
+        [
+          "Batch 2",
+          "Shipped"
+        ],
+        [
+          "Batch 3",
+          "Shipped"
+        ],
+        [
+          "Batch 4",
+          "Shipped"
+        ],
+        [
+          "Batch 5",
+          "Shipped"
+        ],
+        [
+          "Batch 6",
+          "Shipped"
+        ],
+        [
+          "Batch 7",
+          "Shipped"
+        ],
+        [
+          "Batch 8",
+          "Shipped"
+        ],
+        [
+          "Batch 9",
+          "Ships Dec - Sold Out"
+        ],
+        [
+          "Batch 10",
+          "Ships Jan"
+        ]
+      ]
+    }
   },
   {
     "slug": "laptop16-diy-amd-7040",
@@ -2316,11 +4518,25 @@
         "options": [
           {
             "label": "Ryzen™ 7 7840HS",
-            "price": 0
+            "price": 0,
+            "details": [
+              "Ryzen™ 7 7840HS",
+              "Up to 5.1GHz",
+              "8-core/16-thread",
+              "24MB Cache",
+              "Webcam Module (1st Gen)"
+            ]
           },
           {
             "label": "Ryzen™ 9 7940HS",
-            "price": 230
+            "price": 230,
+            "details": [
+              "Ryzen™ 9 7940HS",
+              "Up to 5.2GHz",
+              "8-core/16-thread",
+              "24MB Cache",
+              "Webcam Module (1st Gen)"
+            ]
           }
         ]
       },
@@ -2445,11 +4661,21 @@
         "options": [
           {
             "label": "Expansion Bay Shell",
-            "price": 0
+            "price": 0,
+            "details": [
+              "The default thin and light end cap for the Expansion Bay interface that includes system cooling. An ideal choice if you prioritize portability."
+            ],
+            "image": "/configure/preview-48c5627c0c17.png"
           },
           {
             "label": "Graphics Module (AMD Radeon™ RX 7700S) (1st Gen)",
-            "price": 449
+            "price": 0,
+            "details": [
+              "Upgradeable graphics in a notebook are finally here. Slide the Graphics Module in for a massive boost in gaming, creation, and simulation performance. Configured with 8GB of GDDR6",
+              "Increases the thickness of the rear section to 21.95mm",
+              "Optional extra module:"
+            ],
+            "image": "/configure/preview-8766219072f0.png"
           }
         ]
       },
@@ -2458,99 +4684,135 @@
         "options": [
           {
             "label": "French (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakdw00a6-1.png"
+          },
+          {
+            "label": "US English (1st Gen)",
+            "price": 0,
+            "soldOut": true,
+            "preview": "/catalog/keyboards/frakdw00a1-1.jpg"
           },
           {
             "label": "US English (2nd Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00a1-1.jpg"
           },
           {
             "label": "International English - Linux (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakdw00bc-1.png"
           },
           {
             "label": "RGB US English (1st Gen)",
-            "price": 55
+            "price": 55,
+            "preview": "/catalog/keyboards/frakdk00a1-1.png"
           },
           {
             "label": "RGB Clear ANSI (1st Gen)",
-            "price": 55
+            "price": 55,
+            "preview": "/catalog/keyboards/frakdk00ac-1.png"
           },
           {
             "label": "Blank ANSI (1st Gen)",
-            "price": 14
+            "price": 14,
+            "preview": "/catalog/keyboards/frakdw00aa-1.png"
           },
           {
             "label": "Blank ISO (1st Gen)",
-            "price": 14
+            "price": 14,
+            "preview": "/catalog/keyboards/frakdw00ab-1.png"
           },
           {
             "label": "British English (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakdw00a2-1.png"
           },
           {
             "label": "International English (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakdw00a5-1.png"
           },
           {
             "label": "Belgian (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakdw00af-1.png"
           },
           {
             "label": "Czech/Slovak (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakdw00ay-1.jpg"
           },
           {
             "label": "Danish (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakdw00av-1.jpg"
           },
           {
             "label": "French Canadian (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakdw00a3-1.png"
           },
           {
             "label": "German (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakdw00a7-1.png"
           },
           {
             "label": "Hungarian (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakdw00am-1.jpg"
           },
           {
             "label": "Italian (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakdw00a8-1.png"
           },
           {
             "label": "Korean (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakdw00ak-1.png"
           },
           {
             "label": "Norwegian (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakdw00an-1.jpg"
+          },
+          {
+            "label": "Portuguese (1st Gen)",
+            "price": 0,
+            "soldOut": true,
+            "preview": "/catalog/keyboards/frakdw00aq-1.jpg"
           },
           {
             "label": "Slovenian/Croatian (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakdw00ba-1.jpg"
           },
           {
             "label": "Spanish (Latin America) (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakdw00ae-1.png"
           },
           {
             "label": "Spanish (Spain) (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakdw00a4-1.png"
           },
           {
             "label": "Swedish/Finnish (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakdw00as-1.jpg"
           },
           {
             "label": "Swiss (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakdw00az-1.jpg"
           },
           {
             "label": "Traditional Chinese (Cangjie & Zhuyin) (1st Gen)",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/keyboards/frakdw00at-1.png"
           }
         ]
       },
@@ -2559,15 +4821,27 @@
         "options": [
           {
             "label": "Black",
-            "price": 0
+            "price": 0,
+            "preview": "/catalog/parts/fragcb0001-2.jpg",
+            "colors": [
+              "#000000"
+            ]
           },
           {
             "label": "Orange",
-            "price": 24
+            "price": 24,
+            "preview": "/catalog/parts/fragcb0003-2.jpg",
+            "colors": [
+              "#f77245"
+            ]
           },
           {
             "label": "Lavender",
-            "price": 24
+            "price": 24,
+            "preview": "/catalog/parts/fragcb0006-2.jpg",
+            "colors": [
+              "#CCBFD9"
+            ]
           }
         ]
       },
@@ -2576,7 +4850,10 @@
         "options": [
           {
             "label": "None (bring your own)",
-            "price": 0
+            "price": 0,
+            "details": [
+              "We recommend a minimum of 100W, or 180W with a Graphics Module."
+            ]
           },
           {
             "label": "180W Power Adapter",
@@ -2629,6 +4906,88 @@
             "price": 86
           }
         ]
+      }
+    ],
+    "variants": [
+      {
+        "choices": {
+          "System": "Ryzen™ 7 7840HS",
+          "Expansion Bay Module": "Expansion Bay Shell",
+          "Power Adapter": "None (bring your own)"
+        },
+        "amount": 1435,
+        "soldOut": true,
+        "discount": "8% Off"
+      },
+      {
+        "choices": {
+          "System": "Ryzen™ 7 7840HS",
+          "Expansion Bay Module": "Graphics Module (AMD Radeon™ RX 7700S) (1st Gen)",
+          "Power Adapter": "None (bring your own)"
+        },
+        "amount": 1775,
+        "soldOut": true,
+        "discount": "11% Off"
+      },
+      {
+        "choices": {
+          "Expansion Bay Module": "Expansion Bay Shell",
+          "System": "Ryzen™ 9 7940HS",
+          "Power Adapter": "None (bring your own)"
+        },
+        "amount": 1665,
+        "soldOut": true,
+        "discount": "7% Off"
+      },
+      {
+        "choices": {
+          "Expansion Bay Module": "Graphics Module (AMD Radeon™ RX 7700S) (1st Gen)",
+          "System": "Ryzen™ 9 7940HS",
+          "Power Adapter": "None (bring your own)"
+        },
+        "amount": 2005,
+        "soldOut": true,
+        "discount": "10% Off"
+      },
+      {
+        "choices": {
+          "System": "Ryzen™ 7 7840HS",
+          "Expansion Bay Module": "Expansion Bay Shell",
+          "Power Adapter": "180W Power Adapter"
+        },
+        "amount": 1524,
+        "soldOut": true,
+        "discount": "7% Off"
+      },
+      {
+        "choices": {
+          "System": "Ryzen™ 7 7840HS",
+          "Expansion Bay Module": "Graphics Module (AMD Radeon™ RX 7700S) (1st Gen)",
+          "Power Adapter": "180W Power Adapter"
+        },
+        "amount": 1864,
+        "soldOut": true,
+        "discount": "11% Off"
+      },
+      {
+        "choices": {
+          "Expansion Bay Module": "Expansion Bay Shell",
+          "System": "Ryzen™ 9 7940HS",
+          "Power Adapter": "180W Power Adapter"
+        },
+        "amount": 1754,
+        "soldOut": true,
+        "discount": "6% Off"
+      },
+      {
+        "choices": {
+          "Expansion Bay Module": "Graphics Module (AMD Radeon™ RX 7700S) (1st Gen)",
+          "System": "Ryzen™ 9 7940HS",
+          "Power Adapter": "180W Power Adapter"
+        },
+        "amount": 2094,
+        "soldOut": true,
+        "discount": "10% Off"
       }
     ]
   },

@@ -1,14 +1,44 @@
 import type { Product } from './catalog'
 import type { ComputerModel } from './model'
 
+export interface Dispatch {
+  batch: string
+  ships: string
+}
+
+export interface HardwareOption {
+  label: string
+  price: number
+  listed?: number
+  details?: string[]
+  preview?: string
+  image?: string
+  colors?: string[]
+  selected?: boolean
+  soldOut?: boolean
+  preorder?: boolean
+  calendar?: string
+}
+
+export interface LaptopVariant {
+  choices: Record<string, string>
+  amount: number
+  soldOut?: boolean
+  discount?: string
+  dispatch?: Dispatch
+  hapticDispatch?: Dispatch
+}
+
 export interface OptionGroup {
   name: string
-  options: { label: string, price: number }[]
+  options: HardwareOption[]
 }
 
 export interface HardwareOptions {
   slug: string
   groups: OptionGroup[]
+  variants?: LaptopVariant[]
+  calendars?: Record<string, [string, string][]>
 }
 
 export interface SystemComparison {
@@ -35,7 +65,25 @@ export interface ConfigurationMedia {
   slides: ConfigurationSlide[]
 }
 
+export interface BundlePart {
+  name: string
+  kind: 'port' | 'module' | 'medium' | 'shell' | 'sleeve' | 'stylus'
+  price: number
+  max: number
+  icon?: string
+  preview?: string
+  items: { slug: string, label?: string, icon?: string }[]
+}
+
+export interface LaptopKit {
+  rows: BundlePart[]
+  included: string[]
+  popular?: string[]
+  description?: string
+}
+
 export interface Version extends HardwareOptions {
+  kit?: LaptopKit
   media?: ConfigurationMedia
   comparison?: SystemComparison
   questions: Record<string, HelpItem[]>

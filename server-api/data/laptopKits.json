@@ -1,0 +1,344 @@
+{
+  "laptop13pro-diy-intel-ultra-3": {
+    "rows": [
+      "usb-c",
+      "usb-a-2nd-gen",
+      "hdmi-3rd-gen",
+      "wisdpi-10g-ethernet",
+      "displayport-2nd-gen",
+      "microsd-2nd-gen",
+      "sd",
+      "smoke-black",
+      "space-silver"
+    ],
+    "included": [],
+    "popular": [
+      "usb-c-expansion-card-fracckbz01-h",
+      "usb-c-expansion-card-fracckbz01-h",
+      "usb-a-2nd-gen-expansion-card-fracdabz01-h",
+      "hdmi-expansion-card-3rd-gen-fracchbz01-h"
+    ],
+    "description": "2x USB-C (Aluminum - Graphite), USB-A (2nd Gen) - Aluminum - Graphite, HDMI (3rd Gen) - Aluminum - Graphite"
+  },
+  "laptop13pro-intel-ultra-3": {
+    "rows": [
+      "usb-c",
+      "usb-a-2nd-gen",
+      "hdmi-3rd-gen",
+      "wisdpi-10g-ethernet",
+      "displayport-2nd-gen",
+      "microsd-2nd-gen",
+      "sd",
+      "smoke-black",
+      "space-silver"
+    ],
+    "included": [
+      "usb-c-expansion-card-fracckbz01-h",
+      "usb-c-expansion-card-fracckbz01-h",
+      "usb-c-expansion-card-fracckbz01-h",
+      "usb-c-expansion-card-fracckbz01-h"
+    ],
+    "popular": [
+      "usb-c-expansion-card-fracckbz01-h",
+      "usb-c-expansion-card-fracckbz01-h",
+      "usb-a-2nd-gen-expansion-card-fracdabz01-h",
+      "hdmi-expansion-card-3rd-gen-fracchbz01-h"
+    ],
+    "description": "2x USB-C (Aluminum - Graphite), USB-A (2nd Gen) - Aluminum - Graphite, HDMI (3rd Gen) - Aluminum - Graphite"
+  },
+  "laptop13pro-diy-amd-ai300": {
+    "rows": [
+      "usb-c",
+      "usb-a-2nd-gen",
+      "hdmi-3rd-gen",
+      "wisdpi-10g-ethernet",
+      "displayport-2nd-gen",
+      "microsd-2nd-gen",
+      "sd",
+      "smoke-black",
+      "space-silver"
+    ],
+    "included": [],
+    "popular": [
+      "usb-c-expansion-card-fracckbz01-h",
+      "usb-c-expansion-card-fracckbz01-h",
+      "usb-a-2nd-gen-expansion-card-fracdabz01-h",
+      "hdmi-expansion-card-3rd-gen-fracchbz01-h"
+    ],
+    "description": "2x USB-C (Aluminum - Graphite), USB-A (2nd Gen) - Aluminum - Graphite, HDMI (3rd Gen) - Aluminum - Graphite"
+  },
+  "laptop13pro-amd-ai300": {
+    "rows": [
+      "usb-c",
+      "usb-a-2nd-gen",
+      "hdmi-3rd-gen",
+      "wisdpi-10g-ethernet",
+      "displayport-2nd-gen",
+      "microsd-2nd-gen",
+      "sd",
+      "smoke-black",
+      "space-silver"
+    ],
+    "included": [
+      "usb-c-expansion-card-fracckbz01-h",
+      "usb-c-expansion-card-fracckbz01-h",
+      "usb-c-expansion-card-fracckbz01-h",
+      "usb-c-expansion-card-fracckbz01-h"
+    ],
+    "popular": [
+      "usb-c-expansion-card-fracckbz01-h",
+      "usb-c-expansion-card-fracckbz01-h",
+      "usb-a-2nd-gen-expansion-card-fracdabz01-h",
+      "hdmi-expansion-card-3rd-gen-fracchbz01-h"
+    ],
+    "description": "2x USB-C (Aluminum - Graphite), USB-A (2nd Gen) - Aluminum - Graphite, HDMI (3rd Gen) - Aluminum - Graphite"
+  },
+  "laptop12-diy-intel-series3": {
+    "rows": [
+      "usb-c-2",
+      "usb-a-2nd-gen-2",
+      "hdmi-3rd-gen-2",
+      "hdmi-4th-gen-translucent",
+      "wisdpi-10g-ethernet",
+      "displayport-2nd-gen-2",
+      "microsd-2nd-gen-2",
+      "sd-2",
+      "black",
+      "sage",
+      "lavender",
+      "bubblegum",
+      "gray",
+      "smoke-black",
+      "space-silver"
+    ],
+    "included": [],
+    "popular": [
+      "usb-c-expansion-card-fraccq0001",
+      "usb-c-expansion-card-fraccq0001",
+      "usb-a-2nd-gen-expansion-card-fracddbz01",
+      "hdmi-expansion-card-3rd-gen"
+    ],
+    "description": "2x USB-C (Plastic - Black), USB-A (2nd Gen) - Plastic - Black, HDMI (3rd Gen) - Aluminum - Silver"
+  },
+  "laptop12-intel-series3": {
+    "rows": [
+      "usb-c-2",
+      "usb-a-2nd-gen-2",
+      "hdmi-3rd-gen-2",
+      "hdmi-4th-gen-translucent",
+      "wisdpi-10g-ethernet",
+      "displayport-2nd-gen-2",
+      "microsd-2nd-gen-2",
+      "sd-2",
+      "black",
+      "sage",
+      "lavender",
+      "bubblegum",
+      "gray",
+      "smoke-black",
+      "space-silver"
+    ],
+    "included": [
+      "usb-c-expansion-card",
+      "usb-c-expansion-card",
+      "usb-c-expansion-card",
+      "usb-c-expansion-card"
+    ],
+    "popular": [
+      "usb-c-expansion-card",
+      "usb-c-expansion-card",
+      "usb-a-2nd-gen-expansion-card-fracddbz0f",
+      "hdmi-expansion-card-3rd-gen"
+    ],
+    "description": "2x USB-C (Plastic - Sage), USB-A (2nd Gen) - Plastic - Sage, HDMI (3rd Gen) - Aluminum - Silver"
+  },
+  "laptop12-diy-intel-13gen": {
+    "rows": [
+      "usb-c-2",
+      "usb-a-2nd-gen-2",
+      "hdmi-3rd-gen-2",
+      "wisdpi-10g-ethernet",
+      "displayport-2nd-gen-2",
+      "microsd-2nd-gen-2",
+      "sd-2",
+      "black",
+      "sage",
+      "lavender",
+      "bubblegum",
+      "gray"
+    ],
+    "included": [],
+    "popular": [
+      "usb-c-expansion-card-fraccq0006",
+      "usb-c-expansion-card-fraccq0006",
+      "usb-a-2nd-gen-expansion-card",
+      "hdmi-expansion-card-3rd-gen"
+    ],
+    "description": "2x USB-C (Plastic - Lavender), USB-A (2nd Gen) - Aluminum - Silver, HDMI (3rd Gen) - Aluminum - Silver"
+  },
+  "laptop12-intel-13gen": {
+    "rows": [
+      "usb-c-2",
+      "usb-a-2nd-gen-2",
+      "hdmi-3rd-gen-2",
+      "wisdpi-10g-ethernet",
+      "displayport-2nd-gen-2",
+      "microsd-2nd-gen-2",
+      "sd-2",
+      "black",
+      "sage",
+      "lavender",
+      "bubblegum",
+      "gray"
+    ],
+    "included": [
+      "usb-c-expansion-card-fraccq0001",
+      "usb-c-expansion-card-fraccq0001",
+      "usb-c-expansion-card-fraccq0001",
+      "usb-c-expansion-card-fraccq0001"
+    ]
+  },
+  "laptop13-diy-amd-ai300": {
+    "rows": [
+      "usb-c-3",
+      "usb-a-2nd-gen-2",
+      "hdmi-3rd-gen-2",
+      "wisdpi-10g-ethernet",
+      "displayport-2nd-gen-2",
+      "microsd-2nd-gen-2",
+      "sd-2",
+      "smoke-black",
+      "space-silver"
+    ],
+    "included": [],
+    "popular": [
+      "usb-c-expansion-card-fracckbz01",
+      "usb-c-expansion-card-fracckbz01",
+      "usb-a-2nd-gen-expansion-card",
+      "hdmi-expansion-card-3rd-gen"
+    ],
+    "description": "2x USB-C (Aluminum - Silver), USB-A (2nd Gen) - Aluminum - Silver, HDMI (3rd Gen) - Aluminum - Silver"
+  },
+  "laptop13-amd-ai300": {
+    "rows": [
+      "usb-c-3",
+      "usb-a-2nd-gen-2",
+      "hdmi-3rd-gen-2",
+      "wisdpi-10g-ethernet",
+      "displayport-2nd-gen-2",
+      "microsd-2nd-gen-2",
+      "sd-2",
+      "smoke-black",
+      "space-silver"
+    ],
+    "included": [
+      "usb-c-expansion-card-fracckbz01",
+      "usb-c-expansion-card-fracckbz01",
+      "usb-c-expansion-card-fracckbz01",
+      "usb-c-expansion-card-fracckbz01"
+    ],
+    "popular": [
+      "usb-c-expansion-card-fracckbz01",
+      "usb-c-expansion-card-fracckbz01",
+      "usb-a-2nd-gen-expansion-card",
+      "hdmi-expansion-card-3rd-gen"
+    ],
+    "description": "2x USB-C (Aluminum - Silver), USB-A (2nd Gen) - Aluminum - Silver, HDMI (3rd Gen) - Aluminum - Silver"
+  },
+  "laptop13-diy-intel-ultra-1": {
+    "rows": [
+      "usb-c-4",
+      "usb-a-2nd-gen-2",
+      "hdmi-3rd-gen-2",
+      "wisdpi-10g-ethernet",
+      "displayport-2nd-gen-2",
+      "microsd-2nd-gen-2",
+      "sd-2",
+      "smoke-black",
+      "space-silver"
+    ],
+    "included": [],
+    "popular": [
+      "usb-c-expansion-card-fracckbz01",
+      "usb-c-expansion-card-fracckbz01",
+      "usb-a-2nd-gen-expansion-card",
+      "hdmi-expansion-card-3rd-gen"
+    ],
+    "description": "2x USB-C (Aluminum - Silver), USB-A (2nd Gen) - Aluminum - Silver, HDMI (3rd Gen) - Aluminum - Silver"
+  },
+  "laptop16-diy-amd-ai300": {
+    "rows": [
+      "shell",
+      "black-2",
+      "orange",
+      "gray-2",
+      "lavender-2",
+      "led-matrix-led-matrix",
+      "numpad-2nd-gen",
+      "rgb-macropad-2nd-gen",
+      "usb-c-5",
+      "usb-a-2nd-gen-3",
+      "hdmi-3rd-gen-3",
+      "displayport-2nd-gen-3",
+      "wisdpi-10g-ethernet-2",
+      "microsd-2nd-gen-3",
+      "sd-3",
+      "audio"
+    ],
+    "included": [
+      "16-spacer",
+      "16-spacer"
+    ]
+  },
+  "laptop16-amd-ai300": {
+    "rows": [
+      "shell",
+      "black-3",
+      "orange-2",
+      "gray-3",
+      "lavender-3",
+      "led-matrix-led-matrix-2",
+      "numpad-2nd-gen-2",
+      "rgb-macropad-2nd-gen-2",
+      "usb-c-5",
+      "usb-a-2nd-gen-2",
+      "hdmi-3rd-gen-3",
+      "wisdpi-10g-ethernet-2",
+      "displayport-2nd-gen-3",
+      "microsd-2nd-gen-3",
+      "sd-3",
+      "audio"
+    ],
+    "included": [
+      "16-spacer",
+      "16-spacer",
+      "usb-c-expansion-card-fracckbz01",
+      "usb-c-expansion-card-fracckbz01",
+      "usb-c-expansion-card-fracckbz01",
+      "usb-c-expansion-card-fracckbz01",
+      "usb-c-expansion-card-fracckbz01",
+      "usb-c-expansion-card-fracckbz01"
+    ]
+  },
+  "laptop16-diy-amd-7040": {
+    "rows": [
+      "shell",
+      "usb-c-5",
+      "usb-a-2nd-gen-2",
+      "hdmi-3rd-gen-3",
+      "displayport-2nd-gen-3",
+      "wisdpi-10g-ethernet-2",
+      "microsd-2nd-gen-3",
+      "sd-3",
+      "audio",
+      "black-4",
+      "orange-3",
+      "gray-4",
+      "lavender-4",
+      "led-matrix-led-matrix-3",
+      "rgb-macropad-1st-gen",
+      "numpad-1st-gen"
+    ],
+    "included": []
+  }
+}

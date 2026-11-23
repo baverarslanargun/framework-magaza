@@ -1,0 +1,1079 @@
+{
+  "usb-c": {
+    "name": "USB-C",
+    "kind": "port",
+    "max": 4,
+    "price": 10,
+    "icon": "/configure/part-4c3e7e06d142.png",
+    "items": [
+      {
+        "slug": "usb-c-expansion-card-fracckbz01-h",
+        "label": "Aluminum - Graphite",
+        "icon": "/configure/part-5817a4dd609b.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fracckbz01",
+        "label": "Aluminum - Silver",
+        "icon": "/configure/part-074ca1ffe138.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0003",
+        "label": "Plastic - Orange",
+        "icon": "/configure/part-2afb1d9c9630.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0006",
+        "label": "Plastic - Lavender",
+        "icon": "/configure/part-6ecd160ad13e.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card",
+        "label": "Plastic - Sage",
+        "icon": "/configure/part-8b9c9fb3af2e.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq000g",
+        "label": "Plastic - Bubblegum",
+        "icon": "/configure/part-41f297c94397.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0001",
+        "label": "Plastic - Black",
+        "icon": "/configure/part-e35368603971.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0002",
+        "label": "Plastic - Gray",
+        "icon": "/configure/part-173ff5a0d742.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0004",
+        "label": "Plastic - Translucent",
+        "icon": "/configure/part-144b9392e33a.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq000c",
+        "label": "Plastic - Translucent Orange",
+        "icon": "/configure/part-ed9aa858868c.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq000d",
+        "label": "Plastic - Translucent Green",
+        "icon": "/configure/part-bcaa8a3369e2.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0009",
+        "label": "Plastic - Translucent Purple",
+        "icon": "/configure/part-ad54076ee289.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq000a",
+        "label": "Plastic - Translucent Black",
+        "icon": "/configure/part-6d94a2f1533f.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0008",
+        "label": "Plastic - Translucent Pink",
+        "icon": "/configure/part-5f9f5347bc6c.svg"
+      }
+    ]
+  },
+  "usb-a-2nd-gen": {
+    "name": "USB-A (2nd Gen)",
+    "kind": "port",
+    "max": 4,
+    "price": 10,
+    "icon": "/configure/part-5158008363d4.svg",
+    "items": [
+      {
+        "slug": "usb-a-2nd-gen-expansion-card-fracdabz01-h",
+        "label": "Aluminum - Graphite",
+        "icon": "/configure/part-5817a4dd609b.svg"
+      },
+      {
+        "slug": "usb-a-2nd-gen-expansion-card-fracddbz01",
+        "label": "Plastic - Black",
+        "icon": "/configure/part-e35368603971.svg"
+      },
+      {
+        "slug": "usb-a-2nd-gen-expansion-card",
+        "label": "Aluminum - Silver",
+        "icon": "/configure/part-a8742da162a1.svg"
+      },
+      {
+        "slug": "usb-a-2nd-gen-expansion-card-fracddbz06",
+        "label": "Plastic - Lavender",
+        "icon": "/configure/part-95a77d7bc12e.svg"
+      },
+      {
+        "slug": "usb-a-2nd-gen-expansion-card-fracddbz0f",
+        "label": "Plastic - Sage",
+        "icon": "/configure/part-8b9c9fb3af2e.svg"
+      },
+      {
+        "slug": "usb-a-2nd-gen-expansion-card-fracddbz0g",
+        "label": "Plastic - Bubblegum",
+        "icon": "/configure/part-41f297c94397.svg"
+      },
+      {
+        "slug": "usb-a-2nd-gen-expansion-card-fracddbz02",
+        "label": "Plastic - Gray",
+        "icon": "/configure/part-173ff5a0d742.svg"
+      }
+    ]
+  },
+  "hdmi-3rd-gen": {
+    "name": "HDMI (3rd Gen)",
+    "kind": "port",
+    "max": 4,
+    "price": 20,
+    "icon": "/configure/part-995ace9221b3.png",
+    "items": [
+      {
+        "slug": "hdmi-expansion-card-3rd-gen-fracchbz01-h",
+        "label": "Aluminum - Graphite",
+        "icon": "/configure/part-5817a4dd609b.svg"
+      },
+      {
+        "slug": "hdmi-expansion-card-3rd-gen",
+        "label": "Aluminum - Silver",
+        "icon": "/configure/part-074ca1ffe138.svg"
+      }
+    ]
+  },
+  "wisdpi-10g-ethernet": {
+    "name": "WisdPi 10G Ethernet",
+    "kind": "port",
+    "max": 4,
+    "price": 109,
+    "icon": "/configure/part-d301620a2f89.png",
+    "items": [
+      {
+        "slug": "wisdpi-10g-ethernet-expansion-card"
+      }
+    ]
+  },
+  "displayport-2nd-gen": {
+    "name": "DisplayPort (2nd Gen)",
+    "kind": "port",
+    "max": 4,
+    "price": 20,
+    "icon": "/configure/part-df42bf8272f6.svg",
+    "items": [
+      {
+        "slug": "displayport-2nd-gen-expansion-card-fraccdbz01-h",
+        "label": "Aluminum - Graphite",
+        "icon": "/configure/part-5817a4dd609b.svg"
+      },
+      {
+        "slug": "displayport-2nd-gen-expansion-card",
+        "label": "Aluminum - Silver",
+        "icon": "/configure/part-074ca1ffe138.svg"
+      }
+    ]
+  },
+  "microsd-2nd-gen": {
+    "name": "MicroSD (2nd Gen)",
+    "kind": "port",
+    "max": 4,
+    "price": 20,
+    "icon": "/configure/part-1f4647999681.svg",
+    "items": [
+      {
+        "slug": "microsd-2nd-gen-expansion-card-fraccvbz01-h",
+        "label": "Aluminum - Graphite",
+        "icon": "/configure/part-5817a4dd609b.svg"
+      },
+      {
+        "slug": "microsd-2nd-gen-expansion-card",
+        "label": "Aluminum - Silver",
+        "icon": "/configure/part-074ca1ffe138.svg"
+      }
+    ]
+  },
+  "sd": {
+    "name": "SD",
+    "kind": "port",
+    "max": 4,
+    "price": 29,
+    "icon": "/configure/part-79a3d247e0da.png",
+    "items": [
+      {
+        "slug": "sd-expansion-card-fraccnbz01-h",
+        "label": "Aluminum - Graphite",
+        "icon": "/configure/part-5817a4dd609b.svg"
+      },
+      {
+        "slug": "sd-expansion-card",
+        "label": "Aluminum - Silver",
+        "icon": "/configure/part-074ca1ffe138.svg"
+      }
+    ]
+  },
+  "smoke-black": {
+    "name": "Smoke Black",
+    "kind": "sleeve",
+    "max": 1,
+    "price": 45,
+    "preview": "/catalog/systems/franjy0001-1.jpg",
+    "items": [
+      {
+        "slug": "framework-laptop-sleeve"
+      }
+    ]
+  },
+  "space-silver": {
+    "name": "Space Silver",
+    "kind": "sleeve",
+    "max": 1,
+    "price": 45,
+    "preview": "/catalog/systems/franjy0002-1.jpg",
+    "items": [
+      {
+        "slug": "framework-laptop-sleeve-franjy0002"
+      }
+    ]
+  },
+  "usb-c-2": {
+    "name": "USB-C",
+    "kind": "port",
+    "max": 4,
+    "price": 10,
+    "icon": "/configure/part-4c3e7e06d142.png",
+    "items": [
+      {
+        "slug": "usb-c-expansion-card-fracckbz01",
+        "label": "Aluminum - Silver",
+        "icon": "/configure/part-074ca1ffe138.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0001",
+        "label": "Plastic - Black",
+        "icon": "/configure/part-e35368603971.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0006",
+        "label": "Plastic - Lavender",
+        "icon": "/configure/part-6ecd160ad13e.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card",
+        "label": "Plastic - Sage",
+        "icon": "/configure/part-8b9c9fb3af2e.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq000g",
+        "label": "Plastic - Bubblegum",
+        "icon": "/configure/part-41f297c94397.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0002",
+        "label": "Plastic - Gray",
+        "icon": "/configure/part-173ff5a0d742.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0003",
+        "label": "Plastic - Orange",
+        "icon": "/configure/part-2afb1d9c9630.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0004",
+        "label": "Plastic - Translucent",
+        "icon": "/configure/part-144b9392e33a.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq000a",
+        "label": "Plastic - Translucent Black",
+        "icon": "/configure/part-6d94a2f1533f.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq000c",
+        "label": "Plastic - Translucent Orange",
+        "icon": "/configure/part-ed9aa858868c.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0009",
+        "label": "Plastic - Translucent Purple",
+        "icon": "/configure/part-ad54076ee289.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq000d",
+        "label": "Plastic - Translucent Green",
+        "icon": "/configure/part-bcaa8a3369e2.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0008",
+        "label": "Plastic - Translucent Pink",
+        "icon": "/configure/part-5f9f5347bc6c.svg"
+      }
+    ]
+  },
+  "usb-a-2nd-gen-2": {
+    "name": "USB-A (2nd Gen)",
+    "kind": "port",
+    "max": 4,
+    "price": 10,
+    "icon": "/configure/part-5158008363d4.svg",
+    "items": [
+      {
+        "slug": "usb-a-2nd-gen-expansion-card",
+        "label": "Aluminum - Silver",
+        "icon": "/configure/part-a8742da162a1.svg"
+      },
+      {
+        "slug": "usb-a-2nd-gen-expansion-card-fracddbz01",
+        "label": "Plastic - Black",
+        "icon": "/configure/part-e35368603971.svg"
+      },
+      {
+        "slug": "usb-a-2nd-gen-expansion-card-fracddbz06",
+        "label": "Plastic - Lavender",
+        "icon": "/configure/part-95a77d7bc12e.svg"
+      },
+      {
+        "slug": "usb-a-2nd-gen-expansion-card-fracddbz0f",
+        "label": "Plastic - Sage",
+        "icon": "/configure/part-8b9c9fb3af2e.svg"
+      },
+      {
+        "slug": "usb-a-2nd-gen-expansion-card-fracddbz0g",
+        "label": "Plastic - Bubblegum",
+        "icon": "/configure/part-41f297c94397.svg"
+      },
+      {
+        "slug": "usb-a-2nd-gen-expansion-card-fracddbz02",
+        "label": "Plastic - Gray",
+        "icon": "/configure/part-173ff5a0d742.svg"
+      }
+    ]
+  },
+  "hdmi-3rd-gen-2": {
+    "name": "HDMI (3rd Gen)",
+    "kind": "port",
+    "max": 4,
+    "price": 20,
+    "icon": "/configure/part-995ace9221b3.png",
+    "preview": "/catalog/systems/fracchbz01-3-1.png",
+    "items": [
+      {
+        "slug": "hdmi-expansion-card-3rd-gen"
+      }
+    ]
+  },
+  "hdmi-4th-gen-translucent": {
+    "name": "HDMI (4th Gen) - Translucent",
+    "kind": "port",
+    "max": 4,
+    "price": 20,
+    "icon": "/configure/part-a836019688c3.svg",
+    "items": [
+      {
+        "slug": "hdmi-expansion-card-4th-gen"
+      }
+    ]
+  },
+  "displayport-2nd-gen-2": {
+    "name": "DisplayPort (2nd Gen)",
+    "kind": "port",
+    "max": 4,
+    "price": 20,
+    "icon": "/configure/part-df42bf8272f6.svg",
+    "preview": "/catalog/systems/fraccdbz01-2-1.png",
+    "items": [
+      {
+        "slug": "displayport-2nd-gen-expansion-card"
+      }
+    ]
+  },
+  "microsd-2nd-gen-2": {
+    "name": "MicroSD (2nd Gen)",
+    "kind": "port",
+    "max": 4,
+    "price": 20,
+    "icon": "/configure/part-1f4647999681.svg",
+    "items": [
+      {
+        "slug": "microsd-2nd-gen-expansion-card"
+      }
+    ]
+  },
+  "sd-2": {
+    "name": "SD",
+    "kind": "port",
+    "max": 4,
+    "price": 29,
+    "icon": "/configure/part-79a3d247e0da.png",
+    "items": [
+      {
+        "slug": "sd-expansion-card"
+      }
+    ]
+  },
+  "black": {
+    "name": "Black",
+    "kind": "stylus",
+    "max": 1,
+    "price": 65,
+    "icon": "/configure/part-e35368603971.svg",
+    "items": [
+      {
+        "slug": "laptop12-stylus"
+      }
+    ]
+  },
+  "sage": {
+    "name": "Sage",
+    "kind": "stylus",
+    "max": 1,
+    "price": 65,
+    "icon": "/configure/part-8b9c9fb3af2e.svg",
+    "items": [
+      {
+        "slug": "laptop12-stylus-frapbr000f"
+      }
+    ]
+  },
+  "lavender": {
+    "name": "Lavender",
+    "kind": "stylus",
+    "max": 1,
+    "price": 65,
+    "icon": "/configure/part-95a77d7bc12e.svg",
+    "items": [
+      {
+        "slug": "laptop12-stylus-frapbr0006"
+      }
+    ]
+  },
+  "bubblegum": {
+    "name": "Bubblegum",
+    "kind": "stylus",
+    "max": 1,
+    "price": 65,
+    "icon": "/configure/part-41f297c94397.svg",
+    "items": [
+      {
+        "slug": "laptop12-stylus-frapbr000g"
+      }
+    ]
+  },
+  "gray": {
+    "name": "Gray",
+    "kind": "stylus",
+    "max": 1,
+    "price": 65,
+    "icon": "/configure/part-173ff5a0d742.svg",
+    "items": [
+      {
+        "slug": "laptop12-stylus-frapbr0002"
+      }
+    ]
+  },
+  "usb-c-3": {
+    "name": "USB-C",
+    "kind": "port",
+    "max": 4,
+    "price": 10,
+    "icon": "/configure/part-4c3e7e06d142.png",
+    "items": [
+      {
+        "slug": "usb-c-expansion-card-fracckbz01",
+        "label": "Aluminum - Silver",
+        "icon": "/configure/part-074ca1ffe138.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0003",
+        "label": "Plastic - Orange",
+        "icon": "/configure/part-2afb1d9c9630.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0006",
+        "label": "Plastic - Lavender",
+        "icon": "/configure/part-6ecd160ad13e.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card",
+        "label": "Plastic - Sage",
+        "icon": "/configure/part-8b9c9fb3af2e.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq000g",
+        "label": "Plastic - Bubblegum",
+        "icon": "/configure/part-41f297c94397.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0001",
+        "label": "Plastic - Black",
+        "icon": "/configure/part-e35368603971.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0002",
+        "label": "Plastic - Gray",
+        "icon": "/configure/part-173ff5a0d742.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0004",
+        "label": "Plastic - Translucent",
+        "icon": "/configure/part-144b9392e33a.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq000a",
+        "label": "Plastic - Translucent Black",
+        "icon": "/configure/part-6d94a2f1533f.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq000c",
+        "label": "Plastic - Translucent Orange",
+        "icon": "/configure/part-ed9aa858868c.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0009",
+        "label": "Plastic - Translucent Purple",
+        "icon": "/configure/part-ad54076ee289.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq000d",
+        "label": "Plastic - Translucent Green",
+        "icon": "/configure/part-bcaa8a3369e2.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0008",
+        "label": "Plastic - Translucent Pink",
+        "icon": "/configure/part-5f9f5347bc6c.svg"
+      }
+    ]
+  },
+  "usb-c-4": {
+    "name": "USB-C",
+    "kind": "port",
+    "max": 4,
+    "price": 10,
+    "icon": "/configure/part-4c3e7e06d142.png",
+    "items": [
+      {
+        "slug": "usb-c-expansion-card-fracckbz01",
+        "label": "Aluminum - Silver",
+        "icon": "/configure/part-074ca1ffe138.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0003",
+        "label": "Plastic - Orange",
+        "icon": "/configure/part-2afb1d9c9630.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0006",
+        "label": "Plastic - Lavender",
+        "icon": "/configure/part-6ecd160ad13e.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card",
+        "label": "Plastic - Sage",
+        "icon": "/configure/part-8b9c9fb3af2e.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq000g",
+        "label": "Plastic - Bubblegum",
+        "icon": "/configure/part-41f297c94397.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0001",
+        "label": "Plastic - Black",
+        "icon": "/configure/part-e35368603971.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0002",
+        "label": "Plastic - Gray",
+        "icon": "/configure/part-173ff5a0d742.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0004",
+        "label": "Plastic - Translucent",
+        "icon": "/configure/part-144b9392e33a.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq000c",
+        "label": "Plastic - Translucent Orange",
+        "icon": "/configure/part-ed9aa858868c.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq000d",
+        "label": "Plastic - Translucent Green",
+        "icon": "/configure/part-bcaa8a3369e2.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0009",
+        "label": "Plastic - Translucent Purple",
+        "icon": "/configure/part-ad54076ee289.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq000a",
+        "label": "Plastic - Translucent Black",
+        "icon": "/configure/part-6d94a2f1533f.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0008",
+        "label": "Plastic - Translucent Pink",
+        "icon": "/configure/part-5f9f5347bc6c.svg"
+      }
+    ]
+  },
+  "shell": {
+    "name": "Expansion Bay Shell",
+    "kind": "shell",
+    "max": 1,
+    "price": 109,
+    "items": [
+      {
+        "slug": "16-expansion-bay-shell"
+      }
+    ]
+  },
+  "black-2": {
+    "name": "Black",
+    "kind": "module",
+    "max": 6,
+    "price": 12,
+    "icon": "/configure/preview-2d91be62bb3c.png",
+    "preview": "/catalog/parts/frakdc0001-1.jpg",
+    "items": [
+      {
+        "slug": "16-spacer"
+      }
+    ]
+  },
+  "orange": {
+    "name": "Orange",
+    "kind": "module",
+    "max": 6,
+    "price": 18,
+    "icon": "/configure/preview-1d66a559bca4.png",
+    "preview": "/catalog/parts/frakdc0002-1.jpg",
+    "items": [
+      {
+        "slug": "16-spacer-frakdc0002"
+      }
+    ]
+  },
+  "gray-2": {
+    "name": "Gray",
+    "kind": "module",
+    "max": 6,
+    "price": 18,
+    "icon": "/configure/preview-f4f4f1cecb90.png",
+    "preview": "/catalog/parts/frakdc0003-1.jpg",
+    "items": [
+      {
+        "slug": "16-spacer-frakdc0003"
+      }
+    ]
+  },
+  "lavender-2": {
+    "name": "Lavender",
+    "kind": "module",
+    "max": 6,
+    "price": 18,
+    "icon": "/configure/preview-0a819c2cab0d.png",
+    "preview": "/catalog/parts/frakdc0006-1.jpg",
+    "items": [
+      {
+        "slug": "16-spacer-frakdc0006"
+      }
+    ]
+  },
+  "led-matrix-led-matrix": {
+    "name": "LED Matrix - LED Matrix",
+    "kind": "module",
+    "max": 6,
+    "price": 55,
+    "items": [
+      {
+        "slug": "16-led-matrix"
+      }
+    ]
+  },
+  "numpad-2nd-gen": {
+    "name": "Numpad (2nd Gen)",
+    "kind": "medium",
+    "max": 4,
+    "price": 45,
+    "preview": "/catalog/keyboards/frakdq0001-1.jpg",
+    "items": [
+      {
+        "slug": "16-numpad"
+      }
+    ]
+  },
+  "rgb-macropad-2nd-gen": {
+    "name": "RGB Macropad (2nd Gen)",
+    "kind": "medium",
+    "max": 4,
+    "price": 89,
+    "preview": "/catalog/keyboards/frakdr0001-1.jpg",
+    "items": [
+      {
+        "slug": "16-rgb-macropad"
+      }
+    ]
+  },
+  "usb-c-5": {
+    "name": "USB-C",
+    "kind": "port",
+    "max": 6,
+    "price": 10,
+    "icon": "/configure/part-4c3e7e06d142.png",
+    "items": [
+      {
+        "slug": "usb-c-expansion-card-fracckbz01",
+        "label": "Aluminum - Silver",
+        "icon": "/configure/part-074ca1ffe138.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0003",
+        "label": "Plastic - Orange",
+        "icon": "/configure/part-2afb1d9c9630.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0006",
+        "label": "Plastic - Lavender",
+        "icon": "/configure/part-6ecd160ad13e.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card",
+        "label": "Plastic - Sage",
+        "icon": "/configure/part-8b9c9fb3af2e.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq000g",
+        "label": "Plastic - Bubblegum",
+        "icon": "/configure/part-41f297c94397.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0001",
+        "label": "Plastic - Black",
+        "icon": "/configure/part-e35368603971.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0002",
+        "label": "Plastic - Gray",
+        "icon": "/configure/part-173ff5a0d742.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0004",
+        "label": "Plastic - Translucent",
+        "icon": "/configure/part-144b9392e33a.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq000c",
+        "label": "Plastic - Translucent Orange",
+        "icon": "/configure/part-ed9aa858868c.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq000d",
+        "label": "Plastic - Translucent Green",
+        "icon": "/configure/part-bcaa8a3369e2.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0009",
+        "label": "Plastic - Translucent Purple",
+        "icon": "/configure/part-ad54076ee289.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq000a",
+        "label": "Plastic - Translucent Black",
+        "icon": "/configure/part-6d94a2f1533f.svg"
+      },
+      {
+        "slug": "usb-c-expansion-card-fraccq0008",
+        "label": "Plastic - Translucent Pink",
+        "icon": "/configure/part-5f9f5347bc6c.svg"
+      }
+    ]
+  },
+  "usb-a-2nd-gen-3": {
+    "name": "USB-A (2nd Gen)",
+    "kind": "port",
+    "max": 4,
+    "price": 10,
+    "icon": "/configure/part-5158008363d4.svg",
+    "items": [
+      {
+        "slug": "usb-a-2nd-gen-expansion-card-fracddbz01",
+        "label": "Plastic - Black",
+        "icon": "/configure/part-e35368603971.svg"
+      },
+      {
+        "slug": "usb-a-2nd-gen-expansion-card",
+        "label": "Aluminum - Silver",
+        "icon": "/configure/part-a8742da162a1.svg"
+      },
+      {
+        "slug": "usb-a-2nd-gen-expansion-card-fracddbz06",
+        "label": "Plastic - Lavender",
+        "icon": "/configure/part-95a77d7bc12e.svg"
+      },
+      {
+        "slug": "usb-a-2nd-gen-expansion-card-fracddbz0f",
+        "label": "Plastic - Sage",
+        "icon": "/configure/part-8b9c9fb3af2e.svg"
+      },
+      {
+        "slug": "usb-a-2nd-gen-expansion-card-fracddbz0g",
+        "label": "Plastic - Bubblegum",
+        "icon": "/configure/part-41f297c94397.svg"
+      },
+      {
+        "slug": "usb-a-2nd-gen-expansion-card-fracddbz02",
+        "label": "Plastic - Gray",
+        "icon": "/configure/part-173ff5a0d742.svg"
+      }
+    ]
+  },
+  "hdmi-3rd-gen-3": {
+    "name": "HDMI (3rd Gen)",
+    "kind": "port",
+    "max": 6,
+    "price": 20,
+    "icon": "/configure/part-995ace9221b3.png",
+    "preview": "/catalog/systems/fracchbz01-3-1.png",
+    "items": [
+      {
+        "slug": "hdmi-expansion-card-3rd-gen"
+      }
+    ]
+  },
+  "displayport-2nd-gen-3": {
+    "name": "DisplayPort (2nd Gen)",
+    "kind": "port",
+    "max": 6,
+    "price": 20,
+    "icon": "/configure/part-df42bf8272f6.svg",
+    "preview": "/catalog/systems/fraccdbz01-2-1.png",
+    "items": [
+      {
+        "slug": "displayport-2nd-gen-expansion-card"
+      }
+    ]
+  },
+  "wisdpi-10g-ethernet-2": {
+    "name": "WisdPi 10G Ethernet",
+    "kind": "port",
+    "max": 6,
+    "price": 109,
+    "icon": "/configure/part-d301620a2f89.png",
+    "items": [
+      {
+        "slug": "wisdpi-10g-ethernet-expansion-card"
+      }
+    ]
+  },
+  "microsd-2nd-gen-3": {
+    "name": "MicroSD (2nd Gen)",
+    "kind": "port",
+    "max": 6,
+    "price": 20,
+    "icon": "/configure/part-1f4647999681.svg",
+    "items": [
+      {
+        "slug": "microsd-2nd-gen-expansion-card"
+      }
+    ]
+  },
+  "sd-3": {
+    "name": "SD",
+    "kind": "port",
+    "max": 6,
+    "price": 29,
+    "icon": "/configure/part-79a3d247e0da.png",
+    "items": [
+      {
+        "slug": "sd-expansion-card"
+      }
+    ]
+  },
+  "audio": {
+    "name": "Audio",
+    "kind": "port",
+    "max": 6,
+    "price": 20,
+    "icon": "/configure/part-d5d067d71254.png",
+    "items": [
+      {
+        "slug": "audio-expansion-card"
+      }
+    ]
+  },
+  "black-3": {
+    "name": "Black",
+    "kind": "module",
+    "max": 2,
+    "price": 12,
+    "icon": "/configure/preview-2d91be62bb3c.png",
+    "preview": "/catalog/parts/frakdc0001-1.jpg",
+    "items": [
+      {
+        "slug": "16-spacer"
+      }
+    ]
+  },
+  "orange-2": {
+    "name": "Orange",
+    "kind": "module",
+    "max": 2,
+    "price": 18,
+    "icon": "/configure/preview-1d66a559bca4.png",
+    "preview": "/catalog/parts/frakdc0002-1.jpg",
+    "items": [
+      {
+        "slug": "16-spacer-frakdc0002"
+      }
+    ]
+  },
+  "gray-3": {
+    "name": "Gray",
+    "kind": "module",
+    "max": 2,
+    "price": 18,
+    "icon": "/configure/preview-f4f4f1cecb90.png",
+    "preview": "/catalog/parts/frakdc0003-1.jpg",
+    "items": [
+      {
+        "slug": "16-spacer-frakdc0003"
+      }
+    ]
+  },
+  "lavender-3": {
+    "name": "Lavender",
+    "kind": "module",
+    "max": 2,
+    "price": 18,
+    "icon": "/configure/preview-0a819c2cab0d.png",
+    "preview": "/catalog/parts/frakdc0006-1.jpg",
+    "items": [
+      {
+        "slug": "16-spacer-frakdc0006"
+      }
+    ]
+  },
+  "led-matrix-led-matrix-2": {
+    "name": "LED Matrix - LED Matrix",
+    "kind": "module",
+    "max": 2,
+    "price": 55,
+    "items": [
+      {
+        "slug": "16-led-matrix"
+      }
+    ]
+  },
+  "numpad-2nd-gen-2": {
+    "name": "Numpad (2nd Gen)",
+    "kind": "medium",
+    "max": 1,
+    "price": 45,
+    "preview": "/catalog/keyboards/frakdq0001-1.jpg",
+    "items": [
+      {
+        "slug": "16-numpad"
+      }
+    ]
+  },
+  "rgb-macropad-2nd-gen-2": {
+    "name": "RGB Macropad (2nd Gen)",
+    "kind": "medium",
+    "max": 1,
+    "price": 89,
+    "preview": "/catalog/keyboards/frakdr0001-1.jpg",
+    "items": [
+      {
+        "slug": "16-rgb-macropad"
+      }
+    ]
+  },
+  "black-4": {
+    "name": "Black",
+    "kind": "stylus",
+    "max": 6,
+    "price": 12,
+    "icon": "/configure/preview-2d91be62bb3c.png",
+    "preview": "/catalog/parts/frakdc0001-1.jpg",
+    "items": [
+      {
+        "slug": "16-spacer"
+      }
+    ]
+  },
+  "orange-3": {
+    "name": "Orange",
+    "kind": "stylus",
+    "max": 6,
+    "price": 18,
+    "icon": "/configure/preview-1d66a559bca4.png",
+    "preview": "/catalog/parts/frakdc0002-1.jpg",
+    "items": [
+      {
+        "slug": "16-spacer-frakdc0002"
+      }
+    ]
+  },
+  "gray-4": {
+    "name": "Gray",
+    "kind": "stylus",
+    "max": 6,
+    "price": 18,
+    "icon": "/configure/preview-f4f4f1cecb90.png",
+    "preview": "/catalog/parts/frakdc0003-1.jpg",
+    "items": [
+      {
+        "slug": "16-spacer-frakdc0003"
+      }
+    ]
+  },
+  "lavender-4": {
+    "name": "Lavender",
+    "kind": "stylus",
+    "max": 6,
+    "price": 18,
+    "icon": "/configure/preview-0a819c2cab0d.png",
+    "preview": "/catalog/parts/frakdc0006-1.jpg",
+    "items": [
+      {
+        "slug": "16-spacer-frakdc0006"
+      }
+    ]
+  },
+  "led-matrix-led-matrix-3": {
+    "name": "LED Matrix - LED Matrix",
+    "kind": "stylus",
+    "max": 6,
+    "price": 55,
+    "items": [
+      {
+        "slug": "16-led-matrix"
+      }
+    ]
+  },
+  "rgb-macropad-1st-gen": {
+    "name": "RGB Macropad (1st Gen)",
+    "kind": "stylus",
+    "max": 6,
+    "price": 89,
+    "preview": "/catalog/keyboards/frakdn0001-1.jpg",
+    "items": [
+      {
+        "slug": "16-rgb-macropad-frakdn0001"
+      }
+    ]
+  },
+  "numpad-1st-gen": {
+    "name": "Numpad (1st Gen)",
+    "kind": "sleeve",
+    "max": 6,
+    "price": 45,
+    "preview": "/catalog/keyboards/frakdm0001-1.jpg",
+    "items": [
+      {
+        "slug": "16-numpad-frakdm0001"
+      }
+    ]
+  }
+}

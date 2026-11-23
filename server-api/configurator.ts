@@ -1,11 +1,13 @@
 import type { ComputerModel } from '../types/model.ts'
-import type { ConfigurationMedia, Configurator, HardwareOptions, HelpTopic, HelpItem, SystemComparison } from '../types/configurator.ts'
+import type { BundlePart, LaptopKit, ConfigurationMedia, Configurator, HardwareOptions, HelpTopic, HelpItem, SystemComparison } from '../types/configurator.ts'
 import { products, readData, readRecord } from './catalog.ts'
 import { modelDetail } from './models.ts'
 
 import { questionGroups } from '../data/questionGroups.ts'
 
 const media = readRecord<ConfigurationMedia>('configurationMedia')
+const parts = readRecord<BundlePart>('bundleParts')
+const kits = readRecord<Omit<LaptopKit, 'rows'> & { rows: string[] }>('laptopKits')
 const comparisons = readRecord<SystemComparison>('comparisons')
 const questions = readData<{ slug: string; id: number; items: HelpItem[] }>('frequent')
 const hardware = readData<HardwareOptions>('options')
@@ -14,14 +16,16 @@ const addOns = ['framework-laptop-sleeve', 'laptop12-stylus', 'framework-screwdr
 
 export function configurator(model: ComputerModel): Configurator {
   const versions = modelDetail(model).versions.map(({ slug, product, gallery }) => {
-    const groups = hardware.find(item => item.slug === slug)?.groups
-    if (!groups) throw new Error('Eksik sistem seçenekleri')
+    const options = hardware.find(item => item.slug === slug)
+    if (!options) throw new Error('Eksik sistem seçenekleri')
+    const set = kits[slug]
+    const kit = set && { ...set, rows: set.rows.map(key => parts[key]) }
     const help: Record<string, HelpItem[]> = {}
     for (const section of questions.filter(item => item.slug === slug)) {
       const name = Object.keys(questionGroups).find(key => questionGroups[key].includes(section.id))
       if (name) help[name] = section.items
     }
-    return { slug, product, gallery, media: media[slug], groups, comparison: comparisons[slug], questions: help }
+    return { ...options, kit, product, gallery, media: media[slug], comparison: comparisons[slug], questions: help }
   })
 
   const compatible = products.filter(item =>
