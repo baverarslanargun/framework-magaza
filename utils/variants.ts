@@ -1,0 +1,113 @@
+import type { Dispatch, HardwareOption, LaptopVariant, OptionGroup, PricedOption, SavedBuild, Version } from '../types/configurator.ts'
+import { hasGraphics, isModule, removeParts } from './kit.ts'
+
+type Choices = SavedBuild['choices']
+
+export function matches(row: LaptopVariant, choices: Choices) {
+  return Object.entries(row.choices).every(([name, value]) => !choices[name] || choices[name] === value)
+}
+
+function cheapest(rows: LaptopVariant[]) {
+  return rows.filter(row => !row.soldOut).sort((a, b) => a.amount - b.amount)[0]
+}
+
+export function selectedVariant(version: Version, choices: Choices) {
+  return cheapest(version.variants?.filter(row => matches(row, choices)) ?? [])
+}
+
+export function laptopGroups(version: Version, build: SavedBuild) {
+  const selected = selectedVariant(version, build.choices)
+  return version.groups.filter(group => group.name !== 'Input Modules').map((group) => {
+    if (group.name === 'Power Adapter' && hasGraphics(build)) {
+      return { ...group, options: group.options.filter(item => !item.label.includes('100W')) }
+    }
+    if (group.name === 'Touchpad' && selected?.hapticDispatch && build.choices['Expansion Bay Module']) {
+      return { ...group, options: [...group.options].reverse() }
+    }
+    return group
+  })
+}
+
+export function delivery(version: Version, choices: Choices, extraPreorder = false): Dispatch | undefined {
+  const rows = version.variants?.filter(row => matches(row, choices)) ?? []
+  const available = rows.filter(row => !row.soldOut)
+  if (!available.length) return rows.find(row => row.dispatch)?.dispatch
+  const variant = cheapest(available)
+  if (variant.hapticDispatch && (extraPreorder || choices.Touchpad?.includes('Haptic'))) {
+    return variant.hapticDispatch
+  }
+  if (extraPreorder || available.every(row => row.dispatch)) return variant.dispatch
+}
+
+function unavailableWith(name: string) {
+  return 'Not available with your ' + name + ' option. Update your selections or reload the page to reset.'
+}
+
+function conflict(rows: LaptopVariant[], choices: Choices) {
+  const names = Object.keys(choices).filter(name =>
+    rows.some(row => row.choices[name] && row.choices[name] !== choices[name]),
+  )
+  if (names.length === 1) return unavailableWith(names[0])
+  return 'Not available with your other selected options. Reload page to reset.'
+}
+
+function variantOption(version: Version, choices: Choices, name: string, item: HardwareOption): PricedOption {
+  const next = { ...choices, [name]: item.label }
+  const candidates = version.variants?.filter(row => row.choices[name] === item.label) ?? []
+  const compatible = candidates.filter(row => matches(row, next))
+  const current = selectedVariant(version, choices)
+  const target = cheapest(compatible)
+  const option: PricedOption = { ...item, difference: 0 }
+  if (!compatible.length) option.unavailable = conflict(candidates, next)
+  else if (!target) option.soldOut = true
+  if (current?.hapticDispatch && choices.Touchpad?.startsWith('Three Piece') && !target?.hapticDispatch) {
+    if (compatible.some(row => !row.soldOut)) option.unavailable = unavailableWith('Touchpad')
+  }
+  if (name === 'System' && !choices.System) option.fullPrice = item.listed ?? version.product.price + item.price
+  else if (target && current && !option.unavailable) option.difference = target.amount - current.amount
+  if (name === 'System') option.discount = (target ?? candidates[0])?.discount
+  if (item.calendar) {
+    option.dispatch = delivery(version, next)
+    option.preorder = !!option.dispatch || (!target && candidates.some(row => row.dispatch))
+  }
+  return option
+}
+
+export function pricedOptions(version: Version, build: SavedBuild, group: OptionGroup): PricedOption[] {
+  const choices = build.choices
+  const name = group.name
+  if (version.variants?.some(row => Object.hasOwn(row.choices, name))) {
+    return group.options.map(item => variantOption(version, choices, name, item))
+  }
+  const current = group.options.find(item => item.label === choices[name])?.price ?? 0
+  const variant = selectedVariant(version, choices)
+  return group.options.map((item) => {
+    const option: PricedOption = { ...item, difference: item.price - current }
+    if (name === 'Touchpad' && item.price && choices['Expansion Bay Module']) option.dispatch = variant?.hapticDispatch
+    if (item.preorder) option.dispatch = delivery(version, choices, true)
+    return option
+  })
+}
+
+export function selectHardware(version: Version, build: SavedBuild, name: string, label: string) {
+  const group = laptopGroups(version, build).find(item => item.name === name)
+  if (!group || !version.kit) return false
+  const option = pricedOptions(version, build, group).find(item => item.label === label)
+  if (!option || option.soldOut || option.unavailable) return false
+
+  const previous = selectedVariant(version, build.choices)
+  const fixed = build.choices.Keyboard?.startsWith('One Piece')
+  build.choices[name] = label
+  if (name === 'Keyboard') {
+    if (label.startsWith('One Piece')) build.extras = removeParts(version.kit, build.extras, isModule)
+    else if (fixed) build.extras.push(...version.kit.included.filter(id => id === '16-spacer'))
+  }
+  if (name === 'Expansion Bay Module') {
+    if (!hasGraphics(build)) build.extras = removeParts(version.kit, build.extras, part => part.kind === 'shell')
+    if (hasGraphics(build) && build.choices['Power Adapter']?.includes('100W')) delete build.choices['Power Adapter']
+  }
+  // Bu iki stok grubu aynı adları kullanıyor ama farklı dokunmatik yüzeyler içeriyor.
+  const next = selectedVariant(version, build.choices)
+  if (!!previous?.hapticDispatch !== !!next?.hapticDispatch) delete build.choices.Touchpad
+  return true
+}

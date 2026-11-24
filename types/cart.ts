@@ -4,6 +4,9 @@ export interface Configuration {
   extras: string[]
   labels: string[]
   total: number
+  preorder?: boolean
+  batch?: string
+  ships?: string
 }
 
 export interface CartItem {

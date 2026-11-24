@@ -29,6 +29,14 @@ export interface LaptopVariant {
   hapticDispatch?: Dispatch
 }
 
+export interface PricedOption extends HardwareOption {
+  difference: number
+  fullPrice?: number
+  discount?: string
+  dispatch?: Dispatch
+  unavailable?: string
+}
+
 export interface OptionGroup {
   name: string
   options: HardwareOption[]

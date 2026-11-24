@@ -1,0 +1,57 @@
+import type { Configuration } from '../types/cart.ts'
+import type { Configurator, SavedBuild, Version } from '../types/configurator.ts'
+import { kitStatus, showModules } from './kit.ts'
+import { delivery, laptopGroups, selectedVariant } from './variants.ts'
+
+export function startLaptop(version: Version): SavedBuild {
+  const choices: Record<string, string> = {}
+  for (const group of version.groups) {
+    const included = group.options.find(item => item.selected)
+    if (included) choices[group.name] = included.label
+  }
+  return { slug: version.slug, choices, extras: [...version.kit?.included ?? []] }
+}
+
+export function laptopQuote(version: Version, build: SavedBuild) {
+  const groups = laptopGroups(version, build)
+  const missing: string[] = []
+  const labels: string[] = []
+  const variant = selectedVariant(version, build.choices)
+  const kit = kitStatus(version, build)
+  const choices: Record<string, string> = {}
+  let total = variant ? variant.amount + kit.total : version.product.price
+  let preorder = false
+
+  for (const group of groups) {
+    const item = group.options.find(option => option.label === build.choices[group.name])
+    if (!item || item.soldOut) {
+      missing.push(group.name)
+      continue
+    }
+    choices[group.name] = item.label
+    labels.push(group.name + ': ' + item.label)
+    if (item.preorder) preorder = true
+    if (variant && !Object.hasOwn(variant.choices, group.name)) total += item.price
+  }
+
+  if (!kit.modulesOK && showModules(version, build)) missing.push('Input Modules')
+  if (!kit.cardsOK) missing.push('Expansion Cards')
+  const dispatch = delivery(version, choices, preorder)
+  const known = Object.keys(choices).length === Object.keys(build.choices).length
+  const complete = !!variant && !missing.length && known && kit.valid && version.product.stock > 0
+  return { total, choices, missing, complete, dispatch, kit, labels: [...labels, ...kit.labels] }
+}
+
+export function pricedLaptop(data: Configurator, version: Version, build: SavedBuild): Configuration | null {
+  const result = laptopQuote(version, build)
+  if (!result.complete) return null
+  const { dispatch, total, choices, labels } = result
+  const config: Configuration = {
+    total, choices, labels, model: data.model.slug, extras: [...build.extras], preorder: !!dispatch,
+  }
+  if (dispatch) {
+    config.batch = dispatch.batch
+    config.ships = dispatch.ships
+  }
+  return config
+}
