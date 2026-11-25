@@ -1,0 +1,103 @@
+<script setup lang="ts">
+import type { PricedOption } from '~/types/configurator'
+import type { Region } from '~/types/region'
+
+const props = defineProps<{
+  option: PricedOption
+  name: string
+  checked: boolean
+  region: Region
+  history?: [string, string][]
+  locked?: boolean
+}>()
+defineEmits<{ choose: []; notify: [] }>()
+const id = useId()
+const swatch = computed(() => {
+  const colors = props.option.colors
+  if (!colors?.length) return ''
+  return colors.length === 1 ? colors[0] : 'linear-gradient(45deg, ' + colors[0] + ' 50%, ' + colors[1] + ' 50%)'
+})
+const showBatch = computed(() => !props.option.soldOut && !props.option.unavailable && props.option.dispatch)
+</script>
+
+<template>
+  <div class="choice" :class="{ checked, blocked: locked || option.soldOut || option.unavailable }">
+    <label :for="id" class="line" :class="{ detailed: option.details || option.calendar }">
+      <input :id="id" :name="name" type="radio" :value="option.label" :checked="checked"
+        :disabled="locked || option.soldOut || !!option.unavailable" @change="$emit('choose')">
+      <span class="sr-only">{{ name }}, </span>
+      <span class="description">
+        <span class="heading">
+          <span class="name">
+            <i v-if="swatch" :style="{ background: swatch }" />
+            <b>{{ option.label }}</b>
+            <span v-if="option.preorder || showBatch" class="tag">Pre-order</span>
+            <span v-else-if="option.discount" class="tag discount">{{ option.discount }}</span>
+          </span>
+          <PriceText v-if="option.fullPrice" :amount="option.fullPrice" :region="region" />
+          <span v-else-if="option.difference && !option.soldOut && !option.unavailable" class="charge">
+            {{ option.difference > 0 ? '+' : '-' }}<PriceText :amount="Math.abs(option.difference)" :region="region" />
+          </span>
+        </span>
+        <span v-if="option.unavailable" class="reason">{{ option.unavailable }}</span>
+      </span>
+    </label>
+    <div v-if="option.details?.length || option.image || showBatch || option.soldOut || $slots.default" class="info">
+      <ul v-if="option.details?.length">
+        <li v-for="line in option.details" :key="line">{{ line }}</li>
+      </ul>
+      <img v-if="option.image" :src="option.image" :alt="option.label" loading="lazy">
+      <BatchHistory v-if="showBatch" :dispatch="showBatch" :history="history" />
+      <slot />
+      <div v-if="option.soldOut" class="reason sold">
+        (Out of stock)
+        <button v-if="!option.details?.length || option.preorder" @click="$emit('notify')">Notify me</button>
+      </div>
+    </div>
+  </div>
+</template>
+
+<style scoped>
+.choice {
+  position: relative; border: 1px solid #c2bebc; border-radius: 8px; background: white;
+  padding: 20px; font-size: .875rem; line-height: 20px;
+}
+.choice:not(.blocked):hover { border-color: #1f1f1f; }
+.choice.checked { background: var(--paper); border-color: #e56a3e; box-shadow: 0 0 0 2px #e56a3e; }
+.choice:has(input:focus-visible) { outline: 2px solid #1f1f1f; outline-offset: 4px; }
+.line, .heading, .name { display: flex; align-items: center; gap: 8px; }
+.line { cursor: pointer; }
+.line::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
+.heading { justify-content: space-between; }
+.name { gap: 6px; min-width: 0; font-weight: 600; }
+.detailed b { padding-top: 2px; }
+.name b { font-weight: 600; overflow-wrap: anywhere; }
+.name i { flex: 0 0 24px; height: 24px; border-radius: 50%; border: 1px solid #0001; margin-right: 4px; }
+.tag { flex: none; padding: 4px 8px; border-radius: 4px; font-size: .75rem; line-height: 16px; font-weight: 500; background: #eaf5f5; color: #426464; }
+.discount { background: #fdefdc; color: #803400; }
+input {
+  flex: 0 0 20px; height: 20px; margin: 0; appearance: none; border: 2px solid #706e6b;
+  border-radius: 50%; padding: 3px; cursor: pointer; outline: none;
+}
+input:checked { border-color: #e56a3e; background: #e56a3e content-box; }
+.description { flex: 1; min-width: 0; }
+.charge { white-space: nowrap; }
+.info { font-size: .75rem; line-height: 16px; margin: 16px 4px 0 8px; }
+.info::before { content: ''; display: block; margin: 0 -24px 16px -28px; border-top: 1px solid #e8e7e6; }
+ul { padding-left: 10px; }
+img { display: block; width: 100%; margin-top: 24px; }
+.blocked { background: #f2f1f0; color: #686564; }
+.blocked .line { cursor: not-allowed; }
+.reason { display: block; font-size: .75rem; line-height: 16px; margin-top: 4px; }
+.sold { display: flex; justify-content: space-between; align-items: center; margin-top: 12px; }
+.sold button { position: relative; text-decoration: underline; font-weight: 600; }
+@media (max-width: 365px) {
+  .name { flex-wrap: wrap; }
+  .choice { padding-inline: 14px; }
+  .info::before { margin-inline: -22px -18px; }
+}
+@media (min-width: 1024px) {
+  .choice, .info { font-size: 1rem; line-height: 24px; }
+  .reason { font-size: .875rem; line-height: 20px; }
+}
+</style>
