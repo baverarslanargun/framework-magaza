@@ -39,7 +39,7 @@ export const useCartStore = defineStore('cart', () => {
       price: configuration?.total ?? product.price,
       quantity,
       stock: product.stock,
-      preorder: product.status === 'preorder',
+      preorder: configuration?.preorder ?? product.status === 'preorder',
     }
     if (configuration) line.configuration = configuration
 

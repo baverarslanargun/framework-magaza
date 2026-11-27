@@ -1,3 +1,4 @@
+import { pricedLaptop, startLaptop } from './laptop.ts'
 import type { Configuration } from '../types/cart.ts'
 import type { Configurator, SavedBuild, Version } from '../types/configurator.ts'
 
@@ -17,6 +18,7 @@ export function oppositeEdition(versions: Version[], current: Version) {
 }
 
 export function defaultBuild(version: Version): SavedBuild {
+  if (version.media) return startLaptop(version)
   const choices: Record<string, string> = {}
   for (const group of version.groups) {
     const included = group.options.find(item => item.price === 0)
@@ -25,18 +27,19 @@ export function defaultBuild(version: Version): SavedBuild {
   return { slug: version.slug, choices, extras: [] }
 }
 
-export function activeGroups(version: Version, keyboard?: string) {
-  if (!keyboard?.startsWith('One Piece')) return version.groups
-  return version.groups.filter(group => group.name !== 'Input Modules')
-}
-
 export function priceBuild(data: Configurator, build: SavedBuild): Configuration | null {
   const version = data.versions.find(item => item.slug === build.slug)
   if (!version || !build.choices || !Array.isArray(build.extras)) return null
+  if (version.media) {
+    if (!version.kit || !version.variants || typeof build.choices !== 'object') return null
+    if (build.extras.some(slug => typeof slug !== 'string')) return null
+    if (Object.values(build.choices).some(label => typeof label !== 'string')) return null
+    return pricedLaptop(data, version, build)
+  }
   let total = version.product.price
   const labels: string[] = []
   const choices: Record<string, string> = {}
-  for (const group of activeGroups(version, build.choices.Keyboard)) {
+  for (const group of version.groups) {
     const option = group.options.find(item => item.label === build.choices[group.name])
     if (!option) return null
     choices[group.name] = option.label

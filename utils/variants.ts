@@ -66,7 +66,8 @@ function variantOption(version: Version, choices: Choices, name: string, item: H
   if (name === 'System' && !choices.System) option.fullPrice = item.listed ?? version.product.price + item.price
   else if (target && current && !option.unavailable) option.difference = target.amount - current.amount
   if (name === 'System') option.discount = (target ?? candidates[0])?.discount
-  if (item.calendar) {
+  const mixed = version.variants?.some(row => !row.soldOut && row.choices.System === choices.System && !row.dispatch)
+  if (item.calendar && (name === 'System' || mixed)) {
     option.dispatch = delivery(version, next)
     option.preorder = !!option.dispatch || (!target && candidates.some(row => row.dispatch))
   }

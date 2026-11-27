@@ -62,7 +62,7 @@ const showBatch = computed(() => !props.option.soldOut && !props.option.unavaila
   position: relative; border: 1px solid #c2bebc; border-radius: 8px; background: white;
   padding: 20px; font-size: .875rem; line-height: 20px;
 }
-.choice:not(.blocked):hover { border-color: #1f1f1f; }
+.choice:not(.blocked):not(.checked):hover { border-color: #1f1f1f; }
 .choice.checked { background: var(--paper); border-color: #e56a3e; box-shadow: 0 0 0 2px #e56a3e; }
 .choice:has(input:focus-visible) { outline: 2px solid #1f1f1f; outline-offset: 4px; }
 .line, .heading, .name { display: flex; align-items: center; gap: 8px; }
@@ -89,6 +89,7 @@ img { display: block; width: 100%; margin-top: 24px; }
 .blocked { background: #f2f1f0; color: #686564; }
 .blocked .line { cursor: not-allowed; }
 .reason { display: block; font-size: .75rem; line-height: 16px; margin-top: 4px; }
+  .description .reason { color: #685e59; }
 .sold { display: flex; justify-content: space-between; align-items: center; margin-top: 12px; }
 .sold button { position: relative; text-decoration: underline; font-weight: 600; }
 @media (max-width: 365px) {
@@ -98,6 +99,6 @@ img { display: block; width: 100%; margin-top: 24px; }
 }
 @media (min-width: 1024px) {
   .choice, .info { font-size: 1rem; line-height: 24px; }
-  .reason { font-size: .875rem; line-height: 20px; }
+  .reason { font-size: 1rem; line-height: 24px; }
 }
 </style>

@@ -19,7 +19,7 @@ const id = useId()
 </script>
 
 <template>
-  <div class="section" :class="{ invalid, complete, locked }" :data-option="name">
+  <div class="option-section" :class="{ invalid, complete, locked }" :data-option="name">
     <div class="title">
       <h3>
         <button type="button" class="toggle" :aria-expanded="open" :aria-controls="id" @click="$emit('toggle')">
@@ -45,7 +45,7 @@ const id = useId()
 </template>
 
 <style scoped>
-.section { border-top: 1px solid #c2bebc; scroll-margin-top: calc(var(--bar) + 25dvh); }
+.option-section { border-top: 1px solid #c2bebc; scroll-margin-top: calc(var(--bar) + 25dvh); }
 .title, .toggle > span:first-child { position: relative; }
 .toggle {
   display: flex; width: 100%; padding: 12px 12px 12px 24px; align-items: center;
@@ -75,6 +75,6 @@ const id = useId()
   .faq { right: 44px; }
 }
 @media (min-width: 1280px) {
-  .section { scroll-margin-top: var(--bar); }
+  .option-section { scroll-margin-top: var(--bar); }
 }
 </style>

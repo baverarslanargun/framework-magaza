@@ -1,3 +1,4 @@
+import { completeBuild } from './laptopCases.ts'
 import { test } from 'vitest'
 import assert from 'node:assert/strict'
 import { configurator } from '../server-api/configurator.ts'
@@ -51,7 +52,11 @@ test('her bilgisayarın başlangıç fiyatı ürün kartıyla eşleşiyor', () =
     const data = configurator(model)
     assert.ok(startingVersion(data).product.stock > 0)
     for (const version of data.versions) {
-      const result = priceBuild(data, defaultBuild(version))
+      const result = priceBuild(data, version.media ? completeBuild(version) : defaultBuild(version))
+      if (version.media && !version.product.stock) {
+        assert.equal(result, null)
+        continue
+      }
       assert.equal(result?.total, version.product.price, version.slug)
       assert.ok(version.groups.length)
     }
@@ -59,7 +64,7 @@ test('her bilgisayarın başlangıç fiyatı ürün kartıyla eşleşiyor', () =
 })
 
 test('işlemci farkı ve iki aynı kart bir kez hesaplanıyor', () => {
-  const build = defaultBuild(intel)
+  const build = completeBuild(intel)
   build.choices.System = 'Ultra X7 358H'
   build.extras.push('usb-c-expansion-card', 'usb-c-expansion-card')
   const result = priceBuild(pro, build)
@@ -70,7 +75,7 @@ test('işlemci farkı ve iki aynı kart bir kez hesaplanıyor', () => {
 })
 
 test('uyumsuz donanım ve fazla kart reddediliyor', () => {
-  const build = defaultBuild(intel)
+  const build = completeBuild(intel)
   build.extras = Array(pro.slots + 1).fill('usb-c-expansion-card')
   assert.equal(priceBuild(pro, build), null)
   build.extras = ['laptop12-stylus']
@@ -78,22 +83,23 @@ test('uyumsuz donanım ve fazla kart reddediliyor', () => {
   build.extras = []
   build.choices.System = 'Ryzen'
   assert.equal(priceBuild(pro, build), null)
-  assert.equal(priceBuild(pro, defaultBuild(startingVersion(pro, 'laptop13pro-diy-amd-ai300')))?.total, 1579)
+  assert.equal(priceBuild(pro, completeBuild(startingVersion(pro, 'laptop13pro-diy-amd-ai300')))?.total, 1579)
 })
 
 test('tek parça klavye seçildiğinde ek modül siparişe ve fiyata girmez', () => {
   const data = configurator(models.find(model => model.slug === 'laptop16')!)
   const version = startingVersion(data, 'laptop16-diy-amd-ai300')
-  const build = defaultBuild(version)
+  const build = completeBuild(version)
   const price = version.product.price
-  build.choices['Input Modules'] = 'RGB Macropad (2nd Gen)'
+  build.extras = ['16-rgb-macropad']
   assert.equal(priceBuild(data, build)?.total, price + 65)
   build.choices.Keyboard = 'One Piece Keyboard Module - US English'
+  assert.equal(priceBuild(data, build), null)
+  build.extras = []
   const result = priceBuild(data, build)
-  assert.equal(result?.total, price + 24)
+  assert.equal(result?.total, price)
   assert.equal(result?.choices['Input Modules'], undefined)
-  build.choices.Keyboard = 'French (2nd Gen)'
-  assert.equal(priceBuild(data, build)?.total, price + 65)
+  assert.equal(result?.preorder, true)
 })
 
 test('masaüstünde ön panel seçimi ve modele ait yardım konuları gelir', () => {

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { Configurator, SavedBuild, Version } from '~/types/configurator'
+import type { BundlePart, Configurator, SavedBuild, Version } from '~/types/configurator'
 import { useCartStore } from '~/stores/cart'
 import { useUiStore } from '~/stores/ui'
 import guides from '~/data/partGuides.json'
@@ -17,7 +17,15 @@ const build = ref(defaultBuild(initial))
 const version = computed(() => startingVersion(props.data, build.value.slug))
 const product = computed(() => version.value.product)
 const result = computed(() => priceBuild(props.data, build.value))
-const total = computed(() => result.value?.total ?? product.value.price)
+const quote = computed(() => version.value.kit ? laptopQuote(version.value, build.value) : undefined)
+const total = computed(() => quote.value?.total ?? result.value?.total ?? product.value.price)
+const laptop = ref<{ validate: () => void; selectSystem: (label: string) => void; initialSteps: () => void }>()
+const preview = ref('')
+const sectionName = ref('')
+const notify = ref('')
+const warning = ref('')
+let timer: ReturnType<typeof setTimeout> | undefined
+onBeforeUnmount(() => clearTimeout(timer))
 const editId = computed(() => String(route.query.edit || ''))
 const editing = computed(() => cart.items.find(item => item.id === editId.value && item.configuration?.model === props.data.model.slug))
 const available = computed(() => cart.remaining(product.value.sku, product.value.stock, editing.value?.id))
@@ -27,9 +35,8 @@ const panel = ref<'save' | 'compare' | undefined>(route.query.compare === '1' ? 
 const help = ref('')
 const questions = computed(() => version.value.questions?.[help.value] ?? props.data.help[help.value] ?? [])
 const details = ref<(typeof guides)[number]>()
-const moduleGuide = computed(() => guides.find(item => build.value.choices['Input Modules']?.startsWith(item.match)))
-const custom = ['Bezel', 'Keyboard', 'Touchpad', 'Side Panel', 'Color', 'Tiles', 'Input Modules']
-const groups = computed(() => activeGroups(version.value, build.value.choices.Keyboard))
+const custom = ['Side Panel', 'Color', 'Tiles']
+const groups = computed(() => version.value.groups)
 const sections = computed(() => [
   { title: 'Configuration', groups: groups.value.filter(group => !custom.includes(group.name)) },
   { title: 'Customization', groups: groups.value.filter(group => custom.includes(group.name)) },
@@ -39,6 +46,9 @@ watch(() => route.query, (query) => {
   const requested = startingVersion(props.data, String(query.product || editing.value?.slug || ''))
   if (requested.slug !== build.value.slug) {
     drafts.set(build.value.slug, build.value)
+    preview.value = ''
+    sectionName.value = ''
+    warning.value = ''
     build.value = drafts.get(requested.slug) ?? defaultBuild(requested)
   }
   panel.value = query.compare === '1' ? 'compare' : undefined
@@ -67,8 +77,20 @@ function showCard(slug: string) {
   }
 }
 
+function showPart(part: BundlePart) {
+  details.value = guides.find(guide => part.items.some(item => item.slug === guide.match)
+    || part.name.startsWith(guide.match) || guide.match === '2 × ' + part.name + ' Spacer'
+    || (guide.match === '2 × LED Matrix' && part.name.startsWith('LED Matrix')))
+}
+
+function showPreview(name: string, image = '') {
+  sectionName.value = name
+  preview.value = image
+}
+
 function chooseSystem(name: string) {
-  build.value.choices.System = name
+  if (laptop.value) laptop.value.selectSystem(name)
+  else build.value.choices.System = name
   panel.value = undefined
 }
 
@@ -86,6 +108,7 @@ function restore(saved: SavedBuild) {
   drafts.set(build.value.slug, build.value)
   const defaults = defaultBuild(startingVersion(props.data, saved.slug))
   build.value = { slug: saved.slug, choices: { ...defaults.choices, ...saved.choices }, extras: [...saved.extras] }
+  nextTick(() => laptop.value?.initialSteps())
   if (saved.slug !== route.query.product) updateAddress(saved.slug, true)
   panel.value = undefined
 }
@@ -96,7 +119,32 @@ watch(editing, (line) => {
   if (priceBuild(props.data, saved)) restore(saved)
 }, { immediate: true })
 
+function saveReminder() {
+  try {
+    localStorage.setItem('restock:' + version.value.slug, notify.value)
+    notify.value = ''
+    toast('Reminder saved on this device.')
+  } catch {
+    toast('Allow storage and try saving the reminder again.')
+  }
+}
+
+function validate() {
+  if (result.value) return true
+  warning.value = 'Please make a selection for each option'
+  clearTimeout(timer)
+  timer = setTimeout(() => { warning.value = '' }, 5200)
+  laptop.value?.validate()
+  return false
+}
+
+function save() {
+  if (!validate()) return
+  panel.value = 'save'
+}
+
 function add() {
+  if (!validate()) return
   const line = editing.value
   if (canAdd.value && result.value && cart.add(product.value, line?.quantity ?? 1, result.value, line?.id)) {
     ui.open('cart')
@@ -109,15 +157,18 @@ function add() {
 <template>
   <div>
     <BuildBar
-      :product="product" :model="data.model.slug" :total="total" :disabled="!result || !canAdd" :editing="!!editing"
+      :product="product" :model="data.model.slug" :total="total" :dispatch="quote?.dispatch" :disabled="!canAdd" :editing="!!editing"
       @add="add" @show-info="showInfo = true"
     >
-      <button class="save" aria-label="Save configuration" @click="panel = 'save'">
+      <button class="save" aria-label="Save configuration" @click="save">
         <AppIcon name="save" :size="20" />Save<span> configuration</span>
       </button>
     </BuildBar>
+    <button v-if="warning" class="warning" role="alert" @click="warning = ''">
+      {{ warning }} <AppIcon name="close" :size="18" />
+    </button>
     <main id="content" tabindex="-1">
-      <ConfigurationGallery :key="version.slug" :images="version.gallery" :title="data.model.name"
+      <ConfigurationGallery :key="version.slug" :images="version.gallery" :group="sectionName" :preview="preview" :title="data.model.name"
         :compact="['laptop12', 'laptop13', 'laptop13pro'].includes(data.model.slug)" :slides="version.media?.slides" :color="build.choices.Color"
       />
       <div class="options">
@@ -129,6 +180,17 @@ function add() {
           <NuxtLink class="link" target="_blank" :to="'/' + data.model.slug + '?tab=specs&slug=' + version.slug">View product details <AppIcon name="open_in_new" :size="20" /></NuxtLink>
           <button class="link" @click="showInfo = true">Ordering more than 1 computer? <AppIcon name="info" :size="22" /></button>
         </div>
+        <template v-if="version.kit && quote">
+          <LaptopForm
+            :key="version.slug" ref="laptop" :kit="version.kit" :version="version" :build="build"
+            @update="build = $event" @help="help = $event" @details="showPart" @preview="showPreview"
+            @notify="notify = $event" @compare="panel = 'compare'"
+          />
+          <AppButton class="purchase" :disabled="!canAdd" @click="add">
+            {{ !canAdd ? 'Out of stock' : editing ? 'Update Bag' : quote.dispatch ? 'Add pre-order to Bag' : 'Add to Bag' }}
+          </AppButton>
+        </template>
+        <template v-else>
         <section v-for="section in sections" :key="section.title">
           <div class="row heading">
             <h2>{{ section.title }}</h2>
@@ -138,12 +200,7 @@ function add() {
             v-for="group in section.groups" :key="version.slug + group.name"
             v-model="build.choices[group.name]" :group="group" :region="region"
             :has-help="!!version.questions?.[group.name] || !!data.help[group.name]" @help="help = group.name"
-          >
-            <button v-if="group.name === 'Input Modules' && moduleGuide" class="link" aria-haspopup="dialog"
-              :aria-label="moduleGuide.name + ' details'" @click="details = moduleGuide">
-              <AppIcon name="info" :size="18" /> {{ moduleGuide.name }} details
-            </button>
-          </HardwarePicker>
+          />
         </section>
         <BuildExtras v-model="build.extras" :data="data" :region="region" @help="help = 'Expansion Cards'" @details="showCard" />
         <section class="stack">
@@ -152,8 +209,16 @@ function add() {
           <strong>Est. Price <PriceText :amount="total" :region="region" cents /></strong>
           <AppButton variant="outline" @click="build = defaultBuild(version)">Reset choices</AppButton>
         </section>
+        </template>
       </div>
     </main>
+    <PanelShell v-if="notify" title="Notify me" @close="notify = ''">
+      <div class="stack">
+        <h3>{{ notify }}</h3>
+        <p>This option is out of stock. You can save a reminder on this device. No email will be sent.</p>
+        <AppButton @click="saveReminder">Save reminder</AppButton>
+      </div>
+    </PanelShell>
     <BuildOptions v-if="panel" :mode="panel" :build="build" :data="data" @close="panel = undefined" @restore="restore" @select="select" @choose-system="chooseSystem" />
     <PanelShell v-if="help" title="FAQs" class="questions" wide @close="help = ''">
       <QuestionList :items="questions" />
@@ -175,6 +240,12 @@ function add() {
 </template>
 
 <style scoped>
+.warning {
+  position: fixed; top: calc(var(--bar) + 16px); right: 16px; max-width: calc(100vw - 32px); padding: 18px;
+  z-index: 22; border-radius: 4px; background: #fff8df; border: 1px solid #f4e3b0; display: flex;
+  box-shadow: 0 3px 12px #0001; gap: 20px; align-items: center;
+}
+.purchase { width: 100%; margin-top: 40px; }
 .questions, .guide { --panel-width: 760px; }
 main { padding-top: var(--bar); }
 .options { width: calc(100% - 40px); padding: 16px 0 128px; margin-inline: auto; }

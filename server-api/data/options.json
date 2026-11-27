@@ -3939,39 +3939,6 @@
             "preview": "/catalog/keyboards/frakea00at-1.jpg"
           }
         ]
-      },
-      {
-        "name": "Input Modules",
-        "options": [
-          {
-            "label": "2 × Black Spacer",
-            "price": 0
-          },
-          {
-            "label": "2 × Orange Spacer",
-            "price": 12
-          },
-          {
-            "label": "2 × Gray Spacer",
-            "price": 12
-          },
-          {
-            "label": "2 × Lavender Spacer",
-            "price": 12
-          },
-          {
-            "label": "Numpad (2nd Gen)",
-            "price": 21
-          },
-          {
-            "label": "RGB Macropad (2nd Gen)",
-            "price": 65
-          },
-          {
-            "label": "2 × LED Matrix",
-            "price": 86
-          }
-        ]
       }
     ],
     "variants": [
@@ -4350,39 +4317,6 @@
             "label": "Traditional Chinese (Cangjie & Zhuyin) (2nd Gen)",
             "price": 0,
             "preview": "/catalog/keyboards/frakea00at-1.jpg"
-          }
-        ]
-      },
-      {
-        "name": "Input Modules",
-        "options": [
-          {
-            "label": "2 × Black Spacer",
-            "price": 0
-          },
-          {
-            "label": "2 × Orange Spacer",
-            "price": 12
-          },
-          {
-            "label": "2 × Gray Spacer",
-            "price": 12
-          },
-          {
-            "label": "2 × Lavender Spacer",
-            "price": 12
-          },
-          {
-            "label": "Numpad (2nd Gen)",
-            "price": 21
-          },
-          {
-            "label": "RGB Macropad (2nd Gen)",
-            "price": 65
-          },
-          {
-            "label": "2 × LED Matrix",
-            "price": 86
           }
         ]
       }
@@ -4871,39 +4805,6 @@
           {
             "label": "EU / KR",
             "price": 0
-          }
-        ]
-      },
-      {
-        "name": "Input Modules",
-        "options": [
-          {
-            "label": "2 × Black Spacer",
-            "price": 0
-          },
-          {
-            "label": "2 × Orange Spacer",
-            "price": 12
-          },
-          {
-            "label": "2 × Gray Spacer",
-            "price": 12
-          },
-          {
-            "label": "2 × Lavender Spacer",
-            "price": 12
-          },
-          {
-            "label": "Numpad (2nd Gen)",
-            "price": 21
-          },
-          {
-            "label": "RGB Macropad (2nd Gen)",
-            "price": 65
-          },
-          {
-            "label": "2 × LED Matrix",
-            "price": 86
           }
         ]
       }

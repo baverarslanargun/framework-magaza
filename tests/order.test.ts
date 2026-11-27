@@ -4,7 +4,8 @@ import { createPinia, setActivePinia } from 'pinia'
 import { useCartStore } from '../stores/cart.ts'
 import { configurator } from '../server-api/configurator.ts'
 import { models } from '../server-api/models.ts'
-import { defaultBuild, priceBuild, startingVersion } from '../utils/configuration.ts'
+import { completeBuild } from './laptopCases.ts'
+import { priceBuild, startingVersion } from '../utils/configuration.ts'
 import { checkedLines } from '../utils/order.ts'
 
 test('sipariş aynı kartın hem bilgisayardaki hem sepetteki adedini sayıyor', () => {
@@ -13,7 +14,7 @@ test('sipariş aynı kartın hem bilgisayardaki hem sepetteki adedini sayıyor',
   const data = configurator(models.find(item => item.slug === 'laptop13pro')!)
   const version = startingVersion(data)
   const card = data.cards.find(item => item.slug === 'usb-c-expansion-card')!
-  const build = defaultBuild(version)
+  const build = completeBuild(version)
   build.extras = [card.slug]
   const result = priceBuild(data, build)
   assert.ok(result)

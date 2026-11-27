@@ -27,8 +27,11 @@ export function checkedLines(cart: CartItem[], products: Product[], systems: Con
       if (!data || !config) throw new Error('configuration')
       const priced = priceBuild(data, { slug: product.slug, choices: config.choices, extras: config.extras })
       if (!priced) throw new Error('configuration')
+      // Hazır paketlerde, ayrı satılmayan renkler de bulunabilir.
+      const kit = data.versions.find(version => version.slug === product.slug)?.kit
       for (const id of priced.extras) {
         const part = [...data.cards, ...data.accessories].find(item => item.slug === id)
+        if (!part && kit?.rows.some(row => row.items.some(item => item.slug === id))) continue
         if (!part) throw new Error('configuration')
         reserve(part, line.quantity)
       }

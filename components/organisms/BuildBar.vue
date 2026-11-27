@@ -1,16 +1,11 @@
 <script setup lang="ts">
+import type { Dispatch } from '~/types/configurator'
 import type { Product } from '~/types/catalog'
 
-const props = defineProps<{ product: Product; model: string; total: number; disabled: boolean; editing?: boolean }>()
+const props = defineProps<{ product: Product; model: string; total: number; disabled: boolean; editing?: boolean; dispatch?: Dispatch }>()
 defineEmits<{ add: []; showInfo: [] }>()
 const { region } = useRegion()
-const preorder = computed(() => props.product.status === 'preorder')
-const batch = computed(() => {
-  if (props.model === 'laptop12') return { number: 7, month: 'Jan' }
-  if (props.model === 'laptop16') return { number: 10, month: 'Jan' }
-  if (props.product.slug.includes('amd')) return { number: 14, month: 'Jan' }
-  return { number: 26, month: 'Feb' }
-})
+const preorder = computed(() => !!props.dispatch || (props.model === 'desktop' && props.product.status === 'preorder'))
 const button = computed(() => {
   if (props.editing) return 'Update Bag'
   if (props.product.status === 'coming-soon') return 'Coming soon'
@@ -31,7 +26,7 @@ const button = computed(() => {
         <span>Deposit</span>
         <strong><PriceText :amount="100" :region="region" cents /><AppIcon name="info" :size="18" /></strong>
       </button>
-      <div v-if="preorder" class="batch"><span>Batch {{ batch.number }}</span><strong>Ships {{ batch.month }}</strong></div>
+      <div v-if="dispatch" class="batch"><span>{{ dispatch.batch }}</span><strong>{{ dispatch.ships }}</strong></div>
       <AppButton :disabled="disabled" @click="$emit('add')">
         <span class="long">{{ button }}</span>
         <span class="short">{{ preorder && !editing && !disabled ? 'Add to Bag' : button }}</span>
