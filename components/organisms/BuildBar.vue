@@ -3,7 +3,12 @@ import type { Dispatch } from '~/types/configurator'
 import type { Product } from '~/types/catalog'
 
 const props = defineProps<{ product: Product; model: string; total: number; disabled: boolean; editing?: boolean; dispatch?: Dispatch }>()
-defineEmits<{ add: []; showInfo: [] }>()
+defineEmits<{ add: [] }>()
+const tooltip = ref<'price' | 'deposit'>()
+const infoId = useId()
+function toggle(name: 'price' | 'deposit') {
+  tooltip.value = tooltip.value === name ? undefined : name
+}
 const { region } = useRegion()
 const preorder = computed(() => !!props.dispatch || (props.model === 'desktop' && props.product.status === 'preorder'))
 const button = computed(() => {
@@ -15,16 +20,20 @@ const button = computed(() => {
 </script>
 
 <template>
-  <header>
+  <header @keydown.esc="tooltip = undefined">
     <NuxtLink to="/"><BrandLogo /></NuxtLink>
     <div class="summary" :class="{ unavailable: disabled && !editing }">
-      <button aria-label="Estimated price details" @click="$emit('showInfo')">
+      <button aria-label="Estimated price information" :aria-describedby="tooltip === 'price' ? infoId : undefined"
+        @click="toggle('price')" @blur="tooltip = undefined">
         <span>Est. Price</span>
         <strong aria-live="polite"><PriceText class="full-price" :amount="total" :region="region" cents /><PriceText class="short" :amount="total" :region="region" /><AppIcon name="info" :size="18" /></strong>
+        <span v-if="tooltip === 'price'" :id="infoId" role="tooltip">VAT Included</span>
       </button>
-      <button v-if="preorder" aria-label="Deposit details" @click="$emit('showInfo')">
+      <button v-if="preorder" aria-label="Deposit information" :aria-describedby="tooltip === 'deposit' ? infoId : undefined"
+        @click="toggle('deposit')" @blur="tooltip = undefined">
         <span>Deposit</span>
         <strong><PriceText :amount="100" :region="region" cents /><AppIcon name="info" :size="18" /></strong>
+        <span v-if="tooltip === 'deposit'" :id="infoId" role="tooltip">Secure your pre-order with a deposit. Cancel any time before shipment for a full refund.</span>
       </button>
       <div v-if="dispatch" class="batch"><span>{{ dispatch.batch }}</span><strong>{{ dispatch.ships }}</strong></div>
       <AppButton :disabled="disabled" @click="$emit('add')">
@@ -54,6 +63,18 @@ header > a:first-child { margin-right: auto; }
 strong { display: flex; align-items: center; gap: 4px; font-size: .875rem; line-height: 24px; }
 strong :deep(.icon) { font-size: 16px !important; }
 .batch, .long, .full-price { display: none; }
+.summary > button:not(.btn) { position: relative; }
+.summary > button > span[role=tooltip] {
+  width: 144px; padding: 12px 16px; background: #f2f2f2; font-weight: 600; border-radius: 6px;
+  position: absolute; bottom: calc(100% + 12px); left: calc(100% - 24px);
+  font-size: .875rem; line-height: 20px; box-shadow: 0 2px 6px #0001; z-index: 1;
+}
+@media (max-width: 459px) {
+  .summary > button:nth-child(2) > span[role=tooltip] { left: auto; right: -40px; }
+}
+@media (min-width: 1280px) {
+  .summary > button > span[role=tooltip] { bottom: auto; top: calc(100% + 16px); left: 0; }
+}
 @media (max-width: 1279px) {
   .summary.unavailable > :not(.btn) { display: none; }
 }

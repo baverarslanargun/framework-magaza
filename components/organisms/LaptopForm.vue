@@ -99,6 +99,25 @@ function validate() {
   })
 }
 
+let visibleSection = ''
+function followScroll() {
+  const elements = form.value?.querySelectorAll<HTMLElement>('[data-option]')
+  if (!elements) return
+  const center = window.innerHeight * 0.6
+  const current = Array.from(elements).find((element) => {
+    const rect = element.getBoundingClientRect()
+    return rect.top <= center && rect.bottom >= center
+  })
+  const name = current?.dataset.option ?? ''
+  if (name === visibleSection) return
+  visibleSection = name
+  const group = groups.value.find(item => item.name === name)
+  const selected = group?.options.find(item => item.label === props.build.choices[name])
+  emit('preview', name, selected?.preview)
+}
+
+onMounted(() => window.addEventListener('scroll', followScroll, { passive: true }))
+onBeforeUnmount(() => window.removeEventListener('scroll', followScroll))
 initialSteps()
 defineExpose({ validate, selectSystem, initialSteps })
 </script>

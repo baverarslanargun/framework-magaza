@@ -108,6 +108,21 @@
           "Intel® UHD Graphics\nUp to 1.25GHz\n80 Execution Units"
         ]
       }
+    ],
+    "image": "/compare/laptop12-diy-intel-13gen.png",
+    "models": [
+      {
+        "title": "Framework Laptop 12 DIY Edition (13th Gen Intel® Core™) - i3-1315U",
+        "price": 539,
+        "preorder": false,
+        "ships": "Ships within 5 business days - Deliveries to Europe are currently delayed by up to 7 days due to global freight disruptions."
+      },
+      {
+        "title": "Framework Laptop 12 DIY Edition (13th Gen Intel® Core™) - i5-1334U",
+        "price": 659,
+        "preorder": false,
+        "ships": "Ships within 5 business days - Deliveries to Europe are currently delayed by up to 7 days due to global freight disruptions."
+      }
     ]
   },
   "laptop12-diy-intel-series3": {
@@ -149,6 +164,27 @@
           "Intel® Graphics\nUp to 2.5GHz\n2 Xe3-cores",
           "Intel® Graphics\nUp to 2.6GHz\n2 Xe3-cores"
         ]
+      }
+    ],
+    "image": "/compare/laptop12-diy-intel-series3.png",
+    "models": [
+      {
+        "title": "Framework Laptop 12 DIY Edition (Intel® Core™ Series 3) - Core 3 304",
+        "price": 619,
+        "preorder": true,
+        "ships": "Batch 7 - Ships Jan"
+      },
+      {
+        "title": "Framework Laptop 12 DIY Edition (Intel® Core™ Series 3) - Core 5 320",
+        "price": 879,
+        "preorder": true,
+        "ships": "Batch 7 - Ships Jan"
+      },
+      {
+        "title": "Framework Laptop 12 DIY Edition (Intel® Core™ Series 3) - Core 7 350",
+        "price": 1129,
+        "preorder": true,
+        "ships": "Batch 7 - Ships Jan"
       }
     ]
   },
@@ -201,6 +237,21 @@
           "512GB"
         ]
       }
+    ],
+    "image": "/compare/laptop12-diy-intel-13gen.png",
+    "models": [
+      {
+        "title": "Framework Laptop 12 (13th Gen Intel® Core™) - Base",
+        "price": 769,
+        "preorder": false,
+        "ships": "Ships within 5 business days - Deliveries to Europe are currently delayed by up to 7 days due to global freight disruptions."
+      },
+      {
+        "title": "Framework Laptop 12 (13th Gen Intel® Core™) - Performance",
+        "price": 999,
+        "preorder": false,
+        "ships": "Ships within 5 business days - Deliveries to Europe are currently delayed by up to 7 days due to global freight disruptions."
+      }
     ]
   },
   "laptop12-intel-series3": {
@@ -252,6 +303,39 @@
           "Intel® Graphics\nUp to 2.5GHz\n2 Xe-cores",
           "Intel® Graphics\nUp to 2.6GHz\n2 Xe-cores"
         ]
+      }
+    ],
+    "image": "/compare/laptop12-diy-intel-series3.png",
+    "models": [
+      {
+        "title": "Framework Laptop 12 (Intel® Core™ Series 3) - Core 3 304 - US English",
+        "price": 899,
+        "preorder": true,
+        "ships": "Batch 7 - Ships Jan"
+      },
+      {
+        "title": "Framework Laptop 12 (Intel® Core™ Series 3) - Core 5 320 - US English",
+        "price": 1239,
+        "preorder": true,
+        "ships": "Batch 7 - Ships Jan"
+      },
+      {
+        "title": "Framework Laptop 12 (Intel® Core™ Series 3) - Core 5 320 - German",
+        "price": 1219,
+        "preorder": true,
+        "ships": "Batch 7 - Ships Jan"
+      },
+      {
+        "title": "Framework Laptop 12 (Intel® Core™ Series 3) - Core 5 320 - British English",
+        "price": 1219,
+        "preorder": true,
+        "ships": "Batch 7 - Ships Jan"
+      },
+      {
+        "title": "Framework Laptop 12 (Intel® Core™ Series 3) - Core 7 350 - US English",
+        "price": 1579,
+        "preorder": true,
+        "ships": "Batch 7 - Ships Jan"
       }
     ]
   },
@@ -308,6 +392,15 @@
         "values": [
           "3-year limited warranty"
         ]
+      }
+    ],
+    "image": "/compare/laptop13-amd-ai300.png",
+    "models": [
+      {
+        "title": "Framework Laptop 13 (AMD Ryzen™ AI 300 Series) - Extended Pro - DE",
+        "price": 2189,
+        "preorder": false,
+        "ships": "Ships within 5 business days - Deliveries to Europe are currently delayed by up to 7 days due to global freight disruptions."
       }
     ]
   },
@@ -375,6 +468,27 @@
           "Webcam Module (2nd Gen)\n1080p 30fps"
         ]
       }
+    ],
+    "image": "/compare/laptop13-amd-ai300.png",
+    "models": [
+      {
+        "title": "Framework Laptop 13 DIY Edition (AMD Ryzen™ AI 300 Series) - Ryzen™ AI 5 340",
+        "price": 959,
+        "preorder": false,
+        "ships": "Ships within 5 business days - Deliveries to Europe are currently delayed by up to 7 days due to global freight disruptions."
+      },
+      {
+        "title": "Framework Laptop 13 DIY Edition (AMD Ryzen™ AI 300 Series) - Ryzen™ AI 7 350",
+        "price": 1269,
+        "preorder": false,
+        "ships": "Ships within 5 business days - Deliveries to Europe are currently delayed by up to 7 days due to global freight disruptions."
+      },
+      {
+        "title": "Framework Laptop 13 DIY Edition (AMD Ryzen™ AI 300 Series) - Ryzen™ AI 9 HX 370",
+        "price": 1679,
+        "preorder": false,
+        "ships": "Ships within 5 business days - Deliveries to Europe are currently delayed by up to 7 days due to global freight disruptions."
+      }
     ]
   },
   "laptop13-diy-intel-ultra-1": {
@@ -424,6 +538,27 @@
           "Battery - 61Wh",
           "Battery - 61Wh"
         ]
+      }
+    ],
+    "image": "/compare/laptop13-diy-intel-ultra-1.png",
+    "models": [
+      {
+        "title": "Framework Laptop 13 DIY Edition (Intel® Core™ Ultra Series 1) - Ultra 5 125H",
+        "price": 899,
+        "preorder": false,
+        "ships": "Ships within 5 business days - Deliveries to Europe are currently delayed by up to 7 days due to global freight disruptions."
+      },
+      {
+        "title": "Framework Laptop 13 DIY Edition (Intel® Core™ Ultra Series 1) - Ultra 7 155H",
+        "price": 1159,
+        "preorder": false,
+        "ships": "Ships within 5 business days - Deliveries to Europe are currently delayed by up to 7 days due to global freight disruptions."
+      },
+      {
+        "title": "Framework Laptop 13 DIY Edition (Intel® Core™ Ultra Series 1) - Ultra 7 165H",
+        "price": 1529,
+        "preorder": false,
+        "ships": "Ships within 5 business days - Deliveries to Europe are currently delayed by up to 7 days due to global freight disruptions."
       }
     ]
   },
@@ -487,6 +622,15 @@
           "Optional 3-year extended limited warranty"
         ]
       }
+    ],
+    "image": "/compare/laptop13pro-amd-ai300.png",
+    "models": [
+      {
+        "title": "Framework Laptop 13 Pro (AMD Ryzen™ AI 300 Series) - Ryzen™ AI 9 HX 370",
+        "price": 4119,
+        "preorder": true,
+        "ships": "Batch 15 - Ships Jan"
+      }
     ]
   },
   "laptop13pro-diy-amd-ai300": {
@@ -537,6 +681,21 @@
           "Webcam Module (2nd Gen)\n1080p 30fps",
           "Webcam Module (2nd Gen)\n1080p 30fps"
         ]
+      }
+    ],
+    "image": "/compare/laptop13pro-amd-ai300.png",
+    "models": [
+      {
+        "title": "Framework Laptop 13 Pro DIY Edition (AMD Ryzen™ AI 300 Series) - Ryzen™ AI 7 350",
+        "price": 1579,
+        "preorder": true,
+        "ships": "Batch 15 - Ships Jan"
+      },
+      {
+        "title": "Framework Laptop 13 Pro DIY Edition (AMD Ryzen™ AI 300 Series) - Ryzen™ AI 9 HX 370",
+        "price": 1859,
+        "preorder": true,
+        "ships": "Batch 15 - Ships Jan"
       }
     ]
   },
@@ -612,6 +771,27 @@
           "PCIe® 5.0 NVMe™ SSD - M.2 2280"
         ]
       }
+    ],
+    "image": "/compare/laptop13pro-amd-ai300.png",
+    "models": [
+      {
+        "title": "Framework Laptop 13 Pro DIY Edition (Intel® Core™ Ultra Series 3) - Ultra 5 325",
+        "price": 1349,
+        "preorder": true,
+        "ships": "Batch 26 - Ships Feb"
+      },
+      {
+        "title": "Framework Laptop 13 Pro DIY Edition (Intel® Core™ Ultra Series 3) - Ultra X7 358H",
+        "price": 1909,
+        "preorder": true,
+        "ships": "Batch 26 - Ships Feb"
+      },
+      {
+        "title": "Framework Laptop 13 Pro DIY Edition (Intel® Core™ Ultra Series 3) - Ultra X9 388H",
+        "price": 2139,
+        "preorder": true,
+        "ships": "Limited Batch 5 - Ships Jan"
+      }
     ]
   },
   "laptop13pro-intel-ultra-3": {
@@ -683,6 +863,21 @@
           "Optional 3-year extended limited warranty",
           "Optional 3-year extended limited warranty"
         ]
+      }
+    ],
+    "image": "/compare/laptop13pro-amd-ai300.png",
+    "models": [
+      {
+        "title": "Framework Laptop 13 Pro (Intel® Core™ Ultra Series 3) - Ultra 5 325",
+        "price": 1759,
+        "preorder": true,
+        "ships": "All batches sold out"
+      },
+      {
+        "title": "Framework Laptop 13 Pro (Intel® Core™ Ultra Series 3) - Ultra X7 358H",
+        "price": 3009,
+        "preorder": true,
+        "ships": "All batches sold out"
       }
     ]
   },
@@ -785,6 +980,33 @@
           "Windows 11 Pro"
         ]
       }
+    ],
+    "image": "/compare/laptop16-amd-ai300.jpg",
+    "models": [
+      {
+        "title": "Framework Laptop 16 (AMD Ryzen™ AI 300 Series) - Base",
+        "price": 2069,
+        "preorder": true,
+        "ships": "Batch 10 - Ships Jan"
+      },
+      {
+        "title": "Framework Laptop 16 (AMD Ryzen™ AI 300 Series) - Performance",
+        "price": 2094,
+        "preorder": false,
+        "ships": "Ships within 5 business days - Deliveries to Europe are currently delayed by up to 7 days due to global freight disruptions."
+      },
+      {
+        "title": "Framework Laptop 16 (AMD Ryzen™ AI 300 Series) - Performance Pro",
+        "price": 2314,
+        "preorder": false,
+        "ships": "Ships within 5 business days - Deliveries to Europe are currently delayed by up to 7 days due to global freight disruptions."
+      },
+      {
+        "title": "Framework Laptop 16 (AMD Ryzen™ AI 300 Series) - Overkill",
+        "price": 3554,
+        "preorder": false,
+        "ships": "Ships within 5 business days - Deliveries to Europe are currently delayed by up to 7 days due to global freight disruptions."
+      }
     ]
   },
   "laptop16-diy-amd-ai300": {
@@ -850,6 +1072,27 @@
           "Webcam Module (2nd Gen)\n1080p 30fps",
           "Webcam Module (2nd Gen)\n1080p 30fps"
         ]
+      }
+    ],
+    "image": "/compare/laptop16-amd-ai300.jpg",
+    "models": [
+      {
+        "title": "Framework Laptop 16 DIY Edition (AMD Ryzen™ AI 300 Series) - Ryzen™ AI 5 340",
+        "price": 1409,
+        "preorder": true,
+        "ships": "Batch 10 - Ships Jan"
+      },
+      {
+        "title": "Framework Laptop 16 DIY Edition (AMD Ryzen™ AI 300 Series) - Ryzen™ AI 7 350",
+        "price": 1689,
+        "preorder": true,
+        "ships": "Batch 10 - Ships Jan"
+      },
+      {
+        "title": "Framework Laptop 16 DIY Edition (AMD Ryzen™ AI 300 Series) - Ryzen™ AI 9 HX 370",
+        "price": 2029,
+        "preorder": true,
+        "ships": "Batch 10 - Ships Jan"
       }
     ]
   }

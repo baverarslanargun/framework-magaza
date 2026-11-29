@@ -42,7 +42,8 @@ watch(() => props.color, () => go(0))
 watch(() => props.group, (group) => {
   const index = items.value.map(item => item.section).lastIndexOf(group)
   custom.value = ''
-  if (index >= 0) go(index)
+  if (!group) go(0)
+  else if (index >= 0) go(index)
   if (props.preview) custom.value = props.preview
 })
 watch(() => props.preview, value => { custom.value = value || '' })
@@ -96,13 +97,14 @@ img, video { height: 100%; width: 100%; position: absolute; object-fit: contain;
 .dots { display: none; }
 button:focus-visible { outline-offset: -3px; }
 @media (max-width: 1279px) {
+  .prev, .next { background: transparent; backdrop-filter: none; }
   img, video { width: 50%; left: 25%; }
 }
 @media (max-width: 1023px) {
   .compact { top: 0; transform: translateY(-32px); }
 }
 @media (min-width: 1280px) {
-  section { top: 64px; height: calc(100dvh - 64px); }
+  section { top: 32px; height: calc(100dvh - 64px); }
   img, video { height: 100dvh; object-fit: cover; }
   .prev, .next { top: calc(50dvh - 20px); }
   .play { right: 24px; bottom: 72px; }
@@ -114,5 +116,6 @@ button:focus-visible { outline-offset: -3px; }
   .dots button::after { content: ''; width: 8px; height: 8px; border-radius: 50%; border: 1px solid #444; }
   .dots button[aria-pressed=true]::after { background: #1f1f1f; }
   .prev:hover, .next:hover { background: white; }
+  .dots { background: rgb(250 250 249 / 90%); }
 }
 </style>

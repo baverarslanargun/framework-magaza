@@ -1,5 +1,6 @@
 import { completeBuild } from './laptopCases.ts'
 import { test } from 'vitest'
+import { existsSync } from 'node:fs'
 import assert from 'node:assert/strict'
 import { configurator } from '../server-api/configurator.ts'
 import { models } from '../server-api/models.ts'
@@ -43,6 +44,14 @@ test('karşılaştırma sütunları ve SSS ilgili sistemle eşleşiyor', () => {
     const table = v.comparison!
     const options = v.groups.find(g => g.name === 'System')!.options
     assert.deepEqual(table.options, options.map(option => option.label))
+    if (v.slug.startsWith('laptop')) {
+      assert.ok(table.image && existsSync('public' + table.image))
+      assert.equal(table.models?.length, options.length)
+      for (const [index, model] of (table.models ?? []).entries()) {
+        assert.ok(model.title.includes(options[index].label))
+        assert.ok(model.price > 0 && model.ships)
+      }
+    }
     for (const row of table.rows) assert.equal(row.values.length, table.options.length)
   }
 })

@@ -51,6 +51,8 @@ export interface HardwareOptions {
 
 export interface SystemComparison {
   title: string
+  image?: string
+  models?: { title: string; price: number; preorder: boolean; ships: string }[]
   options: string[]
   rows: { label: string; values: string[] }[]
 }

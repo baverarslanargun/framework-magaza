@@ -3,6 +3,8 @@ withDefaults(defineProps<{
   title: string
   side?: 'left' | 'right' | 'center'
   wide?: boolean
+  shopping?: boolean
+  cover?: string
 }>(), { side: 'center' })
 const emit = defineEmits<{ close: [] }>()
 
@@ -20,14 +22,16 @@ function outside(event: MouseEvent) {
 <template>
   <dialog
     ref="dialog"
-    :class="[side, { wide }]"
+    :class="[side, { wide, shopping, covered: cover }]"
     :aria-labelledby="titleId"
     @click="outside"
     @cancel.prevent="emit('close')"
   >
     <div class="sheet">
       <div class="panel-top">
-        <h2 :id="titleId">{{ title }}</h2>
+        <div class="panel-heading" :style="cover ? { backgroundImage: 'url(' + cover + ')' } : undefined">
+          <h2 :id="titleId">{{ title }}</h2>
+        </div>
         <IconButton icon="close" label="Close" @click="emit('close')" />
       </div>
       <div class="panel-body"><slot /></div>
@@ -68,6 +72,36 @@ dialog.wide { width: min(880px, 100%); }
   .center.wide { width: 100%; margin: auto 0 0; border-radius: 16px 16px 0 0; --from: 0; --rise: 40px; }
   .panel-top { gap: 12px; }
   .panel-top h2 { font-size: 1.25rem; }
+}
+.shopping.center {
+  width: min(768px, 100% - 32px); max-height: 80dvh; border-radius: 8px; overflow: hidden;
+  color: #282524; box-shadow: 0 12px 32px #0002;
+}
+.shopping.center.covered { width: min(1440px, 80%); }
+.shopping.center::backdrop { background: rgb(0 0 0 / 30%); }
+.shopping.center .sheet { scrollbar-width: none; display: block; max-height: 80dvh; padding: 48px 52px; overflow: auto; overscroll-behavior: contain; }
+.shopping .panel-top { display: block; padding: 0; }
+.shopping .panel-top > button { position: absolute; z-index: 3; right: 12px; top: 16px; }
+:global(html:has(dialog.shopping[open])) { scrollbar-gutter: stable; }
+.shopping .panel-heading h2 { font-size: 1.5rem; line-height: 32px; }
+.shopping .panel-body { overflow: visible; padding: 16px 0 0; }
+.shopping .panel-footer { border: 0; padding: 24px 0 0; }
+.shopping .panel-footer :deep(.btn) { width: 100%; }
+.covered .panel-heading { height: 320px; background-size: cover; background-position: left top; border-radius: 16px; }
+.covered .panel-heading h2 { padding: 48px 0 0 48px; max-width: 448px; font-size: 3rem; line-height: 60px; }
+.covered .panel-body { padding-top: 24px; }
+@media (max-width: 1023px) {
+  .shopping.center, .shopping.center.covered {
+    width: 100%; margin: auto 0 0; border-radius: 32px 32px 0 0; --from: 0; --rise: 40px;
+  }
+  .shopping.center .sheet { padding-block: 32px; }
+  .covered .panel-heading { height: auto; background: none !important; }
+  .covered .panel-heading h2 { padding: 0; max-width: none; font-size: 1.875rem; line-height: 32px; }
+  .covered .panel-body { padding-top: 16px; }
+}
+@media (max-width: 360px) {
+  .shopping.center .sheet { padding-inline: 24px; }
+  .shopping .panel-heading { padding-right: 28px; }
 }
 @media (prefers-reduced-motion: no-preference) {
   dialog[open] { animation: enter .2s ease-out; }

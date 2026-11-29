@@ -158,7 +158,7 @@ function add() {
   <div>
     <BuildBar
       :product="product" :model="data.model.slug" :total="total" :dispatch="quote?.dispatch" :disabled="!canAdd" :editing="!!editing"
-      @add="add" @show-info="showInfo = true"
+      @add="add"
     >
       <button class="save" aria-label="Save configuration" @click="save">
         <AppIcon name="save" :size="20" />Save<span> configuration</span>
@@ -189,26 +189,35 @@ function add() {
           <AppButton class="purchase" :disabled="!canAdd" @click="add">
             {{ !canAdd ? 'Out of stock' : editing ? 'Update Bag' : quote.dispatch ? 'Add pre-order to Bag' : 'Add to Bag' }}
           </AppButton>
+          <ul class="benefits">
+            <li v-if="quote.dispatch">
+              <AppIcon name="monetization_on" /> Cancel your pre-order any time before shipment for a full refund
+            </li>
+            <li v-else><AppIcon name="local_shipping" /> Ships within 5 business days</li>
+            <li><AppIcon name="verified_user" /> <NuxtLink to="/warranty">Limited warranty</NuxtLink></li>
+            <li v-if="region.currency === 'EUR'"><AppIcon name="privacy_tip" /> <NuxtLink to="/your-europe-guarantee-rights">Your EU guarantee rights</NuxtLink></li>
+            <li><AppIcon name="laptop_chromebook" /> Free shipping on laptop and desktop orders</li>
+          </ul>
         </template>
         <template v-else>
-        <section v-for="section in sections" :key="section.title">
-          <div class="row heading">
-            <h2>{{ section.title }}</h2>
-            <AppButton v-if="section.title === 'Configuration'" variant="outline" @click="panel = 'compare'">Compare</AppButton>
-          </div>
-          <HardwarePicker
-            v-for="group in section.groups" :key="version.slug + group.name"
-            v-model="build.choices[group.name]" :group="group" :region="region"
-            :has-help="!!version.questions?.[group.name] || !!data.help[group.name]" @help="help = group.name"
-          />
-        </section>
-        <BuildExtras v-model="build.extras" :data="data" :region="region" @help="help = 'Expansion Cards'" @details="showCard" />
-        <section class="stack">
-          <h2>Your configuration</h2>
-          <ul><li v-for="line in result?.labels" :key="line">{{ line }}</li></ul>
-          <strong>Est. Price <PriceText :amount="total" :region="region" cents /></strong>
-          <AppButton variant="outline" @click="build = defaultBuild(version)">Reset choices</AppButton>
-        </section>
+          <section v-for="section in sections" :key="section.title">
+            <div class="row heading">
+              <h2>{{ section.title }}</h2>
+              <AppButton v-if="section.title === 'Configuration'" variant="outline" @click="panel = 'compare'">Compare</AppButton>
+            </div>
+            <HardwarePicker
+              v-for="group in section.groups" :key="version.slug + group.name"
+              v-model="build.choices[group.name]" :group="group" :region="region"
+              :has-help="!!version.questions?.[group.name] || !!data.help[group.name]" @help="help = group.name"
+            />
+          </section>
+          <BuildExtras v-model="build.extras" :data="data" :region="region" @help="help = 'Expansion Cards'" @details="showCard" />
+          <section class="stack">
+            <h2>Your configuration</h2>
+            <ul><li v-for="line in result?.labels" :key="line">{{ line }}</li></ul>
+            <strong>Est. Price <PriceText :amount="total" :region="region" cents /></strong>
+            <AppButton variant="outline" @click="build = defaultBuild(version)">Reset choices</AppButton>
+          </section>
         </template>
       </div>
     </main>
@@ -220,20 +229,20 @@ function add() {
       </div>
     </PanelShell>
     <BuildOptions v-if="panel" :mode="panel" :build="build" :data="data" @close="panel = undefined" @restore="restore" @select="select" @choose-system="chooseSystem" />
-    <PanelShell v-if="help" title="FAQs" class="questions" wide @close="help = ''">
+    <PanelShell v-if="help" title="FAQs" class="questions" shopping @close="help = ''">
       <QuestionList :items="questions" />
       <template #footer><AppButton @click="help = ''">Close</AppButton></template>
     </PanelShell>
-    <PanelShell v-if="details" :title="details.name" class="guide" wide @close="details = undefined">
+    <PanelShell v-if="details" :title="details.name" class="guide" shopping @close="details = undefined">
       <img class="guide-photo" :src="details.image" :alt="details.name">
       <p>{{ details.description }}</p>
     </PanelShell>
-    <PanelShell v-if="showInfo" title="Ordering a computer" @close="showInfo = false">
-      <div class="stack">
-        <p>The estimate includes your selected components and VAT. Shipping is calculated during checkout.</p>
-        <p v-if="product.status === 'preorder'">A pre-order usually reserves a place in a production batch. The deposit is part of the total price.</p>
-        <p>Add one configuration at a time. Review quantities in your bag. For larger orders, visit <NuxtLink to="/framework-for-business">Framework for Business</NuxtLink>.</p>
-        <p class="small muted">Demo store. No payment or deposit will be taken.</p>
+    <PanelShell v-if="showInfo" title="Ordering more than 1 computer?" shopping class="ordering" @close="showInfo = false">
+      <div class="limits">
+        <p>For in-stock laptop and desktop configurations, you can add up to five computers per order.</p>
+        <p>You can reserve one laptop or desktop per pre-order. There is no limit on the number of separate pre-orders you can place.</p>
+        <p>For business purchases, more than five computers or special requests, use the <NuxtLink to="/contact-us">support form</NuxtLink> to get in touch with us.</p>
+        <AppButton @click="showInfo = false">Close</AppButton>
       </div>
     </PanelShell>
   </div>
@@ -241,12 +250,20 @@ function add() {
 
 <style scoped>
 .warning {
-  position: fixed; top: calc(var(--bar) + 16px); right: 16px; max-width: calc(100vw - 32px); padding: 18px;
-  z-index: 22; border-radius: 4px; background: #fff8df; border: 1px solid #f4e3b0; display: flex;
+  position: fixed; top: calc(var(--bar) + 20px); right: clamp(16px, 6vw, 96px); max-width: calc(100vw - 32px); padding: 12px; min-height: 60px;
+  z-index: 22; border-radius: 4px; background: #fff6e0; border: 1px solid #f4e3b0; display: flex;
   box-shadow: 0 3px 12px #0001; gap: 20px; align-items: center;
 }
-.purchase { width: 100%; margin-top: 40px; }
-.questions, .guide { --panel-width: 760px; }
+.purchase { width: 100%; margin-top: 40px; min-height: 48px; }
+ul.benefits { display: grid; gap: 16px; padding: 24px 0; }
+.benefits li { display: flex; align-items: flex-start; gap: 12px; }
+.benefits a { color: #476766; font-weight: 600; text-underline-offset: 4px; }
+.limits { display: grid; gap: 8px; padding-top: 8px; }
+.limits .btn { justify-self: start; margin-top: 16px; padding-inline: 24px; }
+.ordering :deep(.sheet) { padding-block: 52px; }
+@media (max-width: 1023px) {
+  .ordering :deep(.sheet) { padding: 36px !important; }
+}
 main { padding-top: var(--bar); }
 .options { width: calc(100% - 40px); padding: 16px 0 128px; margin-inline: auto; }
 .options > p { margin: 2px 0 24px; }

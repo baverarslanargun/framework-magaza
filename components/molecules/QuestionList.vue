@@ -15,9 +15,9 @@ defineProps<{ items: HelpItem[] }>()
 </template>
 
 <style scoped>
-.questions { border-top: 1px solid #888; }
-details { border-bottom: 1px solid #888; }
-summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 56px; padding: 16px; font-weight: 600; list-style: none; }
+.questions { border-top: 1px solid #c2bebc; }
+details { border-bottom: 1px solid #c2bebc; }
+summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 66px; padding: 16px; font-weight: 600; list-style: none; }
 summary::-webkit-details-marker { display: none; }
 details[open] summary span:first-of-type, details:not([open]) summary span:last-of-type { display: none; }
 p, a { display: block; padding: 0 12px 20px; }

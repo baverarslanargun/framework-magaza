@@ -55,6 +55,9 @@ function feature(item: Version, name: string) {
       <AppButton @click="save">{{ saved ? 'Replace saved configuration' : 'Save on this device' }}</AppButton>
     </div>
   </PanelShell>
+  <PanelShell v-else-if="comparison?.models && comparison.image" :title="comparison.title" shopping :cover="comparison.image" @close="$emit('close')">
+    <LaptopComparison :comparison="comparison" :region="region" />
+  </PanelShell>
   <PanelShell v-else-if="comparison && systems.length" :title="comparison.title" class="systems" wide @close="$emit('close')">
     <div class="compare">
       <table>
