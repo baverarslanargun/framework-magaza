@@ -49,6 +49,7 @@ export interface Order {
   created: string
   method: string
   shipping: number
+  deposit?: number
   lines: OrderLine[]
   address: Address
   total: number

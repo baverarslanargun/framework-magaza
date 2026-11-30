@@ -1,14 +1,12 @@
 <script setup lang="ts">
 import type { BundlePart, Configurator, SavedBuild, Version } from '~/types/configurator'
 import { useCartStore } from '~/stores/cart'
-import { useUiStore } from '~/stores/ui'
 import guides from '~/data/partGuides.json'
 import { questionGroups } from '~/data/questionGroups'
 
 const props = defineProps<{ data: Configurator }>()
 const route = useRoute()
 const cart = useCartStore()
-const ui = useUiStore()
 const { region } = useRegion()
 const toast = useToast()
 const drafts = new Map<string, SavedBuild>()
@@ -146,8 +144,14 @@ function save() {
 function add() {
   if (!validate()) return
   const line = editing.value
+  const preorder = result.value?.preorder ?? product.value.status === 'preorder'
+  if (computerSlots(cart.items, preorder, line?.id) < (line?.quantity ?? 1)) {
+    toast(preorder ? 'Your bag already has a pre-order. Check out or remove it before reserving another computer.'
+      : 'You can order up to five computers at a time. Review your bag to make space.')
+    return
+  }
   if (canAdd.value && result.value && cart.add(product.value, line?.quantity ?? 1, result.value, line?.id)) {
-    ui.open('cart')
+    return navigateTo('/cart')
   } else {
     toast('This configuration is unavailable. Check your options and bag.')
   }

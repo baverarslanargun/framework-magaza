@@ -27,7 +27,8 @@ async function proceed() {
           <RadioChoice :model-value="checkout.shipping" name="shipping" :value="option.id" :label="option.name" @update:model-value="checkout.selectShipping($event); problem = ''" />
           <p class="small muted">{{ option.estimate }}</p>
         </div>
-        <PriceText :amount="option.price" :region="region" cents />
+        <span v-if="option.price === 0">Free</span>
+        <PriceText v-else :amount="option.price" :region="region" cents />
       </div>
       <FieldError :message="problem" />
     </fieldset>

@@ -28,16 +28,26 @@ export function usePlaceOrder() {
   async function submit() {
     const { method, address } = checkout
     if (!method || !address || !cart.count || busy.value) return
+    if (cart.limit) {
+      problem.value = cart.limit
+      return
+    }
     busy.value = true
     problem.value = ''
+    const bag = JSON.stringify(cart.items)
     try {
       const lines = await checkItems()
       await cart.waitForSave()
       const client = await $firebase()
       const previous = await client.read('orders')
+      if (bag !== JSON.stringify(cart.items) || cart.failed) {
+        problem.value = 'Your bag changed or could not be saved. Review it before placing the order.'
+        return
+      }
       const order: Order = {
         id: 'FW-' + crypto.randomUUID().slice(0, 8).toUpperCase(),
         created: new Date().toISOString(),
+        ...(cart.deposit ? { deposit: cart.deposit } : {}),
         method: method.name, shipping: method.price, currency: currency.value,
         address: { ...address }, lines, total: checkout.total,
       }

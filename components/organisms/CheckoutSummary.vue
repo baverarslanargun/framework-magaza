@@ -15,6 +15,7 @@ const { region } = useRegion()
       <div>
         <strong>{{ item.title }}</strong>
         <p>Qty {{ item.quantity }}</p>
+        <p v-if="item.configuration?.batch">{{ item.configuration.batch }} - {{ item.configuration.ships }}</p>
         <details v-if="item.configuration">
           <summary>Configuration</summary>
           <ul><li v-for="line in item.configuration.labels" :key="line">{{ line }}</li></ul>
@@ -25,10 +26,15 @@ const { region } = useRegion()
     <div class="line">Subtotal <PriceText :amount="cart.subtotal" :region="region" cents /></div>
     <div class="line">
       Shipping
-      <PriceText v-if="checkout.method" :amount="checkout.method.price" :region="region" cents />
+      <span v-if="checkout.method?.price === 0">Free</span>
+      <PriceText v-else-if="checkout.method" :amount="checkout.method.price" :region="region" cents />
       <span v-else>Not selected</span>
     </div>
     <div class="line total">Total <PriceText :amount="checkout.total" :region="region" cents /></div>
+    <template v-if="cart.deposit">
+      <div class="line">Deposit due today <PriceText :amount="cart.deposit" :region="region" cents /></div>
+      <div class="line">Due before shipment <PriceText :amount="checkout.total - cart.deposit" :region="region" cents /></div>
+    </template>
     <p v-if="cart.items.some(i => i.preorder)" class="small">Your bag includes a pre-order. Shipping time starts when the batch is ready.</p>
     <p class="muted small">Store demo. No payment or shipment will be made.</p>
   </aside>

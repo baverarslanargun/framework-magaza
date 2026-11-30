@@ -32,7 +32,7 @@ const button = computed(() => {
       <button v-if="preorder" aria-label="Deposit information" :aria-describedby="tooltip === 'deposit' ? infoId : undefined"
         @click="toggle('deposit')" @blur="tooltip = undefined">
         <span>Deposit</span>
-        <strong><PriceText :amount="100" :region="region" cents /><AppIcon name="info" :size="18" /></strong>
+        <strong><PriceText :amount="computerDeposit" :region="region" cents /><AppIcon name="info" :size="18" /></strong>
         <span v-if="tooltip === 'deposit'" :id="infoId" role="tooltip">Secure your pre-order with a deposit. Cancel any time before shipment for a full refund.</span>
       </button>
       <div v-if="dispatch" class="batch"><span>{{ dispatch.batch }}</span><strong>{{ dispatch.ships }}</strong></div>

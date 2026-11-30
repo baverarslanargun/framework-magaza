@@ -1,5 +1,19 @@
 import type { CartItem } from '../types/cart.ts'
 
+export const computerDeposit = 100
+
+export function computerSlots(lines: CartItem[], preorder: boolean, exceptId?: string) {
+  const count = lines.filter(line => line.id !== exceptId && line.configuration && line.preorder === preorder)
+    .reduce((sum, line) => sum + line.quantity, 0)
+  return (preorder ? 1 : 5) - count
+}
+
+export function orderLimit(lines: CartItem[]) {
+  if (computerSlots(lines, true) < 0) return 'You can pre-order one computer at a time. Remove the extra computer and place a separate pre-order.'
+  if (computerSlots(lines, false) < 0) return 'You can order up to five in-stock computers. Reduce the quantity or place a separate order.'
+  return ''
+}
+
 export function mergeBag(account: CartItem[], guest: CartItem[]) {
   const merged: CartItem[] = []
   for (const line of [...account, ...guest]) {

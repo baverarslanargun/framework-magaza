@@ -10,11 +10,11 @@ export const useCheckoutStore = defineStore('checkout', () => {
   const cart = useCartStore()
   const address = ref<Address>()
   const shipping = ref('')
-  const methods: ShippingMethod[] = [
-    { id: 'standard', name: 'Standard', estimate: '3 to 5 business days', price: 9 },
+  const methods = computed<ShippingMethod[]>(() => [
+    { id: 'standard', name: 'Standard', estimate: '3 to 5 business days', price: cart.freeShipping ? 0 : 9 },
     { id: 'express', name: 'Express', estimate: '1 to 2 business days', price: 19 },
-  ]
-  const method = computed(() => methods.find(item => item.id === shipping.value))
+  ])
+  const method = computed(() => methods.value.find(item => item.id === shipping.value))
   const total = computed(() => cart.subtotal + (method.value?.price ?? 0))
   const key = computed(() => 'checkout:' + auth.user?.uid)
 

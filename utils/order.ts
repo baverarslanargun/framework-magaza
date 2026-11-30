@@ -2,9 +2,11 @@ import type { CartItem } from '../types/cart.ts'
 import type { Product } from '../types/catalog.ts'
 import type { Configurator } from '../types/configurator.ts'
 import type { OrderLine } from '../types/account.ts'
+import { orderLimit } from './bag.ts'
 import { priceBuild } from './configuration.ts'
 
 export function checkedLines(cart: CartItem[], products: Product[], systems: Configurator[]): OrderLine[] {
+  if (orderLimit(cart)) throw new Error('limit')
   const quantities = new Map<string, number>()
 
   function reserve(product: Product, count: number) {
@@ -26,7 +28,9 @@ export function checkedLines(cart: CartItem[], products: Product[], systems: Con
       const data = systems.find(item => item.model.slug === product.model)
       if (!data || !config) throw new Error('configuration')
       const priced = priceBuild(data, { slug: product.slug, choices: config.choices, extras: config.extras })
-      if (!priced) throw new Error('configuration')
+      if (!priced || priced.model !== config.model) throw new Error('configuration')
+      const preorder = priced.preorder ?? product.status === 'preorder'
+      if (preorder !== line.preorder || config.batch !== priced.batch) throw new Error('configuration')
       // Hazır paketlerde, ayrı satılmayan renkler de bulunabilir.
       const kit = data.versions.find(version => version.slug === product.slug)?.kit
       for (const id of priced.extras) {

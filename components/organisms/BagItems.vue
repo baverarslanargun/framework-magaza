@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import { useCartStore } from '~/stores/cart'
+import type { Version } from '~/types/configurator'
 
+defineProps<{ versions?: Version[] }>()
 const cart = useCartStore()
 const { region } = useRegion()
 </script>
@@ -12,17 +14,42 @@ const { region } = useRegion()
       Your bag couldn’t be saved. Check your connection.
       <button class="link" @click="cart.persist">Try again</button>
     </p>
+    <p v-if="cart.limit" role="alert">{{ cart.limit }}</p>
     <article v-for="item in cart.items" :key="item.id">
-      <CartProduct :item="item" :region="region" />
-      <div class="actions">
-        <QuantitySelector
-          :label="'Quantity of ' + item.title"
-          :model-value="item.quantity"
-          :max="cart.remaining(item.sku, item.stock, item.id)"
-          @update:model-value="cart.update(item.id, $event)"
-        />
-        <button class="link small" :aria-label="'Remove ' + item.title" @click="cart.remove(item.id)">Remove</button>
-      </div>
+      <ComputerInBag v-if="item.configuration && versions" :item="item" :config="item.configuration"
+        :region="region" :version="versions.find(version => version.slug === item.slug)" @remove="cart.remove(item.id)"
+      >
+        <template #photo>
+          <NuxtLink :to="'/products/' + item.slug">
+            <img class="computer-photo" :src="item.image" :alt="item.title" width="96" height="116">
+          </NuxtLink>
+        </template>
+        <template #quantity>
+          <QuantitySelector
+            v-if="item.quantity > 1"
+            :label="'Quantity of ' + item.title" :model-value="item.quantity"
+            :max="cart.remaining(item.sku, item.stock, item.id, item.preorder)"
+            @update:model-value="cart.update(item.id, $event)"
+          />
+        </template>
+        <template #edit>
+          <NuxtLink class="edit" :to="{ path: '/configure/' + item.configuration.model, query: { product: item.slug, edit: item.id } }">
+            Edit configuration
+          </NuxtLink>
+        </template>
+      </ComputerInBag>
+      <template v-else>
+        <CartProduct :item="item" :region="region" />
+        <div class="actions">
+          <QuantitySelector
+            :label="'Quantity of ' + item.title"
+            :model-value="item.quantity"
+            :max="cart.remaining(item.sku, item.stock, item.id, item.configuration ? item.preorder : undefined)"
+            @update:model-value="cart.update(item.id, $event)"
+          />
+          <button class="link small" :aria-label="'Remove ' + item.title" @click="cart.remove(item.id)">Remove</button>
+        </div>
+      </template>
     </article>
     <div v-if="cart.ready && !cart.count" class="empty">
       <AppIcon name="shopping_bag" :size="52" />
@@ -33,7 +60,12 @@ const { region } = useRegion()
 </template>
 
 <style scoped>
-article { padding-block: 24px; border-bottom: 1px solid #ddd; }
+article { padding-block: 24px; border-bottom: 1px solid #ccc; }
+article:first-of-type { border-top: 1px solid #282524; }
+article:last-of-type { border-bottom-color: #282524; }
+.computer-photo { border: 1px solid var(--paper); border-radius: 8px; width: 100%; aspect-ratio: 1056 / 1290; object-fit: cover; }
+.edit { justify-self: start; color: #476766; font-weight: 500; }
+[role=alert] { padding-block: 16px; color: var(--error); }
 .actions { display: flex; align-items: center; gap: 20px; margin-top: 16px; }
 .empty { display: grid; padding: 48px 0; place-items: center; gap: 20px; text-align: center; }
 .empty h2 { font-size: 1.5rem; }

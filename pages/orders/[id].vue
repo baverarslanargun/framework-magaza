@@ -19,6 +19,10 @@ const region = computed(() => orderRegion(order.value?.currency))
         <p>Thank you, {{ order.address.name }}. Your demo order is saved in your account.</p>
         <p>{{ order.method }} shipping to {{ order.address.city }}</p>
         <p>Total <PriceText :amount="order.total" :region="region" cents /></p>
+        <p v-if="order.deposit">
+          Deposit <PriceText :amount="order.deposit" :region="region" cents />.
+          Balance before shipment <PriceText :amount="order.total - order.deposit" :region="region" cents />.
+        </p>
         <p class="muted small">No money was charged. Nothing will be shipped.</p>
         <NuxtLink :to="'/account/orders/' + order.id" class="btn">View order</NuxtLink>
         <NuxtLink to="/marketplace" class="link">Continue shopping</NuxtLink>

@@ -1,0 +1,74 @@
+import { test } from 'vitest'
+import assert from 'node:assert/strict'
+import { createPinia, setActivePinia } from 'pinia'
+import { useCartStore } from '../stores/cart.ts'
+import { priceBuild } from '../utils/configuration.ts'
+import { quickSelect } from '../utils/kit.ts'
+import { laptopReceipt } from '../utils/receipt.ts'
+import { checkedLines } from '../utils/order.ts'
+import { completeBuild, laptops } from './laptopCases.ts'
+
+for (const data of laptops) {
+  for (const version of data.versions) {
+    test(version.slug + ' - sipariş, düzenleme ve stok denetimi', () => {
+      setActivePinia(createPinia())
+      const cart = useCartStore()
+      const product = version.product
+      const lines = () => checkedLines(cart.items, [product], [data])
+      if (!version.variants?.length || !version.kit) {
+        assert.equal(product.stock, 0)
+        assert.equal(cart.add(product, 1), false)
+        return
+      }
+
+      for (const variant of version.variants) {
+        const build = completeBuild(version, variant)
+        const result = priceBuild(data, build)
+        const label = JSON.stringify(variant.choices)
+        if (variant.soldOut) {
+          assert.equal(result, null, label)
+          continue
+        }
+
+        assert.ok(result, label)
+        assert.ok(cart.add(product, 1, result))
+        const item = cart.items[0]
+        assert.equal(item.preorder, !!variant.dispatch, label)
+        assert.equal(lines()[0].unit, result.total, label)
+        assert.equal(lines()[0].options, result.labels.join('\n'))
+        build.extras = quickSelect(version.kit, build.extras)
+        if (!version.kit.popular) build.extras.push('audio-expansion-card')
+        const edited = priceBuild(data, build)
+        assert.ok(edited, label)
+        assert.ok(cart.add(product, 1, edited, item.id))
+        assert.equal(cart.count, 1)
+        assert.equal(lines()[0].key, item.id)
+        assert.equal(lines()[0].unit, edited.total)
+        assert.equal(cart.subtotal, edited.total)
+        const receipt = laptopReceipt(version, edited)
+        const parts = receipt.sections.flatMap(section => section.rows)
+        const extra = parts.reduce((sum, item) => sum + (item.amount ?? 0), 0)
+        assert.equal(receipt.sections[0].amount + extra, edited.total)
+        cart.remove(item.id)
+        assert.equal(cart.count, 0)
+      }
+    })
+  }
+}
+
+test('Laptop 13 Pro fiyat dökümü ürün, çerçeve ve adaptörü ayrı gösterir', () => {
+  const data = laptops.find(item => item.model.slug === 'laptop13pro')!
+  const version = data.versions.find(item => item.slug === 'laptop13pro-diy-intel-ultra-3')!
+  const choices = {
+    System: 'Ultra X9 388H', Memory: 'LPCAMM2 - LPDDR5X - 64GB',
+    Storage: 'ADATA MARS 970 PLUS PCIe® 5.0 M.2 2280 - 2TB',
+    'Operating System': 'Windows 11 Pro (Download)', Bezel: 'Translucent Orange',
+    Keyboard: 'French - Graphite', 'Power Adapter': 'Power Adapter - 100W - EU/KR',
+  }
+  const config = priceBuild(data, { choices, extras: [], slug: version.slug })!
+  assert.equal(config.total, 4548)
+  const receipt = laptopReceipt(version, config)
+  assert.equal(receipt.title, choices.System)
+  assert.equal(receipt.sections[0].amount, 4473)
+  assert.deepEqual(receipt.sections[1].rows.map(item => item.amount), [10, undefined, 65])
+})

@@ -1,6 +1,6 @@
 import { defineStore } from 'pinia'
 import { computed, ref, watch } from 'vue'
-import { mergeBag, readGuestBag } from '../utils/bag.ts'
+import { computerDeposit, computerSlots, mergeBag, orderLimit, readGuestBag } from '../utils/bag.ts'
 import type { FirebaseClient } from '../services/firebase.ts'
 import type { Product } from '../types/catalog.ts'
 import type { CartItem, Configuration } from '../types/cart.ts'
@@ -14,16 +14,22 @@ export const useCartStore = defineStore('cart', () => {
   const count = computed(() => items.value.reduce((sum, item) => sum + item.quantity, 0))
   const subtotal = computed(() => items.value.reduce((sum, item) => sum + item.quantity * item.price, 0))
 
-  function remaining(sku: string, stock: number, exceptId?: string) {
+  const freeShipping = computed(() => items.value.some(item => item.configuration))
+  const deposit = computed(() => items.value.some(item => item.configuration && item.preorder) ? computerDeposit : 0)
+  const limit = computed(() => orderLimit(items.value))
+
+  function remaining(sku: string, stock: number, exceptId?: string, preorder?: boolean) {
     const reserved = items.value
       .filter(item => item.sku === sku && item.id !== exceptId)
       .reduce((sum, item) => sum + item.quantity, 0)
-    return Math.max(stock - reserved, 0)
+    const capacity = preorder === undefined ? stock : computerSlots(items.value, preorder, exceptId)
+    return Math.max(0, Math.min(stock - reserved, capacity))
   }
 
   function add(product: Product, quantity: number, configuration?: Configuration, editId?: string) {
     if (!Number.isInteger(quantity) || quantity < 1 || !product.price) return false
-    if (quantity > remaining(product.sku, product.stock, editId)) return false
+    const preorder = configuration?.preorder ?? product.status === 'preorder'
+    if (quantity > remaining(product.sku, product.stock, editId, configuration ? preorder : undefined)) return false
     const existing = items.value.find(item => item.sku === product.sku && !item.configuration)
     if (existing && !configuration && !editId) {
       existing.quantity += quantity
@@ -39,7 +45,7 @@ export const useCartStore = defineStore('cart', () => {
       price: configuration?.total ?? product.price,
       quantity,
       stock: product.stock,
-      preorder: configuration?.preorder ?? product.status === 'preorder',
+      preorder,
     }
     if (configuration) line.configuration = configuration
 
@@ -56,7 +62,8 @@ export const useCartStore = defineStore('cart', () => {
   function update(id: string, value: number) {
     const item = items.value.find(line => line.id === id)
     if (!item || !Number.isInteger(value) || value < 1) return
-    if (value <= remaining(item.sku, item.stock, id)) item.quantity = value
+    const max = remaining(item.sku, item.stock, id, item.configuration ? item.preorder : undefined)
+    if (value <= max || value < item.quantity) item.quantity = value
   }
 
   function remove(id: string) {
@@ -124,7 +131,7 @@ export const useCartStore = defineStore('cart', () => {
 
   watch(items, persist, { deep: true, flush: 'sync' })
   return {
-    items, count, subtotal, add, remaining, remove, update, clear, ready, failed,
+    items, count, subtotal, limit, deposit, freeShipping, add, remaining, remove, update, clear, ready, failed,
     loadGuest, loadAccount, markOrdered, persist, waitForSave: () => queue,
   }
 })

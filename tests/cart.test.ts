@@ -3,6 +3,9 @@ import assert from 'node:assert/strict'
 import { createPinia, setActivePinia } from 'pinia'
 import { products } from '../server-api/catalog.ts'
 import { useCartStore } from '../stores/cart.ts'
+import { checkedLines } from '../utils/order.ts'
+import { priceBuild } from '../utils/configuration.ts'
+import { completeBuild, laptops } from './laptopCases.ts'
 import { mergeBag } from '../utils/bag.ts'
 
 afterEach(() => { vi.unstubAllGlobals() })
@@ -65,11 +68,50 @@ test('aynı üründe adet birleşiyor ve stok sınırı korunuyor', () => {
 test('yapılandırma düzenlenince yeni satır eklenmiyor', () => {
   setActivePinia(createPinia())
   const cart = useCartStore()
-  const product = products[1]
-  const build = { model: 'laptop12', choices: {}, extras: [], labels: [], total: 999 }
-  cart.add(product, 2, build)
+  const data = laptops.find(item => item.model.slug === 'laptop12')!
+  const version = data.versions.find(item => item.slug === 'laptop12-diy-intel-13gen')!
+  const product = version.product
+  const build = priceBuild(data, completeBuild(version))!
+  assert.ok(cart.add(product, 2, build))
   const id = cart.items[0].id
-  cart.add(product, 2, { ...build, total: 1099 }, id)
+  const upgraded = priceBuild(data, completeBuild(version, version.variants?.find(item => item.amount > build.total)))!
+  assert.ok(upgraded.total > build.total)
+  assert.ok(cart.add(product, 2, upgraded, id))
   assert.equal(cart.items.length, 1)
-  assert.equal(cart.subtotal, 2198)
+  assert.equal(cart.subtotal, upgraded.total * 2)
+})
+
+test('ön sipariş ve stoklu bilgisayarlar aynı sepette ayrı sınırlara tabidir', () => {
+  setActivePinia(createPinia())
+  const cart = useCartStore()
+  const data = laptops.find(item => item.model.slug === 'laptop16')!
+  const version = data.versions.find(item => item.slug === 'laptop16-diy-amd-ai300')!
+  const preorder = priceBuild(data, completeBuild(version, version.variants?.find(item => item.dispatch)))!
+  const stock = priceBuild(data, completeBuild(version, version.variants?.find(item => !item.dispatch)))!
+  assert.equal(cart.freeShipping, false)
+  assert.ok(cart.add(version.product, 1, preorder))
+  assert.equal(cart.deposit, 100)
+  assert.equal(cart.freeShipping, true)
+  assert.equal(cart.add(version.product, 1, preorder), false)
+  cart.update(cart.items[0].id, 2)
+  assert.equal(cart.count, 1)
+  assert.ok(cart.add(version.product, 5, stock))
+  assert.equal(cart.add(version.product, 1, stock), false)
+  assert.equal(cart.count, 6)
+  assert.equal(cart.limit, '')
+  assert.equal(checkedLines(cart.items, [version.product], [data]).length, 2)
+  const id = cart.items[0].id
+  assert.ok(cart.add(version.product, 1, preorder, id))
+  assert.equal(cart.add(version.product, 1, stock, id), false)
+  cart.items[0].quantity = 2
+  assert.match(cart.limit, /one computer/)
+  assert.throws(() => checkedLines(cart.items, [version.product], [data]), /limit/)
+  cart.update(id, 1)
+  assert.equal(cart.limit, '')
+  cart.remove(id)
+  assert.equal(cart.deposit, 0)
+  assert.equal(cart.count, 5)
+  cart.items[0].preorder = true
+  cart.items[0].quantity = 1
+  assert.throws(() => checkedLines(cart.items, [version.product], [data]), /configuration/)
 })
