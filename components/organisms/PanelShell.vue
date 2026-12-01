@@ -57,10 +57,13 @@ dialog.wide { width: min(880px, 100%); }
 .center.wide { width: min(var(--panel-width, 880px), 100% - 32px); }
 .left { margin: 0 auto 0 0; }
 .right { margin: 0 0 0 auto; }
-.mobile-nav { width: min(460px, 80vw); }
-.mobile-nav .panel-top { justify-content: flex-start; padding: 12px 24px; }
-.mobile-nav .panel-top h2 { position: absolute; clip-path: inset(50%); height: 1px; width: 1px; overflow: hidden; }
-.mobile-nav .panel-body { padding: 18px 32px 32px; }
+.mobile-nav { width: calc(100% * 5 / 6); }
+:global(html:has(.mobile-nav[open])) { scrollbar-gutter: stable; }
+.mobile-nav .sheet { display: block; overflow: auto; overscroll-behavior: contain; }
+.mobile-nav .panel-top { justify-content: flex-start; padding: 12px 24px 10px; }
+.mobile-nav .panel-heading { position: absolute; clip-path: inset(50%); height: 1px; width: 1px; overflow: hidden; }
+.mobile-nav .panel-body { padding: 20px 32px 48px; overflow: visible; }
+@media (min-width: 1024px) { .mobile-nav { font-size: .875rem; line-height: 20px; } }
 .left, .right { height: 100dvh; }
 .sheet { display: flex; flex-direction: column; height: 100%; max-height: 100dvh; }
 .center .sheet { height: auto; max-height: min(92dvh, 100dvh - 32px); }

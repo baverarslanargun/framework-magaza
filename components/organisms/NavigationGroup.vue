@@ -32,9 +32,9 @@ const image = ref(props.group.links?.[0]?.image)
 .links a { display: block; padding-block: 8px; text-decoration: none; }
 .links a:hover { text-decoration: underline; }
 .links-grid img { object-fit: cover; border-radius: 16px; }
-@media (max-width: 1023px) {
+@media (width < 1280px) {
   .models, .links, .links-grid { display: grid; grid-auto-flow: row; gap: 8px; padding: 0; }
-  .models { gap: 24px; }
+  .models { gap: 32px; }
   .links-grid img { display: none; }
 }
 </style>

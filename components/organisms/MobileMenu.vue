@@ -16,15 +16,15 @@ const groups = [...productMenus, ...information]
         <NuxtLink v-if="!group.models && !group.links" class="item" to="/framework-for-business">For Business</NuxtLink>
         <details v-else>
           <summary class="item">{{ group.models && group.title !== 'Keyboard' ? 'Framework ' : '' }}{{ group.title }}
-            <AppIcon name="keyboard_arrow_down" :size="20" />
+            <AppIcon name="keyboard_arrow_down" :size="24" />
           </summary>
-          <div class="submenu"><NavigationGroup :group="group" /></div>
+          <div class="submenu" :class="{ single: group.models?.length === 1 }"><NavigationGroup :group="group" /></div>
         </details>
       </template>
-      <NuxtLink class="item" :to="locationLink">
+      <NuxtLink class="item locale" :to="locationLink">
         <img :src="region.flag" :alt="region.country" width="24" height="17"> {{ region.currency }}
       </NuxtLink>
-      <NuxtLink v-if="auth.signedIn" class="item" to="/account">My account</NuxtLink>
+      <NuxtLink v-if="auth.signedIn" class="item sign" to="/account">My account</NuxtLink>
       <p v-else><NuxtLink class="btn dark" to="/login">Sign in</NuxtLink> or <NuxtLink to="/signup">Create account</NuxtLink></p>
     </nav>
   </PanelShell>
@@ -34,12 +34,22 @@ const groups = [...productMenus, ...information]
 nav { border-top: 1px solid #e3e3e3; }
 .item {
   display: flex; align-items: center; font-weight: 500; gap: 12px;
-  min-height: 54px; text-decoration: none; width: 100%; border-bottom: 1px solid #e3e3e3;
+  min-height: 54px; text-decoration: none; width: 100%;
+}
+details, nav > a { border-bottom: 1px solid #e3e3e3; }
+.locale { padding-block: 12px; }
+@media (min-width: 1024px) {
+  .item { min-height: 53px; }
+  nav .sign, nav p { display: none; }
 }
 summary { list-style: none; justify-content: space-between; }
 summary::-webkit-details-marker { display: none; }
 details[open] summary span { transform: rotate(180deg); }
-.submenu { padding: 20px 8px 26px; }
+.submenu { padding: 22px 0 26px 8px; }
+.submenu.single { padding-top: 6px; }
+@media (width < 360px) {
+  .item { font-size: .875rem; gap: 0; }
+}
 p { display: flex; flex-direction: column; align-items: flex-start; padding-top: 20px; }
 p a { font-weight: 600; text-decoration: none; }
 p .btn { margin-bottom: 12px; }

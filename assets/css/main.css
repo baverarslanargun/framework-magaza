@@ -109,7 +109,7 @@ p, h1, h2, h3, h4, a, button { overflow-wrap: anywhere; }
   :root { --gutter: 40px; }
   .section { padding-block: 80px; }
 }
-@media (min-width: 1024px) {
+@media (min-width: 1280px) {
   :root { --nav-height: 64px; }
 }
 @media (max-width: 360px) {

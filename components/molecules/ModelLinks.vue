@@ -6,10 +6,10 @@ defineProps<{ model: ModelLink }>()
 
 <template>
   <div class="model-links">
-    <NuxtLink :to="'/' + model.slug" class="name">
+    <NuxtLink :to="'/' + model.slug" class="photo" :aria-label="'Framework ' + model.name">
       <img :src="'/menu/' + model.slug + '.jpg'" alt="" width="200" height="200">
-      <span>{{ model.name }}</span>
     </NuxtLink>
+    <NuxtLink :to="'/' + model.slug" class="name" :aria-label="'Learn more about ' + model.name">{{ model.name }}</NuxtLink>
     <div class="links">
       <NuxtLink :to="'/' + model.slug + '?tab=specs'">Specs</NuxtLink>
       <NuxtLink :to="'/marketplace?compatibility=' + model.slug">Shop parts</NuxtLink>
@@ -32,13 +32,15 @@ a { font-size: .875rem; text-decoration: none; }
 a:hover { text-decoration: underline; }
 .name { font-size: 1.25rem; font-weight: 600; }
 .action { margin-top: 6px; font-size: 1rem; font-weight: 600; }
-@media (max-width: 1023px) {
+@media (width < 1280px) {
   .model-links { padding: 0; }
-  .model-links img { position: static; margin-bottom: 16px; }
-  .links { gap: 0; }
-  .name { font-size: 1.125rem; }
-  .links a { font-size: 1rem; }
-  .action { margin: 0; }
-  .links a { display: flex; align-items: center; min-height: 44px; }
+  .photo { display: block; margin-bottom: 20px; }
+  .model-links:only-child .photo { margin-bottom: 36px; }
+  .model-links img { position: static; height: auto; }
+  .name { font-size: 1.125rem; line-height: 24px; display: block; }
+  .links { gap: 16px; justify-items: stretch; margin-top: 16px; }
+  .links a { font: inherit; position: relative; }
+  .links a::after { content: ''; position: absolute; inset: -8px 0; }
+  .links .action { margin: 0; font-weight: 600; }
 }
 </style>

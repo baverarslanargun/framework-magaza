@@ -68,7 +68,7 @@ watch(() => route.fullPath, close)
               :to="destination(group)"
               @focus="active = group.title"
               :aria-expanded="active === group.title"
-              @pointerenter="hover($event, group)"
+              @pointermove="hover($event, group)"
               @keydown.down.prevent="openLinks($event, group.title)"
             >
               {{ group.title }}
@@ -81,7 +81,7 @@ watch(() => route.fullPath, close)
       </nav>
       <div class="tools" @pointerenter="active !== 'profile' && close()">
         <NuxtLink v-if="auth.signedIn" class="account" to="/account" aria-label="My account"><AppIcon name="account_circle" /></NuxtLink>
-        <div v-else class="profile" @pointerenter="showAccount" @mouseleave="close" @focusout="leave">
+        <div v-else class="profile" @pointermove="showAccount" @mouseleave="close" @focusout="leave">
           <button
             class="account" aria-label="Account menu" aria-controls="profile-menu"
             :aria-expanded="active === 'profile'" @click="toggleAccount"
@@ -120,7 +120,7 @@ header { position: sticky; top: 0; z-index: 40; background: var(--paper); color:
   font-size: .875rem;
   gap: 28px;
 }
-.logo { margin-right: 40px; flex: none; }
+.logo { margin-right: 40px; margin-bottom: 3px; flex: none; }
 nav { display: flex; align-items: stretch; height: 100%; gap: 24px; }
 nav + nav { margin-left: auto; }
 .entry { display: flex; align-items: stretch; }
@@ -141,30 +141,31 @@ nav + nav { margin-left: auto; }
 .account-menu .btn { font-size: inherit; min-height: 32px; line-height: 16px; }
 .account-menu p { margin-top: 12px; font-weight: 400; }
 .account-menu p a { font-weight: 600; text-decoration: underline; }
-@media (max-width: 1279px) { .account-menu { left: auto; right: 0; transform: none; } }
+@media (width < 1280px) { .account-menu { left: auto; right: 0; transform: none; } }
 .count {
-  position: absolute; top: 0; right: 0; display: grid; place-items: center;
-  min-width: 18px; height: 18px; color: black; background: var(--orange);
+  position: absolute; top: -5px; right: -2px; display: grid; place-items: center;
+  min-width: 16px; height: 16px; color: black; background: var(--orange);
   font-size: .6875rem; border-radius: 12px; padding-inline: 3px;
 }
 .dropdown { position: absolute; top: 100%; left: 0; width: 100%; max-height: calc(100dvh - var(--nav-height)); overflow-y: auto; padding: 40px 0; background: var(--paper); }
 .shade { position: fixed; inset: 0; background: rgb(0 0 0 / 35%); z-index: 39; }
 .bar .mobile { display: none; }
-@media (min-width: 1024px) and (max-width: 1280px) {
-  .bar { gap: 16px; padding-inline: 20px; font-size: .8125rem; }
-  nav { gap: 14px; }
-  .logo { margin-right: 4px; width: 132px; }
-  .tools { padding-left: 8px; }
+@media (min-width: 1280px) and (width < 1440px) {
+  nav + nav .entry:last-child { display: none; }
 }
-@media (min-width: 1024px) and (max-width: 1100px) {
-  .bar { gap: 10px; padding-inline: 16px; }
-  nav { gap: 11px; }
-}
-@media (max-width: 1023px) {
-  .bar { display: grid; grid-template-columns: 1fr auto 1fr; gap: 0; padding: 0 18px; }
-  nav, .tools .account, .profile, .shade { display: none; }
+@media (width < 1280px) {
+  .bar { display: grid; grid-template-columns: 1fr auto 1fr; gap: 0; padding: 0 34px; }
+  nav, .shade { display: none; }
   .bar .mobile { display: inline-grid; margin-left: -2px; }
-  .logo { margin: 0; }
+  .logo { margin: 0 0 3px; transform: translateX(-18px); }
   .tools { justify-self: end; border: 0; padding: 0; }
+  .count { top: -1px; }
+}
+@media (width < 1024px) {
+  .tools .account, .profile { display: none; }
+  .logo { transform: translateX(3px); }
+}
+@media (width < 768px) {
+  .bar { padding: 0 18px; }
 }
 </style>
