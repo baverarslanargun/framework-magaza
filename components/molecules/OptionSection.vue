@@ -31,7 +31,7 @@ const id = useId()
               {{ summary || 'Choose an option' }}
               <PriceText v-if="amount" :region="region" :amount="amount" />
             </span>
-            <span v-if="dispatch" class="summary"><b>{{ dispatch.batch }}</b> {{ dispatch.ships }}</span>
+            <span v-if="dispatch" class="batch"><b>{{ dispatch.batch }}</b> {{ dispatch.ships }}</span>
           </span>
           <AppIcon :name="open ? 'expand_less' : 'expand_more'" />
         </button>
@@ -45,7 +45,7 @@ const id = useId()
 </template>
 
 <style scoped>
-.option-section { border-top: 1px solid #c2bebc; scroll-margin-top: calc(var(--bar) + 25dvh); }
+.option-section { border-top: 1px solid #c2bebc; scroll-margin-top: var(--gallery-offset, 25dvh); }
 .title, .toggle > span:first-child { position: relative; }
 .toggle {
   display: flex; width: 100%; padding: 12px 12px 12px 24px; align-items: center;
@@ -54,7 +54,8 @@ const id = useId()
 .toggle > span:first-child { padding-right: 40px; }
 .toggle b { display: block; font-weight: 600; }
 .toggle .summary { display: block; font-size: .875rem; line-height: 20px; font-weight: 400; color: #656565; }
-.summary b { display: inline; }
+.batch { display: flex; gap: 8px; align-items: center; margin-top: 8px; font-size: .75rem; line-height: 16px; }
+.batch::before { content: ''; width: 8px; height: 8px; background: var(--choice-color, #eb6b3e); border-radius: 50%; }
 .summary .amount { margin-left: 6px; }
 .state { position: absolute; left: -32px; top: 2px; color: #1169e6; }
 .complete .state { background: #1169e6; color: white; border-radius: 50%; width: 20px; height: 20px; top: 4px; left: -30px; font-size: 0 !important; }
@@ -73,8 +74,9 @@ const id = useId()
 @media (min-width: 1024px) {
   .toggle { padding: 20px; font-size: 1.25rem; line-height: 28px; }
   .faq { right: 44px; }
+  .batch { font-size: 1rem; line-height: 24px; }
 }
 @media (min-width: 1280px) {
-  .option-section { scroll-margin-top: var(--bar); }
+  .option-section { scroll-margin-top: 0; }
 }
 </style>

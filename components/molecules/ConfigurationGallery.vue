@@ -12,7 +12,7 @@ const props = defineProps<{
 }>()
 const items = computed<ConfigurationSlide[]>(() => {
   if (!props.slides?.length) return props.images.map(src => ({ src }))
-  return props.slides.filter(slide => !slide.color || slide.color === (props.color || 'Black'))
+  return props.slides.filter(slide => !slide.color || slide.color === props.color)
 })
 const current = ref(0)
 const custom = ref('')
@@ -96,15 +96,20 @@ img, video { height: 100%; width: 100%; position: absolute; object-fit: contain;
 .play { bottom: 12px; right: 12px; color: white; background: rgb(32 32 32 / 65%); }
 .dots { display: none; }
 button:focus-visible { outline-offset: -3px; }
-@media (max-width: 1279px) {
+@media (width < 1280px) {
+  .compact { position: relative; top: auto; }
   .prev, .next { background: transparent; backdrop-filter: none; }
   img, video { width: 50%; left: 25%; }
 }
-@media (max-width: 1023px) {
-  .compact { top: 0; transform: translateY(-32px); }
+@media (1024px <= width < 1280px) {
+  section { transform: translateY(-16px); }
+  img, video { left: 0; width: 100%; }
+}
+@media (width < 1024px) {
+  .compact { transform: translateY(-32px); }
 }
 @media (min-width: 1280px) {
-  section { top: 32px; height: calc(100dvh - 64px); }
+  section { position: relative; top: 0; height: 100%; }
   img, video { height: 100dvh; object-fit: cover; }
   .prev, .next { top: calc(50dvh - 20px); }
   .play { right: 24px; bottom: 72px; }

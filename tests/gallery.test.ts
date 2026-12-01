@@ -19,6 +19,8 @@ test('tüm laptop sürümlerinin kart görselleri ve galeri dosyaları yereldir'
 
 test('Laptop 12 renklerinin kendi fotoğrafları, Laptop 16 adımlarının kendi medyası var', () => {
   const twelve = versions.find(item => item.slug === 'laptop12-diy-intel-series3')!.media!
+  expect(twelve.initialColor).toBe('Black')
+  expect(versions.find(item => item.slug === 'laptop12-diy-intel-13gen')?.media?.initialColor).toBe('Gray')
   for (const color of ['Sage', 'Black', 'Gray', 'Bubblegum', 'Lavender']) {
     expect(twelve.slides.filter(slide => slide.color === color)).toHaveLength(8)
   }

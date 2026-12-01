@@ -35,7 +35,7 @@ function open(name: string) {
 function initialSteps() {
   expanded.value = []
   attempted.value = false
-  if (groups.value.some(group => group.name === 'Color' && group.options.length > 1)) open('Color')
+  if (groups.value.some(group => group.name === 'Color')) open('Color')
   open(quote.value.missing[0] ?? 'System')
   if (!props.build.choices.System) open('System')
 }
@@ -119,7 +119,7 @@ function followScroll() {
 onMounted(() => window.addEventListener('scroll', followScroll, { passive: true }))
 onBeforeUnmount(() => window.removeEventListener('scroll', followScroll))
 initialSteps()
-defineExpose({ validate, selectSystem, initialSteps })
+defineExpose({ validate, selectSystem, initialSteps, followScroll })
 </script>
 
 <template>

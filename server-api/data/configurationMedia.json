@@ -118,6 +118,7 @@
     ]
   },
   "laptop12-diy-intel-series3": {
+    "initialColor": "Black",
     "title": "Framework Laptop 12 DIY Edition (Intel® Core™ Series 3)",
     "name": "Series 3",
     "thumbnail": "/configure/series-f5e23f50d2a7.jpg",
@@ -340,6 +341,7 @@
     ]
   },
   "laptop12-diy-intel-13gen": {
+    "initialColor": "Gray",
     "title": "Framework Laptop 12 DIY Edition (13th Gen Intel® Core™)",
     "name": "13th Gen",
     "thumbnail": "/configure/series-8a12be597a90.jpg",

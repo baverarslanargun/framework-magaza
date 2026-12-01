@@ -94,7 +94,7 @@ button:focus-visible { z-index: 1; outline-color: #202020; }
 .price { margin-top: 6px; font-size: .875rem; line-height: 20px; font-weight: 500; }
 .previous { margin-top: 2px; }
 s { text-decoration-color: #ad3124; }
-@media (max-width: 1023px) {
+@media (width < 1024px) {
   .pair.side { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .pair.side button:first-child { border-radius: 8px 0 0 8px; }
   .pair.side button:last-child { border-radius: 0 8px 8px 0; }

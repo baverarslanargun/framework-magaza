@@ -26,7 +26,7 @@ const id = useId()
 <style scoped>
 .batches { margin: 16px 0 0 6px; font-size: .75rem; line-height: 16px; }
 .current, li { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 10px; }
-.current::before { content: ''; width: 9px; height: 9px; border-radius: 50%; background: #eb6b3e; margin-right: 6px; }
+.current::before { content: ''; width: 9px; height: 9px; border-radius: 50%; background: var(--choice-color, #eb6b3e); margin-right: 6px; }
 button { position: relative; z-index: 1; margin-left: auto; font-size: 0; font-weight: 600; color: #476766; }
 button::after {
   content: ''; display: inline-block; width: 8px; height: 8px;

@@ -56,10 +56,10 @@ function setColor(index: number, slug: string) {
 
 <style scoped>
 .part { border: 1px solid #c2bebc; border-radius: 8px; overflow: hidden; background: white; }
-.part.picked { border-color: #e56a3e; box-shadow: 0 0 0 2px #e56a3e; }
+.part.picked { border-color: var(--choice-color, #e56a3e); box-shadow: 0 0 0 2px var(--choice-color, #e56a3e); }
 .part:has([aria-expanded=true]) { border-color: #1f1f1f; box-shadow: 0 0 0 2px #1f1f1f; }
 .row-main { display: flex; align-items: center; padding: 12px 10px 12px 16px; gap: 8px; min-height: 80px; }
-input { flex: 0 0 20px; height: 20px; margin: 0; accent-color: #e56a3e; }
+input { flex: 0 0 20px; height: 20px; margin: 0; accent-color: var(--choice-color, #e56a3e); }
 .title { flex: 1; font-weight: 600; }
 label { cursor: pointer; }
 .locked { background: #f4f4f4; color: #686666; }

@@ -75,7 +75,7 @@ strong :deep(.icon) { font-size: 16px !important; }
 @media (min-width: 1280px) {
   .summary > button > span[role=tooltip] { bottom: auto; top: calc(100% + 16px); left: 0; }
 }
-@media (max-width: 1279px) {
+@media (width < 1280px) {
   .summary.unavailable > :not(.btn) { display: none; }
 }
 @media (max-width: 374px) {

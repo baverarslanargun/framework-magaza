@@ -66,6 +66,7 @@ export interface ConfigurationSlide {
 
 export interface ConfigurationMedia {
   name: string
+  initialColor?: string
   title?: string
   thumbnail: string
   badge?: string
