@@ -19,7 +19,7 @@ const id = useId()
 </script>
 
 <template>
-  <div class="option-section" :class="{ invalid, complete, locked }" :data-option="name">
+  <div :id="name.toLowerCase().replaceAll(' ', '-')" class="option-section" :class="{ invalid, complete, locked }" :data-option="name">
     <div class="title">
       <h3>
         <button type="button" class="toggle" :aria-expanded="open" :aria-controls="id" @click="$emit('toggle')">
@@ -63,7 +63,7 @@ const id = useId()
   content: ''; display: block; width: 12px; height: 6px; margin: 5px auto;
   transform: rotate(-45deg); border: solid white; border-width: 0 0 2px 2px;
 }
-.invalid .summary, .invalid .state { color: #af2212; }
+.invalid .summary, .invalid .state { color: #ba2015; font-weight: 500; }
 .faq {
   position: absolute; top: 50%; transform: translateY(-50%); right: 36px; width: 44px; height: 44px;
   font-size: .875rem; line-height: 20px; text-align: center; color: #476766; font-weight: 600;
@@ -77,6 +77,6 @@ const id = useId()
   .batch { font-size: 1rem; line-height: 24px; }
 }
 @media (min-width: 1280px) {
-  .option-section { scroll-margin-top: 0; }
+  .option-section { scroll-margin-top: 16px; }
 }
 </style>

@@ -67,13 +67,13 @@ watch(clip, (video) => {
         <AppIcon :name="playing ? 'pause' : 'play_arrow'" />
       </button>
     </template>
-    <img v-else :src="slide.src" :alt="title + ', ' + (custom ? group : 'photo ' + (current + 1))" fetchpriority="high">
+    <img v-else :class="{ preview: custom }" :src="slide.src" :alt="title + ', ' + (custom ? group : 'photo ' + (current + 1))" fetchpriority="high">
     <template v-if="items.length > 1">
       <button class="prev" aria-label="Previous slide" @click="go(current - 1)"><AppIcon name="chevron_left" /></button>
       <button class="next" aria-label="Next slide" @click="go(current + 1)"><AppIcon name="chevron_right" /></button>
       <div class="dots" role="group" aria-label="Slide navigation">
         <button v-for="(_, index) in items" :key="index" :aria-label="'Slide ' + (index + 1)"
-          :aria-pressed="current === index && !custom" @click="go(index)" />
+          :aria-pressed="current === index" @click="go(index)" />
       </div>
       <span class="sr-only" aria-live="polite">{{ current + 1 }} of {{ items.length }}</span>
     </template>
@@ -111,6 +111,7 @@ button:focus-visible { outline-offset: -3px; }
 @media (min-width: 1280px) {
   section { position: relative; top: 0; height: 100%; }
   img, video { height: 100dvh; object-fit: cover; }
+  img.preview { height: 100%; }
   .prev, .next { top: calc(50dvh - 20px); }
   .play { right: 24px; bottom: 72px; }
   .dots {

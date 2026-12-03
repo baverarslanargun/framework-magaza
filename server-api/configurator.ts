@@ -8,18 +8,25 @@ import { questionGroups } from '../data/questionGroups.ts'
 const media = readRecord<ConfigurationMedia>('configurationMedia')
 const parts = readRecord<BundlePart>('bundleParts')
 const kits = readRecord<Omit<LaptopKit, 'rows'> & { rows: string[] }>('laptopKits')
+const images = new Map(products.map(product => [product.slug, product.images[0]]))
 const comparisons = readRecord<SystemComparison>('comparisons')
 const questions = readData<{ slug: string; id: number; items: HelpItem[] }>('frequent')
 const hardware = readData<HardwareOptions>('options')
 const topics = readData<HelpTopic>('help')
 const addOns = ['framework-laptop-sleeve', 'laptop12-stylus', 'framework-screwdriver', 'framework-wireless-touchpad-keyboard']
 
+function partWithImages(key: string): BundlePart {
+  const part = parts[key]
+  const items = part.items.map(item => ({ ...item, preview: images.get(item.slug) }))
+  return { ...part, items, preview: part.preview || (items.length === 1 ? items[0].preview : undefined) }
+}
+
 export function configurator(model: ComputerModel): Configurator {
   const versions = modelDetail(model).versions.map(({ slug, product, gallery }) => {
     const options = hardware.find(item => item.slug === slug)
     if (!options) throw new Error('Eksik sistem seçenekleri')
     const set = kits[slug]
-    const kit = set && { ...set, rows: set.rows.map(key => parts[key]) }
+    const kit = set && { ...set, rows: set.rows.map(partWithImages) }
     const help: Record<string, HelpItem[]> = {}
     for (const section of questions.filter(item => item.slug === slug)) {
       const name = Object.keys(questionGroups).find(key => questionGroups[key].includes(section.id))

@@ -22,9 +22,8 @@ const pane = ref<HTMLElement>()
 const preview = ref('')
 const sectionName = ref('')
 const notify = ref('')
-const warning = ref('')
-let timer: ReturnType<typeof setTimeout> | undefined
-onBeforeUnmount(() => clearTimeout(timer))
+const warning = ref<ReturnType<typeof buildWarning>>()
+const previousFocus = ref<HTMLElement>()
 const editId = computed(() => String(route.query.edit || ''))
 const editing = computed(() => cart.items.find(item => item.id === editId.value && item.configuration?.model === props.data.model.slug))
 const available = computed(() => cart.remaining(product.value.sku, product.value.stock, editing.value?.id))
@@ -48,7 +47,7 @@ watch(() => route.query, (query) => {
     pane.value?.scrollTo({ top: 0 })
     preview.value = ''
     sectionName.value = ''
-    warning.value = ''
+    warning.value = undefined
     build.value = drafts.get(requested.slug) ?? defaultBuild(requested)
   }
   panel.value = query.compare === '1' ? 'compare' : undefined
@@ -129,13 +128,20 @@ function saveReminder() {
   }
 }
 
+watch(build, () => { warning.value = undefined })
+
 function validate() {
   if (result.value) return true
-  warning.value = 'Please make a selection for each option'
-  clearTimeout(timer)
-  timer = setTimeout(() => { warning.value = '' }, 5200)
-  laptop.value?.validate()
+  const active = document.activeElement
+  previousFocus.value = active instanceof HTMLElement ? active : undefined
+  warning.value = buildWarning(quote.value)
   return false
+}
+
+function closeWarning(go = false) {
+  warning.value = undefined
+  if (go) laptop.value?.validate()
+  else previousFocus.value?.focus({ preventScroll: true })
 }
 
 function save() {
@@ -170,9 +176,8 @@ function add() {
         <AppIcon name="save" :size="20" />Save<span> configuration</span>
       </button>
     </BuildBar>
-    <button v-if="warning" class="warning" role="alert" @click="warning = ''">
-      {{ warning }} <AppIcon name="close" :size="18" />
-    </button>
+    <BuildWarning v-if="warning" :message="warning.message" :section="warning.section"
+      @close="closeWarning()" @go="closeWarning(true)" />
     <main id="content" tabindex="-1">
       <ConfigurationGallery :key="version.slug" :images="version.gallery" :group="sectionName" :preview="preview" :title="data.model.name"
         :compact="['laptop12', 'laptop13', 'laptop13pro'].includes(data.model.slug)" :slides="version.media?.slides"
@@ -201,7 +206,7 @@ function add() {
               <li v-if="quote.dispatch">
                 <AppIcon name="monetization_on" /> Cancel your pre-order any time before shipment for a full refund
               </li>
-              <li v-else><AppIcon name="local_shipping" /> Ships within 5 business days</li>
+              <li v-else><AppIcon name="local_shipping" /> <span>Ships within 5 business days<span v-if="region.currency === 'EUR'"> - Deliveries to Europe may take up to 7 days longer due to freight delays.</span></span></li>
               <li><AppIcon name="verified_user" /> <NuxtLink to="/warranty">Limited warranty</NuxtLink></li>
               <li v-if="region.currency === 'EUR'"><AppIcon name="privacy_tip" /> <NuxtLink to="/your-europe-guarantee-rights">Your EU guarantee rights</NuxtLink></li>
               <li><AppIcon name="laptop_chromebook" /> Free shipping on laptop and desktop orders</li>
@@ -266,11 +271,6 @@ function add() {
   background: var(--choice-color, var(--orange)); color: var(--purchase-text, black);
 }
 [data-color] :deep(.btn:not(.outline, .dark):hover:enabled) { filter: brightness(1.08); }
-.warning {
-  position: fixed; top: calc(var(--bar) + 20px); right: clamp(16px, 6vw, 96px); max-width: calc(100vw - 32px); padding: 12px; min-height: 60px;
-  z-index: 22; border-radius: 4px; background: #fff6e0; border: 1px solid #f4e3b0; display: flex;
-  box-shadow: 0 3px 12px #0001; gap: 20px; align-items: center;
-}
 .purchase { width: 100%; margin-top: 40px; min-height: 48px; }
 ul.benefits { display: grid; gap: 16px; padding: 24px 0; }
 .benefits li { display: flex; align-items: flex-start; gap: 12px; }
@@ -312,7 +312,7 @@ ul { padding-left: 20px; }
     position: absolute; inset: 64px 0 0; display: grid; padding: 0; overflow: clip;
     grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: minmax(0, 1fr);
   }
-  .option-pane { height: 100dvh; overflow-y: auto; scroll-padding-top: 16px; }
+  .option-pane { height: 100dvh; overflow-y: auto; }
   .options { padding-block: 80px 156px; max-width: 512px; }
   .save { width: 205px; height: 40px; border: 0; border-radius: 0; font-size: 1rem; text-decoration: underline; text-underline-offset: 6px; }
   .save :deep(.icon) { font-size: 22px !important; }

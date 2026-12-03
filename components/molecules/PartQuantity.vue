@@ -2,7 +2,7 @@
 import type { BundlePart } from '~/types/configurator'
 import type { Region } from '~/types/region'
 
-const props = defineProps<{ part: BundlePart; extras: string[]; region: Region; locked?: boolean; invalid?: boolean }>()
+const props = defineProps<{ part: BundlePart; extras: string[]; region: Region; locked?: boolean; invalid?: boolean; nativeColors?: boolean }>()
 const emit = defineEmits<{ update: [extras: string[], preview?: string]; details: [] }>()
 const selected = computed(() => selectedParts(props.extras, props.part))
 const single = computed(() => props.part.max === 1)
@@ -15,13 +15,14 @@ function quantity(value: number) {
 
 function setColor(index: number, slug: string) {
   const values = [...selected.value]
-  values[index] = slug
-  emit('update', replaceParts(props.extras, props.part, values), props.part.preview)
+  values[index] = slug || pendingColor(props.part)
+  const preview = props.part.items.find(item => item.slug === slug)?.preview
+  emit('update', replaceParts(props.extras, props.part, values), preview)
 }
 </script>
 
 <template>
-  <div class="part" :class="{ picked: selected.length, locked, single }">
+  <div class="part" :class="{ picked: selected.length, pending: selected.includes(pendingColor(part)), locked, single }">
     <div class="row-main">
       <input v-if="single" :id="checkId" type="checkbox" :checked="!!selected.length" :disabled="locked"
         @change="quantity(($event.target as HTMLInputElement).checked ? 1 : 0)">
@@ -47,7 +48,7 @@ function setColor(index: number, slug: string) {
     </div>
     <template v-if="part.items.length > 1">
       <FinishMenu v-for="(value, index) in selected" :key="index" :value="value"
-        :label="title + ' ' + (index + 1)" :options="part.items" :disabled="locked"
+        :label="title + ' ' + (index + 1)" :options="part.items" :disabled="locked" :native="nativeColors"
         :invalid="invalid && value === pendingColor(part)" @select="setColor(index, $event)"
       />
     </template>
@@ -57,7 +58,7 @@ function setColor(index: number, slug: string) {
 <style scoped>
 .part { border: 1px solid #c2bebc; border-radius: 8px; overflow: hidden; background: white; }
 .part.picked { border-color: var(--choice-color, #e56a3e); box-shadow: 0 0 0 2px var(--choice-color, #e56a3e); }
-.part:has([aria-expanded=true]) { border-color: #1f1f1f; box-shadow: 0 0 0 2px #1f1f1f; }
+.part.pending, .part:has([aria-expanded=true]) { border-color: #1f1f1f; box-shadow: 0 0 0 2px #1f1f1f; }
 .row-main { display: flex; align-items: center; padding: 12px 10px 12px 16px; gap: 8px; min-height: 80px; }
 input { flex: 0 0 20px; height: 20px; margin: 0; accent-color: var(--choice-color, #e56a3e); }
 .title { flex: 1; font-weight: 600; }
@@ -72,7 +73,7 @@ label { cursor: pointer; }
 .details { position: relative; display: flex; gap: 3px; align-items: center; font-size: .875rem; font-weight: 600; line-height: 24px; color: #476766; text-decoration: underline; text-underline-offset: 4px; }
 .quantity { position: relative; flex: none; }
 .quantity .icon { position: absolute; top: 10px; right: 10px; pointer-events: none; }
-select { appearance: none; width: 64px; height: 38px; padding: 0 12px; border-radius: 8px; background: #f1f1f1; border: 0; font-size: .875rem; }
+select { appearance: none; width: 64px; height: 38px; padding: 0 12px; border-radius: 8px; background: #f3f2f2; border: 1px solid #e6e5e4; font-size: .875rem; }
 .price { min-width: 80px; text-align: right; white-space: nowrap; }
 @media (min-width: 768px) {
   img { margin-right: 12px; }

@@ -83,7 +83,7 @@ export interface BundlePart {
   max: number
   icon?: string
   preview?: string
-  items: { slug: string, label?: string, icon?: string }[]
+  items: { slug: string, label?: string, icon?: string, preview?: string }[]
 }
 
 export interface LaptopKit {

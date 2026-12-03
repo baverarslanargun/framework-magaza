@@ -42,6 +42,23 @@ export function laptopQuote(version: Version, build: SavedBuild) {
   return { total, choices, missing, complete, dispatch, kit, labels: [...labels, ...kit.labels] }
 }
 
+export function buildWarning(quote?: ReturnType<typeof laptopQuote>) {
+  if (quote && !quote.missing.length) {
+    return { message: 'This combination is unavailable. Check your options or choose a different system.' }
+  }
+  if (!quote || quote.missing.length > 1) return { message: 'Please make a selection for each option' }
+
+  const section = quote.missing[0]
+  if (section === 'Expansion Cards') {
+    const message = quote.kit.cards.needsColor
+      ? 'All choices have not been made for Expansion Cards.'
+      : 'Please select at least ' + quote.kit.minCards + ' Expansion Cards.'
+    return { section, message }
+  }
+  if (section === 'Input Modules') return { section, message: 'Select two spacers or one medium input module.' }
+  return { section, message: 'Make a selection for ' + section }
+}
+
 export function pricedLaptop(data: Configurator, version: Version, build: SavedBuild): Configuration | null {
   const result = laptopQuote(version, build)
   if (!result.complete) return null

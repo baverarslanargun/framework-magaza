@@ -109,6 +109,9 @@ function calendar(item: PricedOption) {
             <template v-else-if="smallDrive && item.label === 'None (bring your own)'" #default>
               <p>Note: Make sure to use a 2230-sized module.</p>
             </template>
+            <template v-else-if="slug === 'laptop12-diy-intel-13gen' && name === 'Power Adapter' && item.price" #default>
+              <p>Backordered - Ships in 2-3 weeks<span v-if="region.currency === 'EUR'">. Deliveries to Europe may take up to 7 days longer due to freight delays.</span></p>
+            </template>
             <template v-else-if="shell && item.label === chosen?.label && item.label.startsWith('Graphics Module')" #default>
               <label class="shell">
                 <input type="checkbox" :checked="build.extras.includes(shell.items[0].slug)"

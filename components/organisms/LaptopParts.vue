@@ -22,21 +22,30 @@ const name = computed(() => props.modules ? 'Input Modules' : 'Expansion Cards')
 const data = computed(() => props.modules ? state.value.modules : state.value.cards)
 const ready = computed(() => props.modules ? state.value.modulesOK : state.value.cardsOK)
 const summary = computed(() => {
-  if (data.value.count) return data.value.count + ' x ' + name.value
+  if (!props.modules && state.value.cards.needsColor) return 'Choose all secondary options'
+  if (ready.value && data.value.count) return data.value.count + ' x ' + name.value
   if (props.modules) return 'Choose an option'
   return state.value.minCards ? 'Choose at least ' + state.value.minCards : 'Choose any number'
 })
 const sixteen = computed(() => props.version.slug.startsWith('laptop16'))
 const diy = computed(() => props.version.slug.includes('-diy-'))
 const ports = computed(() => props.kit.rows.filter(part => part.kind === 'port'))
+const suggested = computed(() => suggestedKit(props.kit, props.build.choices.Color))
 const suggestion = computed(() => {
-  const ids = props.kit.popular ?? []
-  return [ids[0], ids[2], ids[3], ids[1]].map(slug => ports.value.find(row => belongsTo(row, slug)))
+  const ids = suggested.value.popular ?? []
+  return ids.map(slug => ports.value.find(row => belongsTo(row, slug)))
 })
+function addPopular() {
+  const kit = suggested.value
+  const colors = kit.rows.filter(part => part.kind === 'port' && part.items.length > 1)
+  const preview = colors.flatMap(part => part.items).filter(item => kit.popular?.includes(item.slug)).at(-1)?.preview
+  emit('update', quickSelect(kit, props.build.extras), preview)
+}
+
 const groups = computed(() => {
   const sections: { title: string; kind: BundlePart['kind'] }[] = props.modules
     ? [{ title: 'Spacer modules', kind: 'module' }, { title: 'Medium modules', kind: 'medium' }]
-    : [{ title: diy.value && !sixteen.value ? 'Additional Port Expansion Cards' : 'Port Expansion Cards', kind: 'port' }]
+    : [{ title: diy.value && props.version.slug.startsWith('laptop13') ? 'Additional Port Expansion Cards' : 'Port Expansion Cards', kind: 'port' }]
   return sections.map(item => ({ title: item.title, rows: props.kit.rows.filter(row => row.kind === item.kind) }))
 })
 const addons = computed(() => [
@@ -49,8 +58,8 @@ const addons = computed(() => [
   <div>
     <h2 v-if="!modules">Expansion Cards</h2>
     <OptionSection
-      :name="name" :region="region" :summary="summary" :amount="data.price" :open="open" :complete="ready"
-      :invalid="invalid" :locked="locked" :has-help="!!version.questions[name]" @toggle="emit('toggle')" @help="emit('help')"
+      :name="name" :region="region" :summary="summary" :amount="ready ? data.price : 0" :open="open" :complete="ready"
+      :invalid="invalid || (!modules && !ready)" :locked="locked" :has-help="!!version.questions[name]" @toggle="emit('toggle')" @help="emit('help')"
     >
       <div class="intro">
         <p v-if="modules">
@@ -63,25 +72,23 @@ const addons = computed(() => [
           <p>For wired headphones, add an Audio Expansion Card. The Framework Laptop 16 has no built-in audio jack.</p>
         </template>
         <template v-else>
-          <p>Each card fits any of the four Expansion Card slots on the {{ version.product.title.split(' (')[0] }}.</p>
+          <p>Each card fits any of the four Expansion Card slots on the {{ version.product.title.split(' (')[0].replace(' DIY Edition', '') }}.</p>
           <p>We suggest ordering 4 or more Expansion Cards, including at least 1 USB-C Expansion Card for charging.</p>
         </template>
-        <p v-if="invalid" role="alert">
-          {{ modules ? 'Fill the space beside the keyboard to continue.' : state.cards.needsColor ? 'Choose a color for each card.' : 'Choose at least ' + state.minCards + ' cards to continue.' }}
-        </p>
+        <p v-if="invalid && modules" role="alert">Fill the space beside the keyboard to continue.</p>
       </div>
       <div v-if="!modules && kit.popular" class="preset">
         <b>Most popular combination</b>
         <div>
           <img v-for="(card, index) in suggestion" :key="index" :src="card?.icon" alt="" width="20" height="20">
         </div>
-        <p>{{ kit.description }}</p>
-        <AppButton :disabled="locked" @click="emit('update', quickSelect(kit, build.extras))">Quick select</AppButton>
+        <p>{{ suggested.description }}</p>
+        <AppButton :disabled="locked" @click="addPopular">Quick select</AppButton>
       </div>
       <div v-for="group in groups" :key="group.title" class="group">
         <b>{{ group.title }}</b>
         <PartQuantity v-for="row in group.rows" :key="row.name" :part="row" :extras="build.extras"
-          :region="region" :locked="locked" :invalid="invalid" @details="emit('details', row)"
+          :region="region" :locked="locked" :native-colors="!diy" :invalid="invalid" @details="emit('details', row)"
           @update="(extras, preview) => emit('update', extras, preview)" />
       </div>
     </OptionSection>
@@ -98,10 +105,10 @@ const addons = computed(() => [
 </template>
 
 <style scoped>
-.intro { padding: 16px 20px; }
-.intro p + p { margin-top: 6px; }
+.intro { padding: 24px; }
+.intro p + p { margin-top: 24px; }
 .intro [role=alert] { color: #ae2213; }
-.preset { display: grid; gap: 8px; margin: 24px 0 32px; border-radius: 8px; background: var(--paper); padding: 16px; }
+.preset { display: grid; gap: 8px; margin: 16px 4px 32px; border-radius: 8px; background: var(--paper); padding: 16px; }
 .preset div { display: flex; gap: 16px; }
 .preset p { font-size: .875rem; line-height: 20px; }
 .preset .btn { justify-self: start; margin-top: 4px; }
@@ -113,6 +120,8 @@ h3 { font-size: 1.25rem; line-height: 28px; }
   h2 { font-size: 1.875rem; line-height: 36px; margin-bottom: 24px; }
 }
 @media (max-width: 767px) {
+  .intro { padding: 16px 20px; }
+  .intro p + p { margin-top: 16px; }
   .intro, .group p, .preset { font-size: .875rem; line-height: 20px; }
 }
 </style>

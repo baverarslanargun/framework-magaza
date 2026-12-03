@@ -1,8 +1,8 @@
 import { test } from 'vitest'
 import assert from 'node:assert/strict'
 import { completeBuild, laptops } from './laptopCases.ts'
-import { laptopQuote, pricedLaptop, startLaptop } from '../utils/laptop.ts'
-import { changeCount, quickSelect } from '../utils/kit.ts'
+import { buildWarning, laptopQuote, pricedLaptop, startLaptop } from '../utils/laptop.ts'
+import { changeCount, quickSelect, suggestedKit } from '../utils/kit.ts'
 import { laptopGroups, pricedOptions, selectHardware } from '../utils/variants.ts'
 
 const sixteen = laptops.find(data => data.model.slug === 'laptop16')!
@@ -132,4 +132,44 @@ test('kartlar renk seçilince fiyatlanır, hazır sistemde dört yuva boş bıra
   assert.equal(pricedLaptop(twelve, ready12, build)?.total, 1019)
   build.extras.push('framework-laptop-sleeve')
   assert.equal(pricedLaptop(twelve, ready12, build), null)
+})
+
+test('uyarı tek eksik adıma döner ve kart adedini renk seçiminden ayırır', () => {
+  const build = completeBuild(ready12)
+  const usb = ready12.kit!.rows.find(item => item.name === 'USB-C')!
+  const warning = () => buildWarning(laptopQuote(ready12, build))
+  build.extras = changeCount(build.extras, usb, 2)
+  assert.deepEqual(warning(), { section: 'Expansion Cards', message: 'Please select at least 4 Expansion Cards.' })
+  build.extras = changeCount(build.extras, usb, 4)
+  assert.equal(warning().message, 'All choices have not been made for Expansion Cards.')
+  delete build.choices['Power Adapter']
+  assert.deepEqual(warning(), { message: 'Please make a selection for each option' })
+  build.extras = quickSelect(ready12.kit!, build.extras)
+  assert.deepEqual(warning(), { section: 'Power Adapter', message: 'Make a selection for Power Adapter' })
+  const prepared = completeBuild(prebuilt)
+  prepared.extras = prepared.extras.filter(id => id === '16-spacer')
+  assert.equal(buildWarning(laptopQuote(prebuilt, prepared)).message, 'Please select at least 6 Expansion Cards.')
+})
+
+test('Laptop 12 önerisi kasayı izler, önceki kart seçimi kendiliğinden değişmez', () => {
+  for (const version of twelve.versions.filter(item => item.slug.includes('-diy-'))) {
+    const kit = version.kit!
+    const original = structuredClone(kit.popular)
+    const chosen = quickSelect(kit, [])
+    const finishes = version.groups.find(item => item.name === 'Color')!.options
+    for (const { label } of finishes) {
+      const proposed = suggestedKit(kit, label)
+      const extras = quickSelect(proposed, chosen)
+      const usbC = kit.rows.find(item => item.name === 'USB-C')!
+      const usbA = kit.rows.find(item => item.name.startsWith('USB-A'))!
+      const color = 'Plastic - ' + label
+      assert.equal(usbC.items.find(item => item.slug === extras[0])?.label, color)
+      assert.equal(extras[1], extras[0])
+      assert.equal(usbA.items.find(item => item.slug === extras[2])?.label,
+        version.slug.endsWith('13gen') ? 'Aluminum - Silver' : color)
+      assert.ok(proposed.description?.includes(color))
+      assert.deepEqual(chosen, original)
+      assert.deepEqual(kit.popular, original)
+    }
+  }
 })

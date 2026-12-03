@@ -33,6 +33,21 @@ export function removeParts(kit: LaptopKit, extras: string[], match: (part: Bund
   return extras.filter(slug => !remove.some(part => belongsTo(part, slug)))
 }
 
+export function suggestedKit(kit: LaptopKit, color?: string): LaptopKit {
+  if (!color || !kit.popular) return kit
+  const finish = 'Plastic - ' + color
+  let description = kit.description
+  const popular = kit.popular.map(slug => {
+    const row = kit.rows.find(item => belongsTo(item, slug))
+    const current = row?.items.find(item => item.slug === slug)?.label
+    const replacement = row?.items.find(item => item.label === finish)
+    if (!current?.startsWith('Plastic - ') || !replacement) return slug
+    description = description?.replaceAll(current, finish)
+    return replacement.slug
+  })
+  return { ...kit, popular, description }
+}
+
 export function quickSelect(kit: LaptopKit, extras: string[]) {
   if (!kit.popular) return extras
   return [...removeParts(kit, extras, part => part.kind === 'port'), ...kit.popular]
