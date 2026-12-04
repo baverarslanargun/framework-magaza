@@ -29,7 +29,8 @@ const editing = computed(() => cart.items.find(item => item.id === editId.value 
 const available = computed(() => cart.remaining(product.value.sku, product.value.stock, editing.value?.id))
 const canAdd = computed(() => !editId.value ? available.value > 0 : !!editing.value && available.value >= editing.value.quantity)
 const showInfo = ref(false)
-const panel = ref<'save' | 'compare' | undefined>(route.query.compare === '1' ? 'compare' : undefined)
+const { save: saveToAccount, saving, previous } = useSavedConfiguration(props.data, restore)
+const panel = ref<'compare' | undefined>(route.query.compare === '1' ? 'compare' : undefined)
 const help = ref('')
 const questions = computed(() => version.value.questions?.[help.value] ?? props.data.help[help.value] ?? [])
 const details = ref<(typeof guides)[number]>()
@@ -108,7 +109,7 @@ function restore(saved: SavedBuild) {
   const defaults = defaultBuild(startingVersion(props.data, saved.slug))
   build.value = { slug: saved.slug, choices: { ...defaults.choices, ...saved.choices }, extras: [...saved.extras] }
   nextTick(() => laptop.value?.initialSteps())
-  if (saved.slug !== route.query.product) updateAddress(saved.slug, true)
+  if (!route.query.resume && (saved.slug !== route.query.product || route.query.draft)) updateAddress(saved.slug, true)
   panel.value = undefined
 }
 
@@ -145,8 +146,7 @@ function closeWarning(go = false) {
 }
 
 function save() {
-  if (!validate()) return
-  panel.value = 'save'
+  if (validate()) return saveToAccount(build.value)
 }
 
 function add() {
@@ -172,7 +172,7 @@ function add() {
       :product="product" :model="data.model.slug" :total="total" :dispatch="quote?.dispatch" :disabled="!canAdd" :editing="!!editing"
       @add="add"
     >
-      <button class="save" aria-label="Save configuration" @click="save">
+      <button class="save" :disabled="saving" :aria-busy="saving" aria-label="Save configuration" @click="save">
         <AppIcon name="save" :size="20" />Save<span> configuration</span>
       </button>
     </BuildBar>
@@ -188,6 +188,7 @@ function add() {
           <h1>{{ data.model.name }}</h1>
           <p>{{ version.media?.title || product.title }}</p>
           <p v-if="editId && !editing" role="alert">This item isn't in your bag. <NuxtLink to="/cart">Check your bag</NuxtLink></p>
+          <button v-if="previous" class="link previous" @click="restore(previous)">Load configuration saved on this device</button>
           <EditionSelector :data="data" :version="version" :region="region" @select="select" @family="switchFamily" />
           <div class="row links">
             <NuxtLink class="link" target="_blank" :to="'/' + data.model.slug + '?tab=specs&slug=' + version.slug">View product details <AppIcon name="open_in_new" :size="20" /></NuxtLink>
@@ -242,7 +243,7 @@ function add() {
         <AppButton @click="saveReminder">Save reminder</AppButton>
       </div>
     </PanelShell>
-    <BuildOptions v-if="panel" :mode="panel" :build="build" :data="data" @close="panel = undefined" @restore="restore" @select="select" @choose-system="chooseSystem" />
+    <BuildOptions v-if="panel" :build="build" :data="data" @close="panel = undefined" @select="select" @choose-system="chooseSystem" />
     <PanelShell v-if="help" title="FAQs" class="questions" shopping @close="help = ''">
       <QuestionList :items="questions" />
       <template #footer><AppButton @click="help = ''">Close</AppButton></template>
@@ -271,6 +272,7 @@ function add() {
   background: var(--choice-color, var(--orange)); color: var(--purchase-text, black);
 }
 [data-color] :deep(.btn:not(.outline, .dark):hover:enabled) { filter: brightness(1.08); }
+.previous { margin-bottom: 20px; }
 .purchase { width: 100%; margin-top: 40px; min-height: 48px; }
 ul.benefits { display: grid; gap: 16px; padding: 24px 0; }
 .benefits li { display: flex; align-items: flex-start; gap: 12px; }

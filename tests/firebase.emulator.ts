@@ -4,6 +4,8 @@ import { getApp, setLogLevel } from 'firebase/app'
 import { collection, doc, getDoc, getDocs, getFirestore, setDoc } from 'firebase/firestore/lite'
 import { demoEmail, demoPassword, emulator, seedDemo } from '../scripts/demo.ts'
 import { openFirebase } from '../services/firebase.ts'
+import { addToProfile, removeFromProfile } from '../utils/savedBuilds.ts'
+import { completeBuild, laptops } from './laptopCases.ts'
 
 test('emülatörde hesap, altı koleksiyon ve sahiplik kuralları', async () => {
   setLogLevel('silent')
@@ -29,6 +31,21 @@ test('emülatörde hesap, altı koleksiyon ve sahiplik kuralları', async () => 
     await client.save(name, [])
     assert.deepEqual(await client.read(name), [])
   }
+  const guest = await client.current()
+  assert.ok(guest)
+  const laptop = laptops.find(data => data.model.slug === 'laptop16')!
+  const version = laptop.versions.find(item => item.product.stock > 0)!
+  const build = { ...completeBuild(version), model: laptop.model.slug, id: 'one', savedAt: new Date().toISOString() }
+  await client.save('users', [{ name: 'Test', newsletter: true }])
+  await Promise.all([
+    client.updateProfile(guest.uid, profile => addToProfile(profile, build)),
+    client.updateProfile(guest.uid, profile => ({ ...profile, name: 'Demo' })),
+  ])
+  const [stored] = await client.read('users')
+  assert.deepEqual(stored, { name: 'Demo', newsletter: true, configurations: [build] })
+  assert.throws(() => client.updateProfile(owner.uid, profile => profile))
+  await client.updateProfile(guest.uid, profile => removeFromProfile(profile, build.id))
+  assert.deepEqual((await client.read('users'))[0]?.configurations, [])
   await client.placeOrder(orders)
   assert.deepEqual(await client.read('orders'), orders)
   assert.deepEqual(await client.read('carts'), [])

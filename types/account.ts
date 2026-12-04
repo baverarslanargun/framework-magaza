@@ -1,4 +1,5 @@
 import type { CartItem } from './cart'
+import type { SavedBuild } from './configurator'
 import type { Currency } from './region'
 
 export interface FirebaseSettings {
@@ -12,6 +13,18 @@ export interface Account {
   uid: string
   email: string
   name: string
+}
+
+export interface AccountBuild extends SavedBuild {
+  id: string
+  model: string
+  savedAt: string
+}
+
+export interface Profile {
+  name: string
+  newsletter?: boolean
+  configurations?: AccountBuild[]
 }
 
 export interface Address {
@@ -57,7 +70,7 @@ export interface Order {
 }
 
 export interface Collections {
-  users: { name: string; newsletter?: boolean }
+  users: Profile
   addresses: Address
   carts: CartItem
   favorites: string

@@ -20,6 +20,7 @@ async function logout() {
     <NuxtLink to="/account/orders">Orders</NuxtLink>
     <NuxtLink to="/account/addresses">Addresses</NuxtLink>
     <NuxtLink to="/account/favorites">Favorites</NuxtLink>
+    <NuxtLink to="/account/configurations">Saved configurations</NuxtLink>
     <NuxtLink to="/account/reviews">Reviews</NuxtLink>
     <button class="link" @click="logout">Sign out</button>
   </nav>

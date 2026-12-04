@@ -18,6 +18,8 @@ const problem = ref(route.query.retry ? 'Your account couldn’t load. Check you
 const titles = { login: 'Sign In', register: 'Create your account', reset: 'Forgot Password?' }
 const actions = { login: 'Sign in', register: 'Create Account', reset: 'Reset Password' }
 const registering = computed(() => props.mode === 'register')
+const forBuild = computed(() => !props.modal && registering.value && configurationReturn(route.query.next))
+const showWarning = ref(true)
 const query = computed(() => route.query.next ? { next: accountDestination(route.query.next) } : {})
 
 function valid() {
@@ -33,7 +35,7 @@ function valid() {
 async function finish() {
   ui.close()
   toast('Signed in as ' + auth.user?.name + '.')
-  if (!props.modal) await navigateTo(accountDestination(route.query.next))
+  if (!props.modal) await navigateTo(accountDestination(route.query.next), { replace: configurationReturn(route.query.next) })
 }
 
 async function googleLogin() {
@@ -78,7 +80,14 @@ async function submit() {
 
 <template>
   <div class="account-form" :class="[mode, { modal }]">
-    <h1 v-if="!modal">{{ titles[mode] }}</h1>
+    <template v-if="forBuild">
+      <BuildWarning v-if="showWarning" class="sign-in-warning"
+        message="You need to be signed in to save configurations. Please sign in or sign up for an account."
+        @close="showWarning = false" />
+      <h1>Create an Account to Save Your Configuration</h1>
+      <p class="save-note">Create an account to keep your selections and reopen your configuration later.</p>
+    </template>
+    <h1 v-else-if="!modal">{{ titles[mode] }}</h1>
     <p v-if="complete" role="status">
       {{ local ? 'The emulator created a reset link. Check the Firebase terminal.' : 'If this address has an account, you’ll receive a reset link. Check your inbox.' }}
     </p>
@@ -125,6 +134,12 @@ async function submit() {
 
 <style scoped>
 .account-form { position: relative; }
+.save-note { margin-bottom: 24px; }
+.sign-in-warning { --bar: var(--nav-height); background: #ffe2df; border-color: #ff9292; }
+.register:has(.save-note) h1 { margin-bottom: 12px; }
+@media (min-width: 768px) {
+  .register:has(.save-note) h1 { margin-bottom: 24px; }
+}
 .login:not(.modal) { min-height: calc(100dvh - 128px); }
 h1 { margin-bottom: 24px; font-size: 1.25rem; line-height: 28px; }
 .reset h1 { font-size: 1.5rem; line-height: 32px; }

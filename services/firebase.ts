@@ -4,9 +4,9 @@ import {
   GoogleAuthProvider, signInWithPopup, signInWithEmailAndPassword, signOut,
 } from 'firebase/auth'
 import {
-  connectFirestoreEmulator, doc, getDoc, getFirestore, setDoc, writeBatch,
+  connectFirestoreEmulator, doc, getDoc, getFirestore, runTransaction, setDoc, writeBatch,
 } from 'firebase/firestore/lite'
-import type { Collections, FirebaseSettings, Order } from '../types/account.ts'
+import type { Collections, FirebaseSettings, Order, Profile } from '../types/account.ts'
 
 export function openFirebase(settings: FirebaseSettings) {
   const local = settings.mode === 'emulator'
@@ -40,6 +40,19 @@ export function openFirebase(settings: FirebaseSettings) {
     return setDoc(reference(collection), { items })
   }
 
+  // İsim ve kayıtlı bilgisayarlar aynı profilde. İki sekme birbirinin değişikliğini silmemeli.
+  function updateProfile(uid: string, change: (profile: Profile) => Profile) {
+    const target = reference('users')
+    if (target.id !== uid) throw new Error('Your account changed. Please sign in again.')
+    return runTransaction(db, async transaction => {
+      const current = await transaction.get(target)
+      const profile: Profile = current.data()?.items?.[0] ?? { name: auth.currentUser?.email?.split('@')[0] ?? '' }
+      const updated = change(profile)
+      transaction.set(target, { items: [updated] })
+      return updated
+    })
+  }
+
   async function register(email: string, password: string, name: string, newsletter = false) {
     await createUserWithEmailAndPassword(auth, email, password)
     await save('users', [{ name, newsletter }])
@@ -60,7 +73,7 @@ export function openFirebase(settings: FirebaseSettings) {
   }
 
   return {
-    current, read, save, register, placeOrder,
+    current, read, save, register, placeOrder, updateProfile,
     google: async () => {
       await signInWithPopup(auth, new GoogleAuthProvider())
     },

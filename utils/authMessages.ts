@@ -26,7 +26,12 @@ export function authMessage(error: unknown) {
   }
 }
 
+export function configurationReturn(next: unknown): next is string {
+  return typeof next === 'string' && /^\/configure\/(laptop12|laptop13|laptop13pro|laptop16|desktop)\?resume=1$/.test(next)
+}
+
 export function accountDestination(next: unknown) {
+  if (configurationReturn(next)) return next
   if (typeof next === 'string' && /^\/(checkout|account|cart|orders)(\/|\?|$)/.test(next)) return next
   return '/account'
 }

@@ -42,6 +42,10 @@ describe('Hesap ve teslimat', () => {
   test('giriş sonrası yalnızca alışveriş ve hesap yollarına dönülür', () => {
     expect(accountDestination('/checkout/address')).toBe('/checkout/address')
     expect(accountDestination('/account/orders/FW-1001')).toBe('/account/orders/FW-1001')
+    const resume = '/configure/laptop13pro?resume=1'
+    expect(accountDestination(resume)).toBe(resume)
+    expect(accountDestination(resume + '&other=1')).toBe('/account')
+    expect(accountDestination('/configure/other?resume=1')).toBe('/account')
     expect(accountDestination('//example.org')).toBe('/account')
     expect(accountDestination('/checkout-other')).toBe('/account')
   })
