@@ -42,12 +42,13 @@ const showBatch = computed(() => !props.option.soldOut && !props.option.unavaila
         <span v-if="option.unavailable" class="reason">{{ option.unavailable }}</span>
       </span>
     </label>
-    <div v-if="option.details?.length || option.image || showBatch || option.soldOut || $slots.default" class="info">
+    <div v-if="option.details?.length || option.image || showBatch || option.soldOut || $slots.default" class="info" :class="{ extended: option.image && option.label.endsWith('12GB') }">
       <ul v-if="option.details?.length">
         <li v-for="line in option.details" :key="line">{{ line }}</li>
       </ul>
-      <img v-if="option.image" :src="option.image" :alt="option.label" loading="lazy">
       <BatchHistory v-if="showBatch" :dispatch="showBatch" :history="history" />
+      <img v-if="option.image" :src="option.image" :alt="option.label"
+        width="420" :height="option.label === 'Expansion Bay Shell' ? 98 : 131" loading="lazy">
       <slot />
       <div v-if="option.soldOut" class="reason sold">
         (Out of stock)
@@ -62,7 +63,7 @@ const showBatch = computed(() => !props.option.soldOut && !props.option.unavaila
   position: relative; border: 1px solid #c2bebc; border-radius: 8px; background: white;
   padding: 20px; font-size: .875rem; line-height: 20px;
 }
-.choice:not(.blocked):not(.checked):hover { border-color: #1f1f1f; }
+.choice:not(.blocked):not(.checked):hover { background: #f2f1f0; }
 .choice.checked { background: var(--paper); border-color: var(--choice-color, #e76235); box-shadow: 0 0 0 2px var(--choice-color, #e76235); }
 .choice:has(input:focus-visible) { outline: 2px solid #1f1f1f; outline-offset: 4px; }
 .line, .heading, .name { display: flex; align-items: center; gap: 8px; }
@@ -92,13 +93,23 @@ input:checked { border-color: var(--choice-color, #e76235); background: var(--ch
 .info { font-size: .75rem; line-height: 16px; margin: 16px 4px 0 8px; }
 .info::before { content: ''; display: block; margin: 0 -24px 16px -28px; border-top: 1px solid #e8e7e6; }
 ul { padding-left: 10px; }
-img { display: block; width: 100%; margin-top: 24px; }
+.extended ul { padding-bottom: 1lh; }
+img { display: block; width: 100%; height: auto; margin-top: 24px; }
 .blocked { background: #f2f1f0; color: #686564; }
 .blocked .line { cursor: not-allowed; }
 .reason { display: block; font-size: .75rem; line-height: 16px; margin-top: 4px; }
 .description .reason { color: #685e59; }
+@media (max-width: 480px) {
+  .heading { flex-wrap: wrap; }
+  .heading > .charge, .heading > .amount { margin-left: auto; }
+}
 .sold { display: flex; justify-content: space-between; align-items: center; margin-top: 12px; }
 .sold button { position: relative; text-decoration: underline; font-weight: 600; }
+@media (max-width: 767px) {
+  .detailed .name { max-width: 60%; }
+  .detailed .name:has(.tag) { min-width: min-content; }
+  .detailed .name b { overflow-wrap: normal; }
+}
 @media (max-width: 365px) {
   .name { flex-wrap: wrap; }
   .choice:not(.palette) { padding-inline: 14px; }

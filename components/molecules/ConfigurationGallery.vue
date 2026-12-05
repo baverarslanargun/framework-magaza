@@ -82,7 +82,7 @@ watch(clip, (video) => {
 
 <style scoped>
 section {
-  position: sticky; top: var(--bar); z-index: 4; width: 100%; height: 25dvh; min-height: 100px;
+  position: sticky; top: var(--gallery-top, var(--bar)); z-index: 4; width: 100%; height: 25dvh; min-height: 100px;
   touch-action: pan-y; background: white; overflow: hidden;
 }
 img, video { height: 100%; width: 100%; position: absolute; object-fit: contain; }

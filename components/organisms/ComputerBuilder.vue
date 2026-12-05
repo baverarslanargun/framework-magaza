@@ -10,6 +10,9 @@ const cart = useCartStore()
 const { region } = useRegion()
 const toast = useToast()
 const drafts = new Map<string, SavedBuild>()
+// SSR sırasında seçilen bir radyo düğmesi Vue bağlanırken ilk değerine dönebilir.
+const interactive = ref(false)
+onMounted(() => { interactive.value = true })
 const initial = startingVersion(props.data, String(route.query.product || ''))
 const build = ref(defaultBuild(initial))
 const version = computed(() => startingVersion(props.data, build.value.slug))
@@ -167,7 +170,8 @@ function add() {
 </script>
 
 <template>
-  <div :data-color="version.kit && version.slug.includes('-diy-') ? build.choices.Color : undefined">
+  <div :inert="!interactive" :aria-busy="!interactive" :class="{ wide: data.model.slug === 'laptop16' }"
+    :data-color="version.kit && version.slug.includes('-diy-') ? build.choices.Color : undefined">
     <BuildBar
       :product="product" :model="data.model.slug" :total="total" :dispatch="quote?.dispatch" :disabled="!canAdd" :editing="!!editing"
       @add="add"
@@ -264,6 +268,7 @@ function add() {
 </template>
 
 <style scoped>
+[inert] { cursor: progress; }
 [data-color="Gray"] { --choice-color: #3c3c3e; --purchase-text: white; }
 [data-color="Lavender"] { --choice-color: #bda7f0; }
 [data-color="Sage"] { --choice-color: #a9b99e; }
@@ -281,6 +286,10 @@ ul.benefits { display: grid; gap: 16px; padding: 24px 0; }
 .limits .btn { justify-self: start; margin-top: 16px; padding-inline: 24px; }
 .ordering :deep(.sheet) { padding-block: 52px; }
 @media (width < 1024px) {
+  :global(html:has(.configuration)) { scroll-padding: 56px 0; }
+  .wide > header { position: sticky; top: calc(-1 * var(--bar)); }
+  .wide > header:has(> :focus-visible) { top: 0; }
+  .wide main { padding-top: 0; --gallery-top: 0px; }
   .ordering :deep(.sheet) { padding: 36px !important; }
 }
 main { padding-top: var(--bar); }
@@ -311,7 +320,7 @@ ul { padding-left: 20px; }
 @media (min-width: 1280px) {
   :global(html:has(.configuration)) { scrollbar-gutter: stable; }
   main {
-    position: absolute; inset: 64px 0 0; display: grid; padding: 0; overflow: clip;
+    position: absolute; inset: 64px 0 0; display: grid; padding: 0; overflow: hidden;
     grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: minmax(0, 1fr);
   }
   .option-pane { height: 100dvh; overflow-y: auto; }

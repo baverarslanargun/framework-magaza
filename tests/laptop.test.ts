@@ -173,3 +173,17 @@ test('Laptop 12 önerisi kasayı izler, önceki kart seçimi kendiliğinden değ
     }
   }
 })
+
+test('hazır 13 Pro klavye seçilince ön siparişi sistem başlığında gösterir', () => {
+  const pro = laptops.find(item => item.model.slug === 'laptop13pro')!
+  const version = pro.versions.find(item => item.slug === 'laptop13pro-amd-ai300')!
+  const build = startLaptop(version)
+  const options = (name: string) => pricedOptions(version, build, version.groups.find(item => item.name === name)!)
+  assert.equal(options('System')[0].fullPrice, 4159)
+  assert.ok(options('Keyboard').every(option => option.dispatch?.batch === 'Batch 15'))
+  assert.ok(selectHardware(version, build, 'Keyboard', 'German - Graphite'))
+  assert.ok(options('Keyboard').every(option => !option.dispatch))
+  assert.equal(options('System')[0].fullPrice, undefined)
+  assert.equal(options('System')[0].dispatch?.batch, 'Batch 15')
+  assert.equal(laptopQuote(version, build).total, 4159)
+})

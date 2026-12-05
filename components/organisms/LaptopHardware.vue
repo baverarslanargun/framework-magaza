@@ -114,10 +114,10 @@ function calendar(item: PricedOption) {
             </template>
             <template v-else-if="shell && item.label === chosen?.label && item.label.startsWith('Graphics Module')" #default>
               <label class="shell">
-                <input type="checkbox" :checked="build.extras.includes(shell.items[0].slug)"
+                <input type="checkbox" aria-label="Add Expansion Bay Shell" :checked="build.extras.includes(shell.items[0].slug)"
                   @change="$emit('shell', ($event.target as HTMLInputElement).checked)">
                 Add Expansion Bay Shell
-                <span>+<PriceText :amount="shell.price" :region="region" /></span>
+                <span class="price">+<PriceText :amount="shell.price" :region="region" /></span>
               </label>
             </template>
           </HardwareChoice>
@@ -147,9 +147,23 @@ fieldset > p, .layouts { padding: 24px 24px 48px; }
   display: flex; padding: 12px 0; width: 100%; gap: 4px; align-items: center; justify-content: center;
   font-weight: 600; color: #476766; text-decoration: underline; text-underline-offset: 4px;
 }
-.shell { position: relative; display: flex; align-items: center; gap: 8px; padding: 16px 0 0; font-weight: 600; cursor: pointer; }
-.shell span { margin-left: auto; font-weight: 400; white-space: nowrap; }
-input { accent-color: var(--choice-color, #e56a3e); height: 20px; width: 20px; margin: 0; }
+.shell {
+  position: relative; display: flex; align-items: center; gap: 8px; cursor: pointer;
+  margin: 20px 0 4px -4px; padding: 16px; border: 1px solid; border-radius: 6px;
+  font-size: .875rem; line-height: 20px; font-weight: 600;
+}
+.shell .price { margin-left: auto; font-size: 1rem; line-height: 24px; font-weight: 400; white-space: nowrap; }
+.shell input {
+  appearance: none; flex: 0 0 16px; height: 16px; margin: 0; border: 2px solid; border-radius: 2px;
+}
+.shell input:checked { background: currentColor; }
+.shell input:checked::before {
+  content: ''; display: block; width: 10px; height: 6px; margin: 2px 1px;
+  border: solid white; border-width: 0 0 2px 2px; transform: rotate(-45deg);
+}
+@media (max-width: 380px) {
+  .shell { padding: 12px 8px; }
+}
 @media (max-width: 1023px) {
   fieldset > p, .layouts { font-size: .875rem; line-height: 20px; padding: 16px 20px 24px; }
   fieldset > b { padding-top: 24px; }

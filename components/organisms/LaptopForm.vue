@@ -36,8 +36,8 @@ function initialSteps() {
   expanded.value = []
   attempted.value = false
   if (groups.value.some(group => group.name === 'Color')) open('Color')
-  open(quote.value.missing[0] ?? 'System')
-  if (!props.build.choices.System) open('System')
+  open('System')
+  open(quote.value.missing[0])
 }
 
 function locked(name: string) {
@@ -149,10 +149,11 @@ defineExpose({ validate, selectSystem, initialSteps, followScroll })
 <style scoped>
 section { margin-top: 64px; }
 h2 { font-size: 1.5rem; line-height: 32px; }
-section + section { margin-top: 40px; }
+section + section { margin-top: 24px; }
 .heading { justify-content: space-between; margin-bottom: 16px; }
 .heading .btn { border: 1px solid; box-shadow: none; }
 @media (min-width: 1024px) {
+  section + section { margin-top: 40px; }
   h2 { font-size: 1.875rem; line-height: 36px; }
   .heading { margin-bottom: 24px; }
 }

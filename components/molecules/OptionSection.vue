@@ -54,7 +54,7 @@ const id = useId()
 .toggle > span:first-child { padding-right: 40px; }
 .toggle b { display: block; font-weight: 600; }
 .toggle .summary { display: block; font-size: .875rem; line-height: 20px; font-weight: 400; color: #656565; }
-.batch { display: flex; gap: 8px; align-items: center; margin-top: 8px; font-size: .75rem; line-height: 16px; }
+.batch { display: flex; gap: 8px; align-items: center; margin-top: 12px; font-size: .75rem; line-height: 16px; }
 .batch::before { content: ''; width: 8px; height: 8px; background: var(--choice-color, #eb6b3e); border-radius: 50%; }
 .summary .amount { margin-left: 6px; }
 .state { position: absolute; left: -32px; top: 2px; color: #1169e6; }
@@ -74,9 +74,13 @@ const id = useId()
 @media (min-width: 1024px) {
   .toggle { padding: 20px; font-size: 1.25rem; line-height: 28px; }
   .faq { right: 44px; }
-  .batch { font-size: 1rem; line-height: 24px; }
+  .batch { margin-top: 8px; font-size: 1rem; line-height: 24px; }
 }
 @media (min-width: 1280px) {
   .option-section { scroll-margin-top: 16px; }
+  .title:has(.toggle[aria-expanded=true]) {
+    position: sticky; top: 16px; z-index: 3; background: white; box-shadow: 0 10px 5px -10px #0002;
+  }
+  .content { box-shadow: none; }
 }
 </style>

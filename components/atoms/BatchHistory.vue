@@ -24,13 +24,13 @@ const id = useId()
 </template>
 
 <style scoped>
-.batches { margin: 16px 0 0 6px; font-size: .75rem; line-height: 16px; }
+.batches { padding-top: 16px; font-size: .75rem; line-height: 16px; }
 .current, li { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 10px; }
 .current::before { content: ''; width: 9px; height: 9px; border-radius: 50%; background: var(--choice-color, #eb6b3e); margin-right: 6px; }
 button { position: relative; z-index: 1; margin-left: auto; font-size: 0; font-weight: 600; color: #476766; }
 button::after {
   content: ''; display: inline-block; width: 8px; height: 8px;
-  transform: translateY(-2px) rotate(45deg); border: solid; border-width: 0 2px 2px 0; margin: 0 5px 0 8px;
+  transform: translateY(-2px) rotate(45deg); border: solid; border-width: 0 2px 2px 0; margin: 0 10px 0 8px;
 }
 button::before { position: absolute; content: ''; inset: -10px -8px; }
 button[aria-expanded=true]::after { transform: translateY(3px) rotate(225deg); }

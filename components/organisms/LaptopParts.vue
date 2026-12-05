@@ -28,6 +28,7 @@ const summary = computed(() => {
   return state.value.minCards ? 'Choose at least ' + state.value.minCards : 'Choose any number'
 })
 const sixteen = computed(() => props.version.slug.startsWith('laptop16'))
+const pro = computed(() => props.version.slug.startsWith('laptop13pro'))
 const diy = computed(() => props.version.slug.includes('-diy-'))
 const ports = computed(() => props.kit.rows.filter(part => part.kind === 'port'))
 const suggested = computed(() => suggestedKit(props.kit, props.build.choices.Color))
@@ -45,7 +46,7 @@ function addPopular() {
 const groups = computed(() => {
   const sections: { title: string; kind: BundlePart['kind'] }[] = props.modules
     ? [{ title: 'Spacer modules', kind: 'module' }, { title: 'Medium modules', kind: 'medium' }]
-    : [{ title: diy.value && props.version.slug.startsWith('laptop13') ? 'Additional Port Expansion Cards' : 'Port Expansion Cards', kind: 'port' }]
+    : [{ title: pro.value ? 'Additional Port Expansion Cards' : 'Port Expansion Cards', kind: 'port' }]
   return sections.map(item => ({ title: item.title, rows: props.kit.rows.filter(row => row.kind === item.kind) }))
 })
 const addons = computed(() => [
@@ -61,7 +62,7 @@ const addons = computed(() => [
       :name="name" :region="region" :summary="summary" :amount="ready ? data.price : 0" :open="open" :complete="ready"
       :invalid="invalid || (!modules && !ready)" :locked="locked" :has-help="!!version.questions[name]" @toggle="emit('toggle')" @help="emit('help')"
     >
-      <div class="intro">
+      <div class="intro" :class="{ pro }">
         <p v-if="modules">
           Choose two spacers or one medium input module to fill the top row next to the keyboard.
           You can swap them at any time. The touchpad and its spacers are included.
@@ -70,6 +71,10 @@ const addons = computed(() => [
           <p>We recommend ordering at least six Expansion Cards.</p>
           <p>Choose at least one USB-C Expansion Card for charging with an AMD Graphics Module or Expansion Bay Shell. The NVIDIA® Graphics Module has its own USB-C charging port on the back.</p>
           <p>For wired headphones, add an Audio Expansion Card. The Framework Laptop 16 has no built-in audio jack.</p>
+        </template>
+        <template v-else-if="pro">
+          <p>Each card can be used in any of the 4 Expansion Card bays on the Framework Laptop 13 Pro.</p>
+          <p>We suggest ordering 4 or more Expansion Cards, and that at least 1 is a USB-C Expansion Card for charging the laptop.</p>
         </template>
         <template v-else>
           <p>Each card fits any of the four Expansion Card slots on the {{ version.product.title.split(' (')[0].replace(' DIY Edition', '') }}.</p>
@@ -88,7 +93,7 @@ const addons = computed(() => [
       <div v-for="group in groups" :key="group.title" class="group">
         <b>{{ group.title }}</b>
         <PartQuantity v-for="row in group.rows" :key="row.name" :part="row" :extras="build.extras"
-          :region="region" :locked="locked" :native-colors="!diy" :invalid="invalid" @details="emit('details', row)"
+          :region="region" :locked="locked" :native-colors="!diy && !pro" :invalid="invalid" @details="emit('details', row)"
           @update="(extras, preview) => emit('update', extras, preview)" />
       </div>
     </OptionSection>
@@ -107,6 +112,7 @@ const addons = computed(() => [
 <style scoped>
 .intro { padding: 24px; }
 .intro p + p { margin-top: 24px; }
+.intro.pro p + p { margin-top: 0; }
 .intro [role=alert] { color: #ae2213; }
 .preset { display: grid; gap: 8px; margin: 16px 4px 32px; border-radius: 8px; background: var(--paper); padding: 16px; }
 .preset div { display: flex; gap: 16px; }
@@ -114,14 +120,14 @@ const addons = computed(() => [
 .preset .btn { justify-self: start; margin-top: 4px; }
 .group { display: grid; gap: 16px; padding: 0 4px 8px; margin-top: 16px; }
 .accessory { padding-block: 20px; border-top: 1px solid #c2bebc; }
-h2 { font-size: 1.5rem; line-height: 32px; margin: 64px 0 16px; }
+h2 { font-size: 1.5rem; line-height: 32px; margin: 24px 0 16px; }
 h3 { font-size: 1.25rem; line-height: 28px; }
 @media (min-width: 1024px) {
-  h2 { font-size: 1.875rem; line-height: 36px; margin-bottom: 24px; }
+  h2 { font-size: 1.875rem; line-height: 36px; margin: 40px 0 24px; }
 }
 @media (max-width: 767px) {
-  .intro { padding: 16px 20px; }
+  .intro { padding: 24px; }
   .intro p + p { margin-top: 16px; }
-  .intro, .group p, .preset { font-size: .875rem; line-height: 20px; }
+  .intro, .group p { font-size: .875rem; line-height: 20px; }
 }
 </style>
