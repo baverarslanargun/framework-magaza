@@ -240,13 +240,8 @@ function add() {
         </div>
       </div>
     </main>
-    <PanelShell v-if="notify" title="Notify me" @close="notify = ''">
-      <div class="stack">
-        <h3>{{ notify }}</h3>
-        <p>This option is out of stock. You can save a reminder on this device. No email will be sent.</p>
-        <AppButton @click="saveReminder">Save reminder</AppButton>
-      </div>
-    </PanelShell>
+    <StockReminder v-if="notify" :model="data.model.name" :version="version" :option="notify"
+      @close="notify = ''" @submit="saveReminder" />
     <BuildOptions v-if="panel" :build="build" :data="data" @close="panel = undefined" @select="select" @choose-system="chooseSystem" />
     <PanelShell v-if="help" title="FAQs" class="questions" shopping @close="help = ''">
       <QuestionList :items="questions" />
@@ -273,12 +268,13 @@ function add() {
 [data-color="Lavender"] { --choice-color: #bda7f0; }
 [data-color="Sage"] { --choice-color: #a9b99e; }
 [data-color="Bubblegum"] { --choice-color: #eda9a6; }
-[data-color] :deep(.btn:not(.outline, .dark)) {
+[data-color] :deep(.btn:not(.outline, .dark):enabled) {
   background: var(--choice-color, var(--orange)); color: var(--purchase-text, black);
 }
 [data-color] :deep(.btn:not(.outline, .dark):hover:enabled) { filter: brightness(1.08); }
 .previous { margin-bottom: 20px; }
 .purchase { width: 100%; margin-top: 40px; min-height: 48px; }
+.purchase:disabled { background: transparent; color: rgb(42 36 34 / 72%); opacity: 1; }
 ul.benefits { display: grid; gap: 16px; padding: 24px 0; }
 .benefits li { display: flex; align-items: flex-start; gap: 12px; }
 .benefits a { color: #476766; font-weight: 600; text-underline-offset: 4px; }

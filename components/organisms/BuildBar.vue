@@ -50,7 +50,7 @@ const button = computed(() => {
 header, .summary { display: flex; align-items: center; }
 header {
   height: var(--bar); position: fixed; inset: 0 0 auto; z-index: 20; padding-inline: 24px;
-  background: rgb(250 250 249 / 97%); border-bottom: 1px solid #e6e5e4;
+  background: #fafaf9; border-bottom: 1px solid #e6e5e4;
 }
 header > a:first-child { margin-right: auto; }
 .close { display: grid; width: 24px; height: 40px; place-items: center; margin-left: 16px; }
@@ -59,6 +59,10 @@ header > a:first-child { margin-right: auto; }
   padding: 8px 24px max(8px, env(safe-area-inset-bottom)); background: var(--paper); border-top: 1px solid #ddd;
 }
 .summary > .btn { flex: 1; padding-inline: 8px; }
+.summary.unavailable > .btn, .summary.unavailable .batch strong {
+  color: rgb(42 36 34 / 72%); opacity: 1;
+}
+.summary.unavailable > .btn { background: rgb(42 36 34 / 12%); }
 .summary > :not(.btn) > span { display: block; font-size: .625rem; line-height: 14px; }
 strong { display: flex; align-items: center; gap: 4px; font-size: .875rem; line-height: 24px; }
 strong :deep(.icon) { font-size: 16px !important; }

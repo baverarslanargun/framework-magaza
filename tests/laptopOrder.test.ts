@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { createPinia, setActivePinia } from 'pinia'
 import { useCartStore } from '../stores/cart.ts'
 import { priceBuild } from '../utils/configuration.ts'
-import { quickSelect } from '../utils/kit.ts'
+import { quickSelect, replaceParts } from '../utils/kit.ts'
 import { laptopReceipt } from '../utils/receipt.ts'
 import { checkedLines } from '../utils/order.ts'
 import { completeBuild, laptops } from './laptopCases.ts'
@@ -71,4 +71,26 @@ test('Laptop 13 Pro fiyat dökümü ürün, çerçeve ve adaptörü ayrı göste
   assert.equal(receipt.title, choices.System)
   assert.equal(receipt.sections[0].amount, 4473)
   assert.deepEqual(receipt.sections[1].rows.map(item => item.amount), [10, undefined, 65])
+})
+
+test('her bağlantı kartı yapılandırıcıdaki üst sınırına kadar sipariş edilebilir', () => {
+  for (const data of laptops) {
+    for (const version of data.versions) {
+      if (!version.kit || !version.product.stock) continue
+      for (const part of version.kit.rows.filter(row => row.kind === 'port')) {
+        const build = completeBuild(version)
+        const label = version.slug + ' - ' + part.name
+        const cards = Array<string>(part.max).fill(part.items[0].slug)
+        build.extras = replaceParts(build.extras, part, cards)
+        const result = priceBuild(data, build)
+        assert.ok(result, label)
+        setActivePinia(createPinia())
+        const cart = useCartStore()
+        assert.ok(cart.add(version.product, 1, result))
+        assert.equal(checkedLines(cart.items, [version.product], [data])[0].unit, result.total, label)
+        build.extras.push(part.items[0].slug)
+        assert.equal(priceBuild(data, build), null, label)
+      }
+    }
+  }
 })

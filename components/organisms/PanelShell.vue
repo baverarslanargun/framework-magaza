@@ -28,6 +28,7 @@ function outside(event: MouseEvent) {
     @cancel.prevent="emit('close')"
   >
     <div class="sheet">
+      <slot name="illustration" />
       <div class="panel-top">
         <div class="panel-heading" :style="cover ? { backgroundImage: 'url(' + cover + ')' } : undefined">
           <h2 :id="titleId">{{ title }}</h2>

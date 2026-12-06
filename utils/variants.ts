@@ -39,6 +39,16 @@ export function delivery(version: Version, choices: Choices, extraPreorder = fal
   if (extraPreorder || available.every(row => row.dispatch)) return variant.dispatch
 }
 
+export function batchHistory(version: Version, name?: string): [string, string][] {
+  if (!name || !version.calendars) return []
+  const history = version.calendars[name] ?? []
+  if (!name.startsWith('Limited')) return history
+  // Sınırlı üretimden sonra siparişe açılan normal parti de takvimde yer alır.
+  const regular = Object.values(version.calendars).find(rows => rows.at(-1)?.[0].startsWith('Batch '))
+  const next = regular?.at(-1)
+  return next ? [...history, next] : history
+}
+
 function unavailableWith(name: string) {
   return 'Not available with your ' + name + ' option. Update your selections or reload the page to reset.'
 }
@@ -66,7 +76,7 @@ function variantOption(version: Version, choices: Choices, name: string, item: H
   const pendingKeyboard = version.variants?.some(row => !!row.choices.Keyboard) && !choices.Keyboard
   if (name === 'System' && (!choices.System || pendingKeyboard)) option.fullPrice = item.listed ?? version.product.price + item.price
   else if (target && current && !option.unavailable) option.difference = target.amount - current.amount
-  if (name === 'System') option.discount = (target ?? candidates[0])?.discount
+  if (name === 'System' && !option.unavailable && !option.soldOut) option.discount = target?.discount
   const mixed = version.variants?.some(row => !row.soldOut && row.choices.System === choices.System && !row.dispatch)
   if (item.calendar && (name === 'System' || (name === 'Keyboard' && pendingKeyboard) || mixed)) {
     option.dispatch = delivery(version, next)

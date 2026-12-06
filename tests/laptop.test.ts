@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { completeBuild, laptops } from './laptopCases.ts'
 import { buildWarning, laptopQuote, pricedLaptop, startLaptop } from '../utils/laptop.ts'
 import { changeCount, quickSelect, suggestedKit } from '../utils/kit.ts'
-import { laptopGroups, pricedOptions, selectHardware } from '../utils/variants.ts'
+import { batchHistory, laptopGroups, pricedOptions, selectHardware } from '../utils/variants.ts'
 
 const sixteen = laptops.find(data => data.model.slug === 'laptop16')!
 const diy = sixteen.versions.find(version => version.slug === 'laptop16-diy-amd-ai300')!
@@ -186,4 +186,34 @@ test('hazır 13 Pro klavye seçilince ön siparişi sistem başlığında göste
   assert.equal(options('System')[0].fullPrice, undefined)
   assert.equal(options('System')[0].dispatch?.batch, 'Batch 15')
   assert.equal(laptopQuote(version, build).total, 4159)
+})
+
+test('Laptop 13 ekranı işlemci stoklarını ve indirimleri günceller', () => {
+  const laptop = laptops.find(data => data.model.slug === 'laptop13')!
+  const version = laptop.versions.find(row => row.slug === 'laptop13-diy-amd-ai300')!
+  const system = version.groups.find(item => item.name === 'System')!
+  const build = startLaptop(version)
+  const prices = () => pricedOptions(version, build, system)
+  assert.deepEqual(prices().map(item => item.discount), ['9% Off', '13% Off', '13% Off'])
+  assert.ok(selectHardware(version, build, 'System', 'Ryzen™ AI 9 HX 370'))
+  assert.ok(selectHardware(version, build, 'Display', '2.8K Display'))
+  assert.deepEqual(prices().map(item => item.discount), [undefined, undefined, '13% Off'])
+  assert.equal(prices()[0].soldOut, true)
+  assert.equal(selectHardware(version, build, 'System', 'Ryzen™ AI 5 340'), false)
+  assert.equal(laptopQuote(version, build).total, 1679)
+})
+
+test('sınırlı parti takvimi normal üretimle biter ve asıl listeyi değiştirmez', () => {
+  const versions = laptops.find(data => data.model.slug === 'laptop13pro')!.versions
+  const intel = versions.find(item => item.slug === 'laptop13pro-diy-intel-ultra-3')!
+  const sold = versions.find(item => item.slug === 'laptop13pro-intel-ultra-3')!
+  const limited = batchHistory(intel, 'Limited Batch 5')
+  assert.equal(limited.length, 6)
+  assert.deepEqual(limited.at(-1), ['Batch 26', 'Ships Feb'])
+  assert.equal(intel.calendars?.['Limited Batch 5'].length, 5)
+  assert.equal(batchHistory(intel, 'Batch 26').length, 26)
+  const rows = batchHistory(sold, sold.groups[0].options[0].calendar)
+  assert.equal(rows.length, 25)
+  assert.equal(new Set(rows.map(([name]) => name)).size, rows.length)
+  assert.equal(rows.at(-1)?.[1], 'Ships Feb - Sold Out')
 })

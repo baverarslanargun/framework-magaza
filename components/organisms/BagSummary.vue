@@ -12,10 +12,8 @@ const calendar = computed(() => {
   const name = batch.value?.batch
   const version = props.versions.find(item => item.slug === preorder.value?.slug)
   if (!name) return []
-  const dates = version?.calendars?.[name] ?? [[name, batch.value?.ships ?? '']]
-  if (!name.startsWith('Limited') || !version?.calendars) return dates
-  const next = Object.values(version.calendars).find(history => history.at(-1)?.[0].startsWith('Batch '))
-  return next?.length ? [...dates, next[next.length - 1]] : dates
+  const dates = version ? batchHistory(version, name) : []
+  return dates.length ? dates : [[name, batch.value?.ships ?? '']]
 })
 </script>
 

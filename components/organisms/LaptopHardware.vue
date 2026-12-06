@@ -34,7 +34,7 @@ const dispatch = computed(() => {
   if (name.value === 'System' && !slug.value.startsWith('laptop16')) return chosen.value?.dispatch
 })
 const summaryPrice = computed(() => {
-  if (name.value === 'System') return 0
+  if (name.value === 'System' || name.value === 'Expansion Bay Module') return 0
   if (props.version.variants?.some(row => Object.hasOwn(row.choices, name.value))) {
     const current = selectedVariant(props.version, props.build.choices)
     const rest = { ...props.build.choices }
@@ -56,11 +56,10 @@ const visible = computed(() => {
   return split.value ? [items.value[0], match] : [match]
 })
 const shell = computed(() => props.version.kit?.rows.find(part => part.kind === 'shell'))
-const dates = computed(() => props.version.calendars ?? {})
 
 function calendar(item: PricedOption) {
-  const key = item.dispatch?.batch || item.calendar
-  return key ? dates.value[key] : undefined
+  const name = item.soldOut ? item.calendar : item.dispatch?.batch
+  return batchHistory(props.version, name)
 }
 </script>
 
@@ -101,6 +100,7 @@ function calendar(item: PricedOption) {
           <b v-if="split && index < 2">{{ index ? 'Flexible Layout' : 'Fixed Layout' }}</b>
           <HardwareChoice
             :name="name" :option="item" :region="region" :checked="item.label === chosen?.label"
+            :plain="name === 'System' && slug.startsWith('laptop13-')"
             :locked="locked" :history="calendar(item)" @choose="$emit('select', item)" @notify="$emit('notify', item.label)"
           >
             <template v-if="item.label === 'None (bring your own)' && name === 'Memory' && !lpcamm" #default>
@@ -148,13 +148,13 @@ fieldset > p, .layouts { padding: 24px 24px 48px; }
   font-weight: 600; color: #476766; text-decoration: underline; text-underline-offset: 4px;
 }
 .shell {
-  position: relative; display: flex; align-items: center; gap: 8px; cursor: pointer;
+  position: relative; display: flex; align-items: center; cursor: pointer;
   margin: 20px 0 4px -4px; padding: 16px; border: 1px solid; border-radius: 6px;
   font-size: .875rem; line-height: 20px; font-weight: 600;
 }
 .shell .price { margin-left: auto; font-size: 1rem; line-height: 24px; font-weight: 400; white-space: nowrap; }
 .shell input {
-  appearance: none; flex: 0 0 16px; height: 16px; margin: 0; border: 2px solid; border-radius: 2px;
+  appearance: none; flex: 0 0 16px; height: 16px; margin: 0 8px 0 0; border: 2px solid; border-radius: 2px;
 }
 .shell input:checked { background: currentColor; }
 .shell input:checked::before {

@@ -9,6 +9,7 @@ const props = defineProps<{
   region: Region
   history?: [string, string][]
   locked?: boolean
+  plain?: boolean
 }>()
 defineEmits<{ choose: []; notify: [] }>()
 const id = useId()
@@ -21,7 +22,7 @@ const showBatch = computed(() => !props.option.soldOut && !props.option.unavaila
 </script>
 
 <template>
-  <div class="choice" :class="{ checked, palette: name === 'Color', discounted: option.discount, conflict: name === 'System' && option.unavailable, blocked: locked || option.soldOut || option.unavailable }">
+  <div class="choice" :class="{ checked, soldOut: option.soldOut, palette: name === 'Color', conflict: name === 'System' && option.unavailable, blocked: locked || option.soldOut || option.unavailable }">
     <label :for="id" class="line" :class="{ detailed: option.details || option.calendar }">
       <input :id="id" :name="name" type="radio" :value="option.label" :checked="checked"
         :disabled="locked || option.soldOut || !!option.unavailable" @change="$emit('choose')">
@@ -42,11 +43,12 @@ const showBatch = computed(() => !props.option.soldOut && !props.option.unavaila
         <span v-if="option.unavailable" class="reason">{{ option.unavailable }}</span>
       </span>
     </label>
-    <div v-if="option.details?.length || option.image || showBatch || option.soldOut || $slots.default" class="info" :class="{ extended: option.image && option.label.endsWith('12GB') }">
-      <ul v-if="option.details?.length">
+    <div v-if="option.details?.length || option.image || showBatch || option.soldOut || $slots.default" class="info" :class="{ extended: (option.image && option.label.endsWith('12GB')) || (option.discount && !plain) }">
+      <p v-if="plain && option.details?.length">{{ option.details.join(' ') }}</p>
+      <ul v-else-if="option.details?.length">
         <li v-for="line in option.details" :key="line">{{ line }}</li>
       </ul>
-      <BatchHistory v-if="showBatch" :dispatch="showBatch" :history="history" />
+      <BatchHistory v-if="showBatch || (option.soldOut && history?.length)" :dispatch="showBatch || undefined" :history="history" />
       <img v-if="option.image" :src="option.image" :alt="option.label"
         width="420" :height="option.label === 'Expansion Bay Shell' ? 98 : 131" loading="lazy">
       <slot />
@@ -75,8 +77,8 @@ const showBatch = computed(() => !props.option.soldOut && !props.option.unavaila
 .name b { font-weight: 600; overflow-wrap: anywhere; }
 .name i { flex: 0 0 24px; height: 24px; border-radius: 50%; border: 1px solid #0001; margin-right: 4px; }
 .tag { flex: none; padding: 4px 8px; border-radius: 4px; font-size: .75rem; line-height: 16px; font-weight: 500; background: #eaf5f5; color: #426464; }
-.discount { margin-left: auto; }
-.discounted { padding-bottom: 44px; }
+.discount { margin-left: auto; margin-block: 2px 0; }
+.discount:last-child { margin-right: 6px; }
 .conflict .info { padding-bottom: 16px; }
 .palette { padding-inline: 0; }
 .palette input { position: absolute; opacity: 0; }
@@ -104,7 +106,16 @@ img { display: block; width: 100%; height: auto; margin-top: 24px; }
   .heading > .charge, .heading > .amount { margin-left: auto; }
 }
 .sold { display: flex; justify-content: space-between; align-items: center; margin-top: 12px; }
-.sold button { position: relative; text-decoration: underline; font-weight: 600; }
+.info:has(ul, p) .sold { margin: 24px -4px 0 -8px; font-weight: 500; }
+.choice.soldOut { background: rgb(42 36 34 / 12%); color: rgb(42 36 34 / 72%); }
+.sold:has(button) {
+  margin-right: -4px; justify-content: flex-end; gap: 16px; flex-wrap: wrap;
+  color: #2a2422; font-size: 1rem; line-height: 24px;
+}
+.sold button {
+  position: relative; border-radius: 24px; padding: 8px 16px; background: #527171; color: white; font-weight: 600;
+}
+.sold button:hover { background: #375555; }
 @media (max-width: 767px) {
   .detailed .name { max-width: 60%; }
   .detailed .name:has(.tag) { min-width: min-content; }
