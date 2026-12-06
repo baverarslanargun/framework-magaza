@@ -32,7 +32,7 @@ const button = computed(() => {
       <button v-if="preorder" aria-label="Deposit information" :aria-describedby="tooltip === 'deposit' ? infoId : undefined"
         @click="toggle('deposit')" @blur="tooltip = undefined">
         <span>Deposit</span>
-        <strong><PriceText :amount="computerDeposit" :region="region" cents /><AppIcon name="info" :size="18" /></strong>
+        <strong><PriceText class="deposit" :amount="computerDeposit" :region="region" cents /><AppIcon name="info" :size="18" /></strong>
         <span v-if="tooltip === 'deposit'" :id="infoId" role="tooltip">Secure your pre-order with a deposit. Cancel any time before shipment for a full refund.</span>
       </button>
       <div v-if="dispatch" class="batch"><span>{{ dispatch.batch }}</span><strong>{{ dispatch.ships }}</strong></div>
@@ -67,6 +67,10 @@ header > a:first-child { margin-right: auto; }
 strong { display: flex; align-items: center; gap: 4px; font-size: .875rem; line-height: 24px; }
 strong :deep(.icon) { font-size: 16px !important; }
 .batch, .long, .full-price { display: none; }
+.summary .deposit { font-variant-numeric: normal; }
+@media (375px <= width < 768px) {
+  .summary:not(.unavailable) > .btn:nth-child(4) { margin-left: 8px; }
+}
 .summary > button:not(.btn) { position: relative; }
 .summary > button > span[role=tooltip] {
   width: 144px; padding: 12px 16px; background: #f2f2f2; font-weight: 600; border-radius: 6px;
@@ -109,6 +113,7 @@ strong :deep(.icon) { font-size: 16px !important; }
   .summary .short { display: none; }
   strong { font-size: 1.5rem; line-height: 32px; }
   strong :deep(.icon) { font-size: 20px !important; }
+  .summary > button:nth-child(2) strong { line-height: 29px; }
   .batch { margin-right: 88px; }
   .batch strong { font-size: 1.25rem; }
   .close { order: 3; }

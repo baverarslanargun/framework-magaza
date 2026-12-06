@@ -292,6 +292,7 @@ main { padding-top: var(--bar); }
 main:has(.compact) { --gallery-offset: 0px; }
 .options { width: calc(100% - 40px); padding: 16px 0 128px; margin-inline: auto; }
 .options > p { margin: 2px 0 24px; }
+.options :deep(.amount) { font-variant-numeric: normal; }
 .guide-photo { width: 100%; height: min(32dvh, 300px); object-fit: contain; margin-bottom: 20px; }
 .links { gap: 16px 20px; margin-top: 16px; }
 .links .link { display: flex; align-items: center; gap: 6px; min-height: 28px; font-weight: 600; text-underline-offset: 6px; }

@@ -1,7 +1,7 @@
 import { test } from 'vitest'
 import assert from 'node:assert/strict'
 import { completeBuild, laptops } from './laptopCases.ts'
-import { buildWarning, laptopQuote, pricedLaptop, startLaptop } from '../utils/laptop.ts'
+import { buildWarning, laptopQuote, lockedSteps, pricedLaptop, startLaptop } from '../utils/laptop.ts'
 import { changeCount, quickSelect, suggestedKit } from '../utils/kit.ts'
 import { batchHistory, laptopGroups, pricedOptions, selectHardware } from '../utils/variants.ts'
 
@@ -67,6 +67,62 @@ test('hazır Laptop 12 işletim sistemi, işlemci ve renk uyumu', () => {
   assert.ok(selectHardware(ready12, build, 'Operating System', 'Fedora 44 KDE Plasma'))
   assert.ok(selectHardware(ready12, build, 'System', 'Core 3 304 - US English'))
   assert.equal(laptopQuote(ready12, build).total, 899)
+})
+
+test('önce Windows 11 Pro seçilirse yalnızca Core 7 kalır', () => {
+  const build = startLaptop(ready12)
+  const options = (name: string) => pricedOptions(ready12, build, ready12.groups.find(row => row.name === name)!)
+  assert.deepEqual(options('System').map(item => item.fullPrice), [899, 1239, 1219, 1219, 1579])
+  assert.deepEqual(options('Operating System').map(item => item.difference), [0, 0, 0])
+  assert.ok(selectHardware(ready12, build, 'Operating System', 'Windows 11 Pro'))
+  const quote = laptopQuote(ready12, build)
+  assert.equal(quote.total, 1739)
+  assert.deepEqual(quote.missing, ['System', 'Power Adapter'])
+  assert.deepEqual(options('Operating System').map(item => item.difference), [-840, -730, 0])
+  assert.ok(options('System').every(item => !item.fullPrice))
+  assert.deepEqual(options('System').filter(item => !item.unavailable).map(item => item.label), ['Core 7 350 - US English'])
+  assert.equal(selectHardware(ready12, build, 'System', 'Core 3 304 - US English'), false)
+})
+
+test('ekran, renk ve bellek işlemciden önce seçilebilir', () => {
+  const versions = laptops.flatMap(data => data.versions)
+  const display = versions.find(item => item.slug === 'laptop13-diy-amd-ai300')!
+  const screenFirst = startLaptop(display)
+  assert.ok(selectHardware(display, screenFirst, 'Display', '2.8K Display'))
+  assert.equal(laptopQuote(display, screenFirst).total, 1679)
+  const processors = pricedOptions(display, screenFirst, display.groups[0])
+  assert.deepEqual(processors.map(item => !!item.soldOut), [true, true, false])
+  assert.ok(processors.every(item => !item.fullPrice))
+
+  const colored = versions.find(item => item.slug === 'laptop12-diy-intel-series3')!
+  const colorFirst = startLaptop(colored)
+  assert.ok(selectHardware(colored, colorFirst, 'Color', 'Black'))
+  assert.deepEqual(pricedOptions(colored, colorFirst, colored.groups[1]).map(item => item.difference), [0, 260, 510])
+
+  const pro = versions.find(item => item.slug === 'laptop13pro-diy-intel-ultra-3')!
+  const ramFirst = startLaptop(pro)
+  assert.ok(selectHardware(pro, ramFirst, 'Memory', 'LPCAMM2 - LPDDR5X - 64GB'))
+  assert.equal(laptopQuote(pro, ramFirst).total, 2689)
+  assert.deepEqual(pricedOptions(pro, ramFirst, pro.groups[0]).map(item => item.fullPrice), [1349, 1909, 2139])
+})
+
+test('yalnızca Laptop 16 için sonraki adımlar ilk eksik seçimi bekler', () => {
+  for (const data of laptops) {
+    for (const version of data.versions.filter(row => row.product.stock > 0)) {
+      const build = startLaptop(version)
+      const locked = () => lockedSteps(version, laptopQuote(version, build).missing)
+      if (data.model.slug !== 'laptop16') {
+        assert.deepEqual(locked(), [])
+        continue
+      }
+      assert.ok(locked().includes('Expansion Bay Module'))
+      assert.ok(locked().includes('Expansion Cards'))
+      assert.ok(selectHardware(version, build, 'System', completeBuild(version).choices.System))
+      assert.ok(!locked().includes('Expansion Bay Module'))
+      assert.ok(locked().includes('Keyboard'))
+      assert.deepEqual(lockedSteps(version, laptopQuote(version, completeBuild(version)).missing), [])
+    }
+  }
 })
 
 test('Laptop 16 ekran kartı, dokunmatik yüzey ve klavye ön siparişi değiştirir', () => {

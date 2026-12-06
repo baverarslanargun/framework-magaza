@@ -15,20 +15,20 @@ const items = computed<ConfigurationSlide[]>(() => {
   return props.slides.filter(slide => !slide.color || slide.color === props.color)
 })
 const current = ref(0)
-const custom = ref('')
-const slide = computed<ConfigurationSlide>(() => custom.value ? { src: custom.value } : items.value[current.value] ?? items.value[0])
+const custom = ref<ConfigurationSlide>()
+const slide = computed(() => custom.value ?? items.value[current.value] ?? items.value[0])
 const clip = ref<HTMLVideoElement>()
 const playing = ref(false)
 let startX = 0
 
 function go(index: number) {
-  custom.value = ''
+  custom.value = undefined
   current.value = (index + items.value.length) % items.value.length
 }
 
 function swipe(event: TouchEvent) {
   const offset = event.changedTouches[0].clientX - startX
-  if (Math.abs(offset) > 48) go(current.value + (offset < 0 ? 1 : -1))
+  if (!custom.value && Math.abs(offset) > 48) go(current.value + (offset < 0 ? 1 : -1))
 }
 
 function togglePlayback() {
@@ -39,14 +39,16 @@ function togglePlayback() {
 }
 
 watch(() => props.color, () => go(0))
-watch(() => props.group, (group) => {
+watch([() => props.group, () => props.preview], ([group, preview], [previous]) => {
+  if (preview) {
+    custom.value = { src: preview, section: group }
+    return
+  }
+  if (!group) return go(0)
   const index = items.value.map(item => item.section).lastIndexOf(group)
-  custom.value = ''
-  if (!group) go(0)
-  else if (index >= 0) go(index)
-  if (props.preview) custom.value = props.preview
+  if (index >= 0) go(index)
+  else if (group === previous) custom.value = undefined
 })
-watch(() => props.preview, value => { custom.value = value || '' })
 watch(clip, (video) => {
   playing.value = false
   if (video && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
@@ -57,8 +59,8 @@ watch(clip, (video) => {
 
 <template>
   <section
-    v-if="slide" :class="{ compact }" aria-label="Configuration photos" aria-roledescription="carousel"
-    @keydown.left.prevent="go(current - 1)" @keydown.right.prevent="go(current + 1)"
+    v-if="slide" :class="{ compact, detail: !!custom }" aria-label="Configuration photos" aria-roledescription="carousel"
+    @keydown.left.prevent="!custom && go(current - 1)" @keydown.right.prevent="!custom && go(current + 1)"
     @touchstart.passive="startX = $event.touches[0].clientX" @touchend.passive="swipe"
   >
     <template v-if="slide.src.endsWith('.mp4')">
@@ -67,8 +69,8 @@ watch(clip, (video) => {
         <AppIcon :name="playing ? 'pause' : 'play_arrow'" />
       </button>
     </template>
-    <img v-else :class="{ preview: custom }" :src="slide.src" :alt="title + ', ' + (custom ? group : 'photo ' + (current + 1))" fetchpriority="high">
-    <template v-if="items.length > 1">
+    <img v-else :src="slide.src" :alt="title + ', ' + (custom ? custom.section : 'photo ' + (current + 1))" fetchpriority="high">
+    <template v-if="!custom && items.length > 1">
       <button class="prev" aria-label="Previous slide" @click="go(current - 1)"><AppIcon name="chevron_left" /></button>
       <button class="next" aria-label="Next slide" @click="go(current + 1)"><AppIcon name="chevron_right" /></button>
       <div class="dots" role="group" aria-label="Slide navigation">
@@ -109,13 +111,13 @@ button:focus-visible { outline-offset: -3px; }
   .compact { transform: translateY(-32px); }
 }
 @media (min-width: 1280px) {
-  section { position: relative; top: 0; height: 100%; }
-  img, video { height: 100dvh; object-fit: cover; }
-  img.preview { height: 100%; }
+  section { position: relative; top: 0; height: 100dvh; }
+  .detail { position: sticky; height: calc(100dvh - 64px); }
+  img, video { object-fit: cover; }
   .prev, .next { top: calc(50dvh - 20px); }
-  .play { right: 24px; bottom: 72px; }
+  .play { right: 24px; bottom: 136px; }
   .dots {
-    position: absolute; bottom: 16px; left: 50%; transform: translateX(-50%);
+    position: absolute; bottom: 80px; left: 50%; transform: translateX(-50%);
     display: flex; padding: 0 5px; border-radius: 24px; background: var(--paper);
   }
   .dots button { width: 30px; height: 40px; display: grid; place-items: center; }

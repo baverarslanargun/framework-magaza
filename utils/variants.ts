@@ -61,7 +61,7 @@ function conflict(rows: LaptopVariant[], choices: Choices) {
   return 'Not available with your other selected options. Reload page to reset.'
 }
 
-function variantOption(version: Version, choices: Choices, name: string, item: HardwareOption): PricedOption {
+function variantOption(version: Version, choices: Choices, name: string, item: HardwareOption, initial: boolean): PricedOption {
   const next = { ...choices, [name]: item.label }
   const candidates = version.variants?.filter(row => row.choices[name] === item.label) ?? []
   const compatible = candidates.filter(row => matches(row, next))
@@ -74,8 +74,8 @@ function variantOption(version: Version, choices: Choices, name: string, item: H
     if (compatible.some(row => !row.soldOut)) option.unavailable = unavailableWith('Touchpad')
   }
   const pendingKeyboard = version.variants?.some(row => !!row.choices.Keyboard) && !choices.Keyboard
-  if (name === 'System' && (!choices.System || pendingKeyboard)) option.fullPrice = item.listed ?? version.product.price + item.price
-  else if (target && current && !option.unavailable) option.difference = target.amount - current.amount
+  if (initial && name === 'System') option.fullPrice = item.listed ?? version.product.price + item.price
+  else if (!initial && target && current && !option.unavailable) option.difference = target.amount - current.amount
   if (name === 'System' && !option.unavailable && !option.soldOut) option.discount = target?.discount
   const mixed = version.variants?.some(row => !row.soldOut && row.choices.System === choices.System && !row.dispatch)
   if (item.calendar && (name === 'System' || (name === 'Keyboard' && pendingKeyboard) || mixed)) {
@@ -88,11 +88,15 @@ function variantOption(version: Version, choices: Choices, name: string, item: H
 export function pricedOptions(version: Version, build: SavedBuild, group: OptionGroup): PricedOption[] {
   const choices = build.choices
   const name = group.name
-  if (version.variants?.some(row => Object.hasOwn(row.choices, name))) {
-    return group.options.map(item => variantOption(version, choices, name, item))
+  const variant = selectedVariant(version, choices)
+  const keys = Object.keys(variant?.choices ?? version.variants?.[0]?.choices ?? {})
+  if (keys.includes(name)) {
+    // Hazır gelen renk veya işlemci tek başına fiyatları fark gösterimine geçirmez.
+    const initial = !version.groups.some(row => keys.includes(row.name) && choices[row.name]
+      && !row.options.some(item => item.selected && item.label === choices[row.name]))
+    return group.options.map(item => variantOption(version, choices, name, item, initial))
   }
   const current = group.options.find(item => item.label === choices[name])?.price ?? 0
-  const variant = selectedVariant(version, choices)
   return group.options.map((item) => {
     const option: PricedOption = { ...item, difference: item.price - current }
     if (name === 'Touchpad' && item.price && choices['Expansion Bay Module']) option.dispatch = variant?.hapticDispatch

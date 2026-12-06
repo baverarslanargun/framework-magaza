@@ -12,6 +12,12 @@ export function startLaptop(version: Version): SavedBuild {
   return { slug: version.slug, choices, extras: [...version.kit?.included ?? []] }
 }
 
+export function lockedSteps(version: Version, missing: string[]) {
+  if (!version.slug.startsWith('laptop16') || !missing.length) return []
+  const order = [...version.groups.map(group => group.name), 'Input Modules', 'Expansion Cards']
+  return order.slice(order.indexOf(missing[0]) + 1)
+}
+
 export function laptopQuote(version: Version, build: SavedBuild) {
   const groups = laptopGroups(version, build)
   const missing: string[] = []
