@@ -125,6 +125,73 @@ test('yalnızca Laptop 16 için sonraki adımlar ilk eksik seçimi bekler', () =
   }
 })
 
+test('üç parçalı yüzeyde eski üretim partileri ve uyumsuz ekran kartı ayrılır', () => {
+  for (const version of [diy, prebuilt]) {
+    const row = version.variants!.find(item => item.hapticDispatch)!
+    const build = completeBuild(version, row)
+    assert.equal(build.choices.Touchpad, 'Three Piece Touchpad')
+    const group = version.groups.find(item => item.name === 'Expansion Bay Module')!
+    const modules = pricedOptions(version, build, group)
+    const shell = modules.find(item => item.label === 'Expansion Bay Shell')!
+    assert.ok(shell.soldOut)
+    assert.equal(shell.canNotify, false)
+    assert.equal(shell.unavailable, undefined)
+    assert.equal(!!shell.preorder, version === diy)
+    assert.equal(batchHistory(version, shell.calendar).length, version === diy ? 17 : 0)
+    assert.ok(modules.find(item => item.label.endsWith('12GB'))?.unavailable?.includes('Touchpad'))
+    assert.equal(selectHardware(version, build, group.name, shell.label), false)
+    const timeline = batchHistory(version, row.hapticDispatch?.batch)
+    assert.equal(timeline.length, 19)
+    assert.equal(timeline.filter(([name]) => name.includes('Haptic')).length, 5)
+    assert.equal(timeline.filter(([name]) => name.includes('RTX')).length, 4)
+  }
+})
+
+test('aynı işlemcinin stok ve ön sipariş durumları ekran kartına göre ayrılır', () => {
+  for (const version of [diy, prebuilt]) {
+    const choices = version.variants!.find(row => row.hapticDispatch)!.choices
+    const paid = version.variants!.find(row => row.choices['Expansion Bay Module'].endsWith('12GB'))!
+    const build = completeBuild(version, paid)
+    const cpu = pricedOptions(version, build, version.groups[0]).find(option => option.label === choices.System)!
+    assert.equal(cpu.preorder, false)
+    const graphics = pricedOptions(version, build, version.groups[1])
+    assert.equal(graphics.find(option => option.label.endsWith('12GB'))?.dispatch?.batch, 'Batch 10')
+    assert.ok(laptopQuote(version, build).dispatch)
+  }
+  const base = completeBuild(prebuilt)
+  const options = pricedOptions(prebuilt, base, prebuilt.groups[0])
+  assert.equal(options.find(option => option.label === 'Performance Pro')?.calendar, 'Batch 17')
+  assert.equal(options.find(option => option.label === 'Overkill')?.calendar, undefined)
+  const special = completeBuild(prebuilt, prebuilt.variants!.find(row => row.hapticDispatch))
+  assert.ok(selectHardware(prebuilt, special, 'Touchpad', 'One Piece Haptic Touchpad'))
+  const shell = pricedOptions(prebuilt, special, prebuilt.groups[1])[0]
+  assert.ok(shell.unavailable?.includes('System and Touchpad'))
+})
+
+test('işlemci değişiminde sıfırlanan yüzeyin ücreti toplamdan ve fiyat farkından çıkar', () => {
+  const special = diy.variants!.find(row => row.hapticDispatch)!
+  const build = completeBuild(diy, special)
+  const system = diy.groups.find(group => group.name === 'System')!
+  const cpu = (value: string) => pricedOptions(diy, build, system).find(item => item.label === value)!
+  const seven = 'Ryzen™ AI 7 350'
+  const nine = special.choices.System
+  assert.ok(selectHardware(diy, build, 'Touchpad', 'One Piece Haptic Touchpad'))
+  assert.equal(laptopQuote(diy, build).total, 2849)
+  assert.equal(laptopQuote(diy, build).dispatch?.batch, 'Batch 10')
+  assert.equal(cpu(nine).dispatch, undefined)
+  assert.equal(cpu(seven).difference, -420)
+  assert.ok(selectHardware(diy, build, 'System', seven))
+  assert.equal(build.choices.Touchpad, undefined)
+  assert.equal(laptopQuote(diy, build).total, 2429)
+  assert.ok(selectHardware(diy, build, 'Touchpad', 'One Piece Haptic Touchpad'))
+  assert.equal(cpu(nine).difference, 260)
+  assert.ok(selectHardware(diy, build, 'System', nine))
+  assert.equal(laptopQuote(diy, build).total, 2769)
+  assert.equal(pricedLaptop(sixteen, diy, build), null)
+  assert.ok(selectHardware(diy, build, 'Touchpad', 'One Piece Haptic Touchpad'))
+  assert.equal(laptopQuote(diy, build).total, 2849)
+})
+
 test('Laptop 16 ekran kartı, dokunmatik yüzey ve klavye ön siparişi değiştirir', () => {
   const build = startLaptop(diy)
   const price = () => laptopQuote(diy, build)
@@ -156,11 +223,33 @@ test('Laptop 16 ekran kartı, dokunmatik yüzey ve klavye ön siparişi değişt
   assert.equal(price().dispatch?.batch, 'Batch 10')
   assert.ok(choose('Keyboard', 'French (2nd Gen)'))
   assert.equal(price().dispatch, undefined)
-  assert.equal(build.extras.length, 2)
-  build.extras.push('16-numpad')
+  assert.equal(price().total, 3068)
+  assert.ok(price().missing.includes('Input Modules'))
+  build.extras = ['16-spacer', '16-spacer', '16-numpad']
   assert.equal(price().total, 3137)
   build.extras = ['16-numpad']
   assert.equal(price().total, 3113)
+})
+
+test('sabit klavyeden esnek düzene dönüşte boşalan modüller yeniden seçilir', () => {
+  for (const version of [diy, prebuilt]) {
+    const build = completeBuild(version)
+    const base = laptopQuote(version, build).total
+    const keyboard = (label: string) => selectHardware(version, build, 'Keyboard', label)
+    const ports = build.extras.filter(id => id !== '16-spacer')
+    assert.ok(keyboard('One Piece Keyboard Module - US English'))
+    assert.deepEqual(build.extras, ports)
+    assert.equal(laptopQuote(version, build).total, base)
+    assert.ok(keyboard('French (2nd Gen)'))
+    assert.deepEqual(build.extras, ports)
+    assert.equal(laptopQuote(version, build).total, base - 24)
+    assert.deepEqual(laptopQuote(version, build).missing, ['Input Modules'])
+    assert.equal(pricedLaptop(sixteen, version, build), null)
+    assert.ok(keyboard('RGB US English (2nd Gen)'))
+    assert.equal(laptopQuote(version, build).total, base - 24 + 55)
+    build.extras.push('16-numpad')
+    assert.equal(pricedLaptop(sixteen, version, build)?.total, base - 24 + 55 + 45)
+  }
 })
 
 test('hazır Laptop 16 en ucuz stoktaki ekran kartına göre fiyatlanır', () => {

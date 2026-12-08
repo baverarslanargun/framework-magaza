@@ -10,6 +10,7 @@ const props = defineProps<{
   history?: [string, string][]
   locked?: boolean
   plain?: boolean
+  includedPad?: boolean
 }>()
 defineEmits<{ choose: []; notify: [] }>()
 const id = useId()
@@ -18,12 +19,13 @@ const swatch = computed(() => {
   if (!colors?.length) return ''
   return colors.length === 1 ? colors[0] : 'linear-gradient(45deg, ' + colors[0] + ' 50%, ' + colors[1] + ' 50%)'
 })
+const detailed = computed(() => props.option.details || props.option.calendar || props.includedPad)
 const showBatch = computed(() => !props.option.soldOut && !props.option.unavailable && props.option.dispatch)
 </script>
 
 <template>
-  <div class="choice" :class="{ checked, soldOut: option.soldOut, palette: name === 'Color', conflict: name === 'System' && option.unavailable, blocked: locked || option.soldOut || option.unavailable }">
-    <label :for="id" class="line" :class="{ detailed: option.details || option.calendar }">
+  <div class="choice" :class="{ checked, soldOut: option.soldOut, palette: name === 'Color', conflict: (name === 'System' || option.image) && option.unavailable, blocked: locked || option.soldOut || option.unavailable }">
+    <label :for="id" class="line" :class="{ detailed, addon: !detailed, own: option.label === 'None (bring your own)' }">
       <input :id="id" :name="name" type="radio" :value="option.label" :checked="checked"
         :disabled="locked || option.soldOut || !!option.unavailable" @change="$emit('choose')">
       <span class="sr-only">{{ name }}, </span>
@@ -37,13 +39,13 @@ const showBatch = computed(() => !props.option.soldOut && !props.option.unavaila
           <span v-if="option.discount" class="tag discount">{{ option.discount }}</span>
           <PriceText v-if="option.fullPrice" :amount="option.fullPrice" :region="region" />
           <span v-else-if="option.difference && !option.soldOut && !option.unavailable" class="charge">
-            {{ option.difference > 0 ? '+' : '-' }}<PriceText :amount="Math.abs(option.difference)" :region="region" />
+            {{ option.difference > 0 ? '+' : '-' }}<wbr><PriceText :amount="Math.abs(option.difference)" :region="region" />
           </span>
         </span>
         <span v-if="option.unavailable" class="reason">{{ option.unavailable }}</span>
       </span>
     </label>
-    <div v-if="option.details?.length || option.image || showBatch || option.soldOut || $slots.default" class="info" :class="{ extended: (option.image && option.label.endsWith('12GB')) || (option.discount && !plain) }">
+    <div v-if="option.details?.length || option.image || showBatch || option.soldOut || $slots.default" class="info" :class="{ extended: option.spaceAfterDetails }">
       <p v-if="plain && option.details?.length">{{ option.details.join(' ') }}</p>
       <ul v-else-if="option.details?.length">
         <li v-for="line in option.details" :key="line">{{ line }}</li>
@@ -54,7 +56,7 @@ const showBatch = computed(() => !props.option.soldOut && !props.option.unavaila
       <slot />
       <div v-if="option.soldOut" class="reason sold">
         (Out of stock)
-        <button v-if="!option.details?.length || option.preorder" @click="$emit('notify')">Notify me</button>
+        <button v-if="option.canNotify !== false && (!option.details?.length || option.preorder)" @click="$emit('notify')">Notify me</button>
       </div>
     </div>
   </div>
@@ -79,7 +81,10 @@ const showBatch = computed(() => !props.option.soldOut && !props.option.unavaila
 .tag { flex: none; padding: 4px 8px; border-radius: 4px; font-size: .75rem; line-height: 16px; font-weight: 500; background: #eaf5f5; color: #426464; }
 .discount { margin-left: auto; margin-block: 2px 0; }
 .discount:last-child { margin-right: 6px; }
-.conflict .info { padding-bottom: 16px; }
+.conflict:has(.tag) .info { padding-bottom: 16px; }
+@media (min-width: 768px) {
+  .conflict:not(:has(.tag)) .name { max-width: calc(100% - 53px); }
+}
 .palette { padding-inline: 0; }
 .palette input { position: absolute; opacity: 0; }
 .palette .name { flex-direction: column; flex: 1; text-align: center; gap: 8px; font-size: .875rem; line-height: 20px; }
@@ -92,6 +97,13 @@ input {
 input:checked { border-color: var(--choice-color, #e76235); background: var(--choice-color, #e76235) content-box; }
 .description { flex: 1; min-width: 0; }
 .charge { white-space: nowrap; }
+.addon .heading { flex-wrap: nowrap; gap: 0; }
+.addon .name { gap: 8px; }
+.addon .charge { white-space: normal; font-size: 1rem; line-height: 24px; }
+.own .name { margin-right: 8px; font-size: 1rem; line-height: 24px; }
+.addon:has(.tag) + .info { margin-inline: 0; }
+.addon:has(.tag) + .info::before { margin-inline: -20px; }
+.addon + .info > .batches { padding-top: 0; }
 .info { font-size: .75rem; line-height: 16px; margin: 16px 4px 0 8px; }
 .info::before { content: ''; display: block; margin: 0 -24px 16px -28px; border-top: 1px solid #e8e7e6; }
 ul { padding-left: 10px; }
@@ -100,13 +112,13 @@ img { display: block; width: 100%; height: auto; margin-top: 24px; }
 .blocked { background: #f2f1f0; color: #686564; }
 .blocked .line { cursor: not-allowed; }
 .reason { display: block; font-size: .75rem; line-height: 16px; margin-top: 4px; }
-.description .reason { color: #685e59; }
+.description .reason { color: #685e59; font-size: inherit; line-height: inherit; }
 @media (max-width: 480px) {
-  .heading { flex-wrap: wrap; }
+  .detailed .heading { flex-wrap: wrap; }
   .heading > .charge, .heading > .amount { margin-left: auto; }
 }
 .sold { display: flex; justify-content: space-between; align-items: center; margin-top: 12px; }
-.info:has(ul, p) .sold { margin: 24px -4px 0 -8px; font-weight: 500; }
+.info:has(ul, p) .sold { padding-top: 24px; margin: 0 -4px 0 -8px; font-weight: 500; font-size: 1rem; line-height: 24px; }
 .choice.soldOut { background: rgb(42 36 34 / 12%); color: rgb(42 36 34 / 72%); }
 .sold:has(button) {
   margin-right: -4px; justify-content: flex-end; gap: 16px; flex-wrap: wrap;
@@ -125,6 +137,7 @@ img { display: block; width: 100%; height: auto; margin-top: 24px; }
   .name { flex-wrap: wrap; }
   .choice:not(.palette) { padding-inline: 14px; }
   .info::before { margin-inline: -22px -18px; }
+  .addon:has(.tag) + .info::before { margin-inline: -14px; }
 }
 @media (min-width: 1024px) {
   .choice, .info { font-size: 1rem; line-height: 24px; }

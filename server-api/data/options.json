@@ -853,7 +853,8 @@
               "74Wh Battery",
               "2.8K Touchscreen Display"
             ],
-            "calendar": "Batch 15"
+            "calendar": "Batch 15",
+            "spaceAfterDetails": true
           },
           {
             "label": "Ryzen™ AI 9 HX 370",
@@ -1949,7 +1950,8 @@
               "Fingerprint Reader",
               "US English Keyboard (Backlit with Fedora only)"
             ],
-            "calendar": "Batch 7"
+            "calendar": "Batch 7",
+            "spaceAfterDetails": true
           },
           {
             "label": "Core 5 320 - German",
@@ -2249,14 +2251,16 @@
             "price": 0,
             "details": [
               "Up to 4.5GHz, 2+4 cores"
-            ]
+            ],
+            "spaceAfterDetails": true
           },
           {
             "label": "i5-1334U",
             "price": 120,
             "details": [
               "Up to 4.6GHz, 2+8 cores"
-            ]
+            ],
+            "spaceAfterDetails": true
           }
         ]
       },
@@ -2550,7 +2554,8 @@
               "512GB Storage",
               "Windows 11 Home",
               "2-year limited warranty"
-            ]
+            ],
+            "spaceAfterDetails": true
           },
           {
             "label": "Performance",
@@ -2562,7 +2567,8 @@
               "512GB Storage",
               "Windows 11 Home",
               "2-year limited warranty"
-            ]
+            ],
+            "spaceAfterDetails": true
           }
         ]
       },
@@ -3627,7 +3633,8 @@
               "Increases the thickness of the rear section to 21.95mm"
             ],
             "image": "/configure/preview-6baff0395f1f.png",
-            "calendar": "Batch 10"
+            "calendar": "Batch 10",
+            "spaceAfterDetails": true
           },
           {
             "label": "Graphics Module (AMD Radeon™ RX 7700S) (2nd Gen)",
@@ -3840,7 +3847,6 @@
           {
             "label": "RGB US English (2nd Gen)",
             "price": 55,
-            "soldOut": true,
             "preview": "/catalog/keyboards/frakeb00a1-1.jpg"
           },
           {
@@ -3962,7 +3968,8 @@
         "dispatch": {
           "batch": "Batch 10",
           "ships": "Ships Jan"
-        }
+        },
+        "threePieceCalendar": "Batch 17"
       },
       {
         "choices": {
@@ -3973,7 +3980,8 @@
         "dispatch": {
           "batch": "Batch 10",
           "ships": "Ships Jan"
-        }
+        },
+        "threePieceCalendar": "Batch 17"
       },
       {
         "choices": {
@@ -3995,7 +4003,8 @@
         "dispatch": {
           "batch": "Batch 10",
           "ships": "Ships Jan"
-        }
+        },
+        "threePieceCalendar": "Batch 17"
       },
       {
         "choices": {
@@ -4017,7 +4026,8 @@
         "dispatch": {
           "batch": "Batch 10",
           "ships": "Ships Jan"
-        }
+        },
+        "threePieceCalendar": "Batch 17"
       },
       {
         "choices": {
@@ -4028,7 +4038,8 @@
         "dispatch": {
           "batch": "Batch 10",
           "ships": "Ships Jan"
-        }
+        },
+        "threePieceCalendar": "Batch 17"
       },
       {
         "choices": {
@@ -4049,7 +4060,23 @@
           "Shipped"
         ],
         [
+          "Batch 1 - Haptic Touchpad",
+          "Shipped"
+        ],
+        [
+          "Batch 1 - RTX 5070 12GB",
+          "Shipped"
+        ],
+        [
           "Batch 2",
+          "Shipped"
+        ],
+        [
+          "Batch 2 - Haptic Touchpad",
+          "Shipped"
+        ],
+        [
+          "Batch 2 - RTX 5070 12GB",
           "Shipped"
         ],
         [
@@ -4057,11 +4084,31 @@
           "Shipped"
         ],
         [
+          "Batch 3 - Haptic Touchpad",
+          "Shipped"
+        ],
+        [
+          "Batch 3 - RTX 5070 12GB",
+          "Shipped"
+        ],
+        [
           "Batch 4",
           "Shipped"
         ],
         [
+          "Batch 4 - Haptic Touchpad",
+          "Shipped"
+        ],
+        [
+          "Batch 4 - RTX 5070 12GB",
+          "Shipped"
+        ],
+        [
           "Batch 5",
+          "Shipped"
+        ],
+        [
+          "Batch 5 - Haptic Touchpad",
           "Shipped"
         ],
         [
@@ -4083,6 +4130,76 @@
         [
           "Batch 10",
           "Ships Jan"
+        ]
+      ],
+      "Batch 17": [
+        [
+          "Batch 1",
+          "Shipped"
+        ],
+        [
+          "Batch 2",
+          "Shipped"
+        ],
+        [
+          "Batch 3",
+          "Ships December - Sold Out"
+        ],
+        [
+          "Batch 4",
+          "Ships December - Sold Out"
+        ],
+        [
+          "Batch 5",
+          "Ships December - Sold Out"
+        ],
+        [
+          "Batch 6",
+          "Ships December - Sold Out"
+        ],
+        [
+          "Batch 7",
+          "Ships December - Sold Out"
+        ],
+        [
+          "Batch 8",
+          "Ships December - Sold Out"
+        ],
+        [
+          "Batch 9",
+          "Ships December - Sold Out"
+        ],
+        [
+          "Batch 10",
+          "Ships Q1 - Sold Out"
+        ],
+        [
+          "Batch 11",
+          "Shipped"
+        ],
+        [
+          "Batch 12",
+          "Shipped"
+        ],
+        [
+          "Batch 13",
+          "Shipped"
+        ],
+        [
+          "Batch 14",
+          "Shipped"
+        ],
+        [
+          "Batch 15",
+          "Shipped"
+        ],
+        [
+          "Batch 16",
+          "Shipped"
+        ],
+        [
+          "Batch 17",
+          "Shipped"
         ]
       ]
     }
@@ -4167,7 +4284,8 @@
               "Increases the thickness of the rear section to 21.95mm"
             ],
             "image": "/configure/preview-6baff0395f1f.png",
-            "calendar": "Batch 10"
+            "calendar": "Batch 10",
+            "spaceAfterDetails": true
           }
         ]
       },
@@ -4220,7 +4338,6 @@
           {
             "label": "RGB US English (2nd Gen)",
             "price": 55,
-            "soldOut": true,
             "preview": "/catalog/keyboards/frakeb00a1-1.jpg"
           },
           {
@@ -4353,7 +4470,8 @@
         "dispatch": {
           "batch": "Batch 10",
           "ships": "Ships Jan"
-        }
+        },
+        "threePieceCalendar": "Batch 17"
       },
       {
         "choices": {
@@ -4372,7 +4490,8 @@
           "System": "Performance"
         },
         "amount": 2010,
-        "soldOut": true
+        "soldOut": true,
+        "threePieceCalendar": "Batch 17"
       },
       {
         "choices": {
@@ -4380,7 +4499,8 @@
           "System": "Performance Pro"
         },
         "amount": 2230,
-        "soldOut": true
+        "soldOut": true,
+        "threePieceCalendar": "Batch 17"
       },
       {
         "choices": {
@@ -4388,7 +4508,8 @@
           "System": "Overkill"
         },
         "amount": 3470,
-        "soldOut": true
+        "soldOut": true,
+        "threePieceCalendar": "Batch 17"
       },
       {
         "choices": {
@@ -4396,7 +4517,8 @@
           "System": "Performance"
         },
         "amount": 2730,
-        "soldOut": true
+        "soldOut": true,
+        "threePieceCalendar": "Batch 17"
       }
     ],
     "calendars": {
@@ -4406,7 +4528,23 @@
           "Shipped"
         ],
         [
+          "Batch 1 - Haptic Touchpad",
+          "Shipped"
+        ],
+        [
+          "Batch 1 - RTX 5070 12GB",
+          "Shipped"
+        ],
+        [
           "Batch 2",
+          "Shipped"
+        ],
+        [
+          "Batch 2 - Haptic Touchpad",
+          "Shipped"
+        ],
+        [
+          "Batch 2 - RTX 5070 12GB",
           "Shipped"
         ],
         [
@@ -4414,11 +4552,31 @@
           "Shipped"
         ],
         [
+          "Batch 3 - Haptic Touchpad",
+          "Shipped"
+        ],
+        [
+          "Batch 3 - RTX 5070 12GB",
+          "Shipped"
+        ],
+        [
           "Batch 4",
           "Shipped"
         ],
         [
+          "Batch 4 - Haptic Touchpad",
+          "Shipped"
+        ],
+        [
+          "Batch 4 - RTX 5070 12GB",
+          "Shipped"
+        ],
+        [
           "Batch 5",
+          "Shipped"
+        ],
+        [
+          "Batch 5 - Haptic Touchpad",
           "Shipped"
         ],
         [
@@ -4440,6 +4598,76 @@
         [
           "Batch 10",
           "Ships Jan"
+        ]
+      ],
+      "Batch 17": [
+        [
+          "Batch 1",
+          "Shipped"
+        ],
+        [
+          "Batch 2",
+          "Shipped"
+        ],
+        [
+          "Batch 3",
+          "Ships December - Sold Out"
+        ],
+        [
+          "Batch 4",
+          "Ships December - Sold Out"
+        ],
+        [
+          "Batch 5",
+          "Ships December - Sold Out"
+        ],
+        [
+          "Batch 6",
+          "Ships December - Sold Out"
+        ],
+        [
+          "Batch 7",
+          "Ships December - Sold Out"
+        ],
+        [
+          "Batch 8",
+          "Ships December - Sold Out"
+        ],
+        [
+          "Batch 9",
+          "Ships December - Sold Out"
+        ],
+        [
+          "Batch 10",
+          "Ships Q1 - Sold Out"
+        ],
+        [
+          "Batch 11",
+          "Shipped"
+        ],
+        [
+          "Batch 12",
+          "Shipped"
+        ],
+        [
+          "Batch 13",
+          "Shipped"
+        ],
+        [
+          "Batch 14",
+          "Shipped"
+        ],
+        [
+          "Batch 15",
+          "Shipped"
+        ],
+        [
+          "Batch 16",
+          "Shipped"
+        ],
+        [
+          "Batch 17",
+          "Shipped"
         ]
       ]
     }

@@ -35,6 +35,9 @@ li:not(:last-child)::after, .closed li::after {
   content: ''; position: absolute; left: 4px; top: 13px; bottom: -4px; border-left: 1px dashed #c2bebc;
 }
 .full li:not(.current) { color: #65605e; }
+@media (width < 1024px) {
+  .batches { gap: 18px; }
+}
 button { position: relative; z-index: 1; flex: none; font-size: 0; font-weight: 600; color: #476766; }
 button::after {
   content: ''; display: inline-block; width: 8px; height: 8px;

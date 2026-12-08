@@ -47,6 +47,7 @@ const summaryPrice = computed(() => {
 const smallDrive = computed(() => name.value === 'Storage' && slug.value.startsWith('laptop12'))
 const lpcamm = computed(() => name.value === 'Memory' && slug.value === 'laptop13pro-diy-intel-ultra-3')
 const keyboard = computed(() => name.value === 'Keyboard')
+const includedPad = computed(() => name.value === 'Touchpad' && items.value[0]?.label.startsWith('Three Piece'))
 const split = computed(() => keyboard.value && items.value[0].label.startsWith('One Piece'))
 const collapsible = computed(() => keyboard.value && items.value.length > 4)
 const visible = computed(() => {
@@ -70,38 +71,38 @@ function calendar(item: PricedOption) {
     :dispatch="dispatch"
     @toggle="$emit('toggle')" @help="$emit('help')"
   >
+    <p v-if="lpcamm" class="intro">LPCAMM2 memory speed on Framework Laptop 13 Pro (Intel® Core™ Ultra Series 3) depends on your processor. It runs at up to 6800 MT/s on Core™ Ultra 5 325 and 7467 MT/s on Core™ Ultra X7 358H and X9 388H.</p>
+    <p v-if="name === 'Memory' && slug === 'laptop12-diy-intel-13gen'" class="intro">Memory runs at DDR5-5200 speed on the Framework Laptop 12.</p>
+    <p v-if="name === 'Power Adapter' && items.some(item => item.label.includes('100W')) && slug.startsWith('laptop16')" class="intro">
+      We recommend at least 100W with the Expansion Bay Shell or 180W with a Graphics Module. Choose 240W for the best performance with a Graphics Module.
+    </p>
+    <div v-if="split" class="intro layouts">
+      <p>Choose a fixed or flexible keyboard layout for the input deck on your Framework Laptop 16.</p>
+      <p>Fixed layout</p>
+      <ul>
+        <li>The one-piece keyboard module sits in the middle of the deck.</li>
+        <li>It leaves no space for spacers or input modules.</li>
+        <li>Available in US English.</li>
+      </ul>
+      <p>Flexible layout</p>
+      <ul>
+        <li>Place it on the left, right or in the center.</li>
+        <li>Add two spacers or one medium input module.</li>
+        <li>Choose a keyboard in your language or pick clear or blank keys.</li>
+      </ul>
+    </div>
     <fieldset>
       <legend class="sr-only">{{ name }}</legend>
-      <p v-if="lpcamm">LPCAMM2 memory on the Framework Laptop 13 Pro runs at up to 6800 MT/s with the Core™ Ultra 5 325 and 7467 MT/s with the Core™ Ultra X7 358H or X9 388H.</p>
-      <p v-if="name === 'Memory' && slug === 'laptop12-diy-intel-13gen'">Memory runs at DDR5-5200 speed on the Framework Laptop 12.</p>
-      <p v-if="name === 'Power Adapter' && items.some(item => item.label.includes('100W')) && slug.startsWith('laptop16')">
-        We recommend at least 100W with the Expansion Bay Shell or 180W with a Graphics Module. Choose 240W for the best performance with a Graphics Module.
-      </p>
       <b v-if="lpcamm || smallDrive || name === 'Secondary Storage'">Available</b>
       <b v-if="name === 'Bezel' && slug.startsWith('laptop13pro')">Available Colors</b>
       <b v-if="keyboard && slug === 'laptop12-diy-intel-series3'">Available Languages</b>
-      <div v-if="split" class="layouts">
-        <p>You can set up the Framework Laptop 16 keyboard in two ways. Pick the layout that suits how you type.</p>
-        <b>Fixed layout</b>
-        <ul>
-          <li>The one-piece keyboard sits in the center.</li>
-          <li>It takes the full width of the deck, leaving no room for spacers or other input modules.</li>
-          <li>Available in US English.</li>
-        </ul>
-        <b>Flexible layout</b>
-        <ul>
-          <li>Place the keyboard on the left, right or in the center.</li>
-          <li>Add two spacers or one medium input module.</li>
-          <li>Choose from several languages, clear keys or blank keys.</li>
-        </ul>
-      </div>
       <div class="items" :class="{ colors: name === 'Color' }">
         <template v-for="(item, index) in visible" :key="item.label">
           <b v-if="split && index < 2">{{ index ? 'Flexible Layout' : 'Fixed Layout' }}</b>
           <HardwareChoice
             :name="name" :option="item" :region="region" :checked="item.label === chosen?.label"
             :plain="name === 'System' && slug.startsWith('laptop13-')"
-            :locked="locked" :history="calendar(item)" @choose="$emit('select', item)" @notify="$emit('notify', item.label)"
+            :locked="locked" :included-pad="includedPad" :history="calendar(item)" @choose="$emit('select', item)" @notify="$emit('notify', item.label)"
           >
             <template v-if="item.label === 'None (bring your own)' && name === 'Memory' && !lpcamm" #default>
               <p>Check current memory prices at <a class="source" href="https://pcpartpicker.com/products/memory/#ff=ddr5_sodimm&amp;xcx=0&amp;sort=modules&amp;page=1&amp;S=5600" target="_blank" rel="noopener noreferrer">PCPartPicker</a>.</p>
@@ -137,16 +138,20 @@ function calendar(item: PricedOption) {
 @media (max-width: 639px) {
   .colors { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
-fieldset > b, .items > b { display: block; padding: 40px 4px 8px; }
-.items > b { padding: 24px 0 0; }
-fieldset > p, .layouts { padding: 24px 24px 48px; }
-.layouts b { display: block; margin-top: 16px; }
-.layouts ul { padding-left: 24px; }
+fieldset > b { display: block; padding: 32px 4px 16px; }
+fieldset > b + .items, .layouts + fieldset .items { padding-inline: 8px; }
+.items > b { margin-inline: -4px; padding: 24px 0 8px; }
+.items:has(> b) { padding-bottom: 16px; }
+.intro { padding: 24px; }
+.layouts p:not(:first-child) { margin-top: 1lh; }
+.layouts ul { padding-left: 20px; }
+.layouts li + li { margin-top: 4px; }
 .source { position: relative; font-weight: 600; color: #476766; text-underline-offset: 4px; }
 .show {
-  display: flex; padding: 12px 0; width: 100%; gap: 4px; align-items: center; justify-content: center;
-  font-weight: 600; color: #476766; text-decoration: underline; text-underline-offset: 4px;
+  display: flex; padding: 12px 0; width: 100%; gap: 12px; align-items: center; justify-content: center;
+  font-weight: 600; border-radius: 24px;
 }
+.show:hover { background: #f2f1f0; }
 .shell {
   position: relative; display: flex; align-items: center; cursor: pointer;
   margin: 20px 0 4px -4px; padding: 16px; border: 1px solid; border-radius: 6px;
@@ -165,7 +170,6 @@ fieldset > p, .layouts { padding: 24px 24px 48px; }
   .shell { padding: 12px 8px; }
 }
 @media (max-width: 1023px) {
-  fieldset > p, .layouts { font-size: .875rem; line-height: 20px; padding: 16px 20px 24px; }
-  fieldset > b { padding-top: 24px; }
+  .intro { font-size: .875rem; line-height: 20px; }
 }
 </style>

@@ -28,8 +28,7 @@ const id = useId()
             <AppIcon v-else-if="invalid" class="state" name="error_outline" />
             <b>{{ name }}</b>
             <span class="summary">
-              {{ summary || 'Choose an option' }}
-              <PriceText v-if="amount" :region="region" :amount="amount" />
+              {{ summary || 'Choose an option' }}<template v-if="amount">&nbsp;&nbsp;<PriceText :region="region" :amount="amount" /></template>
             </span>
             <span v-if="dispatch" class="batch"><b>{{ dispatch.batch }}</b> {{ dispatch.ships }}</span>
           </span>
@@ -56,7 +55,6 @@ const id = useId()
 .toggle .summary { display: block; font-size: .875rem; line-height: 20px; font-weight: 400; color: #656565; }
 .batch { display: flex; gap: 8px; align-items: center; margin-top: 12px; font-size: .75rem; line-height: 16px; }
 .batch::before { content: ''; width: 8px; height: 8px; background: var(--choice-color, #eb6b3e); border-radius: 50%; }
-.summary .amount { margin-left: 6px; }
 .state { position: absolute; left: -32px; top: 2px; color: #1169e6; }
 .complete .state { background: #1169e6; color: white; border-radius: 50%; width: 20px; height: 20px; top: 4px; left: -30px; font-size: 0 !important; }
 .complete .state::before {

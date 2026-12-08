@@ -11,6 +11,7 @@ export interface HardwareOption {
   price: number
   listed?: number
   details?: string[]
+  spaceAfterDetails?: boolean
   preview?: string
   image?: string
   colors?: string[]
@@ -27,6 +28,7 @@ export interface LaptopVariant {
   discount?: string
   dispatch?: Dispatch
   hapticDispatch?: Dispatch
+  threePieceCalendar?: string
 }
 
 export interface PricedOption extends HardwareOption {
@@ -35,6 +37,7 @@ export interface PricedOption extends HardwareOption {
   discount?: string
   dispatch?: Dispatch
   unavailable?: string
+  canNotify?: boolean
 }
 
 export interface OptionGroup {
