@@ -22,8 +22,8 @@ const name = computed(() => props.modules ? 'Input Modules' : 'Expansion Cards')
 const data = computed(() => props.modules ? state.value.modules : state.value.cards)
 const ready = computed(() => props.modules ? state.value.modulesOK : state.value.cardsOK)
 const summary = computed(() => {
-  if (!props.modules && state.value.cards.needsColor) return 'Choose all secondary options'
-  if (ready.value && data.value.count) return data.value.count + ' x ' + name.value
+  if (!props.modules && state.value.minCards && state.value.cards.needsColor) return 'Choose all secondary options'
+  if (data.value.count) return data.value.count + ' x ' + name.value
   if (props.modules) return 'Choose an option'
   return state.value.minCards ? 'Choose at least ' + state.value.minCards : 'Choose any number'
 })
@@ -59,18 +59,21 @@ const addons = computed(() => [
   <div>
     <h2 v-if="!modules">Expansion Cards</h2>
     <OptionSection
-      :name="name" :region="region" :summary="summary" :amount="ready ? data.price : 0" :open="open" :complete="ready"
-      :invalid="invalid || (!modules && !ready)" :locked="locked" :has-help="!!version.questions[name]" @toggle="emit('toggle')" @help="emit('help')"
+      :name="name" :region="region" :summary="summary" :amount="data.price" :open="open"
+      :module-width="modules ? state.modules.width : undefined" :complete="ready || (!modules && !state.minCards && !invalid)"
+      :invalid="invalid || (!modules && !!state.minCards && !ready)" :locked="locked" :has-help="!!version.questions[name]" @toggle="emit('toggle')" @help="emit('help')"
     >
-      <div class="intro" :class="{ pro }">
+      <div class="intro" :class="{ pro, sixteen, ports: !modules }">
         <p v-if="modules">
-          Choose two spacers or one medium input module to fill the top row next to the keyboard.
-          You can swap them at any time. The touchpad and its spacers are included.
+          Choose 2 spacers or 1 medium Input Module to fill the space next to your keyboard.
+          You can swap the modules in the top row and change their positions at any time.
+          The bottom row can only hold the standard Touchpad Module and 2 aluminum Touchpad Spacers.
+          {{ diy ? 'Your laptop comes with all three parts included.' : 'You can add extra modules to your order in the next step.' }}
         </p>
         <template v-else-if="sixteen">
           <p>We recommend ordering at least six Expansion Cards.</p>
-          <p>Choose at least one USB-C Expansion Card for charging with an AMD Graphics Module or Expansion Bay Shell. The NVIDIA® Graphics Module has its own USB-C charging port on the back.</p>
-          <p>For wired headphones, add an Audio Expansion Card. The Framework Laptop 16 has no built-in audio jack.</p>
+          <p>If you choose an AMD Graphics Module or the Expansion Bay Shell, include at least one USB-C Expansion Card to charge your laptop. The NVIDIA® Graphics Module has a USB-C charging port on the back, so you can charge it without a USB-C Expansion Card.</p>
+          <p>The Framework Laptop 16 has no built-in audio jack. Add an Audio Expansion Card if you want to connect wired headphones, a headset or external speakers.</p>
         </template>
         <template v-else-if="pro">
           <p>Each card can be used in any of the 4 Expansion Card bays on the Framework Laptop 13 Pro.</p>
@@ -90,18 +93,21 @@ const addons = computed(() => [
         <p>{{ suggested.description }}</p>
         <AppButton :disabled="locked" @click="addPopular">Quick select</AppButton>
       </div>
-      <div v-for="group in groups" :key="group.title" class="group">
-        <b>{{ group.title }}</b>
-        <PartQuantity v-for="row in group.rows" :key="row.name" :part="row" :extras="build.extras"
-          :region="region" :locked="locked" :native-colors="!diy && !pro" :invalid="invalid" @details="emit('details', row)"
-          @update="(extras, preview) => emit('update', extras, preview)" />
-      </div>
+      <fieldset :class="{ ports: !modules }">
+        <legend class="sr-only">{{ name }}</legend>
+        <div v-for="group in groups" :key="group.title" class="group">
+          <b>{{ group.title }}</b>
+          <PartQuantity v-for="row in group.rows" :key="row.name" :part="row" :extras="build.extras"
+            :region="region" :locked="locked" :native-colors="!diy && !pro" :invalid="invalid" @details="emit('details', row)"
+            @update="(extras, preview) => emit('update', extras, preview)" />
+        </div>
+      </fieldset>
     </OptionSection>
     <template v-if="!modules && addons.length">
       <h2>Add-ons</h2>
       <div v-for="addon in addons" :key="addon.title" class="group accessory">
         <h3>{{ addon.title }}</h3>
-        <p v-if="addon.title === 'Laptop Sleeve'">A padded sleeve with a carrying handle and a front pocket for Expansion Cards and accessories.</p>
+        <p v-if="addon.title === 'Laptop Sleeve'">Carry your laptop by the sturdy handle. The padded main pocket protects it from bumps and scratches. A separate front pocket keeps your Expansion Cards and other small accessories within easy reach.</p>
         <PartQuantity v-for="row in addon.rows" :key="row.name" :part="row" :extras="build.extras"
           :region="region" :locked="locked" @update="(extras, preview) => emit('update', extras, preview)" />
       </div>
@@ -118,15 +124,23 @@ const addons = computed(() => [
 .preset div { display: flex; gap: 16px; }
 .preset p { font-size: .875rem; line-height: 20px; }
 .preset .btn { justify-self: start; margin-top: 4px; }
-.group { display: grid; gap: 16px; padding: 0 4px 8px; margin-top: 16px; }
-.accessory { padding-block: 20px; border-top: 1px solid #c2bebc; }
+.group { display: grid; gap: 16px; padding: 32px 4px 0; min-width: 0; }
+fieldset { min-width: 0; }
+.intro.sixteen p + p { margin-top: 1lh; }
+@media (380px <= width < 411px) {
+  .ports { width: min(356px, 100% + 20px); }
+  .intro.sixteen p + p + p { margin-top: 2lh; }
+}
+.accessory { padding: 0; }
+.accessory + .accessory { margin-top: 40px; }
+.accessory p { margin-top: -4px; }
 h2 { font-size: 1.5rem; line-height: 32px; margin: 24px 0 16px; }
-h3 { font-size: 1.25rem; line-height: 28px; }
+h3 { font-size: 1rem; line-height: 24px; }
 @media (min-width: 1024px) {
   h2 { font-size: 1.875rem; line-height: 36px; margin: 40px 0 24px; }
 }
-@media (max-width: 767px) {
-  .intro { padding: 24px; }
+@media (max-width: 1023px) {
+  h3 { font-size: .875rem; line-height: 20px; }
   .intro p + p { margin-top: 16px; }
   .intro, .group p { font-size: .875rem; line-height: 20px; }
 }

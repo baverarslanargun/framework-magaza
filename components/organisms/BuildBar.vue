@@ -58,7 +58,7 @@ header > a:first-child { margin-right: auto; }
   position: fixed; inset: auto 0 0; gap: 16px; min-height: 57px;
   padding: 8px 24px max(8px, env(safe-area-inset-bottom)); background: var(--paper); border-top: 1px solid #ddd;
 }
-.summary > .btn { flex: 1; padding-inline: 8px; }
+.summary > .btn { flex: 1; padding-inline: 8px; color: black; }
 .summary.unavailable > .btn, .summary.unavailable .batch strong {
   color: rgb(42 36 34 / 72%); opacity: 1;
 }
@@ -90,18 +90,27 @@ strong :deep(.icon) { font-size: 16px !important; }
   header, .summary { padding-inline: 12px; }
   header > a:first-child { max-width: 42%; }
   .summary { gap: 8px; }
-  .summary .btn { font-size: .875rem; }
 }
 @media (min-width: 768px) {
   .summary { gap: 40px; padding-inline: max(24px, (100% - 720px) / 2); }
   .summary > :not(.btn) > span { font-size: .75rem; line-height: 16px; }
+  .summary .long, .batch { display: block; }
+  .summary .btn .short { display: none; }
+  .batch > strong { margin-top: 2px; }
   strong { font-size: 1rem; }
-  .summary .btn { font-size: .875rem; }
+}
+@media (768px <= width < 1024px) {
+  .summary > button:first-child { padding-right: 4px; }
+  .summary > button:nth-child(2) strong { font-size: .875rem; line-height: 20px; }
 }
 @media (min-width: 1024px) {
   header { padding-inline: 40px; }
   .summary { padding-inline: max(24px, (100% - 976px) / 2); }
   strong { font-size: 1.25rem; line-height: 28px; gap: 10px; }
+}
+@media (1024px <= width < 1280px) {
+  .summary > button:first-child { padding-right: 10px; }
+  .summary > button:nth-child(2) strong { font-size: 1.25rem; line-height: 28px; gap: 4px; }
 }
 @media (min-width: 1280px) {
   header { padding-inline: max(40px, (100% - 1800px) / 2); }
@@ -109,13 +118,13 @@ strong :deep(.icon) { font-size: 16px !important; }
   .summary > button:not(.btn) { margin-right: 48px; }
   .summary > button:first-child:nth-last-child(2) { margin-right: 136px; }
   .summary > .btn { flex: none; order: 2; margin-left: 8px; font-size: 1rem; padding-inline: 16px; color: black; }
-  .summary .long, .full-price, .batch { display: block; }
+  .full-price { display: block; }
   .summary .short { display: none; }
   strong { font-size: 1.5rem; line-height: 32px; }
   strong :deep(.icon) { font-size: 20px !important; }
   .summary > button:nth-child(2) strong { line-height: 29px; }
   .batch { margin-right: 88px; }
-  .batch strong { font-size: 1.25rem; }
+  .batch strong { margin: 0; font-size: 1.25rem; }
   .close { order: 3; }
 }
 </style>

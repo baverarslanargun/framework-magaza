@@ -10,6 +10,9 @@ interface Entry {
 function partName(part: BundlePart, id: string) {
   const color = part.items.find(item => item.slug === id)?.label
   if (part.kind === 'port' && color) return part.name + ' (' + color + ')'
+  if (part.kind === 'module' && !part.name.includes('Matrix')) {
+    return 'Spacer: Framework Laptop 16 Spacer - ' + part.name
+  }
   if (part.kind === 'medium') {
     const name = part.name.split(' (')[0]
     return name + ': Framework Laptop 16 ' + name + ' Module (2nd Gen)'
@@ -51,7 +54,7 @@ export function laptopReceipt(version: Version, config: Configuration) {
       custom.push(row)
     } else if (name === 'System') {
       let processor = value
-      if (diy && sixteen) processor = 'AMD Ryzen™ AI 300 Series - ' + value
+      if (sixteen) processor = 'AMD Ryzen™ AI 300 Series - ' + value
       if (version.slug === 'laptop12-diy-intel-13gen') processor = 'Intel® Core™ - ' + value
       base.unshift({ text: 'System: ' + processor })
     } else base.push({ text: name + ': ' + value })
@@ -62,7 +65,7 @@ export function laptopReceipt(version: Version, config: Configuration) {
     for (const item of part.items) {
       const count = ids.filter(slug => slug === item.slug).length
       if (!count) continue
-      const text = (count > 1 ? count + ' × ' : '') + partName(part, item.slug)
+      const text = (count > 1 ? count + ' x ' : '') + partName(part, item.slug)
       const list = isModule(part) ? custom : part.kind === 'port' ? ports : extras
       list.push({ text, amount: part.price * count })
     }

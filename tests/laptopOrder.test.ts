@@ -73,6 +73,32 @@ test('Laptop 13 Pro fiyat dökümü ürün, çerçeve ve adaptörü ayrı göste
   assert.deepEqual(receipt.sections[1].rows.map(item => item.amount), [10, undefined, 65])
 })
 
+test('hazır Overkill paketinde ara parçaların yanında ek tuş takımı da sipariş edilebilir', () => {
+  const data = laptops.find(item => item.model.slug === 'laptop16')!
+  const version = data.versions.find(item => item.slug === 'laptop16-amd-ai300')!
+  const build = completeBuild(version, version.variants!.find(row => row.hapticDispatch))
+  build.extras.push('16-numpad')
+  const result = priceBuild(data, build)
+  assert.ok(result)
+  assert.equal(result.total, 4274)
+  assert.equal(result.preorder, false)
+  const receipt = laptopReceipt(version, result)
+  assert.equal(receipt.title, 'Overkill - GeForce RTX 5070')
+  assert.equal(receipt.sections[0].amount, 4145)
+  assert.equal(receipt.sections[0].rows[0].text, 'System: AMD Ryzen™ AI 300 Series - Overkill')
+  assert.deepEqual(receipt.sections[1].rows.slice(-2), [
+    { text: '2 x Spacer: Framework Laptop 16 Spacer - Black', amount: 24 },
+    { text: 'Numpad: Framework Laptop 16 Numpad Module (2nd Gen)', amount: 45 },
+  ])
+  assert.deepEqual(receipt.sections[2].rows, [{ text: '6 x USB-C (Aluminum - Silver)', amount: 60 }])
+  setActivePinia(createPinia())
+  const cart = useCartStore()
+  assert.ok(cart.add(version.product, 1, result))
+  assert.equal(checkedLines(cart.items, [version.product], [data])[0].unit, 4274)
+  build.extras.push('16-numpad')
+  assert.equal(priceBuild(data, build), null)
+})
+
 test('her bağlantı kartı yapılandırıcıdaki üst sınırına kadar sipariş edilebilir', () => {
   for (const data of laptops) {
     for (const version of data.versions) {

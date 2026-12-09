@@ -8,6 +8,7 @@ defineProps<{
   amount?: number
   region: Region
   dispatch?: Dispatch
+  moduleWidth?: number
   open: boolean
   complete?: boolean
   invalid?: boolean
@@ -22,15 +23,18 @@ const id = useId()
   <div :id="name.toLowerCase().replaceAll(' ', '-')" class="option-section" :class="{ invalid, complete, locked }" :data-option="name">
     <div class="title">
       <h3>
-        <button type="button" class="toggle" :aria-expanded="open" :aria-controls="id" @click="$emit('toggle')">
+        <button type="button" class="toggle" :class="{ modules: moduleWidth !== undefined }" :aria-expanded="open" :aria-controls="id" @click="$emit('toggle')">
           <span>
             <AppIcon v-if="complete" class="state" name="check_circle" />
             <AppIcon v-else-if="invalid" class="state" name="error_outline" />
             <b>{{ name }}</b>
-            <span class="summary">
+            <span class="summary" :class="{ picked: (complete && !summary?.startsWith('Choose')) || !!moduleWidth }">
               {{ summary || 'Choose an option' }}<template v-if="amount">&nbsp;&nbsp;<PriceText :region="region" :amount="amount" /></template>
             </span>
             <span v-if="dispatch" class="batch"><b>{{ dispatch.batch }}</b> {{ dispatch.ships }}</span>
+          </span>
+          <span v-if="moduleWidth !== undefined" class="meter" aria-hidden="true">
+            <i v-for="slot in 2" :key="slot" :class="{ filled: moduleWidth >= slot }" />
           </span>
           <AppIcon :name="open ? 'expand_less' : 'expand_more'" />
         </button>
@@ -50,7 +54,18 @@ const id = useId()
   display: flex; width: 100%; padding: 12px 12px 12px 24px; align-items: center;
   justify-content: space-between; gap: 12px; font-size: 1rem; line-height: 24px;
 }
-.toggle > span:first-child { padding-right: 40px; }
+.toggle > span:first-child { padding-right: 32px; }
+.toggle.modules { position: relative; padding-bottom: 21px; }
+.modules > .icon { transform: translateY(4px); }
+.meter {
+  position: absolute; left: 24px; right: 12px; bottom: 12px; height: 6px; border-radius: 6px;
+  overflow: hidden; display: flex; border: 1px solid #c2bebc;
+}
+.meter i { flex: 1; }
+.meter i + i { border-left: 1px solid #c2bebc; }
+.meter .filled { background: #c2bebc; }
+.complete .meter, .complete .meter i { background: #0e63ec; border-color: #0e63ec; }
+.toggle .summary.picked { color: #1f1f1f; }
 .toggle b { display: block; font-weight: 600; }
 .toggle .summary { display: block; font-size: .875rem; line-height: 20px; font-weight: 400; color: #656565; }
 .batch { display: flex; gap: 8px; align-items: center; margin-top: 12px; font-size: .75rem; line-height: 16px; }
@@ -71,6 +86,8 @@ const id = useId()
 .content { box-shadow: inset 0 6px 6px -8px #0005; padding-bottom: 24px; }
 @media (min-width: 1024px) {
   .toggle { padding: 20px; font-size: 1.25rem; line-height: 28px; }
+  .toggle.modules { padding-bottom: 29px; }
+  .meter { inset: auto 20px 20px; }
   .faq { right: 44px; }
   .batch { margin-top: 8px; font-size: 1rem; line-height: 24px; }
 }

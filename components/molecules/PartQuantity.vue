@@ -22,7 +22,7 @@ function setColor(index: number, slug: string) {
 </script>
 
 <template>
-  <div class="part" :class="{ picked: selected.length, pending: selected.includes(pendingColor(part)), locked, single }">
+  <div class="part" :class="{ port: part.kind === 'port', colored: part.items.length > 1, picked: selected.length, pending: selected.includes(pendingColor(part)), locked, single }">
     <div class="row-main">
       <input v-if="single" :id="checkId" type="checkbox" :checked="!!selected.length" :disabled="locked"
         @change="quantity(($event.target as HTMLInputElement).checked ? 1 : 0)">
@@ -42,7 +42,7 @@ function setColor(index: number, slug: string) {
           @change="quantity(Number(($event.target as HTMLSelectElement).value))">
           <option v-for="number in part.max + 1" :key="number" :value="number - 1">{{ number - 1 }}</option>
         </select>
-        <AppIcon name="expand_more" :size="18" />
+        <AppIcon name="expand_more" :size="20" />
       </div>
       <span class="price">+<PriceText :amount="part.price" :region="region" /></span>
     </div>
@@ -56,34 +56,73 @@ function setColor(index: number, slug: string) {
 </template>
 
 <style scoped>
-.part { border: 1px solid #c2bebc; border-radius: 8px; overflow: hidden; background: white; }
-.part.picked { border-color: var(--choice-color, #e56a3e); box-shadow: 0 0 0 2px var(--choice-color, #e56a3e); }
-.part.pending, .part:has([aria-expanded=true]) { border-color: #1f1f1f; box-shadow: 0 0 0 2px #1f1f1f; }
-.row-main { display: flex; align-items: center; padding: 12px 10px 12px 16px; gap: 8px; min-height: 80px; }
-input { flex: 0 0 20px; height: 20px; margin: 0; accent-color: var(--choice-color, #e56a3e); }
-.title { flex: 1; font-weight: 600; }
-label { cursor: pointer; }
+.part {
+  --outline: #c2bebc;
+  box-shadow: inset 0 0 0 1px var(--outline); border-radius: 8px; overflow: hidden; background: white;
+}
+.picked { --outline: var(--choice-color, #e56a3e); }
+.pending, .part:has([aria-expanded=true]) { --outline: #1f1f1f; }
+.picked { box-shadow: 0 0 0 2px var(--outline), inset 0 0 0 1px var(--outline); }
+.row-main { display: flex; align-items: center; padding: 0 16px; gap: 12px; min-height: 80px; }
+.row-main > img { flex: 0 0 20px; margin-right: 8px; }
+.single .row-main > img { margin-right: 0; }
+input {
+  flex: 0 0 16px; height: 16px; margin: 0; appearance: none; cursor: pointer;
+  border: 2px solid currentColor; border-radius: 2px;
+}
+input:checked { background: var(--outline); border-color: var(--outline); }
+input:checked::after {
+  content: ''; display: block; width: 10px; height: 5px; margin: 2px 1px;
+  transform: rotate(-45deg); border: solid var(--check-color, white); border-width: 0 0 2px 2px;
+}
+@media (forced-colors: active) {
+  input { appearance: auto; }
+  input::after { display: none; }
+}
+.title { flex: 1; min-width: 0; font-weight: 600; }
+label { cursor: pointer; overflow-wrap: anywhere; }
 .locked { background: #f4f4f4; color: #686666; }
 .single { position: relative; }
+.single:has(input:focus-visible) { outline: 2px solid #1169e6; outline-offset: 4px; }
+.single input:focus-visible { outline: none; }
 .single label::before { content: ''; position: absolute; inset: 0; }
 .tag {
   display: inline-block; font-size: .75rem; line-height: 16px; background: #eaf5f5;
   color: #426464; padding: 4px 8px; border-radius: 4px; font-weight: 500;
 }
-.details { position: relative; display: flex; gap: 3px; align-items: center; font-size: .875rem; font-weight: 600; line-height: 24px; color: #476766; text-decoration: underline; text-underline-offset: 4px; }
-.quantity { position: relative; flex: none; }
-.quantity .icon { position: absolute; top: 10px; right: 10px; pointer-events: none; }
-select { appearance: none; width: 64px; height: 38px; padding: 0 12px; border-radius: 8px; background: #f3f2f2; border: 1px solid #e6e5e4; font-size: .875rem; }
-.price { min-width: 80px; text-align: right; white-space: nowrap; }
-@media (min-width: 768px) {
-  img { margin-right: 12px; }
-  .row-main { padding-inline: 16px; }
+.details {
+  position: relative; display: flex; gap: 4px; align-items: center; font-size: .875rem;
+  font-weight: 600; line-height: 20px; color: #476766; text-decoration: underline; text-underline-offset: 4px;
 }
-@media (max-width: 520px) {
-  .row-main { font-size: .875rem; line-height: 20px; padding-inline: 10px; }
-  .price { min-width: 42px; }
-  select { width: 48px; padding: 0 8px; }
-  .quantity .icon { right: 5px; }
-  .tag { margin: 4px 0; font-size: .625rem; padding: 2px 6px; }
+.colored .details { margin-top: 8px; }
+.quantity { position: relative; flex: none; }
+.quantity .icon { position: absolute; top: calc(50% - 10px); right: 10px; color: #646464; pointer-events: none; }
+select {
+  display: block; appearance: none; width: 64px; height: 48px; padding: 8px 24px 8px 12px;
+  border-radius: 8px; background: #f3f2f2; border: 1px solid #e6e5e4;
+  font-weight: 400; font-size: .875rem; line-height: 20px;
+}
+.colored select { height: auto; }
+.price { min-width: 66px; text-align: right; white-space: nowrap; }
+.port .price { min-width: 76px; }
+@media (max-width: 1023px) {
+  .row-main { font-size: .875rem; line-height: 24px; }
+  .price { min-width: 58px; }
+  .port .price { min-width: 67px; }
+}
+@media (380px <= width < 440px) {
+  .colored .row-main { gap: 0; }
+  .colored .row-main > img { margin-right: 20px; }
+  .colored .price { margin-left: 12px; }
+  .colored .tag { display: block; width: fit-content; margin-top: 4px; padding-inline: 7px; }
+  .colored .details { margin-top: 10px; }
+}
+@media (max-width: 379px) {
+  .row-main { padding: 8px 10px; gap: 8px; line-height: 20px; }
+  .row-main > img, .colored .row-main > img { margin-right: 0; }
+  .port .price, .price { min-width: 40px; }
+  select { width: 52px; padding-inline: 8px 18px; }
+  .quantity .icon { right: 4px; }
+  .tag { font-size: .6875rem; }
 }
 </style>
