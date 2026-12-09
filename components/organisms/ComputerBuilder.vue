@@ -20,7 +20,7 @@ const product = computed(() => version.value.product)
 const result = computed(() => priceBuild(props.data, build.value))
 const quote = computed(() => version.value.kit ? laptopQuote(version.value, build.value) : undefined)
 const total = computed(() => quote.value?.total ?? result.value?.total ?? product.value.price)
-const laptop = ref<{ validate: () => void; selectSystem: (label: string) => void; initialSteps: () => void; followScroll: () => void }>()
+const laptop = ref<{ validate: () => void; selectSystem: (label: string) => void; initialSteps: () => void }>()
 const pane = ref<HTMLElement>()
 const preview = ref('')
 const sectionName = ref('')
@@ -86,9 +86,10 @@ function showPart(part: BundlePart) {
     || (guide.match === '2 × LED Matrix' && part.name.startsWith('LED Matrix')))
 }
 
-function showPreview(name: string, image = '') {
+function showPreview(name: string, image?: string) {
+  if (name === sectionName.value && image === undefined) return
   sectionName.value = name
-  preview.value = image
+  preview.value = image ?? ''
 }
 
 function chooseSystem(name: string) {
@@ -187,7 +188,7 @@ function add() {
         :compact="['laptop12', 'laptop13', 'laptop13pro'].includes(data.model.slug)" :slides="version.media?.slides"
         :color="build.choices.Color || version.media?.initialColor"
       />
-      <div ref="pane" class="option-pane" @scroll.passive="laptop?.followScroll()">
+      <div ref="pane" class="option-pane">
         <div class="options">
           <h1>{{ data.model.name }}</h1>
           <p>{{ version.media?.title || product.title }}</p>
@@ -247,10 +248,8 @@ function add() {
       <QuestionList :items="questions" />
       <template #footer><AppButton @click="help = ''">Close</AppButton></template>
     </PanelShell>
-    <PanelShell v-if="details" :title="details.name" class="guide" shopping @close="details = undefined">
-      <img class="guide-photo" :src="details.image" :alt="details.name">
-      <p>{{ details.description }}</p>
-    </PanelShell>
+    <PartGuide v-if="details" :name="details.name" :image="details.image"
+      :description="details.description" @close="details = undefined" />
     <PanelShell v-if="showInfo" title="Ordering more than 1 computer?" shopping class="ordering" @close="showInfo = false">
       <div class="limits">
         <p>For in-stock laptop and desktop configurations, you can add up to five computers per order.</p>
@@ -293,7 +292,6 @@ main:has(.compact) { --gallery-offset: 0px; }
 .options { width: calc(100% - 40px); padding: 16px 0 128px; margin-inline: auto; }
 .options > p { margin: 2px 0 24px; }
 .options :deep(.amount) { font-variant-numeric: normal; }
-.guide-photo { width: 100%; height: min(32dvh, 300px); object-fit: contain; margin-bottom: 20px; }
 .links { gap: 16px 20px; margin-top: 16px; }
 .links .link { display: flex; align-items: center; gap: 6px; min-height: 28px; font-weight: 600; text-underline-offset: 6px; }
 .links button.link { min-height: 32px; }

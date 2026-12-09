@@ -39,7 +39,7 @@ function togglePlayback() {
 }
 
 watch(() => props.color, () => go(0))
-watch([() => props.group, () => props.preview], ([group, preview], [previous]) => {
+watch([() => props.group, () => props.preview], ([group, preview]) => {
   if (preview) {
     custom.value = { src: preview, section: group }
     return
@@ -47,7 +47,7 @@ watch([() => props.group, () => props.preview], ([group, preview], [previous]) =
   if (!group) return go(0)
   const index = items.value.map(item => item.section).lastIndexOf(group)
   if (index >= 0) go(index)
-  else if (group === previous) custom.value = undefined
+  else custom.value = undefined
 })
 watch(clip, (video) => {
   playing.value = false

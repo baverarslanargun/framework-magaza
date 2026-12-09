@@ -2,7 +2,7 @@
   {
     "name": "SD Expansion Card",
     "match": "sd-expansion-card",
-    "description": "Move photos and files from a full-size SD card to your computer.",
+    "description": "Transfer photos and other files to or from a full-size SD card. This reader works with UHS-I and UHS-II cards of any capacity.",
     "image": "/guides/sd-expansion-card.jpg",
     "ids": [
       181,
@@ -12,7 +12,7 @@
   {
     "name": "HDMI (3rd Gen) Expansion Card",
     "match": "hdmi-expansion-card-3rd-gen",
-    "description": "Connect a monitor, TV or projector using an HDMI cable. Choose a slot that supports display output.",
+    "description": "Connect a monitor, TV or projector using HDMI 2.0b. This card carries sound and video at up to 4K at 60 Hz. The third generation uses less power to help your laptop battery last longer.",
     "image": "/guides/hdmi-3rd-gen-expansion-card.png",
     "ids": [
       138,
@@ -22,7 +22,7 @@
   {
     "name": "RGB Macropad",
     "match": "RGB Macropad",
-    "description": "A programmable bank of backlit keys. Assign shortcuts and move the module to either side of your keyboard.",
+    "description": "Set shortcuts on a bank of clear keys with RGB backlighting. Switch lighting effects with hotkeys or QMK. This medium module has 1.5 mm key travel, N-key rollover and a layout you can customize in QMK.",
     "image": "/guides/rgb-macropad.png",
     "ids": [
       506,
@@ -32,7 +32,7 @@
   {
     "name": "LED Matrix Input Module",
     "match": "2 × LED Matrix",
-    "description": "Use the two light panels beside a modular keyboard to show patterns or status lights.",
+    "description": "Use a small LED panel to show battery level, run a timer or scroll a message next to the keyboard. You can also set up a flashing alert or play Snake. The firmware and interface are open source, so you can create your own patterns. Each module is sold separately.",
     "image": "/guides/led-matrix-input-module.png",
     "ids": [
       508
@@ -41,7 +41,7 @@
   {
     "name": "HDMI (4th Gen) Expansion Card",
     "match": "hdmi-expansion-card-4th-gen",
-    "description": "Use HDMI for a display or projector. The fourth generation card detects when a display is attached.",
+    "description": "Connect an external display using HDMI 2.1a with HDCP 2.3 and DSC 1.2a. Depending on your system, the card can output 8K at 60 Hz or 4K at 240 Hz. It detects when a display is disconnected and lets your laptop use less power in sleep mode.",
     "image": "/guides/hdmi-4th-gen-expansion-card.jpg",
     "ids": [
       1844
@@ -50,7 +50,7 @@
   {
     "name": "USB-A (2nd Gen) Expansion Card",
     "match": "usb-a-2nd-gen-expansion-card",
-    "description": "Use a wired mouse, keyboard or flash drive with a rectangular USB-A connector.",
+    "description": "Plug in a keyboard, mouse or flash drive at speeds up to USB 3.2 Gen 2. The second generation detects when you unplug the device so the laptop can use less power. Select a finish for each card to match your laptop or tell the ports apart.",
     "image": "/guides/usb-a-2nd-gen-expansion-card.jpg",
     "ids": [
       401
@@ -59,7 +59,7 @@
   {
     "name": "DisplayPort (2nd Gen) Expansion Card",
     "match": "displayport-2nd-gen-expansion-card",
-    "description": "Add a full-size DisplayPort connector in a slot that supports video output.",
+    "description": "Connect a monitor with a full-size DisplayPort cable. The second generation firmware helps reduce power use on battery.",
     "image": "/guides/displayport-2nd-gen-expansion-card.jpg",
     "ids": [
       137,
@@ -69,7 +69,7 @@
   {
     "name": "MicroSD Expansion Card",
     "match": "microsd-2nd-gen-expansion-card",
-    "description": "Read a microSD card from a camera, handheld console or phone without an external reader.",
+    "description": "Use UHS-I and UHS-II microSD cards with your laptop. The reader reduces power use when you take the card out.",
     "image": "/guides/microsd-expansion-card.jpg",
     "ids": [
       339,
@@ -79,7 +79,7 @@
   {
     "name": "Numpad",
     "match": "Numpad",
-    "description": "Add a dedicated number pad beside the keyboard for spreadsheets and data entry.",
+    "description": "Add a medium number pad with black keys and a white backlight you can turn off. The keys have 1.5 mm of travel and N-key rollover. Use QMK to change the layout.",
     "image": "/guides/numpad.png",
     "ids": [
       507,
@@ -89,7 +89,7 @@
   {
     "name": "Audio Expansion Card",
     "match": "audio-expansion-card",
-    "description": "Add a 3.5 mm socket for wired headphones or a headset.",
+    "description": "Connect headphones or a headset to a 3.5 mm jack for audio input and output. Compared with the built-in jack on Framework Laptop 13, this card offers a wider dynamic range and a higher signal-to-noise ratio.",
     "image": "/guides/audio-expansion-card.jpg",
     "ids": [
       374
@@ -98,7 +98,7 @@
   {
     "name": "Orange spacer",
     "match": "2 × Orange Spacer",
-    "description": "A pair of orange spacers fills the gaps next to a modular keyboard. You can move both to one side.",
+    "description": "Sold individually. This small orange spacer fills one gap beside a modular keyboard. Match the color to your bezel or put a different color on each side. Each spacer takes up one slot.",
     "image": "/guides/orange-spacer.png",
     "ids": [
       502
@@ -107,7 +107,7 @@
   {
     "name": "Lavender spacer",
     "match": "2 × Lavender Spacer",
-    "description": "A pair of lavender spacers fills the gaps next to a modular keyboard. You can move both to one side.",
+    "description": "Sold individually. This small lavender spacer fills one gap beside a modular keyboard. Match the color to your bezel or put a different color on each side. Each spacer takes up one slot.",
     "image": "/guides/lavender-spacer.png",
     "ids": [
       504
@@ -116,7 +116,7 @@
   {
     "name": "WisdPi 10G Ethernet Expansion Card",
     "match": "wisdpi-10g-ethernet-expansion-card",
-    "description": "Use a wired network connection. Speed depends on the slot, cable and network equipment.",
+    "description": "Use the RJ45 port for a wired network connection at up to 10 Gbit/s. The card supports 10, 100, 1000, 2500, 5000 and 10000 Mbit/s Ethernet. You can see the RTL8159 controller through its translucent black case. Framework developed the card with WisdPi.",
     "image": "/guides/wisdpi-10g-ethernet-expansion-card.jpg",
     "ids": [
       1439
@@ -125,7 +125,7 @@
   {
     "name": "Gray spacer",
     "match": "2 × Gray Spacer",
-    "description": "A pair of gray spacers fills the gaps next to a modular keyboard. You can move both to one side.",
+    "description": "Sold individually. This small gray spacer fills one gap beside a modular keyboard. Match the color to your bezel or put a different color on each side. Each spacer takes up one slot.",
     "image": "/guides/gray-spacer.png",
     "ids": [
       503
@@ -134,7 +134,7 @@
   {
     "name": "Black spacer",
     "match": "2 × Black Spacer",
-    "description": "A pair of black spacers fills the gaps next to a modular keyboard. You can move both to one side.",
+    "description": "Sold individually. This small black spacer fills one gap beside a modular keyboard. Match the color to your bezel or put a different color on each side. Each spacer takes up one slot.",
     "image": "/guides/black-spacer.png",
     "ids": [
       501

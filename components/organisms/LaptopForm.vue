@@ -38,15 +38,12 @@ function initialSteps() {
 
 function toggle(name: string) {
   if (expanded.value.includes(name)) expanded.value = expanded.value.filter(item => item !== name)
-  else {
-    open(name)
-    emit('preview', name)
-  }
+  else open(name)
 }
 
 function advance(build: SavedBuild, name: string, preview?: string) {
   emit('update', build)
-  emit('preview', name, preview)
+  if (preview !== undefined) emit('preview', name, preview)
   const next = laptopQuote(props.version, build).missing[0] ?? 'Expansion Cards'
   if (next !== name) open(next)
   if (name === 'Keyboard' && showModules(props.version, build)) open('Input Modules')
@@ -87,27 +84,35 @@ function validate() {
   })
 }
 
-let visibleSection = ''
-function followScroll() {
-  const elements = form.value?.querySelectorAll<HTMLElement>('[data-option]')
-  if (!elements) return
-  const center = window.innerHeight * 0.6
-  const current = Array.from(elements).find((element) => {
-    const rect = element.getBoundingClientRect()
-    return rect.top <= center && rect.bottom >= center
-  })
-  const name = current?.dataset.option ?? ''
-  if (name === visibleSection) return
-  visibleSection = name
-  const group = groups.value.find(item => item.name === name)
-  const selected = group?.options.find(item => item.label === props.build.choices[name])
-  emit('preview', name, selected?.preview)
+let observer: IntersectionObserver | undefined
+const inView = new Set<Element>()
+let active = ''
+
+function observeOptions() {
+  observer?.disconnect()
+  inView.clear()
+  const sections = form.value?.querySelectorAll<HTMLElement>('[data-option]')
+  if (!sections) return
+  // Uzun bir bölümün son satırı görünürken galeri bir sonraki adıma geçmez.
+  observer = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      if (entry.isIntersecting) inView.add(entry.target)
+      else inView.delete(entry.target)
+    }
+    const first = Array.from(sections).find(el => inView.has(el) && expanded.value.includes(el.dataset.option ?? ''))
+    const name = first?.dataset.option
+    if (!name || name === active) return
+    active = name
+    emit('preview', name)
+  }, { threshold: 0.5 })
+  sections.forEach(section => observer?.observe(section))
 }
 
-onMounted(() => window.addEventListener('scroll', followScroll, { passive: true }))
-onBeforeUnmount(() => window.removeEventListener('scroll', followScroll))
+onMounted(observeOptions)
+watch(modules, observeOptions, { flush: 'post' })
+onBeforeUnmount(() => observer?.disconnect())
 initialSteps()
-defineExpose({ validate, selectSystem, initialSteps, followScroll })
+defineExpose({ validate, selectSystem, initialSteps })
 </script>
 
 <template>
