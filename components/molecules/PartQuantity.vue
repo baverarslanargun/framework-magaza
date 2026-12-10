@@ -105,7 +105,13 @@ select {
 .colored select { height: auto; }
 .price { min-width: 66px; text-align: right; white-space: nowrap; }
 .port .price { min-width: 76px; }
+@media (min-width: 768px) {
+  .port .tag { margin-left: 4px; }
+}
 @media (max-width: 1023px) {
+  .single .row-main { font-size: .875rem; line-height: 24px; }
+}
+@media (max-width: 767px) {
   .row-main { font-size: .875rem; line-height: 24px; }
   .price { min-width: 58px; }
   .port .price { min-width: 67px; }

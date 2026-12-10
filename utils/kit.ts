@@ -106,8 +106,7 @@ export function kitStatus(version: Version, build: SavedBuild) {
     }
   }
 
-  const ready = !version.slug.includes('-diy-')
-  const minCards = ready ? version.kit?.included.filter(id => id.startsWith('usb-c-')).length ?? 0 : 0
+  const minCards = version.kit?.minCards ?? 0
   const modulesOK = !showModules(version, build) || modules.width >= 2
   const cardsOK = !cards.needsColor && cards.count >= minCards
   valid = valid && known === build.extras.length && modulesOK && cardsOK

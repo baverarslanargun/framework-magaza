@@ -11,6 +11,7 @@ defineProps<{
   moduleWidth?: number
   open: boolean
   complete?: boolean
+  optional?: boolean
   invalid?: boolean
   hasHelp?: boolean
   locked?: boolean
@@ -25,7 +26,7 @@ const id = useId()
       <h3>
         <button type="button" class="toggle" :class="{ modules: moduleWidth !== undefined }" :aria-expanded="open" :aria-controls="id" @click="$emit('toggle')">
           <span>
-            <AppIcon v-if="complete" class="state" name="check_circle" />
+            <AppIcon v-if="complete" class="state" :class="{ optional }" name="check_circle" />
             <AppIcon v-else-if="invalid" class="state" name="error_outline" />
             <b>{{ name }}</b>
             <span class="summary" :class="{ picked: (complete && !summary?.startsWith('Choose')) || !!moduleWidth }">
@@ -71,8 +72,8 @@ const id = useId()
 .batch { display: flex; gap: 8px; align-items: center; margin-top: 12px; font-size: .75rem; line-height: 16px; }
 .batch::before { content: ''; width: 8px; height: 8px; background: var(--choice-color, #eb6b3e); border-radius: 50%; }
 .state { position: absolute; left: -32px; top: 2px; color: #1169e6; }
-.complete .state { background: #1169e6; color: white; border-radius: 50%; width: 20px; height: 20px; top: 4px; left: -30px; font-size: 0 !important; }
-.complete .state::before {
+.complete .state:not(.optional) { background: #1169e6; color: white; border-radius: 50%; width: 20px; height: 20px; top: 4px; left: -30px; font-size: 0 !important; }
+.complete .state:not(.optional)::before {
   content: ''; display: block; width: 12px; height: 6px; margin: 5px auto;
   transform: rotate(-45deg); border: solid white; border-width: 0 0 2px 2px;
 }
@@ -84,18 +85,22 @@ const id = useId()
 }
 .locked:not(.complete) .toggle { color: #686666; }
 .content { box-shadow: inset 0 6px 6px -8px #0005; padding-bottom: 24px; }
-@media (min-width: 1024px) {
-  .toggle { padding: 20px; font-size: 1.25rem; line-height: 28px; }
+@media (min-width: 768px) {
+  .toggle { padding: 20px; }
   .toggle.modules { padding-bottom: 29px; }
   .meter { inset: auto 20px 20px; }
   .faq { right: 44px; }
+}
+@media (min-width: 1024px) {
+  .toggle { font-size: 1.25rem; line-height: 28px; }
   .batch { margin-top: 8px; font-size: 1rem; line-height: 24px; }
+  .title:has(.toggle[aria-expanded=true]) {
+    position: sticky; top: calc(var(--bar) + var(--gallery-offset, 25dvh)); z-index: 3; background: white; box-shadow: 0 10px 5px -10px #0002;
+  }
+  .content { box-shadow: none; }
 }
 @media (min-width: 1280px) {
   .option-section { scroll-margin-top: 16px; }
-  .title:has(.toggle[aria-expanded=true]) {
-    position: sticky; top: 16px; z-index: 3; background: white; box-shadow: 0 10px 5px -10px #0002;
-  }
-  .content { box-shadow: none; }
+  .title:has(.toggle[aria-expanded=true]) { top: 16px; }
 }
 </style>

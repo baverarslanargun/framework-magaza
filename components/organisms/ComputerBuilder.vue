@@ -20,7 +20,7 @@ const product = computed(() => version.value.product)
 const result = computed(() => priceBuild(props.data, build.value))
 const quote = computed(() => version.value.kit ? laptopQuote(version.value, build.value) : undefined)
 const total = computed(() => quote.value?.total ?? result.value?.total ?? product.value.price)
-const laptop = ref<{ validate: () => void; selectSystem: (label: string) => void; initialSteps: () => void }>()
+const laptop = ref<{ validate: (go?: boolean) => void; selectSystem: (label: string) => void; initialSteps: () => void }>()
 const pane = ref<HTMLElement>()
 const preview = ref('')
 const sectionName = ref('')
@@ -139,13 +139,14 @@ function validate() {
   if (result.value) return true
   const active = document.activeElement
   previousFocus.value = active instanceof HTMLElement ? active : undefined
+  laptop.value?.validate()
   warning.value = buildWarning(quote.value)
   return false
 }
 
 function closeWarning(go = false) {
   warning.value = undefined
-  if (go) laptop.value?.validate()
+  if (go) laptop.value?.validate(true)
   else previousFocus.value?.focus({ preventScroll: true })
 }
 

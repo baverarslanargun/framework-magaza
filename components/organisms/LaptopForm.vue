@@ -22,6 +22,7 @@ const sections = computed(() => [
 const locked = computed(() => lockedSteps(props.version, quote.value.missing))
 const form = ref<HTMLElement>()
 const attempted = ref(false)
+const nativeColors = ref(false)
 const expanded = ref<string[]>([])
 
 function open(name: string) {
@@ -31,6 +32,7 @@ function open(name: string) {
 function initialSteps() {
   expanded.value = []
   attempted.value = false
+  nativeColors.value = false
   if (groups.value.some(group => group.name === 'Color')) open('Color')
   open('System')
   open(quote.value.missing[0])
@@ -72,10 +74,11 @@ function shell(include: boolean) {
   if (part) updateParts('Expansion Bay Module', changeCount(props.build.extras, part, Number(include)))
 }
 
-function validate() {
+function validate(go = false) {
   attempted.value = true
   const name = quote.value.missing[0]
-  if (!name) return
+  if (!name || !go) return
+  if (name === 'Expansion Cards') nativeColors.value = true
   open(name)
   nextTick(() => {
     const section = form.value?.querySelector<HTMLElement>('[data-option="' + name + '"]')
@@ -131,7 +134,7 @@ defineExpose({ validate, selectSystem, initialSteps })
     </section>
     <LaptopParts
       v-for="name in modules ? ['Input Modules', 'Expansion Cards'] : ['Expansion Cards']" :key="name"
-      :kit="kit" :version="version" :build="build" :modules="name === 'Input Modules'"
+      :kit="kit" :version="version" :build="build" :modules="name === 'Input Modules'" :native-colors="nativeColors"
       :open="expanded.includes(name)" :locked="locked.includes(name)" :invalid="attempted && quote.missing.includes(name)"
       @toggle="toggle(name)" @help="emit('help', name)" @details="emit('details', $event)"
       @update="(extras, preview) => updateParts(name, extras, preview)"

@@ -262,7 +262,22 @@ test('hazır Laptop 16 en ucuz stoktaki ekran kartına göre fiyatlanır', () =>
   assert.equal(laptopQuote(prebuilt, build).total, 4229)
 })
 
-test('kartlar renk seçilince fiyatlanır, hazır sistemde dört yuva boş bırakılamaz', () => {
+test('hazır AMD 13 Pro dört kartla gelir ve kartsız da alınabilir', () => {
+  const pro = laptops.find(data => data.model.slug === 'laptop13pro')!
+  const version = pro.versions.find(item => item.slug === 'laptop13pro-amd-ai300')!
+  const build = completeBuild(version)
+  const usb = version.kit!.rows.find(part => part.name === 'USB-C')!
+  assert.equal(pricedLaptop(pro, version, build)?.total, 4159)
+  for (const count of [3, 1, 0]) {
+    build.extras = changeCount(build.extras, usb, count)
+    assert.equal(pricedLaptop(pro, version, build)?.total, 4119 + count * 10)
+  }
+  build.extras = changeCount(build.extras, usb, 1)
+  assert.equal(pricedLaptop(pro, version, build), null)
+  assert.equal(buildWarning(laptopQuote(version, build)).message, 'All choices have not been made for Expansion Cards.')
+})
+
+test('kartlar renk seçilince fiyatlanır, hazır Laptop 12 için dört kart gerekir', () => {
   const build = completeBuild(ready12)
   const kit = ready12.kit!
   const usb = kit.rows.find(item => item.name === 'USB-C')!

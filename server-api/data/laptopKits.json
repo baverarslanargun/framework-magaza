@@ -1,5 +1,6 @@
 {
   "laptop13pro-diy-intel-ultra-3": {
+    "minCards": 0,
     "rows": [
       "usb-c",
       "usb-a-2nd-gen",
@@ -21,6 +22,7 @@
     "description": "2x USB-C (Aluminum - Graphite), USB-A (2nd Gen) - Aluminum - Graphite, HDMI (3rd Gen) - Aluminum - Graphite"
   },
   "laptop13pro-intel-ultra-3": {
+    "minCards": 4,
     "rows": [
       "usb-c",
       "usb-a-2nd-gen",
@@ -47,6 +49,7 @@
     "description": "2x USB-C (Aluminum - Graphite), USB-A (2nd Gen) - Aluminum - Graphite, HDMI (3rd Gen) - Aluminum - Graphite"
   },
   "laptop13pro-diy-amd-ai300": {
+    "minCards": 0,
     "rows": [
       "usb-c",
       "usb-a-2nd-gen",
@@ -68,6 +71,7 @@
     "description": "2x USB-C (Aluminum - Graphite), USB-A (2nd Gen) - Aluminum - Graphite, HDMI (3rd Gen) - Aluminum - Graphite"
   },
   "laptop13pro-amd-ai300": {
+    "minCards": 0,
     "rows": [
       "usb-c",
       "usb-a-2nd-gen",
@@ -94,6 +98,7 @@
     "description": "2x USB-C (Aluminum - Graphite), USB-A (2nd Gen) - Aluminum - Graphite, HDMI (3rd Gen) - Aluminum - Graphite"
   },
   "laptop12-diy-intel-series3": {
+    "minCards": 0,
     "rows": [
       "usb-c-2",
       "usb-a-2nd-gen-2",
@@ -121,6 +126,7 @@
     "description": "2x USB-C (Plastic - Black), USB-A (2nd Gen) - Plastic - Black, HDMI (3rd Gen) - Aluminum - Silver"
   },
   "laptop12-intel-series3": {
+    "minCards": 4,
     "rows": [
       "usb-c-2",
       "usb-a-2nd-gen-2",
@@ -153,6 +159,7 @@
     "description": "2x USB-C (Plastic - Sage), USB-A (2nd Gen) - Plastic - Sage, HDMI (3rd Gen) - Aluminum - Silver"
   },
   "laptop12-diy-intel-13gen": {
+    "minCards": 0,
     "rows": [
       "usb-c-2",
       "usb-a-2nd-gen-2",
@@ -177,6 +184,7 @@
     "description": "2x USB-C (Plastic - Lavender), USB-A (2nd Gen) - Aluminum - Silver, HDMI (3rd Gen) - Aluminum - Silver"
   },
   "laptop12-intel-13gen": {
+    "minCards": 4,
     "rows": [
       "usb-c-2",
       "usb-a-2nd-gen-2",
@@ -199,6 +207,7 @@
     ]
   },
   "laptop13-diy-amd-ai300": {
+    "minCards": 0,
     "rows": [
       "usb-c-3",
       "usb-a-2nd-gen-2",
@@ -220,6 +229,7 @@
     "description": "2x USB-C (Aluminum - Silver), USB-A (2nd Gen) - Aluminum - Silver, HDMI (3rd Gen) - Aluminum - Silver"
   },
   "laptop13-amd-ai300": {
+    "minCards": 4,
     "rows": [
       "usb-c-3",
       "usb-a-2nd-gen-2",
@@ -246,6 +256,7 @@
     "description": "2x USB-C (Aluminum - Silver), USB-A (2nd Gen) - Aluminum - Silver, HDMI (3rd Gen) - Aluminum - Silver"
   },
   "laptop13-diy-intel-ultra-1": {
+    "minCards": 0,
     "rows": [
       "usb-c-4",
       "usb-a-2nd-gen-2",
@@ -267,6 +278,7 @@
     "description": "2x USB-C (Aluminum - Silver), USB-A (2nd Gen) - Aluminum - Silver, HDMI (3rd Gen) - Aluminum - Silver"
   },
   "laptop16-diy-amd-ai300": {
+    "minCards": 0,
     "rows": [
       "shell",
       "black-2",
@@ -291,6 +303,7 @@
     ]
   },
   "laptop16-amd-ai300": {
+    "minCards": 6,
     "rows": [
       "shell",
       "black-3",
@@ -321,6 +334,7 @@
     ]
   },
   "laptop16-diy-amd-7040": {
+    "minCards": 0,
     "rows": [
       "shell",
       "usb-c-5",

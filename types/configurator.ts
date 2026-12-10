@@ -91,6 +91,7 @@ export interface BundlePart {
 
 export interface LaptopKit {
   rows: BundlePart[]
+  minCards: number
   included: string[]
   popular?: string[]
   description?: string

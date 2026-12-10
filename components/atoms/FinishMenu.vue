@@ -82,7 +82,7 @@ button {
 }
 img, i { width: 20px; height: 20px; flex: none; }
 i { border: 1px dashed #767676; border-radius: 50%; }
-.selected { min-height: 39px; border-top: 1px solid #e6e5e4; padding-block: 8px; padding-left: 16px; }
+.selected { min-height: 38px; border-top: 1px solid #e6e5e4; padding-block: 8px; padding-left: 16px; }
 .selected::after {
   content: ''; width: 7px; height: 7px; border: solid; border-width: 0 1.5px 1.5px 0;
   transform: translateY(-2px) rotate(45deg); margin-left: auto;
