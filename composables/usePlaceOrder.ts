@@ -39,7 +39,6 @@ export function usePlaceOrder() {
       const lines = await checkItems()
       await cart.waitForSave()
       const client = await $firebase()
-      const previous = await client.read('orders')
       if (bag !== JSON.stringify(cart.items) || cart.failed) {
         problem.value = 'Your bag changed or could not be saved. Review it before placing the order.'
         return
@@ -51,12 +50,19 @@ export function usePlaceOrder() {
         method: method.name, shipping: method.price, currency: currency.value,
         address: { ...address }, lines, total: checkout.total,
       }
-      await client.placeOrder([order, ...previous])
+      await client.placeOrder(order)
       cart.markOrdered()
       checkout.clear()
       return order.id
     } catch (error) {
       const reason = error instanceof Error ? error.message : ''
+      if (reason === 'cart-changed') {
+        problem.value = 'Your bag changed in another tab. Review your bag and order history before trying again.'
+        await cart.refreshAccount().catch(() => {
+          problem.value = 'Your bag changed and could not be reloaded. Check your connection and refresh the page.'
+        })
+        return
+      }
       problem.value = ['price', 'stock', 'configuration'].includes(reason)
         ? 'Price or availability has changed. Check your bag and add the affected item again.'
         : 'The order couldn’t be confirmed. Check your connection and your order history before trying again.'

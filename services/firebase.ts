@@ -4,9 +4,19 @@ import {
   GoogleAuthProvider, signInWithPopup, signInWithEmailAndPassword, signOut,
 } from 'firebase/auth'
 import {
-  connectFirestoreEmulator, doc, getDoc, getFirestore, runTransaction, setDoc, writeBatch,
+  connectFirestoreEmulator, doc, getDoc, getFirestore, runTransaction, setDoc,
 } from 'firebase/firestore/lite'
 import type { Collections, FirebaseSettings, Order, Profile } from '../types/account.ts'
+import type { CartItem } from '../types/cart.ts'
+
+function matchesOrder(cart: CartItem[], order: Order) {
+  if (!cart.length || cart.length !== order.lines.length) return false
+  return cart.every((item, index) => {
+    const line = order.lines[index]
+    return line.key === item.id && line.slug === item.slug && line.unit === item.price
+      && line.quantity === item.quantity && line.options === (item.configuration?.labels.join('\n') ?? '')
+  })
+}
 
 export function openFirebase(settings: FirebaseSettings) {
   const local = settings.mode === 'emulator'
@@ -64,12 +74,17 @@ export function openFirebase(settings: FirebaseSettings) {
     return user ? { uid: user.uid, email: user.email ?? '' } : null
   }
 
-  function placeOrder(orders: Order[]) {
-    // Sipariş kaydı ve sepetin boşalması birlikte tamamlanır.
-    const batch = writeBatch(db)
-    batch.set(reference('orders'), { items: orders })
-    batch.set(reference('carts'), { items: [] })
-    return batch.commit()
+  function placeOrder(order: Order) {
+    const cart = reference('carts')
+    const history = reference('orders')
+    // İki ödeme sekmesi aynı sepeti onaylarsa yalnızca ilk işlem tamamlanır.
+    return runTransaction(db, async transaction => {
+      const saved = await transaction.get(cart)
+      if (!matchesOrder(saved.data()?.items ?? [], order)) throw new Error('cart-changed')
+      const previous = await transaction.get(history)
+      transaction.set(history, { items: [order, ...(previous.data()?.items ?? [])] })
+      transaction.set(cart, { items: [] })
+    })
   }
 
   return {

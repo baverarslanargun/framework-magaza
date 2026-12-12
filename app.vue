@@ -11,6 +11,10 @@ const route = useRoute()
 function syncSession(event: StorageEvent) {
   if (event.storageArea !== localStorage) return
   if (event.key === 'guest-bag' && !auth.signedIn) cart.loadGuest()
+  if (event.key === 'account-bag-change' && auth.user) {
+    cart.refreshAccount().catch(() => toast('Your bag could not be updated. Refresh the page to try again.'))
+    if (event.newValue?.startsWith('order:')) refreshNuxtData('orders:' + auth.user.uid)
+  }
   if (event.key !== 'signed-in') return
   if (event.newValue) {
     auth.restore(true).catch(error => toast(authMessage(error)))

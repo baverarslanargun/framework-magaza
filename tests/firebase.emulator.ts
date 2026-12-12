@@ -5,6 +5,8 @@ import { collection, doc, getDoc, getDocs, getFirestore, setDoc } from 'firebase
 import { demoEmail, demoPassword, emulator, seedDemo } from '../scripts/demo.ts'
 import { openFirebase } from '../services/firebase.ts'
 import { addToProfile, removeFromProfile } from '../utils/savedBuilds.ts'
+import { priceBuild } from '../utils/configuration.ts'
+import { checkedLines } from '../utils/order.ts'
 import { completeBuild, laptops } from './laptopCases.ts'
 
 test('emülatörde hesap, altı koleksiyon ve sahiplik kuralları', async () => {
@@ -46,8 +48,25 @@ test('emülatörde hesap, altı koleksiyon ve sahiplik kuralları', async () => 
   assert.throws(() => client.updateProfile(owner.uid, profile => profile))
   await client.updateProfile(guest.uid, profile => removeFromProfile(profile, build.id))
   assert.deepEqual((await client.read('users'))[0]?.configurations, [])
-  await client.placeOrder(orders)
-  assert.deepEqual(await client.read('orders'), orders)
+  const [sample] = orders
+  const configuration = priceBuild(laptop, build)
+  assert.ok(configuration)
+  const { product } = version
+  const cart = [{
+    id: 'one', sku: product.sku, slug: product.slug, title: product.title, image: product.images[0],
+    price: configuration.total, quantity: 1, stock: product.stock, preorder: !!configuration.preorder, configuration,
+  }]
+  const [line] = checkedLines(cart, [product], [laptop])
+  const order = { ...sample, lines: [line], id: 'test-order', total: line.unit, shipping: 0 }
+  await client.save('orders', [sample])
+  await client.save('carts', cart)
+  const edited = { ...line, quantity: line.quantity + 1 }
+  await assert.rejects(client.placeOrder({ ...order, lines: [edited] }), /cart-changed/)
+  await assert.rejects(client.placeOrder({ ...order, lines: [{ ...line, options: '' }] }), /cart-changed/)
+  assert.deepEqual(await client.read('carts'), cart)
+  const results = await Promise.allSettled([client.placeOrder(order), client.placeOrder(order)])
+  assert.equal(results.filter(result => result.status === 'fulfilled').length, 1)
+  assert.deepEqual(await client.read('orders'), [order, sample])
   assert.deepEqual(await client.read('carts'), [])
   await client.logout()
 })

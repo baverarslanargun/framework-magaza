@@ -10,6 +10,39 @@ import { mergeBag } from '../utils/bag.ts'
 
 afterEach(() => { vi.unstubAllGlobals() })
 
+test('hesap sepeti diğer sekmeye yalnız haber verir, yeni veriyi tekrar yazmaz', async () => {
+  const setItem = vi.fn()
+  vi.stubGlobal('localStorage', { getItem: () => null, setItem })
+  setActivePinia(createPinia())
+  const cart = useCartStore()
+  const save = vi.fn(async () => {})
+  await cart.loadAccount({ read: async () => [], save })
+  cart.add(products[0], 1)
+  await cart.waitForSave()
+  assert.equal(save.mock.calls.length, 1)
+  assert.equal(setItem.mock.lastCall?.[0], 'account-bag-change')
+  assert.match(setItem.mock.lastCall?.[1], /^cart:[a-f0-9-]+$/)
+  await cart.refreshAccount()
+  assert.equal(cart.count, 0)
+  cart.markOrdered()
+  await cart.waitForSave()
+  assert.match(setItem.mock.lastCall?.[1], /^order:[a-f0-9-]+$/)
+  assert.equal(save.mock.calls.length, 1)
+})
+
+test('diğer sekmenin eski sepeti yeni ürünün üstüne yazılamaz', async () => {
+  vi.stubGlobal('localStorage', { getItem: () => null, setItem: vi.fn() })
+  setActivePinia(createPinia())
+  const cart = useCartStore()
+  await cart.loadAccount({ read: async () => [], save: async () => {} })
+  const pending = cart.refreshAccount()
+  await Promise.resolve()
+  cart.add(products[0], 1)
+  await pending
+  assert.equal(cart.count, 1)
+  await cart.waitForSave()
+})
+
 test('bozuk yerel kayıttan sonra misafir yeniden sepete ekleyebilir', () => {
   const setItem = vi.fn()
   vi.stubGlobal('localStorage', { getItem: () => '{', setItem })

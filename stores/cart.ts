@@ -5,12 +5,15 @@ import type { FirebaseClient } from '../services/firebase.ts'
 import type { Product } from '../types/catalog.ts'
 import type { CartItem, Configuration } from '../types/cart.ts'
 
+type CartClient = Pick<FirebaseClient, 'read' | 'save'>
+
 export const useCartStore = defineStore('cart', () => {
   const items = ref<CartItem[]>([])
   const ready = ref(false)
   const failed = ref(false)
   let queue = Promise.resolve()
-  let remote: FirebaseClient | undefined
+  let remote: CartClient | undefined
+  let revision = 0
   const count = computed(() => items.value.reduce((sum, item) => sum + item.quantity, 0))
   const subtotal = computed(() => items.value.reduce((sum, item) => sum + item.quantity * item.price, 0))
 
@@ -77,22 +80,34 @@ export const useCartStore = defineStore('cart', () => {
     items.value = []
   }
 
-  function markOrdered() {
-    // Firestore işlemi sepeti zaten boşalttı. İkinci bir yazma gönderme.
+  function replaceItems(next: CartItem[]) {
+    // Okunan sepeti veya tamamlanmış siparişi tekrar Firestore'a yazma.
+    revision++
     ready.value = false
-    clear()
-    ready.value = true
-  }
-
-  function loadGuest() {
-    ready.value = false
-    remote = undefined
-    items.value = readGuestBag()
+    items.value = next
     failed.value = false
     ready.value = true
   }
 
-  async function loadAccount(client: FirebaseClient) {
+  function notifyTabs(event: 'cart' | 'order') {
+    try {
+      localStorage.setItem('account-bag-change', event + ':' + crypto.randomUUID())
+    } catch {
+      // Yerel depolama kapalıysa diğer sekme yeni sepeti sayfa yenilenince okur.
+    }
+  }
+
+  function markOrdered() {
+    replaceItems([])
+    notifyTabs('order')
+  }
+
+  function loadGuest() {
+    remote = undefined
+    replaceItems(readGuestBag())
+  }
+
+  async function loadAccount(client: CartClient) {
     const saved = await client.read('carts')
     const guest = readGuestBag()
     const merged = mergeBag(saved, guest)
@@ -100,15 +115,23 @@ export const useCartStore = defineStore('cart', () => {
       await client.save('carts', merged)
       localStorage.removeItem('guest-bag')
     }
-    ready.value = false
     remote = client
-    items.value = merged
-    failed.value = false
-    ready.value = true
+    replaceItems(merged)
+  }
+
+  async function refreshAccount() {
+    const client = remote
+    if (!client) return
+    const request = ++revision
+    await queue
+    if (revision !== request) return
+    const saved = await client.read('carts')
+    if (revision === request) replaceItems(mergeBag([], saved))
   }
 
   function persist() {
     if (!ready.value) return
+    revision++
     const client = remote
     const snapshot = JSON.stringify(items.value)
     if (!client) {
@@ -126,6 +149,7 @@ export const useCartStore = defineStore('cart', () => {
       try {
         await client.save('carts', JSON.parse(snapshot) as CartItem[])
         failed.value = false
+        notifyTabs('cart')
       } catch {
         failed.value = true
       }
@@ -135,6 +159,6 @@ export const useCartStore = defineStore('cart', () => {
   watch(items, persist, { deep: true, flush: 'sync' })
   return {
     items, count, subtotal, limit, deposit, freeShipping, add, remaining, remove, update, clear, ready, failed,
-    loadGuest, loadAccount, markOrdered, persist, waitForSave: () => queue,
+    loadGuest, loadAccount, refreshAccount, markOrdered, persist, waitForSave: () => queue,
   }
 })
