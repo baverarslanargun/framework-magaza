@@ -48,6 +48,8 @@ export interface Review {
 
 export interface OrderLine {
   key: string
+  batch?: string
+  ships?: string
   unit: number
   name: string
   slug: string

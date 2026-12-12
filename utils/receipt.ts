@@ -80,7 +80,7 @@ export function laptopReceipt(version: Version, config: Configuration) {
   if (version.kit?.rows.some(part => part.kind === 'sleeve' || part.kind === 'stylus') || extras.length) {
     sections.push({ title: 'Add-Ons', rows: extras, amount: 0 })
   }
-  if (diy && !sixteen) {
+  if ((diy && !sixteen) || version.slug.startsWith('laptop13pro-')) {
     sections.push({ title: 'Accessories', rows: [{ text: 'Framework Screwdriver', amount: 0 }], amount: 0 })
   }
   return { ...headline(version, config), sections }

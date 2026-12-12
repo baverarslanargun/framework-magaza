@@ -34,8 +34,11 @@ for (const data of laptops) {
         assert.ok(cart.add(product, 1, result))
         const item = cart.items[0]
         assert.equal(item.preorder, !!variant.dispatch, label)
-        assert.equal(lines()[0].unit, result.total, label)
-        assert.equal(lines()[0].options, result.labels.join('\n'))
+        const [saved] = lines()
+        assert.equal(saved.unit, result.total, label)
+        assert.equal(saved.options, result.labels.join('\n'))
+        assert.equal(saved.batch, result.batch, label)
+        assert.equal(saved.ships, result.ships, label)
         build.extras = quickSelect(version.kit, build.extras)
         if (!version.kit.popular) build.extras.push('audio-expansion-card')
         const edited = priceBuild(data, build)
@@ -71,6 +74,22 @@ test('Laptop 13 Pro fiyat dökümü ürün, çerçeve ve adaptörü ayrı göste
   assert.equal(receipt.title, choices.System)
   assert.equal(receipt.sections[0].amount, 4473)
   assert.deepEqual(receipt.sections[1].rows.map(item => item.amount), [10, undefined, 65])
+})
+
+test('hazır 13 Pro kutusunda kart seçilmeden de tornavida ve sistem özellikleri listelenir', () => {
+  const data = laptops.find(item => item.model.slug === 'laptop13pro')!
+  const version = data.versions.find(item => item.slug === 'laptop13pro-amd-ai300')!
+  const build = completeBuild(version)
+  build.extras = []
+  const result = priceBuild(data, build)
+  assert.ok(result)
+  assert.equal(result.total, 4119)
+  const receipt = laptopReceipt(version, result)
+  assert.equal(receipt.features.length, 6)
+  assert.ok(receipt.features.includes('Windows 11 Pro'))
+  assert.deepEqual(receipt.sections.at(-1), {
+    title: 'Accessories', rows: [{ text: 'Framework Screwdriver', amount: 0 }], amount: 0,
+  })
 })
 
 test('hazır Overkill paketinde ara parçaların yanında ek tuş takımı da sipariş edilebilir', () => {

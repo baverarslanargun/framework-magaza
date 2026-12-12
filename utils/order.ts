@@ -1,6 +1,6 @@
 import type { CartItem } from '../types/cart.ts'
 import type { Product } from '../types/catalog.ts'
-import type { Configurator } from '../types/configurator.ts'
+import type { Configurator, Dispatch } from '../types/configurator.ts'
 import type { OrderLine } from '../types/account.ts'
 import { orderLimit } from './bag.ts'
 import { priceBuild } from './configuration.ts'
@@ -23,6 +23,7 @@ export function checkedLines(cart: CartItem[], products: Product[], systems: Con
     reserve(product, line.quantity)
     let unit = product.price
     let options = ''
+    let delivery: Dispatch | undefined
     if (product.model) {
       const config = line.configuration
       const data = systems.find(item => item.model.slug === product.model)
@@ -31,6 +32,7 @@ export function checkedLines(cart: CartItem[], products: Product[], systems: Con
       if (!priced || priced.model !== config.model) throw new Error('configuration')
       const preorder = priced.preorder ?? product.status === 'preorder'
       if (preorder !== line.preorder || config.batch !== priced.batch) throw new Error('configuration')
+      if (priced.batch && priced.ships) delivery = { batch: priced.batch, ships: priced.ships }
       // Hazır paketlerde, ayrı satılmayan renkler de bulunabilir.
       const kit = data.versions.find(version => version.slug === product.slug)?.kit
       for (const id of priced.extras) {
@@ -45,7 +47,7 @@ export function checkedLines(cart: CartItem[], products: Product[], systems: Con
     if (unit !== line.price) throw new Error('price')
     return {
       key: line.id, unit, quantity: line.quantity, name: product.title, stock: product.stock,
-      image: product.images[0], slug: product.slug, options,
+      image: product.images[0], slug: product.slug, options, ...delivery,
     }
   })
 }

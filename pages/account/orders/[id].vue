@@ -32,12 +32,17 @@ const region = computed(() => orderRegion(order.value?.currency))
             <NuxtLink v-if="order.currency" :to="'/products/' + line.slug">{{ line.name }}</NuxtLink>
             <strong v-else>{{ line.name }}</strong>
             <p class="small">Qty {{ line.quantity }}</p>
+            <p v-if="line.batch" class="small">{{ line.batch }} - {{ line.ships }}</p>
             <p v-if="line.options" class="small options">{{ line.options }}</p>
           </div>
           <PriceText :amount="line.quantity * line.unit" :region="region" cents />
         </article>
         <div class="row">Shipping <PriceText :amount="order.shipping" :region="region" cents /></div>
         <strong class="row total">Total <PriceText :amount="order.total" :region="region" cents /></strong>
+        <template v-if="order.deposit">
+          <div class="row">Deposit <PriceText :amount="order.deposit" :region="region" cents /></div>
+          <div class="row">Balance before shipment <PriceText :amount="order.total - order.deposit" :region="region" cents /></div>
+        </template>
         <p class="small muted">This is a demo order. No payment or shipment was made.</p>
       </template>
     </DataStatus>

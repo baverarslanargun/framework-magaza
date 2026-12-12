@@ -159,7 +159,7 @@ function add() {
   const line = editing.value
   const preorder = result.value?.preorder ?? product.value.status === 'preorder'
   if (computerSlots(cart.items, preorder, line?.id) < (line?.quantity ?? 1)) {
-    toast(preorder ? 'Your bag already has a pre-order. Check out or remove it before reserving another computer.'
+    toast(preorder ? 'Each pre-order covers one computer. Set the quantity to one in your bag and try again.'
       : 'You can order up to five computers at a time. Review your bag to make space.')
     return
   }

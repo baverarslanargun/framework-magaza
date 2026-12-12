@@ -92,7 +92,7 @@ test('ön sipariş ve stoklu bilgisayarlar aynı sepette ayrı sınırlara tabid
   assert.ok(cart.add(version.product, 1, preorder))
   assert.equal(cart.deposit, 100)
   assert.equal(cart.freeShipping, true)
-  assert.equal(cart.add(version.product, 1, preorder), false)
+  assert.equal(cart.add(version.product, 2, preorder), false)
   cart.update(cart.items[0].id, 2)
   assert.equal(cart.count, 1)
   assert.ok(cart.add(version.product, 5, stock))
@@ -114,4 +114,38 @@ test('ön sipariş ve stoklu bilgisayarlar aynı sepette ayrı sınırlara tabid
   cart.items[0].preorder = true
   cart.items[0].quantity = 1
   assert.throws(() => checkedLines(cart.items, [version.product], [data]), /configuration/)
+})
+
+test('farklı ön siparişlerin depozitosu düzenleme ve silme işlemlerini izler', () => {
+  setActivePinia(createPinia())
+  const cart = useCartStore()
+  const data = laptops.find(item => item.model.slug === 'laptop13pro')!
+  const ready = data.versions.find(version => version.slug === 'laptop13pro-amd-ai300')!
+  const intel = data.versions.find(version => version.slug === 'laptop13pro-diy-intel-ultra-3')!
+  const first = priceBuild(data, completeBuild(intel))!
+  const keyboard = (name: string, count: number) => {
+    const build = completeBuild(ready)
+    build.choices.Keyboard = name + ' - Graphite'
+    build.extras = build.extras.slice(0, count)
+    return priceBuild(data, build)!
+  }
+  const pro = keyboard('International English', 3)
+  const british = keyboard('British English', 4)
+  assert.ok(cart.add(intel.product, 1, first))
+  assert.ok(cart.add(ready.product, 1, pro))
+  assert.equal(cart.deposit, 200)
+  assert.ok(cart.add(ready.product, 1, british))
+  assert.equal(cart.subtotal, first.total + 4149 + 4159)
+  assert.equal(cart.deposit, 300)
+  assert.equal(cart.limit, '')
+  const lines = checkedLines(cart.items, [intel.product, ready.product], [data])
+  assert.deepEqual(lines.map(line => line.unit), [first.total, 4149, 4159])
+  assert.ok(cart.add(ready.product, 1, keyboard('German', 0), cart.items[1].id))
+  assert.equal(cart.subtotal, first.total + 4119 + 4159)
+  assert.equal(cart.deposit, 300)
+  cart.remove(cart.items[2].id)
+  assert.equal(cart.deposit, 200)
+  cart.remove(cart.items[1].id)
+  assert.equal(cart.deposit, 100)
+  assert.equal(cart.subtotal, first.total)
 })

@@ -15,7 +15,10 @@ export const useCartStore = defineStore('cart', () => {
   const subtotal = computed(() => items.value.reduce((sum, item) => sum + item.quantity * item.price, 0))
 
   const freeShipping = computed(() => items.value.some(item => item.configuration))
-  const deposit = computed(() => items.value.some(item => item.configuration && item.preorder) ? computerDeposit : 0)
+  const deposit = computed(() => {
+    const preorders = items.value.filter(item => item.configuration && item.preorder)
+    return preorders.length * computerDeposit
+  })
   const limit = computed(() => orderLimit(items.value))
 
   function remaining(sku: string, stock: number, exceptId?: string, preorder?: boolean) {
