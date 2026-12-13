@@ -28,9 +28,12 @@ export function configurator(model: ComputerModel): Configurator {
     const set = kits[slug]
     const kit = set && { ...set, rows: set.rows.map(partWithImages) }
     const help: Record<string, HelpItem[]> = {}
-    for (const section of questions.filter(item => item.slug === slug)) {
+    const topicSlug = slug === 'laptop16-amd-7040' ? 'laptop16-diy-amd-7040' : slug
+    for (const section of questions.filter(item => item.slug === topicSlug)) {
       const name = Object.keys(questionGroups).find(key => questionGroups[key].includes(section.id))
-      if (name) help[name] = section.items
+      if (!name) continue
+      if (topicSlug !== slug && name !== 'Expansion Cards' && !options.groups.some(group => group.name === name)) continue
+      help[name] = section.items
     }
     return { ...options, kit, product, gallery, media: media[slug], comparison: comparisons[slug], questions: help }
   })

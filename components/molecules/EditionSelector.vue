@@ -79,7 +79,8 @@ button {
 button:disabled { background: #e5e5e5; color: #5a5554; opacity: 1; }
 button:disabled img { opacity: .9; }
 button:hover:enabled { border-color: #1f1f1f; }
-button[aria-pressed=true]:enabled { background: var(--paper); border: 3px solid #1169e6; }
+button[aria-pressed=true] { border: 3px solid #1169e6; }
+button[aria-pressed=true]:enabled { background: var(--paper); }
 button:focus-visible { z-index: 1; outline-color: #202020; }
 .small { line-height: 20px; }
 .extra { margin-top: 16px; }

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { OptionGroup, PricedOption, SavedBuild, Version } from '~/types/configurator'
+import type { HardwareOption, OptionGroup, PricedOption, SavedBuild, Version } from '~/types/configurator'
 
 const props = defineProps<{
   version: Version
@@ -12,7 +12,7 @@ const props = defineProps<{
 defineEmits<{
   toggle: []
   help: []
-  select: [item: PricedOption]
+  select: [group: string, item: HardwareOption]
   shell: [include: boolean]
   notify: [label: string]
 }>()
@@ -33,7 +33,11 @@ const dispatch = computed(() => {
   if (name.value === 'Color' && chosen.value) return delivery(props.version, props.build.choices)
   if (name.value === 'System' && !slug.value.startsWith('laptop16')) return chosen.value?.dispatch
 })
+const spacers = computed(() => spacerOptions(props.version))
+const pair = computed(() => chosen.value?.label === '2x Spacer modules')
+const ready = computed(() => !!chosen.value && (!pair.value || spacerNames.every(key => props.build.choices[key])))
 const summaryPrice = computed(() => {
+  if (name.value === 'Input Modules') return pair.value ? spacerCost(props.version, props.build.choices) : 0
   if (name.value === 'System' || name.value === 'Expansion Bay Module') return 0
   if (props.version.variants?.some(row => Object.hasOwn(row.choices, name.value))) {
     const current = selectedVariant(props.version, props.build.choices)
@@ -67,7 +71,7 @@ function calendar(item: PricedOption) {
 <template>
   <OptionSection
     :name="name" :region="region" :summary="label" :amount="summaryPrice" :open="open"
-    :locked="locked" :complete="!!chosen" :invalid="invalid" :has-help="!!version.questions[name]"
+    :locked="locked" :complete="ready" :invalid="invalid" :has-help="!!version.questions[name]"
     :dispatch="dispatch"
     @toggle="$emit('toggle')" @help="$emit('help')"
   >
@@ -75,6 +79,10 @@ function calendar(item: PricedOption) {
     <p v-if="name === 'Memory' && slug === 'laptop12-diy-intel-13gen'" class="intro">Memory runs at DDR5-5200 speed on the Framework Laptop 12.</p>
     <p v-if="name === 'Power Adapter' && items.some(item => item.label.includes('100W')) && slug.startsWith('laptop16')" class="intro">
       We recommend at least 100W with the Expansion Bay Shell or 180W with a Graphics Module. Choose 240W for the best performance with a Graphics Module.
+    </p>
+    <p v-if="name === 'Input Modules'" class="intro">
+      Choose two spacers or one medium module for the top row. You can move them later. The bottom row
+      holds the touchpad and two aluminum spacers. You can order extra modules in Add-ons.
     </p>
     <div v-if="split" class="intro layouts">
       <p>Choose a fixed or flexible keyboard layout for the input deck on your Framework Laptop 16.</p>
@@ -101,10 +109,18 @@ function calendar(item: PricedOption) {
           <b v-if="split && index < 2">{{ index ? 'Flexible Layout' : 'Fixed Layout' }}</b>
           <HardwareChoice
             :name="name" :option="item" :region="region" :checked="item.label === chosen?.label"
-            :plain="name === 'System' && slug.startsWith('laptop13-')"
-            :locked="locked" :included-pad="includedPad" :history="calendar(item)" @choose="$emit('select', item)" @notify="$emit('notify', item.label)"
+            :plain="name === 'Input Modules' || (name === 'System' && slug.startsWith('laptop13-diy-'))"
+            :locked="locked" :included-pad="includedPad" :history="calendar(item)" @choose="$emit('select', name, item)" @notify="$emit('notify', item.label)"
           >
-            <template v-if="item.label === 'None (bring your own)' && name === 'Memory' && !lpcamm" #default>
+            <template v-if="name === 'Input Modules'" #default>
+              <img class="module-photo" :src="item.preview || '/guides/black-spacer.png'" :alt="item.label"
+                width="460" height="460" loading="lazy">
+              <template v-if="item.label === '2x Spacer modules' && pair">
+                <SpacerPicker v-for="key in spacerNames" :key="key" :name="key" :value="build.choices[key]"
+                  :region="region" :options="spacers" @choose="$emit('select', key, $event)" />
+              </template>
+            </template>
+            <template v-else-if="item.label === 'None (bring your own)' && name === 'Memory' && !lpcamm" #default>
               <p>Check current memory prices at <a class="source" href="https://pcpartpicker.com/products/memory/#ff=ddr5_sodimm&amp;xcx=0&amp;sort=modules&amp;page=1&amp;S=5600" target="_blank" rel="noopener noreferrer">PCPartPicker</a>.</p>
             </template>
             <template v-else-if="smallDrive && item.label === 'None (bring your own)'" #default>
@@ -133,6 +149,7 @@ function calendar(item: PricedOption) {
 </template>
 
 <style scoped>
+.module-photo { display: block; width: 100%; aspect-ratio: 1; height: auto; object-fit: contain; margin-top: 16px; }
 .items { display: grid; gap: 16px; padding: 8px 4px; }
 .colors { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
 @media (max-width: 639px) {

@@ -991,7 +991,7 @@
   },
   "black-4": {
     "name": "Black",
-    "kind": "stylus",
+    "kind": "spacer",
     "max": 6,
     "price": 12,
     "icon": "/configure/preview-2d91be62bb3c.png",
@@ -1004,7 +1004,7 @@
   },
   "orange-3": {
     "name": "Orange",
-    "kind": "stylus",
+    "kind": "spacer",
     "max": 6,
     "price": 18,
     "icon": "/configure/preview-1d66a559bca4.png",
@@ -1017,7 +1017,7 @@
   },
   "gray-4": {
     "name": "Gray",
-    "kind": "stylus",
+    "kind": "spacer",
     "max": 6,
     "price": 18,
     "icon": "/configure/preview-f4f4f1cecb90.png",
@@ -1030,7 +1030,7 @@
   },
   "lavender-4": {
     "name": "Lavender",
-    "kind": "stylus",
+    "kind": "spacer",
     "max": 6,
     "price": 18,
     "icon": "/configure/preview-0a819c2cab0d.png",
@@ -1043,7 +1043,7 @@
   },
   "led-matrix-led-matrix-3": {
     "name": "LED Matrix - LED Matrix",
-    "kind": "stylus",
+    "kind": "spacer",
     "max": 6,
     "price": 55,
     "items": [
@@ -1054,7 +1054,7 @@
   },
   "rgb-macropad-1st-gen": {
     "name": "RGB Macropad (1st Gen)",
-    "kind": "stylus",
+    "kind": "keypad",
     "max": 6,
     "price": 89,
     "preview": "/catalog/keyboards/frakdn0001-1.jpg",
@@ -1066,7 +1066,7 @@
   },
   "numpad-1st-gen": {
     "name": "Numpad (1st Gen)",
-    "kind": "sleeve",
+    "kind": "keypad",
     "max": 6,
     "price": 45,
     "preview": "/catalog/keyboards/frakdm0001-1.jpg",

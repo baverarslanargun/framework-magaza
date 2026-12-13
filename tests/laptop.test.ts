@@ -15,12 +15,44 @@ test('tüm laptoplarda ilk fiyat, hazır gelen parçalar ve eksik seçimler', ()
   for (const data of laptops) {
     for (const version of data.versions) {
       const start = startLaptop(version)
-      assert.equal(laptopQuote(version, start).total, version.product.price, version.slug)
+      const expected = version.slug.endsWith('-7040') ? version.product.price - 24 : version.product.price
+      assert.equal(laptopQuote(version, start).total, expected, version.slug)
       assert.equal(pricedLaptop(data, version, start), null)
       if (!version.product.stock) continue
       const result = pricedLaptop(data, version, completeBuild(version))
       assert.equal(result?.total, version.product.price, version.slug)
     }
+  }
+})
+
+test('7040 ara parçaları ve sayısal tuş takımı birbirinin yerine geçer', () => {
+  for (const version of sixteen.versions.filter(row => row.slug.endsWith('-7040'))) {
+    const build = startLaptop(version)
+    const total = () => laptopQuote(version, build).total
+    const base = version.slug.includes('-diy-') ? 1435 : 1775
+    assert.deepEqual(lockedSteps(version, laptopQuote(version, build).missing), [])
+    assert.equal(total(), base)
+    assert.ok(selectHardware(version, build, 'Input Modules', '2x Spacer modules'))
+    assert.equal(total(), base + 24)
+    assert.ok(selectHardware(version, build, 'First spacer', 'Framework Laptop 16 Spacer - Black'))
+    assert.ok(selectHardware(version, build, 'Second spacer', 'Framework Laptop 16 Spacer - Lavender'))
+    assert.equal(total(), base + 54)
+    const modules = version.groups.find(row => row.name === 'Input Modules')!
+    const differences = () => pricedOptions(version, build, modules).map(row => row.difference)
+    assert.deepEqual(differences(), [0, -9, 35])
+    assert.ok(selectHardware(version, build, 'Input Modules', 'Numpad module'))
+    assert.equal(total(), base + 45)
+    assert.deepEqual(differences(), [9, 0, 44])
+    assert.equal(laptopQuote(version, build).choices['First spacer'], undefined)
+    assert.equal(selectHardware(version, build, 'First spacer', 'Framework Laptop 16 LED Matrix'), false)
+    assert.ok(selectHardware(version, build, 'Input Modules', '2x Spacer modules'))
+    assert.equal(total(), base + 54)
+    assert.equal(laptopQuote(version, build).choices['Second spacer'], 'Framework Laptop 16 Spacer - Lavender')
+    assert.ok(selectHardware(version, build, 'Input Modules', 'Numpad module'))
+    const extra = version.kit!.rows.find(part => part.kind === 'keypad')!
+    build.extras = changeCount(build.extras, extra, 2)
+    assert.equal(total(), base + 45 + 2 * extra.price)
+    assert.equal(pricedLaptop(sixteen, version, build), null)
   }
 })
 
@@ -361,6 +393,26 @@ test('Laptop 13 ekranı işlemci stoklarını ve indirimleri günceller', () => 
   assert.equal(prices()[0].soldOut, true)
   assert.equal(selectHardware(version, build, 'System', 'Ryzen™ AI 5 340'), false)
   assert.equal(laptopQuote(version, build).total, 1679)
+})
+
+test('satıştan kalkan serilerin son indirimleri görünür, sistem seçilemez', () => {
+  const versions = laptops.flatMap(data => data.versions)
+  const expected: Record<string, string[]> = {
+    'laptop12-intel-13gen': ['9% Off', '7% Off'],
+    'laptop13-amd-ai300': ['10% Off'],
+    'laptop13-diy-intel-ultra-1': ['13% Off', '19% Off', '20% Off'],
+    'laptop16-diy-amd-7040': ['8% Off', '7% Off'],
+  }
+
+  for (const [slug, discounts] of Object.entries(expected)) {
+    const version = versions.find(item => item.slug === slug)!
+    const build = startLaptop(version)
+    const group = version.groups.find(item => item.name === 'System')!
+    const rows = pricedOptions(version, build, group)
+    assert.deepEqual(rows.map(row => row.discount), discounts)
+    assert.ok(rows.every(row => row.soldOut && row.canNotify === false))
+    assert.equal(selectHardware(version, build, 'System', rows[0].label), false)
+  }
 })
 
 test('sınırlı parti takvimi normal üretimle biter ve asıl listeyi değiştirmez', () => {

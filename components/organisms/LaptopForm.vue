@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { BundlePart, LaptopKit, PricedOption, SavedBuild, Version } from '~/types/configurator'
+import type { BundlePart, HardwareOption, LaptopKit, SavedBuild, Version } from '~/types/configurator'
 
 const props = defineProps<{ version: Version; kit: LaptopKit; build: SavedBuild }>()
 const emit = defineEmits<{
@@ -13,12 +13,20 @@ const emit = defineEmits<{
 const quote = computed(() => laptopQuote(props.version, props.build))
 const groups = computed(() => laptopGroups(props.version, props.build))
 const modules = computed(() => showModules(props.version, props.build))
-const custom = ['Bezel', 'Touchpad', 'Keyboard']
-if (!props.version.slug.startsWith('laptop16')) custom.push('Power Adapter')
-const sections = computed(() => [
-  { title: 'Configuration', groups: groups.value.filter(group => !custom.includes(group.name)) },
-  { title: 'Customization', groups: groups.value.filter(group => custom.includes(group.name)) },
-].filter(section => section.groups.length))
+const separateBay = props.version.slug.endsWith('-7040')
+const custom = ['Bezel', 'Touchpad', 'Keyboard', 'Input Modules']
+if (!props.version.slug.startsWith('laptop16') || separateBay) custom.push('Power Adapter')
+if (separateBay) custom.push('Power Adapter Region')
+
+function sectionTitle(name: string) {
+  if (separateBay && name === 'Expansion Bay Module') return 'Expansion Bay System'
+  if (custom.includes(name)) return 'Customization'
+  return 'Configuration'
+}
+
+const sections = computed(() => ['Configuration', 'Expansion Bay System', 'Customization'].map(title => ({
+  title, groups: groups.value.filter(group => !spacerNames.includes(group.name) && sectionTitle(group.name) === title),
+})).filter(section => section.groups.length))
 const locked = computed(() => lockedSteps(props.version, quote.value.missing))
 const form = ref<HTMLElement>()
 const attempted = ref(false)
@@ -51,7 +59,7 @@ function advance(build: SavedBuild, name: string, preview?: string) {
   if (name === 'Keyboard' && showModules(props.version, build)) open('Input Modules')
 }
 
-function choose(group: string, item: PricedOption) {
+function choose(group: string, item: HardwareOption) {
   const { slug, choices, extras } = props.build
   const next = { slug, choices: { ...choices }, extras: [...extras] }
   if (!selectHardware(props.version, next, group, item.label)) return
@@ -123,12 +131,12 @@ defineExpose({ validate, selectSystem, initialSteps })
     <section v-for="section in sections" :key="section.title">
       <div class="row heading">
         <h2>{{ section.title }}</h2>
-        <AppButton v-if="section.title === 'Configuration'" variant="outline" @click="emit('compare')">Compare</AppButton>
+        <AppButton v-if="section.title === 'Configuration' && version.comparison" variant="outline" @click="emit('compare')">Compare</AppButton>
       </div>
       <LaptopHardware
         v-for="group in section.groups" :key="group.name" :group="group" :version="version" :build="build"
         :open="expanded.includes(group.name)" :locked="locked.includes(group.name)" :invalid="attempted && quote.missing.includes(group.name)"
-        @toggle="toggle(group.name)" @help="emit('help', group.name)" @select="choose(group.name, $event)"
+        @toggle="toggle(group.name)" @help="emit('help', group.name)" @select="choose"
         @notify="emit('notify', $event)" @shell="shell"
       />
     </section>

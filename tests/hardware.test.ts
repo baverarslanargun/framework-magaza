@@ -44,6 +44,26 @@ test('bileşen fotoğrafları ve sevkiyat dönemleri yerel katalogda bulunur', (
   }
 })
 
+test('7040 serisinde dahili giriş modülleri ile ek parçalar ayrıdır', () => {
+  const older = versions.filter(version => version.slug.endsWith('-7040'))
+  assert.equal(older.length, 2)
+  for (const version of older) {
+    const ready = !version.slug.includes('-diy-')
+    const rows = version.kit!.rows
+    assert.equal(rows.filter(row => row.kind === 'spacer').length, 5)
+    assert.equal(rows.filter(row => row.kind === 'keypad').length, 2)
+    assert.equal(rows.some(row => row.kind === 'sleeve' || row.kind === 'stylus'), false)
+    const modules = version.groups.find(group => group.name === 'Input Modules')!
+    assert.deepEqual(modules.options.map(item => item.price), [24, 45, 89])
+    assert.equal(version.kit!.included.length, ready ? 6 : 0)
+    assert.equal(version.groups[0].options.length, ready ? 3 : 2)
+    const keyboards = version.groups.find(group => group.name === 'Keyboard')!
+    assert.equal(keyboards.options.length, ready ? 21 : 26)
+    assert.ok(version.questions['Input Modules'].length)
+    assert.ok(version.variants!.every(row => row.soldOut))
+  }
+})
+
 test('paketlerdeki tüm renkler, fiyatlar ve önerilen kartlar katalogla eşleşir', () => {
   for (const version of versions) {
     const kit = version.kit

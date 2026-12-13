@@ -15,9 +15,27 @@ export function selectedVariant(version: Version, choices: Choices) {
   return cheapest(version.variants?.filter(row => matches(row, choices)) ?? [])
 }
 
+export const spacerNames = ['First spacer', 'Second spacer']
+
+export function spacerOptions(version: Version) {
+  const parts = version.kit?.rows.filter(part => part.kind === 'spacer') ?? []
+  return parts.map(part => ({
+    label: part.name.includes('Matrix') ? 'Framework Laptop 16 LED Matrix' : 'Framework Laptop 16 Spacer - ' + part.name,
+    price: part.price, preview: part.preview, icon: part.icon,
+  }))
+}
+
+export function spacerCost(version: Version, choices: Choices) {
+  const options = spacerOptions(version)
+  return spacerNames.reduce((sum, name) => {
+    const selected = options.find(item => item.label === choices[name])
+    return sum + (selected?.price ?? 0)
+  }, 0)
+}
+
 export function laptopGroups(version: Version, build: SavedBuild) {
   const selected = selectedVariant(version, build.choices)
-  return version.groups.filter(group => group.name !== 'Input Modules').map((group) => {
+  const groups = version.groups.map((group) => {
     if (group.name === 'Power Adapter' && hasGraphics(build)) {
       return { ...group, options: group.options.filter(item => !item.label.includes('100W')) }
     }
@@ -26,6 +44,11 @@ export function laptopGroups(version: Version, build: SavedBuild) {
     }
     return group
   })
+  if (build.choices['Input Modules'] === '2x Spacer modules') {
+    const options = spacerOptions(version)
+    for (const name of spacerNames) groups.push({ name, options })
+  }
+  return groups
 }
 
 export function delivery(version: Version, choices: Choices, extraPreorder = false): Dispatch | undefined {
@@ -83,6 +106,11 @@ function variantOption(version: Version, choices: Choices, name: string, item: H
   const option: PricedOption = { ...item, difference: 0 }
   const sixteen = version.slug.startsWith('laptop16')
   if (initial && name === 'System') option.fullPrice = item.listed ?? version.product.price + item.price
+  if (version.media?.locked && compatible.length && !target) {
+    const lowest = compatible.sort((a, b) => a.amount - b.amount)[0]
+    if (name === 'System') option.discount = lowest.discount
+    return { ...option, soldOut: true, canNotify: false }
+  }
   if (sixteen && name === 'System') option.preorder = !!delivery(version, { System: item.label })
   if (sixteen && compatible.length && !target) {
     const haptic = !!current?.hapticDispatch && !!choices.Touchpad?.includes('Haptic')
@@ -127,9 +155,15 @@ export function pricedOptions(version: Version, build: SavedBuild, group: Option
       && !row.options.some(item => item.selected && item.label === choices[row.name]))
     return group.options.map(item => variantOption(version, choices, name, item, initial))
   }
-  const current = group.options.find(item => item.label === choices[name])?.price ?? 0
+  const spacers = name === 'Input Modules' ? spacerCost(version, choices) : 0
+  function amount(item: HardwareOption) {
+    return item.label === '2x Spacer modules' ? item.price + spacers : item.price
+  }
+  const picked = group.options.find(item => item.label === choices[name])
+  const current = picked ? amount(picked) : 0
   return group.options.map((item) => {
-    const option: PricedOption = { ...item, difference: item.price - current }
+    const difference = !picked && item.label === '2x Spacer modules' ? 0 : amount(item) - current
+    const option: PricedOption = { ...item, difference }
     if (name === 'Touchpad' && item.price && choices['Expansion Bay Module']) option.dispatch = variant?.hapticDispatch
     if (item.preorder) option.dispatch = delivery(version, choices, true)
     return option

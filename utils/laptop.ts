@@ -1,7 +1,7 @@
 import type { Configuration } from '../types/cart.ts'
 import type { Configurator, SavedBuild, Version } from '../types/configurator.ts'
 import { kitStatus, showModules } from './kit.ts'
-import { delivery, laptopGroups, selectedVariant } from './variants.ts'
+import { delivery, laptopGroups, selectedVariant, spacerNames } from './variants.ts'
 
 export function startLaptop(version: Version): SavedBuild {
   const choices: Record<string, string> = {}
@@ -13,9 +13,17 @@ export function startLaptop(version: Version): SavedBuild {
 }
 
 export function lockedSteps(version: Version, missing: string[]) {
-  if (!version.slug.startsWith('laptop16') || !missing.length) return []
+  if (!version.slug.startsWith('laptop16') || version.media?.locked || !missing.length) return []
   const order = [...version.groups.map(group => group.name), 'Input Modules', 'Expansion Cards']
   return order.slice(order.indexOf(missing[0]) + 1)
+}
+
+function inactivePrice(version: Version) {
+  // 7040 kartındaki fiyat, kullanıcı iki ara parça seçeneğini açtığında eklenen bedeli içerir.
+  if (version.slug.endsWith('-7040') && version.variants?.length) {
+    return Math.min(...version.variants.map(row => row.amount))
+  }
+  return version.product.price - kitStatus(version, startLaptop(version)).total
 }
 
 export function laptopQuote(version: Version, build: SavedBuild) {
@@ -25,7 +33,9 @@ export function laptopQuote(version: Version, build: SavedBuild) {
   const variant = selectedVariant(version, build.choices)
   const kit = kitStatus(version, build)
   const choices: Record<string, string> = {}
-  let total = variant ? variant.amount + kit.total : version.product.price
+  const base = variant?.amount ?? (!version.product.stock ? inactivePrice(version) : undefined)
+  const included = variant?.choices ?? version.variants?.[0]?.choices ?? {}
+  let total = base === undefined ? version.product.price : base + kit.total
   let preorder = false
 
   for (const group of groups) {
@@ -37,13 +47,15 @@ export function laptopQuote(version: Version, build: SavedBuild) {
     choices[group.name] = item.label
     labels.push(group.name + ': ' + item.label)
     if (item.preorder) preorder = true
-    if (variant && !Object.hasOwn(variant.choices, group.name)) total += item.price
+    if (base !== undefined && !Object.hasOwn(included, group.name)) total += item.price
   }
 
   if (!kit.modulesOK && showModules(version, build)) missing.push('Input Modules')
   if (!kit.cardsOK) missing.push('Expansion Cards')
   const dispatch = delivery(version, choices, preorder)
-  const known = Object.keys(choices).length === Object.keys(build.choices).length
+  // 7040’ta tuş takımına geçince renkler hatırlanır, yalnız etkin seçimler fiyatlandırılır.
+  const known = Object.keys(build.choices).every(key => Object.hasOwn(choices, key)
+    || (version.slug.endsWith('-7040') && spacerNames.includes(key)))
   const complete = !!variant && !missing.length && known && kit.valid && version.product.stock > 0
   return { total, choices, missing, complete, dispatch, kit, labels: [...labels, ...kit.labels] }
 }

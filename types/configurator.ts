@@ -82,7 +82,7 @@ export interface ConfigurationMedia {
 
 export interface BundlePart {
   name: string
-  kind: 'port' | 'module' | 'medium' | 'shell' | 'sleeve' | 'stylus'
+  kind: 'port' | 'module' | 'medium' | 'shell' | 'sleeve' | 'stylus' | 'spacer' | 'keypad'
   price: number
   max: number
   icon?: string

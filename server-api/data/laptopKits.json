@@ -354,5 +354,34 @@
       "numpad-1st-gen"
     ],
     "included": []
+  },
+  "laptop16-amd-7040": {
+    "minCards": 6,
+    "rows": [
+      "shell",
+      "usb-c-5",
+      "usb-a-2nd-gen-2",
+      "hdmi-3rd-gen-3",
+      "wisdpi-10g-ethernet-2",
+      "displayport-2nd-gen-3",
+      "microsd-2nd-gen-3",
+      "sd-3",
+      "audio",
+      "black-4",
+      "orange-3",
+      "gray-4",
+      "lavender-4",
+      "led-matrix-led-matrix-3",
+      "rgb-macropad-1st-gen",
+      "numpad-1st-gen"
+    ],
+    "included": [
+      "usb-c-expansion-card-fracckbz01",
+      "usb-c-expansion-card-fracckbz01",
+      "usb-c-expansion-card-fracckbz01",
+      "usb-c-expansion-card-fracckbz01",
+      "usb-c-expansion-card-fracckbz01",
+      "usb-c-expansion-card-fracckbz01"
+    ]
   }
 }

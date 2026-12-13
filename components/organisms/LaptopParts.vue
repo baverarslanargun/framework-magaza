@@ -65,6 +65,8 @@ const groups = computed(() => {
   return sections.map(item => ({ title: item.title, rows: props.kit.rows.filter(row => row.kind === item.kind) }))
 })
 const addons = computed(() => [
+  { title: 'Extra Spacers', rows: props.kit.rows.filter(part => part.kind === 'spacer') },
+  { title: 'Extra Medium Input Modules', rows: props.kit.rows.filter(part => part.kind === 'keypad') },
   { title: 'Stylus', rows: props.kit.rows.filter(part => part.kind === 'stylus') },
   { title: 'Laptop Sleeve', rows: props.kit.rows.filter(part => part.kind === 'sleeve') },
 ].filter(section => section.rows.length))
@@ -86,6 +88,11 @@ const addons = computed(() => [
           The bottom row can only hold the standard Touchpad Module and 2 aluminum Touchpad Spacers.
           {{ diy ? 'Your laptop comes with all three parts included.' : 'You can add extra modules to your order in the next step.' }}
         </p>
+        <template v-else-if="version.slug.endsWith('-7040')">
+          <p>Each card fits any of the six Expansion Card slots on Framework Laptop 16.</p>
+          <p>We suggest ordering at least six cards. Choose at least one USB-C card to charge your laptop.
+            To use wired headphones, add an Audio Expansion Card. There’s no built-in headphone jack.</p>
+        </template>
         <template v-else-if="sixteen">
           <p>We recommend ordering at least six Expansion Cards.</p>
           <p>If you choose an AMD Graphics Module or the Expansion Bay Shell, include at least one USB-C Expansion Card to charge your laptop. The NVIDIA® Graphics Module has a USB-C charging port on the back, so you can charge it without a USB-C Expansion Card.</p>
@@ -125,7 +132,7 @@ const addons = computed(() => [
         <h3>{{ addon.title }}</h3>
         <p v-if="addon.title === 'Laptop Sleeve'">Carry your laptop by the sturdy handle. The padded main pocket protects it from bumps and scratches. A separate front pocket keeps your Expansion Cards and other small accessories within easy reach.</p>
         <PartQuantity v-for="row in addon.rows" :key="row.name" :part="row" :extras="build.extras"
-          :region="region" :locked="locked" @update="(extras, preview) => emit('update', extras, preview)" />
+          :region="region" :locked="locked" @details="emit('details', row)" @update="(extras, preview) => emit('update', extras, preview)" />
       </div>
     </template>
   </div>

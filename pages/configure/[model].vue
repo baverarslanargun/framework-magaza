@@ -1,7 +1,14 @@
 <script setup lang="ts">
 import type { Configurator } from '~/types/configurator'
 
-definePageMeta({ layout: 'configuration' })
+definePageMeta({
+  layout: 'configuration',
+  middleware(to) {
+    if (to.params.model === 'laptop13' && to.query.product === 'laptop13-intel-ultra-1') {
+      return navigateTo('/laptop13', { replace: true })
+    }
+  },
+})
 const route = useRoute()
 const model = String(route.params.model)
 const api = useCatalogApi()

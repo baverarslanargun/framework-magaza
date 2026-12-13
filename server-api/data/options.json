@@ -4868,12 +4868,14 @@
           {
             "label": "RGB US English (1st Gen)",
             "price": 55,
-            "preview": "/catalog/keyboards/frakdk00a1-1.png"
+            "preview": "/catalog/keyboards/frakdk00a1-1.png",
+            "soldOut": true
           },
           {
             "label": "RGB Clear ANSI (1st Gen)",
             "price": 55,
-            "preview": "/catalog/keyboards/frakdk00ac-1.png"
+            "preview": "/catalog/keyboards/frakdk00ac-1.png",
+            "soldOut": true
           },
           {
             "label": "Blank ANSI (1st Gen)",
@@ -4975,6 +4977,34 @@
             "label": "Traditional Chinese (Cangjie & Zhuyin) (1st Gen)",
             "price": 0,
             "preview": "/catalog/keyboards/frakdw00at-1.png"
+          }
+        ]
+      },
+      {
+        "name": "Input Modules",
+        "options": [
+          {
+            "label": "2x Spacer modules",
+            "price": 24,
+            "details": [
+              "Put both spacers on the left or right, or use one on each side. You can move them later."
+            ]
+          },
+          {
+            "label": "Numpad module",
+            "price": 45,
+            "details": [
+              "Black keys with a white backlight, 1.5 mm of travel and N-key rollover. You can change the layout with QMK. This module takes up two slots."
+            ],
+            "preview": "/catalog/keyboards/frakdm0001-1.jpg"
+          },
+          {
+            "label": "RGB Macropad module",
+            "price": 89,
+            "details": [
+              "Clear keys with RGB backlighting, 1.5 mm of travel and N-key rollover. Set the lighting with keyboard shortcuts and remap keys with QMK. This module takes up two slots."
+            ],
+            "preview": "/catalog/keyboards/frakdn0001-1.jpg"
           }
         ]
       },
@@ -5127,10 +5157,244 @@
         "name": "System",
         "options": [
           {
-            "label": "Framework Laptop 16 (AMD Ryzen™ 7040 Series)",
+            "label": "Performance",
+            "price": 0,
+            "details": [
+              "AMD Ryzen™ 7 7840HS",
+              "16GB (2x8GB) Memory",
+              "512GB Storage",
+              "Webcam Module (1st Gen)",
+              "Windows 11 Home"
+            ]
+          },
+          {
+            "label": "Performance Pro",
+            "price": 60,
+            "details": [
+              "AMD Ryzen™ 7 7840HS",
+              "16GB (2x8GB) Memory",
+              "512GB Storage",
+              "Webcam Module (1st Gen)",
+              "Windows 11 Pro"
+            ]
+          },
+          {
+            "label": "Overkill",
+            "price": 400,
+            "details": [
+              "AMD Ryzen™ 9 7940HS",
+              "32GB (2x16GB) Memory",
+              "1TB Storage",
+              "Webcam Module (1st Gen)",
+              "Windows 11 Pro"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Expansion Bay Module",
+        "options": [
+          {
+            "label": "Expansion Bay Shell",
+            "price": 0,
+            "details": [
+              "The default thin and light end cap for the Expansion Bay interface that includes system cooling. An ideal choice if you prioritize portability."
+            ],
+            "image": "/configure/preview-48c5627c0c17.png",
+            "soldOut": true
+          },
+          {
+            "label": "Graphics Module (AMD Radeon™ RX 7700S) (1st Gen)",
+            "price": 0,
+            "details": [
+              "Upgradeable graphics in a notebook are finally here. Slide the Graphics Module in for a massive boost in gaming, creation, and simulation performance. Configured with 8GB of GDDR6",
+              "Increases the thickness of the rear section to 21.95mm",
+              "Optional extra module:"
+            ],
+            "image": "/configure/preview-8766219072f0.png",
+            "soldOut": true
+          }
+        ]
+      },
+      {
+        "name": "Keyboard",
+        "options": [
+          {
+            "label": "French (1st Gen)",
+            "price": 0,
+            "preview": "/catalog/keyboards/frakdw00a6-1.png"
+          },
+          {
+            "label": "US English (1st Gen)",
+            "price": 0,
+            "soldOut": true,
+            "preview": "/catalog/keyboards/frakdw00a1-1.jpg"
+          },
+          {
+            "label": "US English (2nd Gen)",
+            "price": 0,
+            "preview": "/catalog/keyboards/frakea00a1-1.jpg"
+          },
+          {
+            "label": "RGB US English (1st Gen)",
+            "price": 55,
+            "preview": "/catalog/keyboards/frakdk00a1-1.png",
+            "soldOut": true
+          },
+          {
+            "label": "Belgian (1st Gen)",
+            "price": 0,
+            "preview": "/catalog/keyboards/frakdw00af-1.png"
+          },
+          {
+            "label": "British English (1st Gen)",
+            "price": 0,
+            "preview": "/catalog/keyboards/frakdw00a2-1.png"
+          },
+          {
+            "label": "Czech/Slovak (1st Gen)",
+            "price": 0,
+            "preview": "/catalog/keyboards/frakdw00ay-1.jpg"
+          },
+          {
+            "label": "French Canadian (1st Gen)",
+            "price": 0,
+            "preview": "/catalog/keyboards/frakdw00a3-1.png"
+          },
+          {
+            "label": "German (1st Gen)",
+            "price": 0,
+            "preview": "/catalog/keyboards/frakdw00a7-1.png"
+          },
+          {
+            "label": "International English - Linux (1st Gen)",
+            "price": 0,
+            "preview": "/catalog/keyboards/frakdw00bc-1.png"
+          },
+          {
+            "label": "International English (1st Gen)",
+            "price": 0,
+            "preview": "/catalog/keyboards/frakdw00a5-1.png"
+          },
+          {
+            "label": "Italian (1st Gen)",
+            "price": 0,
+            "preview": "/catalog/keyboards/frakdw00a8-1.png"
+          },
+          {
+            "label": "Korean (1st Gen)",
+            "price": 0,
+            "preview": "/catalog/keyboards/frakdw00ak-1.png"
+          },
+          {
+            "label": "Portuguese (1st Gen)",
+            "price": 0,
+            "soldOut": true,
+            "preview": "/catalog/keyboards/frakdw00aq-1.jpg"
+          },
+          {
+            "label": "Slovenian/Croatian (1st Gen)",
+            "price": 0,
+            "preview": "/catalog/keyboards/frakdw00ba-1.jpg"
+          },
+          {
+            "label": "Spanish (Spain) (1st Gen)",
+            "price": 0,
+            "preview": "/catalog/keyboards/frakdw00a4-1.png"
+          },
+          {
+            "label": "Spanish (Latin America) (1st Gen)",
+            "price": 0,
+            "preview": "/catalog/keyboards/frakdw00ae-1.png"
+          },
+          {
+            "label": "Traditional Chinese (Cangjie & Zhuyin) (1st Gen)",
+            "price": 0,
+            "preview": "/catalog/keyboards/frakdw00at-1.png"
+          },
+          {
+            "label": "Blank ANSI (1st Gen)",
+            "price": 14,
+            "preview": "/catalog/keyboards/frakdw00aa-1.png"
+          },
+          {
+            "label": "Blank ISO (1st Gen)",
+            "price": 14,
+            "preview": "/catalog/keyboards/frakdw00ab-1.png"
+          },
+          {
+            "label": "RGB Clear ANSI (1st Gen)",
+            "price": 55,
+            "preview": "/catalog/keyboards/frakdk00ac-1.png",
+            "soldOut": true
+          }
+        ]
+      },
+      {
+        "name": "Input Modules",
+        "options": [
+          {
+            "label": "2x Spacer modules",
+            "price": 24,
+            "details": [
+              "Put both spacers on the left or right, or use one on each side. You can move them later."
+            ]
+          },
+          {
+            "label": "Numpad module",
+            "price": 45,
+            "details": [
+              "Black keys with a white backlight, 1.5 mm of travel and N-key rollover. You can change the layout with QMK. This module takes up two slots."
+            ],
+            "preview": "/catalog/keyboards/frakdm0001-1.jpg"
+          },
+          {
+            "label": "RGB Macropad module",
+            "price": 89,
+            "details": [
+              "Clear keys with RGB backlighting, 1.5 mm of travel and N-key rollover. Set the lighting with keyboard shortcuts and remap keys with QMK. This module takes up two slots."
+            ],
+            "preview": "/catalog/keyboards/frakdn0001-1.jpg"
+          }
+        ]
+      },
+      {
+        "name": "Power Adapter Region",
+        "options": [
+          {
+            "label": "UK / IE / HK / SG",
+            "price": 0
+          },
+          {
+            "label": "EU / KR",
             "price": 0
           }
         ]
+      }
+    ],
+    "variants": [
+      {
+        "choices": {
+          "System": "Performance"
+        },
+        "amount": 1715,
+        "soldOut": true,
+        "discount": "6% Off"
+      },
+      {
+        "choices": {
+          "System": "Performance Pro"
+        },
+        "amount": 1775,
+        "soldOut": true,
+        "discount": "6% Off"
+      },
+      {
+        "choices": {
+          "System": "Overkill"
+        },
+        "amount": 2115,
+        "soldOut": true
       }
     ]
   },
