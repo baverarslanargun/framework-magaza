@@ -677,7 +677,8 @@
       {
         "src": "/configure/slide-9d5533a08a5c.mp4",
         "section": "System",
-        "poster": "/configure/slide-1de5a2520a6a.jpg"
+        "poster": "/configure/slide-1de5a2520a6a.jpg",
+        "loop": true
       },
       {
         "src": "/configure/slide-5b4038cf9dba.jpg",
@@ -746,7 +747,8 @@
       {
         "src": "/configure/slide-9d5533a08a5c.mp4",
         "section": "System",
-        "poster": "/configure/slide-1de5a2520a6a.jpg"
+        "poster": "/configure/slide-1de5a2520a6a.jpg",
+        "loop": true
       },
       {
         "src": "/configure/slide-8a730feedd5c.jpg",
@@ -843,6 +845,46 @@
     "badge": "Out of stock",
     "previous": 1919,
     "switchTo": "laptop16-diy-amd-ai300",
-    "slides": []
+    "slides": [
+      {
+        "src": "/configure/slide-a90d2230bc33.mp4",
+        "section": "System",
+        "poster": "/configure/slide-1891b7ac34b7.jpg"
+      },
+      {
+        "src": "/models/gallery/b67e6842db58d6.png",
+        "section": "Operating System"
+      },
+      {
+        "src": "/configure/slide-e98b1979a7ea.mp4",
+        "section": "Keyboard",
+        "poster": "/configure/slide-91413f8fad13.jpg"
+      },
+      {
+        "src": "/configure/slide-447976b42290.mp4",
+        "section": "Input Modules",
+        "poster": "/configure/slide-70cc7ca0a3dc.jpg"
+      },
+      {
+        "src": "/configure/slide-aa8ea79a3fc3.mp4",
+        "section": "Power Adapter Region",
+        "poster": "/configure/slide-ac2424a8729f.jpg"
+      },
+      {
+        "src": "/models/gallery/bf9d1cc2228bb9.jpg",
+        "section": "Expansion Cards"
+      },
+      {
+        "src": "/configure/slide-852dc8c578c7.mp4",
+        "section": "Expansion Cards",
+        "poster": "/configure/slide-8de889b12291.jpg"
+      },
+      {
+        "src": "/configure/slide-583e7342f1df.mp4",
+        "section": "Expansion Bay Module",
+        "poster": "/configure/slide-9aee3abe6cc5.jpg"
+      }
+    ],
+    "title": "Framework Laptop 16 (AMD Ryzen™ 7040 Series)"
   }
 }

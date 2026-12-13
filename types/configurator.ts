@@ -63,6 +63,7 @@ export interface SystemComparison {
 export interface ConfigurationSlide {
   src: string
   poster?: string
+  loop?: boolean
   section?: string
   color?: string
 }

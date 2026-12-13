@@ -64,7 +64,8 @@ watch(clip, (video) => {
     @touchstart.passive="startX = $event.touches[0].clientX" @touchend.passive="swipe"
   >
     <template v-if="slide.src.endsWith('.mp4')">
-      <video :key="slide.src" ref="clip" :src="slide.src" :poster="slide.poster" :aria-label="title + ' assembly'" muted loop playsinline @play="playing = true" @pause="playing = false" />
+      <video :key="slide.src" ref="clip" :src="slide.src" :poster="slide.poster" :aria-label="title + ' assembly'" muted :loop="slide.loop" playsinline
+        @play="playing = true" @pause="playing = false" @ended="playing = false" />
       <button class="play" :aria-label="playing ? 'Pause video' : 'Play video'" @click="togglePlayback">
         <AppIcon :name="playing ? 'pause' : 'play_arrow'" />
       </button>
@@ -101,7 +102,8 @@ button:focus-visible { outline-offset: -3px; }
 @media (width < 1280px) {
   .compact { position: relative; top: auto; }
   .prev, .next { background: transparent; backdrop-filter: none; }
-  img, video { width: 50%; left: 25%; }
+  img { width: 50%; left: 25%; }
+  video { width: 100%; }
 }
 @media (1024px <= width < 1280px) {
   section { transform: translateY(-16px); }
@@ -113,7 +115,7 @@ button:focus-visible { outline-offset: -3px; }
 @media (min-width: 1280px) {
   section { position: relative; top: 0; height: 100dvh; }
   .detail { position: sticky; height: calc(100dvh - 64px); }
-  img, video { object-fit: cover; }
+  img { object-fit: cover; }
   .prev, .next { top: calc(50dvh - 20px); }
   .play { right: 24px; bottom: 136px; }
   .dots {

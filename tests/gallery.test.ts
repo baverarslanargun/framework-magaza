@@ -29,3 +29,21 @@ test('Laptop 12 renklerinin kendi fotoğrafları, Laptop 16 adımlarının kendi
   expect(sixteen.slides.some(item => item.section === 'System' && item.src.endsWith('.mp4'))).toBe(true)
   expect(sixteen.slides.some(item => item.section === 'Expansion Bay Module')).toBe(true)
 })
+
+test('7040 montaj videoları sona erer ve hazır model yalnız kendi adımlarını gösterir', () => {
+  const sixteen = versions.filter(version => version.slug.startsWith('laptop16-'))
+  for (const version of sixteen) {
+    const slides = version.media!.slides
+    const videos = slides.filter(slide => slide.src.endsWith('.mp4'))
+    const ready = !version.slug.includes('-diy-')
+    if (version.slug.endsWith('-7040')) {
+      expect(slides).toHaveLength(ready ? 8 : 12)
+      expect(videos).toHaveLength(ready ? 6 : 10)
+      expect(videos.every(item => !item.loop)).toBe(true)
+      if (ready) expect(slides.some(item => item.section === 'Memory')).toBe(false)
+    } else {
+      expect(videos).toHaveLength(1)
+      expect(videos[0].loop).toBe(true)
+    }
+  }
+})
