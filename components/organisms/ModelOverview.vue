@@ -26,10 +26,17 @@ defineProps<{ detail: ModelDetail }>()
         <NuxtLink v-if="feature.href" class="btn outline" :to="feature.href">{{ feature.action }}</NuxtLink>
       </div>
     </section>
+    <p v-if="detail.model.slug === 'laptop13pro'" id="fw13pro-battery-info">
+      ϟ Framework measured battery life in April 2026 on an Intel Core Ultra X7 358H with Arc B390 graphics,
+      32GB of memory and 1TB of storage. The test streamed Netflix in 4K over Wi-Fi on Windows 11 in
+      Best Power Efficiency mode. The 2.8K touchscreen ran at 60Hz and 250 nits, with volume at 30%
+      and Dolby Atmos off. Battery life varies with use and configuration.
+    </p>
   </div>
 </template>
 
 <style scoped>
+#fw13pro-battery-info { background: #1f1f1f; color: white; padding: 48px max(24px, (100% - 1120px) / 2); font-size: .875rem; }
 .overview { background: var(--wash); color: #141d2a; }
 .dark { background: #000; color: white; }
 .story { display: grid; justify-items: center; gap: 28px; text-align: center; }

@@ -5,6 +5,7 @@ const props = defineProps<{
   mobileSrc?: string
   mobilePoster?: string
   label: string
+  once?: boolean
 }>()
 
 const player = ref<HTMLVideoElement>()
@@ -22,6 +23,7 @@ function chooseVideo() {
   if (!player.value) return
   player.value.src = small.value && props.mobileSrc ? props.mobileSrc : props.src
   failed.value = false
+  stopped = false
   updatePlayback()
 }
 
@@ -60,12 +62,13 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <div class="video">
+  <div class="video" :class="{ single: once }">
     <video
       ref="player"
       muted
       playsinline
-      loop
+      :loop="!once"
+      @ended="stopped = true"
       preload="none"
       :poster="poster"
       :aria-label="label"
@@ -87,6 +90,11 @@ onBeforeUnmount(() => {
 <style scoped>
 .video { position: relative; }
 video { width: 100%; height: 100%; object-fit: cover; }
+.single video { object-fit: contain; }
+.single:not(:hover, :focus-within) .toggle { opacity: 0; }
+@media (prefers-reduced-motion: reduce) {
+  .single:not(:hover, :focus-within) .toggle { opacity: 1; }
+}
 .toggle, .fallback { position: absolute; z-index: 3; right: 16px; bottom: 16px; background: rgb(255 255 255 / 90%); color: var(--ink); }
 .toggle:hover { background: white; }
 .fallback { font-size: .75rem; padding: 6px; }

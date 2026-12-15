@@ -11,6 +11,17 @@ const auth = useAuthStore()
 const route = useRoute()
 const active = ref('')
 const header = ref<HTMLElement>()
+const atTop = ref(true)
+
+function checkPosition() {
+  atTop.value = window.scrollY < 8
+}
+
+onMounted(() => {
+  checkPosition()
+  window.addEventListener('scroll', checkPosition, { passive: true })
+})
+onBeforeUnmount(() => window.removeEventListener('scroll', checkPosition))
 function showAccount(event: PointerEvent) {
   if (event.pointerType === 'mouse') active.value = 'profile'
 }
@@ -56,7 +67,7 @@ watch(() => route.fullPath, close)
 </script>
 
 <template>
-  <header ref="header" :class="{ gold: route.path === '/laptop16', sage: route.path === '/laptop12', green: route.path === '/sustainability' }" @mouseleave="close" @keydown.esc="escape">
+  <header ref="header" :class="{ gold: atTop && route.path === '/laptop16', sage: atTop && route.path === '/laptop12', green: route.path === '/sustainability' }" @mouseleave="close" @keydown.esc="escape">
     <div class="bar">
       <IconButton class="mobile" icon="menu" label="Open menu" @click="ui.open('menu')" />
       <NuxtLink to="/" class="logo" @mouseenter="close"><BrandLogo /></NuxtLink>
@@ -106,8 +117,8 @@ watch(() => route.fullPath, close)
 
 <style scoped>
 header { position: sticky; top: 0; z-index: 40; background: var(--paper); color: #141414; }
-.gold { background: #fcbe52; }
-.sage { background: #a9ba9e; }
+.gold { background: #fdbe56; }
+.sage { background: #a9b99e; }
 .green { background: #5e7656; color: white; }
 .green .dropdown { color: var(--ink); }
 .green :deep(.logo img) { filter: brightness(0) invert(1); }
