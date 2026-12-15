@@ -26,9 +26,23 @@ export interface ComputerModel {
   editions: string[]
 }
 
+export interface SpecificationLine {
+  text: string
+  bold?: boolean
+  paragraph?: boolean
+  inline?: boolean
+  spaces?: number
+  image?: string
+  width?: number
+  height?: number
+  href?: string
+  action?: boolean
+}
+
 export interface Edition {
   slug: string
-  fields: { label: string, lines: string[] }[]
+  listPrice?: number
+  fields: { label: string; lines: SpecificationLine[] }[]
   gallery: string[]
 }
 

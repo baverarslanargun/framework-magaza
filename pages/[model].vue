@@ -19,22 +19,19 @@ const tab = computed(() => {
   const name = String(route.query.tab || '')
   return data.value?.model.tabs.includes(name) ? name : 'overview'
 })
-const selected = computed(() => {
-  const slug = route.query.slug
-  return typeof slug === 'string' && data.value?.model.editions.includes(slug) ? slug : undefined
-})
-const configurationLink = computed(() => '/configure/' + slug + (selected.value ? '?product=' + selected.value : ''))
+const configurationLink = '/configure/' + slug
 
 function showTab() {
   const section = hero.value
   if (!section) return
-  const bar = document.querySelector('header')?.offsetHeight ?? 0
-  window.scrollTo({ top: window.scrollY + section.getBoundingClientRect().bottom - bar })
+  window.scrollTo({ top: window.scrollY + section.getBoundingClientRect().bottom })
 }
 
 function switchTab(next: string) {
-  if (next === tab.value) showTab()
-  else navigateTo({ path: route.path, query: { tab: next, slug: selected.value } })
+  if (next === tab.value) return showTab()
+  const slug = route.query.slug
+  const edition = typeof slug === 'string' && data.value?.model.editions.includes(slug) ? slug : undefined
+  navigateTo({ path: route.path, query: { tab: next, slug: edition } })
 }
 
 onMounted(() => {
@@ -66,7 +63,7 @@ usePageMeta(
             <KeyboardOffer v-if="slug === 'keyboard'" v-model="quantity" :product="data.versions[0].product" />
           </ModelHero>
         </div>
-        <ModelTabs :model="data.model" :active="tab" :selected="selected" @select="switchTab">
+        <ModelTabs :model="data.model" :active="tab" @select="switchTab">
           <NuxtLink v-if="slug !== 'keyboard'" :to="configurationLink" class="btn configure" :class="{ pinned }">Configure now</NuxtLink>
           <KeyboardOffer
             v-if="slug === 'keyboard' && (pinned || tab !== 'overview')"
@@ -74,7 +71,7 @@ usePageMeta(
           />
         </ModelTabs>
         <ModelOverview v-if="tab === 'overview'" :detail="data" />
-        <ModelSpecs v-else-if="tab === 'specs'" :detail="data" :configuration-link="configurationLink" />
+        <ModelSpecs v-else-if="tab === 'specs'" :detail="data" />
         <ModelGuides v-else-if="tab === 'downloads-and-guides'" :groups="data.resources.guides" :slug="slug" />
         <ModelLinux v-else-if="tab === 'linux'" :systems="data.resources.linux" :model="data.model" />
         <ModelResources
@@ -95,9 +92,9 @@ usePageMeta(
 @media (max-width: 1023px) {
   .configure { display: none; }
   .configure.pinned {
-    display: inline-flex; position: fixed; bottom: max(16px, env(safe-area-inset-bottom));
+    display: inline-flex; position: fixed; bottom: max(8px, env(safe-area-inset-bottom)); min-height: 48px;
     left: 50%; transform: translateX(-50%); margin: 0; white-space: nowrap;
-    box-shadow: 0 2px 6px rgb(0 0 0 / 15%);
+    box-shadow: 0 4px 12px rgb(0 0 0 / 15%);
   }
 }
 </style>

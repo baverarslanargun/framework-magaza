@@ -24,6 +24,40 @@ test('her model kendi kılavuzlarını ve sürüme ait teknik özellikleri göst
   }
 })
 
+test('teknik özellikler sürüme göre resim, bağlantı ve başlık içerir', () => {
+  const versions = models.flatMap(model => modelDetail(model).versions)
+  for (const { fields, slug } of versions) {
+    const labels = fields.map(field => field.label)
+    assert.equal(new Set(labels).size, labels.length, slug)
+    for (const name of ['Release Year', 'Assembly', 'Connectivity', 'Repairability', 'Warranty']) {
+      assert.ok(labels.includes(name), slug + ' ' + name)
+    }
+    if (!slug.endsWith('intel-ultra-1')) assert.ok(labels.includes('In the box'), slug)
+    const rows = fields.flatMap(field => field.lines)
+    for (const line of rows) {
+      assert.ok(line.text.trim() || line.image, slug)
+      if (line.image) {
+        assert.ok(existsSync('public' + line.image), line.image)
+        assert.ok(line.width && line.height, line.image)
+      }
+      if (line.href) assert.match(line.href, /^(https:\/\/|\/[^/])/)
+    }
+    if (slug.startsWith('laptop13pro')) {
+      const ports = fields.find(field => field.label === 'Interfaces')?.lines
+      const type = slug.includes('intel') ? 'intel' : 'amd'
+      assert.ok(ports?.some(line => line.image?.includes('ports-' + type)))
+      assert.ok(ports?.some(line => !line.image && line.text.includes(type === 'intel' ? 'Thunderbolt' : 'USB4')))
+    }
+  }
+})
+
+test('7040 hazır sürümde özellik tablosu liste fiyatını, satın alma kartı indirimli fiyatı gösterir', () => {
+  const laptop = models.find(model => model.slug === 'laptop16')!
+  const ready = modelDetail(laptop).versions.find(item => item.slug === 'laptop16-amd-7040')!
+  assert.equal(ready.listPrice, 2069)
+  assert.equal(ready.product.price, 1799)
+})
+
 test('Linux tablolarında sürüm, donanım ve destek bağlantıları eksiksiz gelir', () => {
   for (const model of models.filter(item => item.tabs.includes('linux'))) {
     const systems = modelDetail(model).resources.linux
