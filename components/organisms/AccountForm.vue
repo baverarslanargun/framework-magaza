@@ -166,6 +166,9 @@ form { display: grid; gap: 16px; margin-top: 24px; }
 .demo { position: absolute; top: 100%; margin-top: 14px; color: var(--quiet); font-size: .75rem; }
 .login .demo { position: static; display: block; }
 .modal .switch { margin-top: 16px; }
+@media (max-width: 767px) {
+  .switch a { display: inline-flex; align-items: center; min-height: 44px; }
+}
 @media (min-width: 768px) {
   h1 { font-size: 1.875rem; line-height: 36px; }
   .reset h1 { font-size: 2.25rem; line-height: 45px; }

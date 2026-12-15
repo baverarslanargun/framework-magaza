@@ -64,7 +64,10 @@ article { padding-block: 24px; border-bottom: 1px solid #ccc; }
 article:first-of-type { border-top: 1px solid #282524; }
 article:last-of-type { border-bottom-color: #282524; }
 .computer-photo { border: 1px solid var(--paper); border-radius: 8px; width: 100%; aspect-ratio: 1056 / 1290; object-fit: cover; }
-.edit { justify-self: start; color: #476766; font-weight: 500; }
+.edit { justify-self: start; color: #476766; font-weight: 500; scroll-margin-block: 80px; }
+@media (width < 1024px) {
+  .edit { display: flex; align-items: center; min-height: 44px; margin-block: -10px; }
+}
 [role=alert] { padding-block: 16px; color: var(--error); }
 .actions { display: flex; align-items: center; gap: 20px; margin-top: 16px; }
 .empty { display: grid; padding: 48px 0; place-items: center; gap: 20px; text-align: center; }

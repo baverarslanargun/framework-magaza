@@ -80,6 +80,11 @@ const name = computed(() => receipt.value?.title || props.config.choices.System 
 .breakdown > :last-child { margin-block: -4px 0; }
 .line + .line, strong + .line { margin-top: 8px; }
 .line > :nth-child(2) { white-space: nowrap; }
+@media (width < 1024px) {
+  .details { min-height: 44px; margin-block: -5px; }
+  .remove { min-height: 44px; margin-block: -10px; }
+  .remove::after { inset-block: 0; }
+}
 @media (max-width: 359px) {
   .computer { grid-template-columns: 52px minmax(0, 1fr); gap: 14px; }
   .line { flex-wrap: wrap; gap: 2px 6px; }
