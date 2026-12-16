@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import Laptop12Story from './Laptop12Story.vue'
 import type { ModelDetail } from '~/types/model'
 
 defineProps<{ detail: ModelDetail }>()
@@ -6,27 +7,44 @@ defineProps<{ detail: ModelDetail }>()
 
 <template>
   <div class="overview" :class="detail.model.slug">
-    <section
-      v-for="(feature, index) in detail.features" :key="index"
-      class="section" :class="[feature.format, { dark: feature.dark }]"
-    >
-      <div class="wrap story">
-        <h2 v-if="feature.title">{{ feature.title }} <span v-if="feature.accent">{{ feature.accent }}</span></h2>
-        <FeaturePicture v-if="feature.media" class="hero" :media="feature.media" />
-        <p v-if="feature.body">{{ feature.body }}</p>
-        <ExpansionPreview v-if="feature.format === 'ports'" :options="detail.ports" />
-        <div v-if="feature.cards" class="cards" :class="'count-' + feature.cards.length">
-          <article v-for="card in feature.cards" :key="card.title">
-            <FeaturePicture v-if="card.media" :media="card.media" />
-            <h3>{{ card.title }}</h3>
-            <p v-if="card.body">{{ card.body }}</p>
-            <NuxtLink v-if="card.href" :class="feature.format === 'press' ? 'link' : 'btn'" :to="card.href">{{ card.action }}</NuxtLink>
-          </article>
+    <template v-for="(feature, index) in detail.features" :key="index">
+      <ModelHighlights
+        v-if="index === 0 && detail.model.slug.startsWith('laptop')"
+        :model="detail.model.slug" :feature="feature"
+      />
+      <ModelEditions
+        v-else-if="feature.format === 'editions' && detail.model.slug.startsWith('laptop')"
+        :model="detail.model.slug" :feature="feature"
+      />
+      <ModelOffer
+        v-else-if="feature.format === 'business' || feature.format === 'repair'"
+        :model="detail.model.slug" :feature="feature"
+      />
+      <Laptop12Story v-else-if="detail.model.slug === 'laptop12'" :feature="feature" />
+      <section v-else class="section" :class="[feature.format, { dark: feature.dark }]">
+        <div class="wrap story">
+          <h2 v-if="feature.title">{{ feature.title }} <span v-if="feature.accent">{{ feature.accent }}</span></h2>
+          <FeaturePicture v-if="feature.media" class="hero" :media="feature.media" />
+          <p v-if="feature.body">{{ feature.body }}</p>
+          <ExpansionPreview v-if="feature.format === 'ports'" :options="detail.ports" />
+          <div v-if="feature.cards" class="cards" :class="'count-' + feature.cards.length">
+            <article v-for="card in feature.cards" :key="card.title">
+              <FeaturePicture v-if="card.media" :media="card.media" />
+              <h3>{{ card.title }}</h3>
+              <p v-if="card.body">{{ card.body }}</p>
+              <NuxtLink v-if="card.href" :class="feature.format === 'press' ? 'link' : 'btn'" :to="card.href">{{ card.action }}</NuxtLink>
+            </article>
+          </div>
+          <NuxtLink v-if="feature.href" class="btn outline" :to="feature.href">{{ feature.action }}</NuxtLink>
         </div>
-        <NuxtLink v-if="feature.href" class="btn outline" :to="feature.href">{{ feature.action }}</NuxtLink>
-      </div>
-    </section>
-    <p v-if="detail.model.slug === 'laptop13pro'" id="fw13pro-battery-info">
+      </section>
+    </template>
+    <p v-if="detail.model.slug === 'laptop12'" id="fw12-battery-info-anchor" class="battery">
+      ϟ Framework tested the Laptop 12 in July 2026 with an Intel Core 5 320 processor, Intel Graphics,
+      16GB of memory and a 512GB WD SN5000S SSD. The test streamed Netflix in 4K over Wi-Fi at 150 nits
+      in Best Power Efficiency mode. Battery life varies with the configuration and how you use the laptop.
+    </p>
+    <p v-if="detail.model.slug === 'laptop13pro'" class="battery" id="fw13pro-battery-info">
       ϟ Framework measured battery life in April 2026 on an Intel Core Ultra X7 358H with Arc B390 graphics,
       32GB of memory and 1TB of storage. The test streamed Netflix in 4K over Wi-Fi on Windows 11 in
       Best Power Efficiency mode. The 2.8K touchscreen ran at 60Hz and 250 nits, with volume at 30%
@@ -36,7 +54,8 @@ defineProps<{ detail: ModelDetail }>()
 </template>
 
 <style scoped>
-#fw13pro-battery-info { background: #1f1f1f; color: white; padding: 48px max(24px, (100% - 1120px) / 2); font-size: .875rem; }
+.battery { padding: 48px max(24px, (100% - 1120px) / 2); font-size: .875rem; }
+#fw13pro-battery-info { background: #1f1f1f; color: white; }
 .overview { background: var(--wash); color: #141d2a; }
 .dark { background: #000; color: white; }
 .story { display: grid; justify-items: center; gap: 28px; text-align: center; }
@@ -65,13 +84,8 @@ article h3 { font-size: clamp(1.25rem, 1.6vw, 1.5rem); line-height: 1.15; }
 .numbers .count-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .uses article { border-top: 1px solid var(--line); padding-top: 20px; }
 .uses h3 { font-size: 1rem; }
-.laptop13 section:first-child h2 { max-width: 40ch; font-size: clamp(1.6rem, 3.5vw, 3.125rem); }
-.highlights { background: white; padding-block: 40px; }
-.highlights .cards { gap: 32px; }
-.highlights article :deep(img), .highlights article :deep(video) { object-fit: contain; max-height: 276px; }
-.highlights article > .clip { aspect-ratio: 1; max-height: 276px; }
-.laptop13pro .highlights, .laptop13pro .press { background: black; color: white; }
-.laptop13pro :is(.press, .highlights) article p { color: #eee; }
+.laptop13pro .press { background: black; color: white; }
+.laptop13pro .press article p { color: #eee; }
 .press { padding-block: 32px; }
 .press .cards { justify-content: center; }
 .press .count-1 { max-width: 680px; grid-template-columns: 1fr; }

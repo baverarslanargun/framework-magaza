@@ -58,6 +58,42 @@ test('7040 hazır sürümde özellik tablosu liste fiyatını, satın alma kart�
   assert.equal(ready.product.price, 1799)
 })
 
+test('model kartları hazır ve DIY ürünlerin kendi yapılandırmalarını açar', () => {
+  for (const model of models.filter(item => item.slug.startsWith('laptop'))) {
+    const { features } = modelDetail(model)
+    const cards = features.find(item => item.format === 'editions')?.cards
+    assert.ok(cards)
+    const order = model.slug === 'laptop13' ? [1, 0] : [0, 1]
+    assert.deepEqual(cards.map(card => card.href),
+      order.map(index => '/configure/' + model.slug + '?product=' + model.editions[index]))
+    for (const card of cards) {
+      assert.equal(card.action, 'Configure now')
+      assert.ok(card.media && existsSync('public' + card.media.image))
+      assert.ok(card.badge && card.body)
+    }
+  }
+})
+
+test('model tanıtımlarındaki medya dosyaları ve sayfa içi bağlantılar kullanılabilir', () => {
+  for (const model of models.filter(item => item.slug.startsWith('laptop'))) {
+    const { features } = modelDetail(model)
+    for (const feature of features) {
+      assert.ok(feature.title.length < 190, model.slug)
+      const media = [feature.media, feature.extra, ...feature.cards?.map(card => card.media) ?? []]
+      for (const file of media) {
+        if (!file) continue
+        assert.ok(file.width && file.height && file.alt, file.image)
+        for (const path of [file.image, file.video, file.mobile, file.mobileVideo]) {
+          if (path) assert.ok(existsSync('public' + path), path)
+        }
+      }
+      if (!feature.href?.startsWith('/' + model.slug + '?tab=')) continue
+      const tab = feature.href.split('?tab=')[1]
+      assert.ok(model.tabs.includes(tab), feature.href)
+    }
+  }
+})
+
 test('Linux tablolarında sürüm, donanım ve destek bağlantıları eksiksiz gelir', () => {
   for (const model of models.filter(item => item.tabs.includes('linux'))) {
     const systems = modelDetail(model).resources.linux

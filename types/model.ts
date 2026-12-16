@@ -52,6 +52,8 @@ export interface FeatureMedia {
   width: number
   height: number
   mobile?: string
+  mobileWidth?: number
+  mobileHeight?: number
   video?: string
   mobileVideo?: string
 }
@@ -59,13 +61,18 @@ export interface FeatureMedia {
 export interface FeatureCard {
   title: string
   body: string
+  badge?: string
   media?: FeatureMedia
   action?: string
   href?: string
 }
 
 export interface ModelFeature extends FeatureCard {
-  format?: 'split' | 'reverse' | 'ports' | 'editions' | 'gallery' | 'uses' | 'numbers' | 'icons' | 'highlights' | 'press'
+  format?: 'split' | 'reverse' | 'ports' | 'editions' | 'gallery' | 'uses' | 'numbers' | 'icons'
+    | 'highlights' | 'press' | 'business' | 'repair' | 'hardware' | 'linux' | 'repair-guide'
+    | 'durability' | 'hinge' | 'dimensions' | 'details'
+  extra?: FeatureMedia
+  note?: string
   accent?: string
   dark?: boolean
   cards?: FeatureCard[]

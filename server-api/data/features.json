@@ -371,7 +371,7 @@
           },
           {
             "title": "15.85mm",
-            "body": "Thickness"
+            "body": "Height"
           },
           {
             "title": "1.4kg",
@@ -409,31 +409,33 @@
       },
       {
         "title": "The choice is yours",
-        "body": "",
+        "body": "Framework Laptop 13 Pro is available pre-built with Windows or Ubuntu pre-installed, or as a DIY Edition that lets you install the operating system of your choice.",
         "cards": [
           {
             "title": "DIY Edition",
-            "body": "Pick your own storage and operating system. Follow the setup guide to finish the assembly at home.",
+            "body": "Bring your own memory, storage, and operating system, including Linux, and build it yourself.",
             "media": {
               "image": "/stories/laptop13pro/diy.avif",
               "alt": "Preparing a DIY Edition for assembly",
               "width": 1280,
               "height": 1422
             },
-            "action": "Configure DIY Edition",
-            "href": "/configure/laptop13pro?product=laptop13pro-diy-intel-ultra-3"
+            "action": "Configure now",
+            "href": "/configure/laptop13pro?product=laptop13pro-diy-intel-ultra-3",
+            "badge": "Great for Linux & Windows"
           },
           {
             "title": "Pre-built",
-            "body": "Get a complete system with an operating system installed. Choose your configuration and start using it right out of the box.",
+            "body": "Ready to go out of the box with Ubuntu or Windows 11. Easy to upgrade or switch.",
             "media": {
               "image": "/stories/laptop13pro/pre-built.avif",
               "alt": "Assembled Framework Laptop 13 Pro",
               "width": 1280,
               "height": 1422
             },
-            "action": "Configure pre-built",
-            "href": "/configure/laptop13pro?product=laptop13pro-intel-ultra-3"
+            "action": "Configure now",
+            "href": "/configure/laptop13pro?product=laptop13pro-intel-ultra-3",
+            "badge": "With Ubuntu or Windows"
           }
         ],
         "format": "editions",
@@ -441,7 +443,7 @@
       },
       {
         "title": "Planning a volume purchase?",
-        "body": "Compare models for a team and ask about fleet support.",
+        "body": "",
         "media": {
           "image": "/stories/laptop13pro/fleet.avif",
           "alt": "A row of Laptop 13 Pro systems",
@@ -449,13 +451,14 @@
           "height": 512,
           "mobile": "/stories/laptop13pro/fleet-mobile.avif"
         },
-        "action": "Framework for Business",
+        "action": "Contact our Business team",
         "href": "/framework-for-business",
-        "dark": true
+        "dark": true,
+        "format": "business"
       },
       {
         "title": "Upgrade, customize, and repair",
-        "body": "Explore individual replacement parts and accessories for Laptop 13 Pro.",
+        "body": "Pick up new parts and modules for your Framework Laptop 13 Pro.",
         "media": {
           "image": "/stories/laptop13pro/parts.jpg",
           "alt": "An exploded layout of the keyboard, mainboard and Expansion Cards",
@@ -463,9 +466,10 @@
           "height": 666,
           "video": "/stories/laptop13pro/parts.mp4"
         },
-        "action": "Shop compatible parts",
+        "action": "Shop our Marketplace",
         "href": "/marketplace?compatibility=laptop13pro",
-        "dark": true
+        "dark": true,
+        "format": "repair"
       }
     ]
   },
@@ -1014,39 +1018,41 @@
         "format": "gallery"
       },
       {
-        "title": "The choice is yours",
-        "body": "",
+        "title": "The choice is yours 🙂",
+        "body": "Available pre-built with Windows 11, or assemble it yourself with DIY Edition and choose your preferred OS, including Linux.",
         "cards": [
           {
             "title": "DIY Edition",
-            "body": "Pick your own storage and operating system. Follow the setup guide to finish the assembly at home.",
+            "body": "Bring your own memory, storage, and operating system, including Linux, and build it yourself.",
             "media": {
               "image": "/stories/laptop16/diy.avif",
               "alt": "Preparing a DIY Edition for assembly",
               "width": 1280,
               "height": 1600
             },
-            "action": "Configure DIY Edition",
-            "href": "/configure/laptop16?product=laptop16-diy-amd-ai300"
+            "action": "Configure now",
+            "href": "/configure/laptop16?product=laptop16-diy-amd-ai300",
+            "badge": "Great for Linux & Windows"
           },
           {
             "title": "Pre-built",
-            "body": "Get a complete system with an operating system installed. Choose your configuration and start using it right out of the box.",
+            "body": "Ready to go out of the box with Windows 11. Easy to upgrade if you ever need more in the future.",
             "media": {
               "image": "/stories/laptop16/pre-built.avif",
               "alt": "Assembled Framework Laptop 16",
               "width": 1280,
               "height": 1600
             },
-            "action": "Configure pre-built",
-            "href": "/configure/laptop16?product=laptop16-amd-ai300"
+            "action": "Configure now",
+            "href": "/configure/laptop16?product=laptop16-amd-ai300",
+            "badge": "Great for Windows"
           }
         ],
         "format": "editions"
       },
       {
         "title": "Planning a volume purchase?",
-        "body": "Compare hardware for your development, design or engineering team.",
+        "body": "",
         "media": {
           "image": "/stories/laptop16/fleet.avif",
           "alt": "Silver Laptop 16 systems",
@@ -1054,12 +1060,13 @@
           "height": 512,
           "mobile": "/stories/laptop16/fleet-mobile.avif"
         },
-        "action": "Framework for Business",
-        "href": "/framework-for-business"
+        "action": "Contact our Business team",
+        "href": "/framework-for-business",
+        "format": "business"
       },
       {
         "title": "Upgrade, customize, and repair",
-        "body": "Find an input module or an Expansion Card for your Laptop 16.",
+        "body": "Pick up new parts and modules for your Framework 16.",
         "media": {
           "image": "/stories/laptop16/parts.jpg",
           "alt": "Input modules, spacers and keyboard",
@@ -1067,8 +1074,9 @@
           "height": 666,
           "video": "/stories/laptop16/parts.mp4"
         },
-        "action": "Shop compatible parts",
-        "href": "/marketplace?compatibility=laptop16"
+        "action": "Shop our Marketplace",
+        "href": "/marketplace?compatibility=laptop16",
+        "format": "repair"
       }
     ]
   },
@@ -1113,9 +1121,9 @@
         "format": "highlights"
       },
       {
-        "title": "It's a real computer Intel® Core™ Series 3 delivers up to 70% longer battery lifeϟ streaming Netflix 4K than the previous generation, all while running cool and quiet. Packed into a 12.2\" convertible body, it brings the full power of a lightweight Intel processor alongside dual Thunderbolt™ 4 ports for high-speed peripherals, 4K displays, and external GPU expansion.",
-        "body": "",
-        "action": "See specs",
+        "title": "It's a real computer",
+        "body": "Intel® Core™ Series 3 delivers up to 70% longer battery lifeϟ streaming Netflix 4K than the previous generation, all while running cool and quiet. Packed into a 12.2\" convertible body, it brings the full power of a lightweight Intel processor alongside dual Thunderbolt™ 4 ports for high-speed peripherals, 4K displays, and external GPU expansion.",
+        "action": "See full specs",
         "href": "/laptop12?tab=specs",
         "cards": [
           {
@@ -1140,7 +1148,7 @@
           },
           {
             "title": "Wi-Fi",
-            "body": "Supports Wi-Fi 7 Multi-Link Operation, including 2.4GHz, 5GHz, and 6GHz network bands, with an upgradeable Intel® BE213 card."
+            "body": "Supports Wi-Fi 7 Multi-Link Operation, including 2.4GHz, 5GHz, and 6GHz network bands, with an upgradeable Intel® BE213 card."
           }
         ],
         "media": {
@@ -1148,24 +1156,25 @@
           "width": 2720,
           "height": 2040,
           "alt": "Framework Laptop 12"
-        }
+        },
+        "format": "hardware"
       },
       {
         "title": "We don't just support Linux, we live in it",
         "body": "Choose a pre-built system with Fedora pre-installed or bring your own OS with the DIY Edition. Both run clamshell, tent, and tablet modes on officially supported Linux, with fwupd BIOS updates, fingerprint reader, and stylus support. We seed hardware to Fedora, Bazzite, CachyOS, and more for reliable support.",
         "media": {
-          "image": "/models/laptop12/feature.avif",
-          "alt": "A Linux desktop running on a Sage Laptop 12",
-          "width": 2720,
-          "height": 2040
+          "image": "/stories/laptop12/linux.svg",
+          "alt": "Illustration of a Linux Penguin wearing goggles piloting a purple and pink spaceship with mechanical stylus-like legs, landing on a light blue mountain peak against a lavender background.",
+          "width": 1600,
+          "height": 400
         },
-        "action": "Explore Linux",
+        "action": "Learn more",
         "href": "/laptop12?tab=linux",
-        "format": "split"
+        "format": "linux"
       },
       {
         "title": "Our easiest-to-repair computer yet",
-        "body": "Lift the input cover to reach the mainboard and battery. Scan a part label or choose your model in the repair guide.",
+        "body": "Framework Laptop 12 is built for repair and upgrades. Swap memory, storage, and worn parts with step-by-step guides and the one tool in the box. Yours to open, fix, and keep using.",
         "media": {
           "image": "/stories/laptop12/repair-guide.svg",
           "alt": "Illustrated view of replaceable Laptop 12 components",
@@ -1173,7 +1182,7 @@
           "height": 1635
         },
         "action": "Learn more about how to upgrade",
-        "href": "/laptop12?tab=whats-new",
+        "href": "https://youtu.be/yE48_MN8Ng4",
         "cards": [
           {
             "title": "1",
@@ -1208,26 +1217,33 @@
             "body": "Screwdriver has a built-in spudger tip for prying and routing cables during repairs."
           }
         ],
-        "format": "uses"
+        "format": "repair-guide",
+        "extra": {
+          "image": "/stories/laptop12/how-to-upgrade.svg",
+          "alt": "Youtube thumbnail showing two people lifting the input cover module off a Framework Laptop 12, revealing internal cables and labels.",
+          "width": 2720,
+          "height": 1530
+        }
       },
       {
         "title": "Hard to break",
         "body": "We overmolded shock-absorbing TPU over plastic with an inner metal structure to meet MIL-STD-810 durability standards. To prove its strength, we put it through rigorous testing:",
         "cards": [
           {
-            "title": "48 inches",
-            "body": "Test drop onto plywood"
+            "title": "48”",
+            "body": "Drop tests onto plywood"
           },
           {
             "title": "20,000",
             "body": "Power button presses"
           },
           {
-            "title": "1 million",
+            "title": "1,000,000",
             "body": "Touchscreen taps"
           }
         ],
-        "format": "numbers"
+        "format": "durability",
+        "note": "Plus a number of other drop, bump, and vibration tests."
       },
       {
         "title": "One laptop, every angle",
@@ -1239,13 +1255,11 @@
           "height": 2000,
           "video": "/models/laptop12/feature.mp4"
         },
-        "action": "Explore the stylus",
-        "href": "/products/laptop12-stylus",
-        "format": "reverse"
+        "format": "hinge"
       },
       {
         "title": "Five colors, all portable",
-        "body": "Pick a color now and change individual parts later.",
+        "body": "It’s not small enough to fit in your pocket, but it fits most places you'd actually want a laptop: your lap, a backpack, a tiny desk, an airplane tray. And it comes in five expressive colorways. Choose pre-built in Sage, or go DIY Edition in Sage, Bubblegum, Lavender, Black, or Gray.",
         "media": {
           "image": "/models/laptop12/upgrade.avif",
           "alt": "Five cases in lavender, gray, black, sage and pink",
@@ -1254,7 +1268,7 @@
         },
         "cards": [
           {
-            "title": "287mm",
+            "title": "287.00mm",
             "body": "Width"
           },
           {
@@ -1263,34 +1277,43 @@
           },
           {
             "title": "18.45mm",
-            "body": "Thickness"
+            "body": "Height"
           },
           {
             "title": "1.3kg",
             "body": "Weight"
           }
         ],
-        "format": "numbers"
+        "format": "dimensions",
+        "extra": {
+          "image": "/stories/laptop12/dimensions.svg",
+          "alt": "Size comparison chart of three Framework laptops shown from above: Laptop 16 (356.58mm wide, 290.2mm deep, 2.4kg), Laptop 12 (287.00mm wide, 213.38mm deep, 1.3kg), and Laptop 13 (296.63mm wide, 228.98mm deep, 1.4kg).",
+          "width": 1352,
+          "height": 568,
+          "mobile": "/stories/laptop12/dimensions-mobile.svg",
+          "mobileWidth": 501,
+          "mobileHeight": 514
+        }
       },
       {
-        "title": "Pick your ports",
-        "body": "Slide a card into a slot on either side. Move a port to the other side or swap in a different one when you need it.",
-        "media": {
-          "image": "/stories/laptop12/ports.jpg",
-          "alt": "Choosing ports on either side of Laptop 12",
-          "width": 1600,
-          "height": 1600,
-          "video": "/stories/laptop12/ports.mp4"
-        },
-        "format": "ports"
-      },
-      {
-        "title": "Everyday details",
+        "title": "",
         "body": "",
+        "format": "details",
         "cards": [
           {
+            "title": "Pick your ports",
+            "body": "External adapters are a thing of the past. Framework's Expansion Card system lets you choose exactly which ports you have, and exactly where they sit on the laptop. Mix and match USB-C, USB-A, HDMI, DisplayPort, and storage cards to connect older peripherals, add storage on the fly, or drive up to two 4K displays at 60Hz, two per Thunderbolt 4 port over DisplayPort 2.1.",
+            "media": {
+              "image": "/stories/laptop12/ports.jpg",
+              "alt": "Choosing ports on either side of Laptop 12",
+              "width": 1600,
+              "height": 1600,
+              "video": "/stories/laptop12/ports.mp4"
+            }
+          },
+          {
             "title": "Privacy",
-            "body": "Disconnect the camera and microphone with physical switches.",
+            "body": "Your privacy is protected at a hardware level, with physical switches that electrically cut off the webcam and microphones whenever you need.",
             "media": {
               "image": "/stories/laptop12/privacy.jpg",
               "alt": "Top edge of the display with privacy switches",
@@ -1301,7 +1324,7 @@
           },
           {
             "title": "Keyboard",
-            "body": "Choose a backlit keyboard for working in low light.",
+            "body": "Responsive full-size keys with 1.5mm key travel. Made in a wide range of language and layout options, now including an optional backlit US English Keyboard.",
             "media": {
               "image": "/stories/laptop12/keys.avif",
               "alt": "Typing on a gray keyboard",
@@ -1311,7 +1334,7 @@
           },
           {
             "title": "Fingerprint reader",
-            "body": "The optional reader sits in the power button.",
+            "body": "Instantly sign in with the optional fingerprint reader. It works with Windows Hello on Windows 11 and with libfprint 1.94.100 or newer on Linux. Available now on some distros with more coming soon. And because it's built into the replaceable Power Button Board, you can add it whenever you want, or skip it entirely.",
             "media": {
               "image": "/stories/laptop12/reader.avif",
               "alt": "A finger resting on the power button",
@@ -1323,38 +1346,40 @@
       },
       {
         "title": "The choice is yours",
-        "body": "",
+        "body": "Available pre-built with Fedora or Windows 11 or assemble it yourself with DIY Edition and choose your preferred OS, including Linux.",
         "cards": [
           {
             "title": "DIY Edition",
-            "body": "Pick your own storage and operating system. Follow the setup guide to finish the assembly at home.",
+            "body": "Bring your own memory, storage, and operating system, including Linux, and build it yourself.",
             "media": {
               "image": "/stories/laptop12/diy.avif",
               "alt": "Preparing a DIY Edition for assembly",
               "width": 1280,
               "height": 1422
             },
-            "action": "Configure DIY Edition",
-            "href": "/configure/laptop12?product=laptop12-diy-intel-series3"
+            "action": "Configure now",
+            "href": "/configure/laptop12?product=laptop12-diy-intel-series3",
+            "badge": "Great for Linux and Windows"
           },
           {
             "title": "Pre-built",
-            "body": "Get a complete system with an operating system installed. Choose your configuration and start using it right out of the box.",
+            "body": "Ready to go out of the box with Fedora or Windows 11. Easy to upgrade if your needs change in the future.",
             "media": {
               "image": "/stories/laptop12/pre-built.avif",
               "alt": "Assembled Framework Laptop 12",
               "width": 1280,
               "height": 1422
             },
-            "action": "Configure pre-built",
-            "href": "/configure/laptop12?product=laptop12-intel-series3"
+            "action": "Configure now",
+            "href": "/configure/laptop12?product=laptop12-intel-series3",
+            "badge": "With Fedora or Windows"
           }
         ],
         "format": "editions"
       },
       {
         "title": "Planning a volume purchase?",
-        "body": "Explore systems for a classroom or a team.",
+        "body": "",
         "media": {
           "image": "/stories/laptop12/fleet.jpg",
           "alt": "Laptop 12 systems in five different colors",
@@ -1362,21 +1387,22 @@
           "height": 500,
           "video": "/stories/laptop12/fleet.mp4"
         },
-        "action": "Framework for Business",
-        "href": "/framework-for-business"
+        "action": "Contact our Business team",
+        "href": "/framework-for-business",
+        "format": "business"
       },
       {
-        "title": "Upgrade, customize, and repair",
-        "body": "Find replacement parts and accessories that fit your laptop. Check compatibility before placing your order.",
+        "title": "Upgrade, customize, and repair.",
+        "body": "Pick up new parts and modules for your Framework 12.",
         "media": {
-          "image": "/stories/laptop12/repair.avif",
+          "image": "/stories/laptop12/marketplace.avif",
           "alt": "Replaceable parts and accessories laid out on a table",
           "width": 1280,
-          "height": 720
+          "height": 401
         },
-        "action": "Shop compatible parts",
+        "action": "Shop our Marketplace",
         "href": "/marketplace?compatibility=laptop12",
-        "format": "split"
+        "format": "repair"
       }
     ]
   },
@@ -1553,7 +1579,7 @@
           },
           {
             "title": "15.85mm",
-            "body": "Thickness"
+            "body": "Height"
           },
           {
             "title": "1.3kg",
@@ -1563,39 +1589,41 @@
         "format": "numbers"
       },
       {
-        "title": "The choice is yours",
-        "body": "",
+        "title": "The choice is yours.",
+        "body": "Available in multiple configurations: pre-built with Windows 11 or as a DIY Edition, allowing you to assemble it yourself and install your preferred OS, including Linux.",
         "cards": [
           {
             "title": "Pre-built",
-            "body": "Get a complete system with an operating system installed. Choose your configuration and start using it right out of the box.",
+            "body": "Ready to go out of the box with Windows 11 and easy to upgrade if you ever need more in the future.",
             "media": {
               "image": "/stories/laptop13/pre-built.avif",
               "alt": "Assembled Framework Laptop 13",
               "width": 1280,
               "height": 1422
             },
-            "action": "Configure pre-built",
-            "href": "/configure/laptop13?product=laptop13-amd-ai300"
+            "action": "Configure now",
+            "href": "/configure/laptop13?product=laptop13-amd-ai300",
+            "badge": "Great for Windows"
           },
           {
             "title": "DIY Edition",
-            "body": "Pick your own storage and operating system. Follow the setup guide to finish the assembly at home.",
+            "body": "Bring your own memory, storage, and operating system, including Linux, and build it yourself.",
             "media": {
               "image": "/stories/laptop13/diy.avif",
               "alt": "Preparing a DIY Edition for assembly",
               "width": 1280,
               "height": 1436
             },
-            "action": "Configure DIY Edition",
-            "href": "/configure/laptop13?product=laptop13-diy-amd-ai300"
+            "action": "Configure now",
+            "href": "/configure/laptop13?product=laptop13-diy-amd-ai300",
+            "badge": "Great for Linux"
           }
         ],
         "format": "editions"
       },
       {
         "title": "Planning a volume purchase?",
-        "body": "Find the right model for your team.",
+        "body": "",
         "media": {
           "image": "/models/laptop13/upgrade.avif",
           "alt": "Side view of three Laptop 13 systems",
@@ -1603,21 +1631,9 @@
           "height": 512,
           "mobile": "/stories/laptop13/fleet-mobile.avif"
         },
-        "action": "Framework for Business",
-        "href": "/framework-for-business"
-      },
-      {
-        "title": "Upgrade, customize, and repair",
-        "body": "Find replacement parts and accessories that fit your laptop. Check compatibility before placing your order.",
-        "media": {
-          "image": "/stories/laptop13/repair.avif",
-          "alt": "Replaceable parts and accessories laid out on a table",
-          "width": 1280,
-          "height": 800
-        },
-        "action": "Shop compatible parts",
-        "href": "/marketplace?compatibility=laptop13",
-        "format": "split"
+        "action": "Contact our Business team",
+        "href": "/framework-for-business",
+        "format": "business"
       }
     ]
   },

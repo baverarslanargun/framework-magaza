@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { FeatureMedia } from '~/types/model'
 
-defineProps<{ media: FeatureMedia }>()
+defineProps<{ media: FeatureMedia; once?: boolean }>()
 </script>
 
 <template>
@@ -10,6 +10,7 @@ defineProps<{ media: FeatureMedia }>()
     class="clip"
     :class="{ square: media.mobileVideo }"
     :style="{ '--ratio': media.width + '/' + media.height }"
+    :once="once"
     :src="media.video"
     :mobile-src="media.mobileVideo"
     :poster="media.image"
@@ -17,13 +18,17 @@ defineProps<{ media: FeatureMedia }>()
     :label="media.alt"
   />
   <picture v-else>
-    <source v-if="media.mobile" media="(max-width: 767px)" :srcset="media.mobile">
+    <source
+      v-if="media.mobile" media="(max-width: 1023px)" :srcset="media.mobile"
+      :width="media.mobileWidth" :height="media.mobileHeight"
+    >
     <img :src="media.image" :alt="media.alt" :width="media.width" :height="media.height" loading="lazy">
   </picture>
 </template>
 
 <style scoped>
-img { width: 100%; }
+picture { display: block; }
+img { width: 100%; height: auto; }
 .clip { aspect-ratio: var(--ratio); }
 @media (max-width: 1023px) { .square { aspect-ratio: 1; } }
 </style>
