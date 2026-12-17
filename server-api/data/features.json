@@ -470,6 +470,18 @@
         "href": "/marketplace?compatibility=laptop13pro",
         "dark": true,
         "format": "repair"
+      },
+      {
+        "format": "newsletter",
+        "title": "Keep track of what we’re working on with the Framework Newsletter.",
+        "body": "",
+        "media": {
+          "image": "/stories/laptop13pro/inside.avif",
+          "alt": "A teardown grid of Laptop 13 Pro and its parts. ",
+          "width": 5120,
+          "height": 3414
+        },
+        "note": "Testing conducted by Framework in April 2026 using Framework Laptop 13 Pro tested with Intel® Core™ Ultra X7 358H Processor, Intel® Arc™ B390 graphics, 2.8K touchscreen display, 32GB memory and 1TB storage, with display brightness set to 250nits, display refresh rate set to 60Hz, speaker volume as 30%, Dolby Atmos® disabled, and wireless enabled. Battery life tested by streaming Netflix 4K content in the Netflix app on Windows 11 under Best Power Efficiency mode. Battery life varies by use and configuration."
       }
     ]
   },
@@ -725,7 +737,7 @@
         "format": "highlights"
       },
       {
-        "title": "Customize it, like you own it",
+        "title": "Customize it, like you own it 😎",
         "body": "Framework Laptop 16 is a playground for those who want full control over their machine. With hot-swappable Input Modules, you can choose a Numpad, RGB Macropad, LED Matrix Module, or Spacers in a range of colors. Select your Keyboard from a variety of languages and layouts, including RGB, and place it exactly where you want. Our Expansion Card system lets you decide what ports you need and where they go, while color options like lavender and orange Bezels let you add your own personal touch.",
         "media": {
           "image": "/stories/laptop16/layout.jpg",
@@ -736,34 +748,30 @@
           "mobileVideo": "/stories/laptop16/layout-mobile.mp4",
           "mobile": "/stories/laptop16/layout-mobile.jpg"
         },
-        "action": "Explore modules",
-        "href": "/laptop16?tab=modules"
+        "format": "layout"
       },
       {
         "title": "Upgradeable graphics",
         "body": "Finally, a graphics upgrade in a laptop. You can now choose between NVIDIA® GeForce RTX™ 5070 Laptop GPU or AMD Radeon™ RX 7700S graphics. Swap in under 5 minutes with the one tool we include in the box.",
         "media": {
-          "image": "/stories/laptop16/graphics.avif",
-          "alt": "Inserting a Graphics Module at the rear of the laptop",
-          "width": 1440,
-          "height": 1440
-        },
-        "action": "See upgrades",
-        "href": "/laptop16?tab=whats-new",
-        "format": "split"
-      },
-      {
-        "title": "Compatible by design",
-        "body": "The NVIDIA® GeForce RTX™ 5070 Graphics Module fits earlier Laptop 16 systems. Check your power adapter and firmware before upgrading.",
-        "media": {
           "image": "/models/laptop16/feature.avif",
-          "alt": "Exploded view of a Graphics Module",
+          "alt": "Exploded view of a Framework Laptop 16 GPU.",
           "width": 1280,
           "height": 1280
         },
-        "action": "Explore gaming",
-        "href": "/laptop16?tab=gaming",
-        "format": "reverse"
+        "format": "graphics",
+        "note": "WE DID IT 🚀!"
+      },
+      {
+        "title": "Compatible by design",
+        "body": "We carefully selected components that offer strong driver support and out-of-the-box compatibility with popular distros, so you’re free to run the environment that suits your workflow, whether that's Linux or Windows.",
+        "media": {
+          "image": "/stories/laptop16/platforms.svg",
+          "alt": "\"( Linux / Windows )\" written in a pixel font.",
+          "width": 112,
+          "height": 8
+        },
+        "format": "compatibility"
       },
       {
         "title": "Performance & power ⚡",
@@ -771,7 +779,7 @@
         "cards": [
           {
             "title": "Cooler. Quieter.",
-            "body": "Heat sinks and two fans move heat away from the processor and graphics module.",
+            "body": "A new thermal system with Honeywell phase change thermal material, upgraded heatsinks, and redesigned fans keeps performance high and noise low.",
             "media": {
               "image": "/stories/laptop16/cooling.jpg",
               "alt": "Cooling fan in motion",
@@ -782,7 +790,7 @@
           },
           {
             "title": "Always be charging",
-            "body": "Connect a 240W USB-C adapter to supply power while charging the battery.",
+            "body": "Introducing our 240W USB-C power adapter. You can now run the system at max performance while charging the battery.",
             "media": {
               "image": "/stories/laptop16/charging.jpg",
               "alt": "Power adapter and cable",
@@ -791,7 +799,8 @@
               "video": "/stories/laptop16/charging.mp4"
             }
           }
-        ]
+        ],
+        "format": "columns"
       },
       {
         "title": "All the space you need!",
@@ -799,7 +808,7 @@
         "cards": [
           {
             "title": "Up to 10TB storage",
-            "body": "Fit two SSDs inside the laptop.",
+            "body": "Framework Laptop 16 comes with up to 10TB of storage across two SSDs.",
             "media": {
               "image": "/stories/laptop16/storage.svg",
               "alt": "M.2 drives in two sizes",
@@ -809,7 +818,7 @@
           },
           {
             "title": "Up to 96GB memory",
-            "body": "Replace the memory in either of the two DDR5 SO-DIMM slots.",
+            "body": "Up to 96GB of memory across two DDR5 SO-DIMM slots.",
             "media": {
               "image": "/stories/laptop16/memory.svg",
               "alt": "Two 48GB memory modules",
@@ -819,7 +828,7 @@
           },
           {
             "title": "16TB additional storage",
-            "body": "Fit two more M.2 drives in the Expansion Bay with the Dual M.2 Adapter.",
+            "body": "Upgrade to a Dual M.2 Adapter in the Expansion Bay, and you can add an additional 16TB.",
             "media": {
               "image": "/stories/laptop16/extra.svg",
               "alt": "Two 8TB SSDs",
@@ -827,11 +836,12 @@
               "height": 181
             }
           }
-        ]
+        ],
+        "format": "columns"
       },
       {
-        "title": "Upgrade at your pace",
-        "body": "Keep the screen, keyboard and chassis when you change the mainboard. Check the guide for the tools and modules you’ll need.",
+        "title": "Upgrade at your pace, not on a product cycle 👀",
+        "body": "Full cross-gen compatibility means your parts aren’t obsolete when your needs change. You can upgrade an original Framework Laptop 16 (AMD Ryzen™ 7040 Series) to the latest generation, part by part.",
         "media": {
           "image": "/models/laptop16/upgrade.avif",
           "alt": "Lifting out the mainboard",
@@ -839,24 +849,34 @@
           "height": 720,
           "mobile": "/stories/laptop16/mainboard-mobile.avif"
         },
-        "action": "Browse guides",
-        "href": "/guides?model=laptop16"
+        "format": "upgrade"
       },
       {
         "title": "Modularity packaged for portability",
-        "body": "The graphics bay, Expansion Cards and input modules can all change independently.",
+        "body": "The Framework Laptop 16 combines a CNC aluminum lid with a reinforced magnesium base for maximum rigidity and minimum bulk.",
         "media": {
-          "image": "/stories/laptop16/size.avif",
-          "alt": "Laptop 16 and removable modules shown to scale",
-          "width": 1280,
-          "height": 1280
+          "image": "/stories/laptop16/dimensions.svg",
+          "alt": "Illustration of Framework Laptops 16, showing dimensions with an Expansion Bay shell and with a Graphics Module.",
+          "width": 944,
+          "height": 578,
+          "mobile": "/stories/laptop16/dimensions-mobile.svg",
+          "mobileWidth": 374,
+          "mobileHeight": 750
         },
-        "action": "See specs",
-        "href": "/laptop16?tab=specs",
-        "format": "split"
+        "format": "sizes",
+        "cards": [
+          {
+            "title": "Dimensions with Expansion Bay Shell",
+            "body": "356.58mm x 270.00mm x 17.95mm\nWeight: 2.1kg"
+          },
+          {
+            "title": "Dimensions with Graphics Module",
+            "body": "356.58mm x 290.20mm x 20.95mm\nWeight: 2.4kg"
+          }
+        ]
       },
       {
-        "title": "Features. Not fluff.",
+        "title": "Features.\nNot fluff.",
         "body": "",
         "cards": [
           {
@@ -936,7 +956,7 @@
             }
           }
         ],
-        "format": "gallery"
+        "format": "showcase"
       },
       {
         "title": "Open source ecosystems",
@@ -947,12 +967,17 @@
           "height": 1000,
           "alt": "Open source ecosystems",
           "video": "/explore/ecosystem.mp4",
-          "mobileVideo": "/explore/ecosystem-mobile.mp4"
-        }
+          "mobileVideo": "/explore/ecosystem-mobile.mp4",
+          "mobileWidth": 1530,
+          "mobileHeight": 1684
+        },
+        "format": "ecosystem",
+        "action": "Explore GitHub",
+        "href": "https://github.com/FrameworkComputer/Framework-Laptop-16"
       },
       {
-        "title": "Community projects",
-        "body": "The input deck gives community projects room to experiment. See how other builders have used the space next to the keyboard.",
+        "title": "Community projects 🧪",
+        "body": "We've already seen the community deliver wild projects with the Framework Laptop 16, from LED Matrix control software to MIDI Keyboards and more.",
         "cards": [
           {
             "title": "LED battery monitor (with Spotify compatibility)",
@@ -1015,7 +1040,7 @@
             "action": "View project"
           }
         ],
-        "format": "gallery"
+        "format": "community"
       },
       {
         "title": "The choice is yours 🙂",
@@ -1077,6 +1102,17 @@
         "action": "Shop our Marketplace",
         "href": "/marketplace?compatibility=laptop16",
         "format": "repair"
+      },
+      {
+        "format": "newsletter",
+        "title": "Keep track of what we’re working on with the Framework Newsletter.",
+        "body": "",
+        "media": {
+          "image": "/stories/laptop16/inside.avif",
+          "alt": "Top-down studio shot of a disassembled Framework Laptop 16.",
+          "width": 3840,
+          "height": 2400
+        }
       }
     ]
   },
@@ -1403,6 +1439,20 @@
         "action": "Shop our Marketplace",
         "href": "/marketplace?compatibility=laptop12",
         "format": "repair"
+      },
+      {
+        "format": "newsletter",
+        "title": "Keep track of what we’re working on with the Framework Newsletter.",
+        "body": "",
+        "media": {
+          "image": "/stories/laptop12/repair.avif",
+          "alt": "Flat-lay of many disassembled Framework Laptop 12 components spread across a table, including mainboards, batteries, keyboards, trackpads, styluses, fans, expansion cards, and laptop covers in Sage, Bubblegum, and Lavender colorways.",
+          "width": 5120,
+          "height": 2880
+        },
+        "action": "Take our survey",
+        "href": "https://frameworkcomputer.typeform.com/to/q5BoD51G?utm_medium=12overview",
+        "note": "Testing conducted by Framework in July 2026 using Framework Laptop 12 tested with Intel® Core™ 5 320 Processor, Intel® Graphics, 16GB RAM and WD SN5000S 512GB SSD, with display brightness set to 150 nits and Wi-Fi enabled. Power mode set to Best Power Efficiency. Based on Netflix streaming 4K Video Playback. Actual battery life may be less than the test results and varies depending on product configuration and use, software, usage, operating conditions, power management settings and other factors. Maximum battery life will decrease with time. The stated Watt Hour (50Wh) is not an indication of battery life."
       }
     ]
   },
@@ -1456,8 +1506,6 @@
           "width": 2720,
           "height": 1530
         },
-        "action": "Shop storage and memory",
-        "href": "/marketplace/memory-storage",
         "cards": [
           {
             "title": "Storage",
@@ -1467,11 +1515,12 @@
             "title": "Memory",
             "body": "You can upgrade your RAM whenever you need to unlock higher performance. Our latest generation supports up to a massive 96GB of high-speed DDR5."
           }
-        ]
+        ],
+        "format": "columns"
       },
       {
-        "title": "Pick your ports",
-        "body": "Slide a card into a slot on either side. Move a port to the other side or swap in a different one when you need it.",
+        "title": "Expansion Cards",
+        "body": "External adapters are a thing of the past. The Framework Expansion Card system lets you choose exactly the ports you want and where you want them.",
         "media": {
           "image": "/stories/laptop13/ports.jpg",
           "alt": "Sliding in an Expansion Card and changing ports",
@@ -1498,7 +1547,7 @@
           },
           {
             "title": "Screen",
-            "body": "A 13.5” screen in a taller 3:2 aspect ratio for more efficient browsing, coding, writing, and more - now available in 2.2K (2256x1504, matte surface) and 2.8K (2880x1920, matte surface) offerings for improved visibility.",
+            "body": "A 13.5” screen in a taller 3:2 aspect ratio for more efficient browsing, coding, writing, and more — now available in 2.2K (2256x1504, matte surface) and 2.8K (2880x1920, matte surface) offerings for improved visibility.",
             "media": {
               "image": "/stories/laptop13/screen.avif",
               "width": 1280,
@@ -1508,7 +1557,7 @@
           },
           {
             "title": "Webcam",
-            "body": "An 80°+ field of view degree field of view makes you look great at any angle, and 1080p image and video keep you sharp.",
+            "body": "The front-facing webcam has an 80°+ field of view and records 1080p video. You can fit more of the room in the frame during a call.",
             "media": {
               "image": "/stories/laptop13/webcam.jpg",
               "width": 1320,
@@ -1528,7 +1577,8 @@
               "video": "/stories/laptop13/keys.mp4"
             }
           }
-        ]
+        ],
+        "format": "showcase"
       },
       {
         "title": "Respects your privacy.",
@@ -1555,19 +1605,18 @@
               "video": "/stories/laptop13/software.mp4"
             }
           }
-        ]
+        ],
+        "format": "columns"
       },
       {
-        "title": "A minimal and slim form factor.",
-        "body": "An aluminum enclosure built around swappable parts.",
+        "title": "All of this in a minimal and slim form factor.",
+        "body": "At just 15.85mm thick and under 1.3kg, gaining repairability doesn’t mean losing portability.",
         "media": {
           "image": "/stories/laptop13/chassis.avif",
           "alt": "The aluminum body viewed from below",
           "width": 1280,
           "height": 720
         },
-        "action": "See specs",
-        "href": "/laptop13?tab=specs",
         "cards": [
           {
             "title": "296.63mm",
@@ -1586,7 +1635,7 @@
             "body": "Weight"
           }
         ],
-        "format": "numbers"
+        "format": "dimensions"
       },
       {
         "title": "The choice is yours.",
@@ -1629,11 +1678,29 @@
           "alt": "Side view of three Laptop 13 systems",
           "width": 1280,
           "height": 512,
-          "mobile": "/stories/laptop13/fleet-mobile.avif"
+          "mobile": "/stories/laptop13/fleet-mobile.avif",
+          "mobileWidth": 1280,
+          "mobileHeight": 407
         },
         "action": "Contact our Business team",
         "href": "/framework-for-business",
         "format": "business"
+      },
+      {
+        "format": "newsletter",
+        "title": "Keep track of what we’re working on with the Framework Newsletter.",
+        "body": "Monthly-ish",
+        "media": {
+          "image": "/stories/laptop13/repair.avif",
+          "alt": "Hands placing a Framework Laptop 13 Mainboard into a Framework Laptop 13",
+          "width": 2560,
+          "height": 1600,
+          "mobile": "/stories/laptop13/inside-mobile.avif",
+          "mobileWidth": 1280,
+          "mobileHeight": 853
+        },
+        "action": "Take our survey",
+        "href": "https://frameworkcomputer.typeform.com/to/q5BoD51G?utm_medium=13overview"
       }
     ]
   },

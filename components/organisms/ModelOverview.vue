@@ -1,4 +1,10 @@
 <script setup lang="ts">
+import ModelNewsletter from './ModelNewsletter.vue'
+import StoryShowcase from './StoryShowcase.vue'
+import StoryColumns from './StoryColumns.vue'
+import CommunityProjects from './CommunityProjects.vue'
+import Laptop13Banner from './Laptop13Banner.vue'
+import Laptop16Story from './Laptop16Story.vue'
 import Laptop12Story from './Laptop12Story.vue'
 import type { ModelDetail } from '~/types/model'
 
@@ -20,6 +26,12 @@ defineProps<{ detail: ModelDetail }>()
         v-else-if="feature.format === 'business' || feature.format === 'repair'"
         :model="detail.model.slug" :feature="feature"
       />
+      <ModelNewsletter v-else-if="feature.format === 'newsletter'" :model="detail.model.slug" :feature="feature" />
+      <CommunityProjects v-else-if="feature.format === 'community'" :feature="feature" />
+      <StoryColumns v-else-if="feature.format === 'columns'" :feature="feature" :model="detail.model.slug" />
+      <StoryShowcase v-else-if="feature.format === 'showcase'" :feature="feature" />
+      <Laptop13Banner v-else-if="detail.model.slug === 'laptop13'" :feature="feature" />
+      <Laptop16Story v-else-if="detail.model.slug === 'laptop16'" :feature="feature" />
       <Laptop12Story v-else-if="detail.model.slug === 'laptop12'" :feature="feature" />
       <section v-else class="section" :class="[feature.format, { dark: feature.dark }]">
         <div class="wrap story">
@@ -39,24 +51,18 @@ defineProps<{ detail: ModelDetail }>()
         </div>
       </section>
     </template>
-    <p v-if="detail.model.slug === 'laptop12'" id="fw12-battery-info-anchor" class="battery">
-      ϟ Framework tested the Laptop 12 in July 2026 with an Intel Core 5 320 processor, Intel Graphics,
-      16GB of memory and a 512GB WD SN5000S SSD. The test streamed Netflix in 4K over Wi-Fi at 150 nits
-      in Best Power Efficiency mode. Battery life varies with the configuration and how you use the laptop.
-    </p>
-    <p v-if="detail.model.slug === 'laptop13pro'" class="battery" id="fw13pro-battery-info">
-      ϟ Framework measured battery life in April 2026 on an Intel Core Ultra X7 358H with Arc B390 graphics,
-      32GB of memory and 1TB of storage. The test streamed Netflix in 4K over Wi-Fi on Windows 11 in
-      Best Power Efficiency mode. The 2.8K touchscreen ran at 60Hz and 250 nits, with volume at 30%
-      and Dolby Atmos off. Battery life varies with use and configuration.
-    </p>
   </div>
 </template>
 
 <style scoped>
-.battery { padding: 48px max(24px, (100% - 1120px) / 2); font-size: .875rem; }
-#fw13pro-battery-info { background: #1f1f1f; color: white; }
 .overview { background: var(--wash); color: #141d2a; }
+.overview:is(.laptop13, .laptop16, .laptop13pro) {
+  --sheet: min(100% - 48px, 720px);
+  background: #f2f2f2; color: #1f1f1f;
+}
+.overview.laptop13pro { background: #000; color: white; }
+@media (min-width: 1024px) { .overview:is(.laptop13, .laptop16, .laptop13pro) { --sheet: calc(100% - 48px); } }
+@media (min-width: 1280px) { .overview:is(.laptop13, .laptop16, .laptop13pro) { --sheet: min(100% - 80px, 1360px); } }
 .dark { background: #000; color: white; }
 .story { display: grid; justify-items: center; gap: 28px; text-align: center; }
 h2 { max-width: 20ch; font-size: clamp(2.25rem, 5.5vw, 5.75rem); line-height: 1.1; }
@@ -96,10 +102,7 @@ article h3 { font-size: clamp(1.25rem, 1.6vw, 1.5rem); line-height: 1.15; }
 .press article a { order: 2; }
 .press article p { font-size: 1.1rem; margin: auto 0; }
 .keyboard .wrap { max-width: 1140px; }
-.keyboard .story > h2, .laptop16 .story > h2 { font-size: 1.875rem; max-width: 100%; }
-.laptop16 section:not(.editions) .story { text-align: left; justify-items: start; }
-.laptop16 .hero { border-radius: 12px; overflow: hidden; max-width: none; }
-.laptop16 .story > p { max-width: 96ch; }
+.keyboard .story > h2 { font-size: 1.875rem; max-width: 100%; }
 .laptop13pro .story > h2 { max-width: 21ch; }
 .split .story, .reverse .story, .ports .story { text-align: left; justify-items: start; }
 .split h2, .reverse h2, .ports h2 { font-size: clamp(2rem, 4vw, 4rem); }

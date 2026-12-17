@@ -35,6 +35,7 @@ defineProps<{ model: string; feature: ModelFeature }>()
 .summary { margin-bottom: 16px; }
 h2 { font-size: 30px; line-height: 36px; margin-bottom: 16px; color: #101828; }
 .laptop13 .summary { margin-bottom: 48px; }
+.laptop13 .summary > * { max-width: 708px; }
 .laptop13 h2 { margin-bottom: 4px; }
 .laptop12 h2 { font-size: 36px; line-height: 40px; }
 .laptop13pro { background: black; color: white; }
@@ -66,7 +67,6 @@ h3 { font-size: 24px; line-height: 32px; }
   .laptop13pro h2 { font-size: 96px; line-height: 1; }
   .laptop13pro .summary > * { width: calc(100% * 5 / 6 - 4px); }
   .laptop12 .summary > * { width: calc(100% * 11 / 12 - 2px); }
-  .laptop13 .summary > * { max-width: 708px; }
   .laptop13 h2 { margin-bottom: 8px; }
   .laptop16 .summary > * { width: calc(100% * 7 / 12 - 10px); }
   .laptop16 .summary p, .laptop13 .summary p { line-height: 1.778; }

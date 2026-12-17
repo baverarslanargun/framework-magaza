@@ -71,6 +71,8 @@ export interface ModelFeature extends FeatureCard {
   format?: 'split' | 'reverse' | 'ports' | 'editions' | 'gallery' | 'uses' | 'numbers' | 'icons'
     | 'highlights' | 'press' | 'business' | 'repair' | 'hardware' | 'linux' | 'repair-guide'
     | 'durability' | 'hinge' | 'dimensions' | 'details'
+    | 'columns' | 'layout' | 'graphics' | 'compatibility' | 'upgrade' | 'sizes'
+    | 'showcase' | 'ecosystem' | 'community' | 'newsletter'
   extra?: FeatureMedia
   note?: string
   accent?: string

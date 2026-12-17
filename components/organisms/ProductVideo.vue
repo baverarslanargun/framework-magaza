@@ -95,7 +95,8 @@ video { width: 100%; height: 100%; object-fit: cover; }
 @media (prefers-reduced-motion: reduce) {
   .single:not(:hover, :focus-within) .toggle { opacity: 1; }
 }
-.toggle, .fallback { position: absolute; z-index: 3; right: 16px; bottom: 16px; background: rgb(255 255 255 / 90%); color: var(--ink); }
-.toggle:hover { background: white; }
+.toggle, .fallback { position: absolute; z-index: 3; right: 16px; bottom: 16px; background: rgb(255 255 255 / 60%); color: #1f1f1f; }
+.toggle:hover, .toggle:focus-visible { background: white; }
+@media (min-width: 1024px) { .toggle, .fallback { right: 24px; bottom: 24px; } }
 .fallback { font-size: .75rem; padding: 6px; }
 </style>

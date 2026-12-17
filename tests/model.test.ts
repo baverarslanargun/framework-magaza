@@ -94,6 +94,42 @@ test('model tanıtımlarındaki medya dosyaları ve sayfa içi bağlantılar kul
   }
 })
 
+test('Laptop 13 bağlantı kartı videosunu, dört donanım detayını ve ölçülerini gösterir', () => {
+  const laptop = models.find(item => item.slug === 'laptop13')!
+  const { features } = modelDetail(laptop)
+  const ports = features.find(item => item.format === 'ports')
+  assert.ok(ports?.media?.video)
+  const showcase = features.find(item => item.format === 'showcase')
+  assert.deepEqual(showcase?.cards?.map(card => card.title), ['Battery', 'Screen', 'Webcam', 'Keyboard'])
+  const dimensions = features.find(item => item.format === 'dimensions')
+  assert.deepEqual(dimensions?.cards?.map(card => card.body), ['Width', 'Depth', 'Height', 'Weight'])
+})
+
+test('Laptop 16 bileşenleri doğru görselleri ve beş topluluk projesini kullanır', () => {
+  const laptop = models.find(item => item.slug === 'laptop16')!
+  const { features } = modelDetail(laptop)
+  const sizes = features.find(item => item.format === 'sizes')
+  assert.match(sizes?.media?.image ?? '', /dimensions.svg$/)
+  assert.ok(sizes?.media?.mobile)
+  assert.equal(sizes?.cards?.length, 2)
+  const community = features.find(item => item.format === 'community')
+  assert.equal(community?.cards?.length, 5)
+  for (const card of community?.cards ?? []) {
+    assert.ok(card.media)
+    assert.match(card.href ?? '', /^https:\/\/(github.com|community.frame.work)\//)
+  }
+})
+
+test('modelin son görseli, anketi ve pil testi bilgisi doğru sürüme aittir', () => {
+  for (const model of models.filter(item => item.slug.startsWith('laptop'))) {
+    const end = modelDetail(model).features.at(-1)
+    assert.equal(end?.format, 'newsletter')
+    assert.ok(end.media?.image.startsWith('/stories/' + model.slug + '/'))
+    assert.equal(!!end.href, ['laptop12', 'laptop13'].includes(model.slug))
+    assert.equal(!!end.note, ['laptop12', 'laptop13pro'].includes(model.slug))
+  }
+})
+
 test('Linux tablolarında sürüm, donanım ve destek bağlantıları eksiksiz gelir', () => {
   for (const model of models.filter(item => item.tabs.includes('linux'))) {
     const systems = modelDetail(model).resources.linux
