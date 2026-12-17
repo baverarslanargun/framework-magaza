@@ -6,7 +6,6 @@ const props = defineProps<{ data: Configurator; version: Version; region: Region
 const emit = defineEmits<{ select: [version: Version]; family: [model: string, ready: boolean] }>()
 const diy = (item: Version) => item.slug.includes('-diy-')
 const sameEdition = computed(() => props.data.versions.filter(item => diy(item) === diy(props.version)))
-const other = computed(() => oppositeEdition(props.data.versions, props.version))
 const model = computed(() => props.data.model.slug)
 const editions = [
   { title: 'DIY Edition', subtitle: 'Build it yourself and bring your OS, including Linux.', colors: ['Black', 'Gray', 'Lavender', 'Bubblegum', 'Sage'] },
@@ -16,7 +15,8 @@ const family = [{ id: 'laptop13pro', name: 'Laptop 13 Pro' }, { id: 'laptop13', 
 const unavailable = (id: string) => id === 'laptop13' && !diy(props.version)
 
 function chooseEdition(wantsDIY: boolean) {
-  if (other.value && wantsDIY !== diy(props.version)) emit('select', other.value)
+  const target = editionTarget(props.data.versions, props.version, wantsDIY)
+  if (target) emit('select', target)
 }
 
 function processor(item: Version) {
@@ -30,7 +30,7 @@ function processor(item: Version) {
       <button
         v-for="item in family" :key="item.id" type="button"
         :disabled="unavailable(item.id)" :aria-pressed="item.id === model"
-        @click="item.id !== model && emit('family', item.id, !diy(version))"
+        @click="item.id === model ? chooseEdition(diy(version)) : emit('family', item.id, !diy(version))"
       >
         <strong>{{ item.name }}</strong>
         <span v-if="unavailable(item.id)" class="small extra">Out of stock</span>

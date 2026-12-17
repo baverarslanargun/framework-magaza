@@ -12,10 +12,12 @@ export function startLaptop(version: Version): SavedBuild {
   return { slug: version.slug, choices, extras: [...version.kit?.included ?? []] }
 }
 
-export function lockedSteps(version: Version, missing: string[]) {
+export function lockedSteps(version: Version, missing: string[], previous?: string[]) {
   if (!version.slug.startsWith('laptop16') || version.media?.locked || !missing.length) return []
   const order = [...version.groups.map(group => group.name), 'Input Modules', 'Expansion Cards']
-  return order.slice(order.indexOf(missing[0]) + 1)
+  const later = order.slice(order.indexOf(missing[0]) + 1)
+  // İşlemci değişince yüzey yeniden seçilir ama daha önce açılan klavye kullanılabilir kalır.
+  return previous ? later.filter(name => previous.includes(name)) : later
 }
 
 function inactivePrice(version: Version) {

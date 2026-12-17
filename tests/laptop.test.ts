@@ -157,6 +157,22 @@ test('yalnızca Laptop 16 için sonraki adımlar ilk eksik seçimi bekler', () =
   }
 })
 
+test('işlemci değişince açılmış klavye kullanılabilir ancak yüzey seçilmeden sipariş verilmez', () => {
+  const special = diy.variants!.find(row => row.hapticDispatch)!
+  const build = completeBuild(diy, special)
+  const before = lockedSteps(diy, laptopQuote(diy, build).missing)
+  assert.ok(selectHardware(diy, build, 'Touchpad', 'One Piece Haptic Touchpad'))
+  assert.ok(selectHardware(diy, build, 'System', 'Ryzen™ AI 7 350'))
+  const { missing } = laptopQuote(diy, build)
+  assert.deepEqual(missing, ['Touchpad'])
+  assert.deepEqual(lockedSteps(diy, missing, before), [])
+  assert.ok(selectHardware(diy, build, 'Keyboard', 'One Piece Keyboard Module - US English'))
+  assert.equal(pricedLaptop(sixteen, diy, build), null)
+  assert.ok(selectHardware(diy, build, 'Touchpad', 'Three Piece Touchpad'))
+  assert.equal(pricedLaptop(sixteen, diy, build)?.total, 2429)
+  assert.ok(lockedSteps(diy, ['System']).includes('Keyboard'))
+})
+
 test('üç parçalı yüzeyde eski üretim partileri ve uyumsuz ekran kartı ayrılır', () => {
   for (const version of [diy, prebuilt]) {
     const row = version.variants!.find(item => item.hapticDispatch)!

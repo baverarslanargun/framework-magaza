@@ -9,7 +9,10 @@ const route = useRoute()
 const cart = useCartStore()
 const { region } = useRegion()
 const toast = useToast()
-const drafts = new Map<string, SavedBuild>()
+const router = useRouter()
+const drafts = new Map<number, SavedBuild>()
+let entry = 0
+const visit = ref(0)
 // SSR sırasında seçilen bir radyo düğmesi Vue bağlanırken ilk değerine dönebilir.
 const interactive = ref(false)
 onMounted(() => { interactive.value = true })
@@ -48,16 +51,24 @@ const sections = computed(() => [
   { title: 'Customization', groups: groups.value.filter(group => custom.includes(group.name)) },
 ].filter(section => section.groups.length))
 
+function openEdition(next: Version, draft?: SavedBuild) {
+  pane.value?.scrollTo({ top: 0 })
+  if (import.meta.client) window.scrollTo({ top: 0 })
+  preview.value = ''
+  sectionName.value = ''
+  warning.value = undefined
+  build.value = draft?.slug === next.slug ? draft : defaultBuild(next)
+  visit.value++
+}
+
 watch(() => route.query, (query) => {
+  const position = Number(router.options.history.state.position ?? 0)
   const requested = startingVersion(props.data, String(query.product || editing.value?.slug || ''))
   if (requested.slug !== build.value.slug) {
-    drafts.set(build.value.slug, build.value)
-    pane.value?.scrollTo({ top: 0 })
-    preview.value = ''
-    sectionName.value = ''
-    warning.value = undefined
-    build.value = drafts.get(requested.slug) ?? defaultBuild(requested)
+    drafts.set(entry, build.value)
+    openEdition(requested, drafts.get(position))
   }
+  entry = position
   panel.value = query.compare === '1' ? 'compare' : undefined
   help.value = Object.keys(questionGroups).find(name => questionGroups[name].includes(Number(query.faq))) ?? ''
   details.value = guides.find(item => item.ids.includes(Number(query.details)))
@@ -108,12 +119,16 @@ function switchFamily(model: string, ready: boolean) {
 }
 
 function select(next: Version) {
-  if (next.slug !== build.value.slug) updateAddress(next.slug)
-  else panel.value = undefined
+  panel.value = undefined
+  // Kartla açılan sürüm temiz başlar, Geri ve İleri ise o sayfanın seçimlerini korur.
+  if (next.slug !== build.value.slug) {
+    drafts.delete(entry + 1)
+    return updateAddress(next.slug)
+  }
+  if (next.kit && !editing.value) openEdition(next)
 }
 
 function restore(saved: SavedBuild) {
-  drafts.set(build.value.slug, build.value)
   const defaults = defaultBuild(startingVersion(props.data, saved.slug))
   build.value = { slug: saved.slug, choices: { ...defaults.choices, ...saved.choices }, extras: [...saved.extras] }
   nextTick(() => laptop.value?.initialSteps())
@@ -191,7 +206,7 @@ function add() {
     <BuildWarning v-if="warning" :message="warning.message" :section="warning.section"
       @close="closeWarning()" @go="closeWarning(true)" />
     <main id="content" tabindex="-1">
-      <ConfigurationGallery :key="version.slug" :images="version.gallery" :group="sectionName" :preview="preview" :title="data.model.name"
+      <ConfigurationGallery :key="version.slug + visit" :images="version.gallery" :group="sectionName" :preview="preview" :title="data.model.name"
         :compact="['laptop12', 'laptop13', 'laptop13pro'].includes(data.model.slug)" :slides="version.media?.slides"
         :color="build.choices.Color || version.media?.initialColor"
       />
@@ -213,7 +228,7 @@ function add() {
           </div>
           <template v-if="version.kit && quote">
             <LaptopForm
-              :key="version.slug" ref="laptop" :kit="version.kit" :version="version" :build="build"
+              :key="version.slug + visit" ref="laptop" :kit="version.kit" :version="version" :build="build"
               @update="build = $event" @help="help = $event" @details="showPart" @preview="showPreview"
               @notify="notify = $event" @compare="panel = 'compare'"
             />

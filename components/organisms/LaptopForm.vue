@@ -27,7 +27,7 @@ function sectionTitle(name: string) {
 const sections = computed(() => ['Configuration', 'Expansion Bay System', 'Customization'].map(title => ({
   title, groups: groups.value.filter(group => !spacerNames.includes(group.name) && sectionTitle(group.name) === title),
 })).filter(section => section.groups.length))
-const locked = computed(() => lockedSteps(props.version, quote.value.missing))
+const locked = ref<string[]>([])
 const form = ref<HTMLElement>()
 const attempted = ref(false)
 const nativeColors = ref(false)
@@ -38,6 +38,7 @@ function open(name: string) {
 }
 
 function initialSteps() {
+  locked.value = lockedSteps(props.version, quote.value.missing)
   expanded.value = []
   attempted.value = false
   nativeColors.value = false
@@ -54,7 +55,9 @@ function toggle(name: string) {
 function advance(build: SavedBuild, name: string, preview?: string) {
   emit('update', build)
   if (preview !== undefined) emit('preview', name, preview)
-  const next = laptopQuote(props.version, build).missing[0] ?? 'Expansion Cards'
+  const { missing } = laptopQuote(props.version, build)
+  locked.value = lockedSteps(props.version, missing, locked.value)
+  const next = missing[0] ?? 'Expansion Cards'
   if (next !== name) open(next)
   if (name === 'Keyboard' && showModules(props.version, build)) open('Input Modules')
 }

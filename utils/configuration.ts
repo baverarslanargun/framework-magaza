@@ -8,6 +8,13 @@ export function startingVersion(data: Configurator, slug?: string) {
     ?? data.versions[0]
 }
 
+export function editionTarget(versions: Version[], current: Version, wantsDIY: boolean) {
+  const diy = (item: Version) => item.slug.includes('-diy-')
+  if (diy(current) !== wantsDIY) return oppositeEdition(versions, current)
+  if (current.product.stock) return current
+  return versions.find(item => diy(item) === wantsDIY && item.product.stock > 0)
+}
+
 export function oppositeEdition(versions: Version[], current: Version) {
   if (current.media) return versions.find(item => item.slug === current.media?.switchTo)
   const series = (item: Version) => item.slug.replace('-diy-', '-')

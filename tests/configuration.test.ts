@@ -7,7 +7,7 @@ import { models } from '../server-api/models.ts'
 import { readData } from '../server-api/catalog.ts'
 import { questionGroups } from '../data/questionGroups.ts'
 import type { HelpItem } from '../types/configurator.ts'
-import { defaultBuild, oppositeEdition, priceBuild, startingVersion } from '../utils/configuration.ts'
+import { defaultBuild, editionTarget, oppositeEdition, priceBuild, startingVersion } from '../utils/configuration.ts'
 
 test('sürüm değiştirme bağlantıları siparişe açık olan karşı sürümü gösterir', () => {
   for (const model of models.filter(item => item.slug.startsWith('laptop'))) {
@@ -28,6 +28,20 @@ test('sürüm değiştirme bağlantıları siparişe açık olan karşı sürüm
 
 const pro = configurator(models.find(item => item.slug === 'laptop13pro')!)
 const intel = startingVersion(pro, 'laptop13pro-diy-intel-ultra-3')
+
+test('sürüm kartı stoktaki bilgisayarı korur, eski seriden güncel sürüme gider', () => {
+  for (const model of models.filter(item => item.slug.startsWith('laptop'))) {
+    const { versions } = configurator(model)
+    for (const current of versions) {
+      const diy = current.slug.includes('-diy-')
+      const target = editionTarget(versions, current, diy)
+      if (current.product.stock) assert.equal(target, current)
+      else if (model.slug === 'laptop13' && !diy) assert.equal(target, undefined)
+      else assert.ok(target?.product.stock, current.slug)
+      assert.equal(editionTarget(versions, current, !diy), oppositeEdition(versions, current))
+    }
+  }
+})
 
 test('karşılaştırma sütunları ve SSS ilgili sistemle eşleşiyor', () => {
   const versions = models.filter(m => m.slug !== 'keyboard').flatMap(m => configurator(m).versions)
