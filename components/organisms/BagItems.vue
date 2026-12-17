@@ -2,7 +2,7 @@
 import { useCartStore } from '~/stores/cart'
 import type { Version } from '~/types/configurator'
 
-defineProps<{ versions?: Version[] }>()
+defineProps<{ versions?: Version[]; reviews?: Map<string, string> }>()
 const cart = useCartStore()
 const { region } = useRegion()
 </script>
@@ -17,7 +17,7 @@ const { region } = useRegion()
     <p v-if="cart.limit" role="alert">{{ cart.limit }}</p>
     <article v-for="item in cart.items" :key="item.id">
       <ComputerInBag v-if="item.configuration && versions" :item="item" :config="item.configuration"
-        :region="region" :version="versions.find(version => version.slug === item.slug)" @remove="cart.remove(item.id)"
+        :region="region" :review="reviews?.get(item.id)" :version="versions.find(version => version.slug === item.slug)" @remove="cart.remove(item.id)"
       >
         <template #photo>
           <NuxtLink :to="'/products/' + item.slug">

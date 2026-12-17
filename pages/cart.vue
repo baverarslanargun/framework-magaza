@@ -12,6 +12,16 @@ const versions = shallowRef<Version[]>(models.value.flatMap(name => {
   return data.value?.versions ?? []
 }))
 const loading = ref(new Set<string>())
+const reviews = computed(() => {
+  const notices = new Map<string, string>()
+  for (const item of cart.items) {
+    const version = versions.value.find(v => v.slug === item.slug)
+    if (!version?.kit) continue
+    const message = reviewLaptop(version, item)
+    if (message) notices.set(item.id, message)
+  }
+  return notices
+})
 
 async function loadModel(name: string) {
   if (loading.value.has(name) || versions.value.some(version => version.product.model === name)) return
@@ -44,9 +54,9 @@ useSeoMeta({ title: 'Shopping bag', robots: 'noindex' })
     <div>
       <h1>Your Bag</h1>
       <LoadingBlock v-if="loading.size" label="Loading product details" />
-      <BagItems v-else :versions="versions" />
+      <BagItems v-else :versions="versions" :reviews="reviews" />
     </div>
-    <BagSummary :versions="versions" />
+    <BagSummary :versions="versions" :pending="!!loading.size" :needs-review="!!reviews.size" />
   </main>
 </template>
 

@@ -18,10 +18,19 @@ export function orderLimit(lines: CartItem[]) {
   return ''
 }
 
+function readableLine(item: CartItem) {
+  if (!item?.sku || !item.id || !item.slug || !(item.price > 0) || !Number.isInteger(item.quantity)) return false
+  const config = item.configuration
+  if (!config) return true
+  return typeof config.model === 'string' && Array.isArray(config.extras) && Array.isArray(config.labels)
+    && config.choices && typeof config.choices === 'object'
+    && [...Object.values(config.choices), ...config.extras, ...config.labels].every(value => typeof value === 'string')
+}
+
 export function mergeBag(account: CartItem[], guest: CartItem[]) {
   const merged: CartItem[] = []
   for (const line of [...account, ...guest]) {
-    if (!line || !line.sku || !line.id || !line.price || !Number.isInteger(line.quantity)) continue
+    if (!readableLine(line)) continue
     if (merged.some(item => item.id === line.id)) continue
     const same = merged.filter(item => item.sku === line.sku)
     const used = same.reduce((total, item) => total + item.quantity, 0)

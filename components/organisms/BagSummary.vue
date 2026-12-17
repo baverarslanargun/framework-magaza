@@ -2,7 +2,7 @@
 import type { Version } from '~/types/configurator'
 import { useCartStore } from '~/stores/cart'
 
-const props = defineProps<{ versions: Version[] }>()
+const props = defineProps<{ versions: Version[]; pending: boolean; needsReview: boolean }>()
 const cart = useCartStore()
 const { region } = useRegion()
 const showDates = ref(false)
@@ -26,15 +26,16 @@ const calendar = computed(() => {
         <div><dt>Total</dt><dd><PriceText :amount="cart.subtotal" :region="region" cents /></dd></div>
       </dl>
       <DepositSummary v-if="cart.deposit" :deposit="cart.deposit" :total="cart.subtotal" :region="region" />
-      <NuxtLink v-if="!cart.limit" class="btn" to="/checkout/address">Continue to Checkout</NuxtLink>
+      <p v-if="needsReview" role="status">Review the marked configurations to confirm your total and delivery dates.</p>
+      <NuxtLink v-if="!cart.limit && !needsReview && !pending" class="btn" to="/checkout/address">Continue to Checkout</NuxtLink>
       <AppButton v-else disabled>Continue to Checkout</AppButton>
     </div>
     <ul class="benefits">
-      <li v-if="batch">
+      <li v-if="batch && !needsReview">
         <AppIcon name="local_shipping" />
         <button aria-haspopup="dialog" @click="showDates = true">{{ batch.batch }} - {{ batch.ships }}</button>
       </li>
-      <li v-else><AppIcon name="local_shipping" /> Ships within 5 business days</li>
+      <li v-else-if="!needsReview && !pending"><AppIcon name="local_shipping" /> Ships within 5 business days</li>
       <li v-if="cart.deposit"><AppIcon name="monetization_on" /> Cancel your pre-order any time before shipment for a full refund</li>
       <li><AppIcon name="verified_user" /> <NuxtLink to="/warranty">Limited warranty</NuxtLink></li>
       <li v-if="region.currency === 'EUR'"><AppIcon name="privacy_tip" /> <NuxtLink to="/your-europe-guarantee-rights">Your EU guarantee rights</NuxtLink></li>

@@ -31,7 +31,10 @@ export function checkedLines(cart: CartItem[], products: Product[], systems: Con
       const priced = priceBuild(data, { slug: product.slug, choices: config.choices, extras: config.extras })
       if (!priced || priced.model !== config.model) throw new Error('configuration')
       const preorder = priced.preorder ?? product.status === 'preorder'
-      if (preorder !== line.preorder || config.batch !== priced.batch) throw new Error('configuration')
+      if (preorder !== line.preorder || config.batch !== priced.batch || config.ships !== priced.ships) {
+        throw new Error('configuration')
+      }
+      if (config.labels.join('\n') !== priced.labels.join('\n')) throw new Error('configuration')
       if (priced.batch && priced.ships) delivery = { batch: priced.batch, ships: priced.ships }
       // Hazır paketlerde, ayrı satılmayan renkler de bulunabilir.
       const kit = data.versions.find(version => version.slug === product.slug)?.kit

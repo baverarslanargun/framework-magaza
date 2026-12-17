@@ -3,7 +3,7 @@ import type { CartItem, Configuration } from '~/types/cart'
 import type { Version } from '~/types/configurator'
 import type { Region } from '~/types/region'
 
-const props = defineProps<{ item: CartItem; config: Configuration; version?: Version; region: Region }>()
+const props = defineProps<{ item: CartItem; config: Configuration; version?: Version; region: Region; review?: string }>()
 defineEmits<{ remove: [] }>()
 const expanded = ref(true)
 const detailsId = useId()
@@ -25,8 +25,10 @@ const name = computed(() => receipt.value?.title || props.config.choices.System 
       </p>
       <div class="actions">
         <slot name="quantity" />
+        <slot v-if="review" name="edit" />
         <button class="remove" :aria-label="'Remove ' + name" @click="$emit('remove')">Remove</button>
       </div>
+      <p v-if="review" class="review" role="status">{{ review }}</p>
       <div class="detail-title">
         <button class="details" :aria-expanded="expanded" :aria-controls="detailsId" @click="expanded = !expanded">
           {{ expanded ? 'Hide' : 'Show' }} product details
@@ -34,7 +36,7 @@ const name = computed(() => receipt.value?.title || props.config.choices.System 
         </button>
       </div>
       <div v-show="expanded" :id="detailsId" class="breakdown">
-        <template v-if="receipt">
+        <template v-if="receipt && !review">
           <div v-for="section in receipt.sections" :key="section.title">
             <div class="line">
               <strong>{{ section.title }}</strong>
@@ -56,7 +58,7 @@ const name = computed(() => receipt.value?.title || props.config.choices.System 
           <p v-for="line in config.labels" :key="line">{{ line }}</p>
         </div>
         <strong class="line">Product Price <PriceText :amount="item.price" :region="region" cents /></strong>
-        <slot name="edit" />
+        <slot v-if="!review" name="edit" />
       </div>
     </div>
   </div>
@@ -74,6 +76,7 @@ const name = computed(() => receipt.value?.title || props.config.choices.System 
 .remove { text-decoration: underline; text-underline-offset: 6px; position: relative; }
 .remove::after { position: absolute; content: ''; inset: -8px; }
 .details, .line { display: flex; justify-content: space-between; gap: 12px; }
+.review { margin-top: 12px; font-size: .875rem; line-height: 1.5; color: #854812; }
 .detail-title { border-top: 1px solid #e6e5e4; padding-top: 16px; margin-top: 24px; }
 .details { align-items: center; width: 100%; min-height: 34px; font-weight: 600; }
 .breakdown { display: grid; gap: 20px; padding-top: 20px; overflow-wrap: anywhere; }

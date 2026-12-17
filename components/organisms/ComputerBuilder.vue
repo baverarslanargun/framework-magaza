@@ -30,6 +30,10 @@ const previousFocus = ref<HTMLElement>()
 const editId = computed(() => String(route.query.edit || ''))
 const editing = computed(() => cart.items.find(item => item.id === editId.value && item.configuration?.model === props.data.model.slug))
 const available = computed(() => cart.remaining(product.value.sku, product.value.stock, editing.value?.id))
+const review = computed(() => {
+  const item = editing.value
+  return item?.slug === version.value.slug ? reviewLaptop(version.value, item) : ''
+})
 const canAdd = computed(() => !editId.value ? available.value > 0 : !!editing.value && available.value >= editing.value.quantity)
 const showInfo = ref(false)
 const { save: saveToAccount, saving, previous } = useSavedConfiguration(props.data, restore)
@@ -120,7 +124,9 @@ function restore(saved: SavedBuild) {
 watch(editing, (line) => {
   if (!line?.configuration || (route.query.product && route.query.product !== line.slug)) return
   const saved = { slug: line.slug, choices: line.configuration.choices, extras: line.configuration.extras }
-  if (priceBuild(props.data, saved)) restore(saved)
+  if (priceBuild(props.data, saved)) return restore(saved)
+  const original = props.data.versions.find(item => item.slug === line.slug)
+  if (original?.kit) restore(recoverLaptop(original, saved))
 }, { immediate: true })
 
 function saveReminder() {
@@ -193,7 +199,12 @@ function add() {
         <div class="options">
           <h1>{{ data.model.name }}</h1>
           <p>{{ version.media?.title || product.title }}</p>
-          <p v-if="editId && !editing" role="alert">This item isn't in your bag. <NuxtLink to="/cart">Check your bag</NuxtLink></p>
+          <p v-if="editId && cart.ready && !editing" role="alert">This item isn't in your bag. <NuxtLink to="/cart">Check your bag</NuxtLink></p>
+          <div v-if="review && editing" class="review" role="status">
+            <p>{{ review }}</p>
+            <p>Saved price <PriceText :amount="editing.price" :region="region" cents />. Your bag stays the same until you update it.</p>
+            <NuxtLink class="link" to="/cart">Return to bag</NuxtLink>
+          </div>
           <button v-if="previous" class="link previous" @click="restore(previous)">Load configuration saved on this device</button>
           <EditionSelector :data="data" :version="version" :region="region" @select="select" @family="switchFamily" />
           <div class="row links">
@@ -273,6 +284,8 @@ function add() {
 }
 [data-color] :deep(.btn:not(.outline, .dark):hover:enabled) { filter: brightness(1.08); }
 .previous { margin-bottom: 20px; }
+.review { padding: 16px; background: #fff3dc; margin-bottom: 24px; border-radius: 8px; }
+.review p + p { margin-block: 8px; }
 .purchase { width: 100%; margin-top: 128px; min-height: 40px; }
 .purchase:disabled { background: transparent; color: rgb(42 36 34 / 72%); opacity: 1; }
 ul.benefits { display: grid; gap: 8px; padding: 24px 0 24px 12px; margin-top: 16px; font-size: .875rem; line-height: 20px; }
