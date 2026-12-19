@@ -83,6 +83,9 @@ test('model tanıtımlarındaki medya dosyaları ve sayfa içi bağlantılar kul
       for (const file of media) {
         if (!file) continue
         assert.ok(file.width && file.height && file.alt, file.image)
+        if (file.mobile && ['business', 'speakers'].includes(feature.format ?? '')) {
+          assert.ok(file.mobileWidth && file.mobileHeight, file.mobile)
+        }
         for (const path of [file.image, file.video, file.mobile, file.mobileVideo]) {
           if (path) assert.ok(existsSync('public' + path), path)
         }
@@ -118,6 +121,42 @@ test('Laptop 16 bileşenleri doğru görselleri ve beş topluluk projesini kulla
     assert.ok(card.media)
     assert.match(card.href ?? '', /^https:\/\/(github.com|community.frame.work)\//)
   }
+})
+
+test('13 Pro pil karşılaştırmasında iki ayrı video ve dört ölçüm var', () => {
+  const laptop = models.find(item => item.slug === 'laptop13pro')!
+  const { features } = modelDetail(laptop)
+  const battery = features.find(item => item.format === 'runtime')
+  assert.ok(battery?.media?.video && battery.media.mobileVideo)
+  assert.notEqual(battery.media.video, battery.media.mobileVideo)
+  assert.notEqual(battery.media.video, features[0]?.cards?.[0]?.media?.video)
+  assert.deepEqual(battery.cards?.map(card => card.title), ['20 hours', '17 hours', '11 hours', '7 days'])
+  assert.equal(battery.cards?.filter(card => card.href).length, 2)
+  assert.ok(features.find(item => item.format === 'processor')?.body.includes('ϟ'))
+})
+
+test('13 Pro bağlantı kartlarını, onarım parçalarını ve Linux bağlantısını ayırır', () => {
+  const laptop = models.find(item => item.slug === 'laptop13pro')!
+  const { features } = modelDetail(laptop)
+  const ports = features.find(item => item.format === 'ports')
+  assert.equal(ports?.cards?.length, 10)
+  assert.ok(ports?.cards?.every(card => card.media?.image.endsWith('.svg')))
+  const maintenance = features.find(item => item.format === 'maintenance')
+  assert.equal(maintenance?.cards?.[1]?.href, '/marketplace')
+  const linux = features.find(item => item.format === 'distribution')
+  assert.equal(linux?.href, '/linux')
+  assert.ok(linux?.extra?.mobile)
+})
+
+test('13 Pro gövde ölçülerini, gizlilik anahtarlarını ve kaynak bağlantılarını gösterir', () => {
+  const laptop = models.find(item => item.slug === 'laptop13pro')!
+  const { features } = modelDetail(laptop)
+  const frame = features.find(item => item.format === 'profile')
+  assert.ok(frame?.extra?.mobile && frame.extra.image.endsWith('dimensions.svg'))
+  assert.equal(frame.cards?.[3]?.title, '1.4kg')
+  assert.equal(features.find(item => item.format === 'privacy')?.cards?.length, 2)
+  assert.equal(features.find(item => item.format === 'source')?.href, 'https://github.com/frameworkcomputer')
+  assert.ok(features.every(item => item.format))
 })
 
 test('modelin son görseli, anketi ve pil testi bilgisi doğru sürüme aittir', () => {

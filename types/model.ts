@@ -73,10 +73,13 @@ export interface ModelFeature extends FeatureCard {
     | 'durability' | 'hinge' | 'dimensions' | 'details'
     | 'columns' | 'layout' | 'graphics' | 'compatibility' | 'upgrade' | 'sizes'
     | 'showcase' | 'ecosystem' | 'community' | 'newsletter'
+    | 'runtime' | 'processor' | 'memory' | 'maintenance' | 'distribution'
+    | 'screen' | 'keys' | 'speakers' | 'touchpad' | 'profile' | 'source' | 'privacy'
   extra?: FeatureMedia
   note?: string
   accent?: string
   dark?: boolean
+  wide?: boolean
   cards?: FeatureCard[]
 }
 

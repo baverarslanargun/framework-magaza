@@ -25,7 +25,7 @@ section { background: #f2f2f2; color: #101828; }
 .business { padding-bottom: 112px; }
 .laptop13.business { padding-bottom: 96px; }
 .business:not(.laptop12) .content { width: min(100% - 48px, 720px); }
-.business:not(.laptop12) :deep(img) { border-radius: 12px; aspect-ratio: 2.5; object-fit: cover; }
+.business:not(.laptop12) :deep(img) { border-radius: 12px; }
 h3 { font-size: 24px; line-height: 32px; }
 .business .copy { padding-top: 32px; }
 .business .btn { margin-top: 40px; }
@@ -41,16 +41,17 @@ h3 { font-size: 24px; line-height: 32px; }
 .repair h2 { font-size: 32px; line-height: 40px; }
 .repair p { margin-top: 16px; line-height: 28px; }
 .laptop16.repair h2 { font-family: FrameworkPixel, sans-serif; font-weight: 400; }
-.laptop16.repair .btn { color: white; background: black; }
+.laptop16.repair .btn { color: white; background: black; border: 0; }
+.laptop13pro.repair .btn { color: #1f1f1f; background: white; border: 0; }
+.laptop13pro.repair .copy { margin-top: 0; }
 @media (max-width: 1023px) {
   .business:not(.laptop12) h3 { max-width: 708px; }
-  .laptop13.business :deep(img) { aspect-ratio: auto; }
   .laptop16.business { padding-bottom: 160px; }
-  .laptop16.business :deep(img) { aspect-ratio: 8 / 5; }
 }
 .btn:hover { background: #eaf5f5; color: black; }
 @media (min-width: 1024px) {
   .business { padding-bottom: 160px; }
+  .laptop13pro.business { padding-bottom: 104px; }
   .repair, .laptop13.business { padding-bottom: 80px; }
   .business:not(.laptop12) .content { width: calc(100% - 48px); text-align: center; }
   .business:not(.laptop12) .copy { position: absolute; inset: 0 0 auto; padding-top: 40px; color: #101828; }

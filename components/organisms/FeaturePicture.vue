@@ -8,8 +8,10 @@ defineProps<{ media: FeatureMedia; once?: boolean }>()
   <ProductVideo
     v-if="media.video"
     class="clip"
-    :class="{ square: media.mobileVideo }"
-    :style="{ '--ratio': media.width + '/' + media.height }"
+    :style="{
+      '--ratio': media.width + '/' + media.height,
+      '--small': media.mobileVideo ? (media.mobileWidth || 1) + '/' + (media.mobileHeight || 1) : undefined
+    }"
     :once="once"
     :src="media.video"
     :mobile-src="media.mobileVideo"
@@ -30,5 +32,5 @@ defineProps<{ media: FeatureMedia; once?: boolean }>()
 picture { display: block; }
 img { width: 100%; height: auto; }
 .clip { aspect-ratio: var(--ratio); }
-@media (max-width: 1023px) { .square { aspect-ratio: 1; } }
+@media (max-width: 1023px) { .clip { aspect-ratio: var(--small, var(--ratio)); } }
 </style>

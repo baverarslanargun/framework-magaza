@@ -44,33 +44,45 @@
       },
       {
         "title": "Finally, great battery life in a Framework Laptop",
-        "body": "Framework tested the Intel edition at 250 nits and 30% volume on Windows 11. Standby was measured with Wi-Fi on in Ubuntu. Your results will vary.",
+        "body": "",
         "media": {
-          "image": "/stories/laptop13pro/battery.jpg",
-          "alt": "A pixel-art lightning bolt",
-          "width": 1440,
-          "height": 1440,
-          "video": "/models/laptop13pro/feature.mp4"
+          "image": "/stories/laptop13pro/battery-life.jpg",
+          "alt": "Battery life with the Intel Core Ultra Series 3 processor",
+          "width": 2720,
+          "height": 1068,
+          "video": "/stories/laptop13pro/battery-life.mp4",
+          "mobile": "/stories/laptop13pro/battery-life-mobile.jpg",
+          "mobileVideo": "/stories/laptop13pro/battery-life-mobile.mp4",
+          "mobileWidth": 2720,
+          "mobileHeight": 1530
         },
         "cards": [
           {
             "title": "20 hours",
-            "body": "Netflix in 4K"
+            "body": "250nit brightness, 30% volume,\nWindows 11",
+            "badge": "Netflix 4K streaming",
+            "action": "Watch the live demo",
+            "href": "https://www.youtube.com/watch?v=bLYUD4IMvQI"
           },
           {
             "title": "17 hours",
-            "body": "Web browsing"
+            "body": "250nit brightness, 30% volume,\nWindows 11",
+            "badge": "Active web usage"
           },
           {
             "title": "11 hours",
-            "body": "Video calls"
+            "body": "250nit brightness, 30% volume,\nWindows 11",
+            "badge": "Video conferencing",
+            "action": "Watch the live demo",
+            "href": "https://www.youtube.com/watch?v=_Us6EeUP0_Q"
           },
           {
             "title": "7 days",
-            "body": "Standby"
+            "body": "Wi-Fi connected on Ubuntu",
+            "badge": "Standby without charging"
           }
         ],
-        "format": "numbers",
+        "format": "runtime",
         "dark": true
       },
       {
@@ -86,8 +98,7 @@
               "height": 120,
               "alt": "Marques Brownlee - MKBHD"
             },
-            "href": "https://www.youtube.com/watch?v=_xjxwl1zLMc",
-            "action": "Read review"
+            "href": "https://www.youtube.com/watch?v=_xjxwl1zLMc"
           },
           {
             "title": "Michael Larabel - Phoronix",
@@ -98,8 +109,7 @@
               "height": 72,
               "alt": "Michael Larabel - Phoronix"
             },
-            "href": "https://www.phoronix.com/review/framework-laptop-13-pro",
-            "action": "Read review"
+            "href": "https://www.phoronix.com/review/framework-laptop-13-pro"
           },
           {
             "title": "Mark Hachman - PCWorld",
@@ -110,8 +120,7 @@
               "height": 72,
               "alt": "Mark Hachman - PCWorld"
             },
-            "href": "https://www.pcworld.com/article/3199054/framework-laptop-13-pro-review.html",
-            "action": "Read review"
+            "href": "https://www.pcworld.com/article/3199054/framework-laptop-13-pro-review.html"
           }
         ],
         "format": "press"
@@ -127,7 +136,8 @@
         },
         "action": "See specs",
         "href": "/laptop13pro?tab=specs",
-        "dark": true
+        "dark": true,
+        "format": "processor"
       },
       {
         "title": "Power-efficient memory, made upgradeable",
@@ -138,36 +148,14 @@
           "width": 1280,
           "height": 720
         },
-        "action": "Shop memory",
-        "href": "/marketplace/memory-storage",
-        "dark": true
-      },
-      {
-        "title": "A laptop that you own",
-        "body": "Pick your ports with the Framework Expansion Card system and install them directly into your laptop without relying on external adapters. The magnet-attach Bezel lets you customize with bold or translucent color options.",
-        "media": {
-          "image": "/models/laptop13pro/upgrade.avif",
-          "alt": "Mainboard, SSD and battery inside Laptop 13 Pro",
-          "width": 1280,
-          "height": 1116
-        },
-        "action": "Upgrade to Pro",
-        "href": "/laptop13pro?tab=upgrade-to-pro",
         "dark": true,
-        "cards": [
-          {
-            "title": "repair it,",
-            "body": "A truly easy-to-repair laptop that’s built to respect your rights. Just scan the QR codes, follow the guides, and replace any part with a single tool that’s included in the box."
-          },
-          {
-            "title": "upgrade it.",
-            "body": "When you're ready for more performance, you can upgrade individual components instead of replacing your entire laptop. Install a new Mainboard for generational processor upgrades, add memory to handle heavier workloads, or expand your storage to increase capacity or enable dual booting. The Framework Marketplace makes it easy to find the compatible parts you need."
-          }
-        ]
+        "format": "memory"
       },
       {
-        "title": "Pick your ports",
-        "body": "Slide a card into a slot on either side. Move a port to the other side or swap in a different one when you need it.",
+        "format": "ports",
+        "title": "A laptop that you own",
+        "note": "You can customize it,",
+        "body": "Pick your ports with the Framework Expansion Card system and install them directly into your laptop without relying on external adapters. The magnet-attach Bezel lets you customize with bold or translucent color options.",
         "media": {
           "image": "/stories/laptop13pro/ports.jpg",
           "alt": "Moving Expansion Cards between slots on the underside of a Laptop 13 Pro",
@@ -175,12 +163,157 @@
           "height": 1470,
           "video": "/stories/laptop13pro/ports.mp4"
         },
-        "format": "ports",
-        "dark": true
+        "cards": [
+          {
+            "title": "USB-C",
+            "body": "",
+            "media": {
+              "image": "/stories/laptop13pro/usb-c.svg",
+              "alt": "An ASCII style USB-C symbol",
+              "width": 112,
+              "height": 64
+            }
+          },
+          {
+            "title": "USB-A",
+            "body": "",
+            "media": {
+              "image": "/stories/laptop13pro/usb-a.svg",
+              "alt": "An ASCII style USB-A symbol",
+              "width": 112,
+              "height": 64
+            }
+          },
+          {
+            "title": "Audio Jack",
+            "body": "",
+            "media": {
+              "image": "/stories/laptop13pro/audio.svg",
+              "alt": "An ASCII style Audio Jack symbol",
+              "width": 112,
+              "height": 64
+            }
+          },
+          {
+            "title": "DisplayPort",
+            "body": "",
+            "media": {
+              "image": "/stories/laptop13pro/displayport.svg",
+              "alt": "An ASCII style DisplayPort symbol",
+              "width": 112,
+              "height": 64
+            }
+          },
+          {
+            "title": "HDMI",
+            "body": "",
+            "media": {
+              "image": "/stories/laptop13pro/hdmi.svg",
+              "alt": "An ASCII style HDMI symbol",
+              "width": 112,
+              "height": 64
+            }
+          },
+          {
+            "title": "MicroSD",
+            "body": "",
+            "media": {
+              "image": "/stories/laptop13pro/microsd.svg",
+              "alt": "An ASCII style MicroSD symbol",
+              "width": 112,
+              "height": 64
+            }
+          },
+          {
+            "title": "SD",
+            "body": "",
+            "media": {
+              "image": "/stories/laptop13pro/sd.svg",
+              "alt": "An ASCII style SD symbol",
+              "width": 112,
+              "height": 64
+            }
+          },
+          {
+            "title": "Storage - 250GB",
+            "body": "",
+            "media": {
+              "image": "/stories/laptop13pro/storage-250.svg",
+              "alt": "An ASCII style 250GB Storage symbol",
+              "width": 112,
+              "height": 64
+            }
+          },
+          {
+            "title": "Storage - 1TB",
+            "body": "",
+            "media": {
+              "image": "/stories/laptop13pro/storage-1tb.svg",
+              "alt": "An ASCII style 1TB Storage symbol",
+              "width": 112,
+              "height": 64
+            }
+          },
+          {
+            "title": "Ethernet",
+            "body": "",
+            "media": {
+              "image": "/stories/laptop13pro/ethernet.svg",
+              "alt": "An ASCII style Ethernet symbol",
+              "width": 112,
+              "height": 64
+            }
+          }
+        ]
       },
       {
+        "format": "maintenance",
+        "title": "",
+        "body": "",
+        "media": {
+          "image": "/models/laptop13pro/upgrade.avif",
+          "alt": "Mainboard, SSD and battery inside Laptop 13 Pro",
+          "width": 1280,
+          "height": 1116
+        },
+        "cards": [
+          {
+            "title": "repair it,",
+            "body": "A truly easy-to-repair laptop that’s built to respect your rights. Just scan the QR codes, follow the guides, and replace any part with a single tool that’s included in the box."
+          },
+          {
+            "title": "upgrade it.",
+            "body": "When you're ready for more performance, you can upgrade individual components instead of replacing your entire laptop. Install a new Mainboard for generational processor upgrades, add memory to handle heavier workloads, or expand your storage to increase capacity or enable dual booting. The Framework Marketplace makes it easy to find the compatible parts you need.",
+            "action": "Framework Marketplace",
+            "href": "/marketplace"
+          }
+        ]
+      },
+      {
+        "format": "press",
+        "title": "",
+        "body": "",
+        "cards": [
+          {
+            "title": "Kyle Barr - Gizmodo",
+            "href": "https://gizmodo.com/framework-laptop-13-pro-review-the-best-modular-laptop-ever-made-2000791804",
+            "body": "“The Framework Laptop 13 Pro is easily the best rendition of this ultra-repairable design yet.”",
+            "media": {
+              "image": "/highlights/laptop13pro-source-47.svg",
+              "width": 480,
+              "height": 76,
+              "alt": "Kyle Barr - Gizmodo"
+            }
+          }
+        ]
+      },
+      {
+        "format": "distribution",
         "title": "Runs Linux. Really well.",
-        "body": "We don’t just support Linux; we live in it. Framework Laptop 13 Pro with Intel® Core™ Ultra Series 3 is our first Ubuntu Certified system. We seed development hardware and provide funding to a range of other distros like Fedora, Bazzite, NixOS, CachyOS, and more to ensure reliable support.",
+        "body": "We don’t just support Linux. We live in it. Framework Laptop 13 Pro with Intel® Core™ Ultra Series 3 is our first Ubuntu Certified system. We seed development hardware and provide funding to a range of other distros like Fedora, Bazzite, NixOS, CachyOS, and more to ensure reliable support.",
+        "note": "(you can also use Windows 11 if you want)",
+        "action": "Learn more",
+        "href": "/linux",
         "media": {
           "image": "/stories/laptop13pro/linux.jpg",
           "alt": "A pixel-art penguin",
@@ -188,9 +321,15 @@
           "height": 770,
           "video": "/stories/laptop13pro/linux.mp4"
         },
-        "action": "Explore Linux",
-        "href": "/laptop13pro?tab=linux",
-        "dark": true
+        "extra": {
+          "image": "/stories/laptop13pro/linux-logos.avif",
+          "alt": "A Linux distros logo garden consisting of Ubuntu, Fedora, NixOS, Bazzite, and CatchyOS",
+          "width": 2720,
+          "height": 145,
+          "mobile": "/stories/laptop13pro/linux-logos-mobile.avif",
+          "mobileWidth": 1280,
+          "mobileHeight": 316
+        }
       },
       {
         "title": "",
@@ -205,8 +344,7 @@
               "height": 78,
               "alt": "Wendell Wilson - Level1Techs"
             },
-            "href": "https://www.youtube.com/watch?v=m4x12nhRGdY",
-            "action": "Read review"
+            "href": "https://www.youtube.com/watch?v=m4x12nhRGdY"
           },
           {
             "title": "Michael Larabel - Phoronix",
@@ -217,15 +355,14 @@
               "height": 72,
               "alt": "Michael Larabel - Phoronix"
             },
-            "href": "https://www.phoronix.com/review/framework-laptop-13-pro",
-            "action": "Read review"
+            "href": "https://www.phoronix.com/review/framework-laptop-13-pro"
           }
         ],
         "format": "press"
       },
       {
         "title": "13.5\" 2880x1920 Touchscreen Display",
-        "body": "A custom 13.5\" 3:2 touchscreen display with sharp 2880×1920 resolution gives you the vertical space you need for coding and productivity. A 30-120Hz variable refresh rate keeps motion smooth while optimizing power, and with up to 700nits of brightness and a matte surface, it stays clear across a wide range of lighting conditions.",
+        "body": "A custom 13.5\" 3:2 touchscreen display with sharp 2880×1920 resolution gives you the vertical space you need for coding and productivity. A 30–120Hz variable refresh rate keeps motion smooth while optimizing power, and with up to 700nits of brightness and a matte surface, it stays clear across a wide range of lighting conditions.",
         "media": {
           "image": "/stories/laptop13pro/touchscreen.jpg",
           "width": 1984,
@@ -233,8 +370,8 @@
           "alt": "13.5\" 2880x1920 Touchscreen Display",
           "video": "/stories/laptop13pro/touchscreen.mp4"
         },
-        "dark": true,
-        "accent": ""
+        "accent": "A sensory upgrade",
+        "format": "screen"
       },
       {
         "title": "",
@@ -249,11 +386,11 @@
               "height": 70,
               "alt": "Andrew E. Freedman - Tom’s Hardware"
             },
-            "href": "https://www.tomshardware.com/laptops/framework-laptop-13-pro-review",
-            "action": "Read review"
+            "href": "https://www.tomshardware.com/laptops/framework-laptop-13-pro-review"
           }
         ],
-        "format": "press"
+        "format": "press",
+        "wide": true
       },
       {
         "title": "A haptic touchpad that beats your expectations",
@@ -264,7 +401,7 @@
           "height": 640,
           "alt": "A haptic touchpad that beats your expectations"
         },
-        "dark": true
+        "format": "touchpad"
       },
       {
         "title": "",
@@ -279,8 +416,7 @@
               "height": 104,
               "alt": "Joe Osborne, PCMag"
             },
-            "href": "https://www.pcmag.com/reviews/framework-laptop-13-pro",
-            "action": "Read review"
+            "href": "https://www.pcmag.com/reviews/framework-laptop-13-pro"
           }
         ],
         "format": "press"
@@ -295,7 +431,7 @@
           "alt": "The keyboard you love, now even better",
           "video": "/stories/laptop13pro/keyboard.mp4"
         },
-        "dark": true
+        "format": "keys"
       },
       {
         "title": "",
@@ -310,8 +446,7 @@
               "height": 72,
               "alt": "Michael Larabel - Phoronix"
             },
-            "href": "https://www.phoronix.com/review/framework-laptop-13-pro",
-            "action": "Read review"
+            "href": "https://www.phoronix.com/review/framework-laptop-13-pro"
           },
           {
             "title": "Kyle Barr - Gizmodo",
@@ -322,8 +457,7 @@
               "height": 76,
               "alt": "Kyle Barr - Gizmodo"
             },
-            "href": "https://gizmodo.com/framework-laptop-13-pro-review-the-best-modular-laptop-ever-made-2000791804",
-            "action": "Read review"
+            "href": "https://gizmodo.com/framework-laptop-13-pro-review-the-best-modular-laptop-ever-made-2000791804"
           },
           {
             "title": "@svpino",
@@ -334,8 +468,7 @@
               "height": 112,
               "alt": "@svpino"
             },
-            "href": "https://x.com/svpino/status/2053462675527700513",
-            "action": "Read review"
+            "href": "https://x.com/svpino/status/2053462675527700513"
           }
         ],
         "format": "press"
@@ -347,13 +480,16 @@
           "image": "/stories/laptop13pro/speakers.avif",
           "width": 1280,
           "height": 426,
-          "alt": "Dolby Atmos® audio"
+          "alt": "Dolby Atmos® audio",
+          "mobile": "/stories/laptop13pro/speakers-mobile.avif",
+          "mobileWidth": 1280,
+          "mobileHeight": 720
         },
-        "dark": true
+        "format": "speakers"
       },
       {
         "title": "Thin, light, and fully aluminum",
-        "body": "A CNC-machined chassis encloses replaceable parts.",
+        "body": "At just 15.85mm thick and 1.4kg, gaining durability doesn’t mean losing portability. The Top Cover, Input Cover, and Bottom Cover are now CNC machined from 6063 aluminum, increasing rigidity and durability.",
         "media": {
           "image": "/stories/laptop13pro/chassis.avif",
           "alt": "Side and top views of the black aluminum body",
@@ -378,12 +514,38 @@
             "body": "Weight"
           }
         ],
-        "format": "numbers",
-        "dark": true
+        "format": "profile",
+        "extra": {
+          "image": "/stories/laptop13pro/dimensions.svg",
+          "alt": "Framework Laptop 13 Pro CAD diagram with dimensions as mentioned in the next section.",
+          "width": 2720,
+          "height": 940,
+          "mobile": "/stories/laptop13pro/dimensions-mobile.svg",
+          "mobileWidth": 1295,
+          "mobileHeight": 940
+        }
+      },
+      {
+        "format": "press",
+        "title": "",
+        "body": "",
+        "cards": [
+          {
+            "title": "Andrew E. Freedman - Tom’s Hardware",
+            "href": "https://www.tomshardware.com/laptops/framework-laptop-13-pro-review",
+            "body": "“This Framework is by far its best-built laptop, feeling more premium and rigid than ever before.”",
+            "media": {
+              "image": "/highlights/laptop13pro-source-37.svg",
+              "width": 480,
+              "height": 70,
+              "alt": "Andrew E. Freedman - Tom’s Hardware"
+            }
+          }
+        ]
       },
       {
         "title": "Open source ecosystems",
-        "body": "Start with an Expansion Card or build an enclosure for your old mainboard. Follow the repair guides to see how each part fits.",
+        "body": "We’ve open sourced design files and documentation for many core components and firmware on GitHub, giving you the freedom to modify, extend, or repurpose them.",
         "media": {
           "image": "/stories/laptop13pro/open.jpg",
           "alt": "A pixel-art illustration of two hands",
@@ -391,21 +553,33 @@
           "height": 1000,
           "video": "/stories/laptop13pro/open.mp4"
         },
-        "action": "Browse guides",
-        "href": "/guides?model=laptop13pro",
-        "dark": true
+        "action": "GitHub",
+        "href": "https://github.com/frameworkcomputer",
+        "format": "source"
       },
       {
         "title": "Respecting your privacy",
-        "body": "Slide the switches on the bezel to disconnect the camera and microphone. You can see their position even when the laptop is off.",
+        "body": "",
         "media": {
           "image": "/stories/laptop13pro/privacy.avif",
           "alt": "Switches on the top display bezel",
           "width": 1280,
           "height": 512,
-          "mobile": "/stories/laptop13pro/privacy-mobile.avif"
+          "mobile": "/stories/laptop13pro/privacy-mobile.avif",
+          "mobileWidth": 1280,
+          "mobileHeight": 960
         },
-        "dark": true
+        "format": "privacy",
+        "cards": [
+          {
+            "title": "Privacy switches",
+            "body": "Your privacy is protected at a hardware level, with physical switches that electrically cut off the webcam and microphones whenever you need."
+          },
+          {
+            "title": "No crapware",
+            "body": "We hate software bloat as much as you do. Our pre-builts ship with Ubuntu or stock Windows 11 plus the necessary drivers, and our DIY Edition lets you bring whichever operating system you’d like."
+          }
+        ]
       },
       {
         "title": "The choice is yours",
@@ -449,7 +623,9 @@
           "alt": "A row of Laptop 13 Pro systems",
           "width": 1280,
           "height": 512,
-          "mobile": "/stories/laptop13pro/fleet-mobile.avif"
+          "mobile": "/stories/laptop13pro/fleet-mobile.avif",
+          "mobileWidth": 1280,
+          "mobileHeight": 561
         },
         "action": "Contact our Business team",
         "href": "/framework-for-business",
@@ -1083,7 +1259,9 @@
           "alt": "Silver Laptop 16 systems",
           "width": 1280,
           "height": 512,
-          "mobile": "/stories/laptop16/fleet-mobile.avif"
+          "mobile": "/stories/laptop16/fleet-mobile.avif",
+          "mobileWidth": 1280,
+          "mobileHeight": 800
         },
         "action": "Contact our Business team",
         "href": "/framework-for-business",

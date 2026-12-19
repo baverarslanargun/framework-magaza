@@ -64,6 +64,7 @@ h3 { font-size: 24px; line-height: 32px; }
   .summary, .options { width: min(100% - 48px, 1360px); }
   .summary { margin-bottom: 24px; }
   .laptop12 h2 { font-size: 60px; line-height: 1; }
+  .laptop13pro { padding-top: 80px; }
   .laptop13pro h2 { font-size: 96px; line-height: 1; }
   .laptop13pro .summary > * { width: calc(100% * 5 / 6 - 4px); }
   .laptop12 .summary > * { width: calc(100% * 11 / 12 - 2px); }
