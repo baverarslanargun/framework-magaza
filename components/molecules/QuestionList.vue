@@ -2,6 +2,7 @@
 import type { HelpItem } from '~/types/configurator'
 
 defineProps<{ items: HelpItem[] }>()
+defineEmits<{ open: [href: string] }>()
 </script>
 
 <template>
@@ -9,7 +10,7 @@ defineProps<{ items: HelpItem[] }>()
     <details v-for="item in items" :key="item.question">
       <summary>{{ item.question }} <AppIcon name="add" :size="20" /><AppIcon name="remove" :size="20" /></summary>
       <p>{{ item.answer }}</p>
-      <NuxtLink v-if="item.to" :to="item.to" :aria-label="item.link + ', ' + item.question" class="link">{{ item.link }}</NuxtLink>
+      <AppLink v-if="item.to" :href="item.to" @open="$emit('open', $event)" :aria-label="item.link + ', ' + item.question" class="link">{{ item.link }}</AppLink>
     </details>
   </div>
 </template>

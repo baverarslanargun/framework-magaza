@@ -39,7 +39,13 @@ const { region } = useRegion()
         </template>
       </ComputerInBag>
       <template v-else>
-        <CartProduct :item="item" :region="region" />
+        <CartProduct :item="item" :region="region" :href="'/products/' + item.slug" @open="$router.push($event)">
+          <template v-if="item.configuration" #edit>
+            <NuxtLink :to="{ path: '/configure/' + item.configuration.model, query: { product: item.slug, edit: item.id } }">
+              Edit configuration
+            </NuxtLink>
+          </template>
+        </CartProduct>
         <div class="actions">
           <QuantitySelector
             :label="'Quantity of ' + item.title"

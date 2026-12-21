@@ -2,23 +2,22 @@
 import type { CartItem } from '~/types/cart'
 import type { Region } from '~/types/region'
 
-defineProps<{ item: CartItem; region: Region }>()
+defineProps<{ item: CartItem; region: Region; href: string }>()
+defineEmits<{ open: [href: string] }>()
 </script>
 
 <template>
   <div class="cart-product">
-    <NuxtLink :to="'/products/' + item.slug" :aria-label="item.title">
+    <AppLink :href="href" :aria-label="item.title" @open="$emit('open', $event)">
       <img :src="item.image" alt="" width="96" height="116">
-    </NuxtLink>
+    </AppLink>
     <div>
-      <NuxtLink :to="'/products/' + item.slug">{{ item.title }}</NuxtLink>
+      <AppLink :href="href" @open="$emit('open', $event)">{{ item.title }}</AppLink>
       <p v-if="item.preorder">Pre-order</p>
       <details v-if="item.configuration">
         <summary>Configuration</summary>
         <ul><li v-for="line in item.configuration.labels" :key="line">{{ line }}</li></ul>
-        <NuxtLink :to="{ path: '/configure/' + item.configuration.model, query: { edit: item.id } }">
-          Edit configuration
-        </NuxtLink>
+        <slot name="edit" />
       </details>
       <strong><PriceText :amount="item.price * item.quantity" :region="region" cents /></strong>
     </div>

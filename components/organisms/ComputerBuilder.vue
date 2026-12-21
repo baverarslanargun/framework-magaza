@@ -272,7 +272,7 @@ function add() {
       @close="notify = ''" @submit="saveReminder" />
     <BuildOptions v-if="panel" :build="build" :data="data" @close="panel = undefined" @select="select" @choose-system="chooseSystem" />
     <PanelShell v-if="help" title="FAQs" class="questions" shopping @close="help = ''">
-      <QuestionList :items="questions" />
+      <QuestionList @open="$router.push($event)" :items="questions" />
       <template #footer><AppButton @click="help = ''">Close</AppButton></template>
     </PanelShell>
     <PartGuide v-if="details" :name="details.name" :image="details.image"

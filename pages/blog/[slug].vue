@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { blogTopics } from '~/data/navigation'
 import type { Article } from '~/types/blog'
 
 const slug = String(useRoute().params.slug)
@@ -13,7 +14,7 @@ usePageMeta(
 
 <template>
   <main>
-    <BlogTopics :active="data?.category.toLowerCase() || 'all'" />
+    <BlogTopics :topics="blogTopics" @open="$router.push($event)" :active="data?.category.toLowerCase() || 'all'" />
     <DataStatus :pending="status === 'pending'" :error="!!error" :empty="!data" @retry="refresh()">
       <article v-if="data" class="wrap section">
         <h1>{{ data.title }}</h1>

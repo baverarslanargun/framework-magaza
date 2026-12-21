@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { modelMenu } from '~/data/navigation'
 import type { MenuGroup } from '~/types/navigation'
 
 const props = defineProps<{ group: MenuGroup }>()
@@ -7,7 +8,7 @@ const image = ref(props.group.links?.[0]?.image)
 
 <template>
   <div v-if="group.models" class="models">
-    <ModelLinks v-for="model in group.models" :key="model.slug" :model="model" />
+    <ModelLinks v-for="model in group.models" :key="model.slug" :model="modelMenu(model)" @open="$router.push($event)" />
   </div>
   <div v-else class="links-grid">
     <div class="links">

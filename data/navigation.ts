@@ -1,4 +1,23 @@
-import type { MenuGroup, NavLink } from '~/types/navigation'
+import type { MenuGroup, ModelLink, ModelMenu, NavLink } from '~/types/navigation'
+
+export const blogTopics: NavLink[] = ['All', 'News', 'Hardware', 'Environment', 'Reviews'].map(title => ({
+  title, to: '/blog/category/' + title.toLowerCase(),
+}))
+
+export function modelMenu(model: ModelLink): ModelMenu {
+  const overview = '/' + model.slug
+  return {
+    ...model, overview,
+    links: [
+      { title: 'Specs', to: overview + '?tab=specs' },
+      { title: 'Shop parts', to: '/marketplace?compatibility=' + model.slug },
+      { title: 'Downloads and guides', to: overview + '?tab=downloads-and-guides' },
+    ],
+    action: model.slug === 'keyboard'
+      ? { title: 'Shop now', to: overview }
+      : { title: 'Configure now', to: '/configure/' + model.slug },
+  }
+}
 
 export const shopLinks: NavLink[] = [
   { title: 'View All', to: '/marketplace', image: '/menu/shop-0.png' },

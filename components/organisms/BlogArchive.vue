@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { blogTopics } from '~/data/navigation'
 import type { PostList } from '~/types/blog'
 
 defineProps<{ category: string; data?: PostList | null; pending: boolean; failed: boolean }>()
@@ -14,7 +15,7 @@ async function select(page: number) {
 <template>
   <main>
     <h1 class="sr-only">Framework blog</h1>
-    <BlogTopics :active="category" />
+    <BlogTopics :topics="blogTopics" @open="$router.push($event)" :active="category" />
     <div class="wrap section">
       <DataStatus :pending="pending" :error="failed" :empty="!data?.items.length" empty-text="No posts on this page." @retry="$emit('retry')">
         <template #empty><NuxtLink to="/blog" class="btn">All posts</NuxtLink></template>

@@ -28,10 +28,11 @@ test('atom ve moleküller üst katmanlardan ve veri kaynaklarından bağımsızd
     const { descriptor } = parse(readFileSync(filename, 'utf8'), { filename })
     const script = descriptor.scriptSetup?.content ?? ''
     expect(script, filename).not.toMatch(/use\w*Store\(|\$?fetch\(|use(CatalogApi|Fetch|AsyncData)\(|firebase|\/stores\//i)
+    expect(script + descriptor.template?.content, filename).not.toMatch(/useRouter?\(|\$router|navigateTo\(/)
     const children = descriptor.template?.content.matchAll(/<([A-Z]\w+)/g) ?? []
     for (const [, name] of children) {
       expect(molecules.includes(filename), filename).toBe(true)
-      expect(name === 'NuxtLink' || atomNames.includes(name), filename + ' > ' + name).toBe(true)
+      expect(atomNames.includes(name), filename + ' > ' + name).toBe(true)
     }
   }
 })

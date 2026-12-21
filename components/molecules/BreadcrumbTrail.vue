@@ -2,12 +2,13 @@
 import type { NavLink } from '~/types/navigation'
 
 defineProps<{ parents: NavLink[]; current: string }>()
+defineEmits<{ open: [href: string] }>()
 </script>
 
 <template>
   <nav aria-label="Breadcrumb">
     <template v-for="item in parents" :key="item.to">
-      <NuxtLink :to="item.to">{{ item.title }}</NuxtLink>
+      <AppLink :href="item.to" @open="$emit('open', $event)">{{ item.title }}</AppLink>
       <span aria-hidden="true">/</span>
     </template>
     <span aria-current="page">{{ current }}</span>

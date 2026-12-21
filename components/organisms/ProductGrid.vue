@@ -15,9 +15,11 @@ const { region } = useRegion()
       v-for="(product, index) in items"
       :key="product.sku"
       :product="product"
+      :href="'/products/' + product.slug + '?v=' + encodeURIComponent(product.sku)"
       :eager="index < 3"
       :region="region"
       :saved="favorites.skus.includes(product.sku)"
+      @open="$router.push($event)"
       @favorite="favorites.toggle"
       @preview="ui.preview"
     />

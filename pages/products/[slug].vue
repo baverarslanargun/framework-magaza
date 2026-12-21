@@ -39,6 +39,7 @@ onMounted(() => {
           <BreadcrumbTrail
             :parents="[{ to: '/marketplace/' + data.category.slug, title: data.category.name }]"
             :current="data.title || data.product.title"
+            @open="$router.push($event)"
           />
           <ProductDetails :key="selected.product.sku" :detail="selected" />
           <ProductReviews id="reviews" :key="selected.product.slug" :product="selected.product" />

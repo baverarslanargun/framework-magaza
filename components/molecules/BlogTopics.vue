@@ -1,13 +1,21 @@
 <script setup lang="ts">
-defineProps<{ active: string }>()
-const names = ['All', 'News', 'Hardware', 'Environment', 'Reviews']
+import type { NavLink } from '~/types/navigation'
+
+defineProps<{ active: string; topics: NavLink[] }>()
+defineEmits<{ open: [href: string] }>()
 </script>
 
 <template>
   <nav aria-label="Blog categories">
-    <NuxtLink v-for="name in names" :key="name" :to="'/blog/category/' + name.toLowerCase()" :class="{ active: active === name.toLowerCase() }">
-      {{ name }}
-    </NuxtLink>
+    <AppLink
+      v-for="topic in topics"
+      :key="topic.to"
+      :href="topic.to"
+      :class="{ active: active === topic.title.toLowerCase() }"
+      @open="$emit('open', $event)"
+    >
+      {{ topic.title }}
+    </AppLink>
   </nav>
 </template>
 

@@ -18,7 +18,7 @@ defineProps<{ order: Order; region: Region }>()
     </div>
     <div class="row heading">
       <strong>Total <PriceText :amount="order.total" :region="region" cents /></strong>
-      <NuxtLink :to="'/account/orders/' + order.id" class="btn outline" :aria-label="'View order ' + order.id">View order</NuxtLink>
+      <slot />
     </div>
   </article>
 </template>

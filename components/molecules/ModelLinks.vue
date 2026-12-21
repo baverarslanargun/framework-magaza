@@ -1,25 +1,21 @@
 <script setup lang="ts">
-import type { ModelLink } from '~/types/navigation'
+import type { ModelMenu } from '~/types/navigation'
 
-defineProps<{ model: ModelLink }>()
+defineProps<{ model: ModelMenu }>()
+defineEmits<{ open: [href: string] }>()
 </script>
 
 <template>
   <div class="model-links">
-    <NuxtLink :to="'/' + model.slug" class="photo" :aria-label="'Framework ' + model.name">
+    <AppLink :href="model.overview" @open="$emit('open', $event)" class="photo" :aria-label="'Framework ' + model.name">
       <img :src="'/menu/' + model.slug + '.jpg'" alt="" width="200" height="200">
-    </NuxtLink>
-    <NuxtLink :to="'/' + model.slug" class="name" :aria-label="'Learn more about ' + model.name">{{ model.name }}</NuxtLink>
+    </AppLink>
+    <AppLink :href="model.overview" @open="$emit('open', $event)" class="name" :aria-label="'Learn more about ' + model.name">{{ model.name }}</AppLink>
     <div class="links">
-      <NuxtLink :to="'/' + model.slug + '?tab=specs'">Specs</NuxtLink>
-      <NuxtLink :to="'/marketplace?compatibility=' + model.slug">Shop parts</NuxtLink>
-      <NuxtLink :to="'/' + model.slug + '?tab=downloads-and-guides'">Downloads and guides</NuxtLink>
-      <NuxtLink
-        class="action"
-        :to="model.slug === 'keyboard' ? '/keyboard' : '/configure/' + model.slug"
-      >
-        {{ model.slug === 'keyboard' ? 'Shop now' : 'Configure now' }}
-      </NuxtLink>
+      <AppLink v-for="link in model.links" :key="link.to" :href="link.to" @open="$emit('open', $event)">
+        {{ link.title }}
+      </AppLink>
+      <AppLink class="action" :href="model.action.to" @open="$emit('open', $event)">{{ model.action.title }}</AppLink>
     </div>
   </div>
 </template>

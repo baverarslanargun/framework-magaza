@@ -93,7 +93,7 @@ function move(direction: number) {
       <h2>Frequently asked questions</h2>
       <div v-for="group in business.topics" :key="group.title" class="stack">
         <h3>{{ group.title }}</h3>
-        <QuestionList :items="group.items" />
+        <QuestionList @open="$router.push($event)" :items="group.items" />
       </div>
     </section>
   </main>

@@ -2,13 +2,13 @@
 import type { Product } from '~/types/catalog'
 import type { Region } from '~/types/region'
 
-defineProps<{ product: Product; region: Region; saved?: boolean; eager?: boolean }>()
-defineEmits<{ preview: [slug: string]; favorite: [sku: string] }>()
+defineProps<{ product: Product; href: string; region: Region; saved?: boolean; eager?: boolean }>()
+defineEmits<{ open: [href: string]; preview: [slug: string]; favorite: [sku: string] }>()
 </script>
 
 <template>
   <article class="card">
-    <NuxtLink :to="{ path: '/products/' + product.slug, query: { v: product.sku } }">
+    <AppLink :href="href" @open="$emit('open', $event)">
       <div class="photo">
         <picture>
           <source v-if="product.thumbnail" media="(max-width: 500px) and (max-resolution: 1dppx)" :srcset="product.thumbnail">
@@ -23,7 +23,7 @@ defineEmits<{ preview: [slug: string]; favorite: [sku: string] }>()
         <s v-if="product.previousPrice"><PriceText :amount="product.previousPrice" :region="region" /></s>
         <PriceText :amount="product.price" :region="region" />
       </p>
-    </NuxtLink>
+    </AppLink>
     <FavoriteButton class="favorite" :title="product.title" :saved="!!saved" compact @toggle="$emit('favorite', product.sku)" />
     <button class="quick" :aria-label="'Quick view ' + product.title" @click="$emit('preview', product.slug)">
       <AppIcon name="visibility" :size="18" /><span>Quick view</span>

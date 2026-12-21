@@ -9,6 +9,12 @@ export interface ModelLink {
   slug: string
 }
 
+export interface ModelMenu extends ModelLink {
+  overview: string
+  links: NavLink[]
+  action: NavLink
+}
+
 export interface MenuGroup {
   title: string
   models?: ModelLink[]

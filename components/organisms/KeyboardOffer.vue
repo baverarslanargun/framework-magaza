@@ -62,7 +62,7 @@ function reserve() {
     <p>The estimate includes a deposit of <PriceText :amount="50" :region="region" cents /> per keyboard. The deposit counts toward the total.</p>
     <p class="small muted">This is a store demo. No payment is taken and nothing will be shipped.</p>
     <h3>FAQs</h3>
-    <QuestionList :items="questions" />
+    <QuestionList @open="$router.push($event)" :items="questions" />
     <template #footer><AppButton @click="help = false">Close</AppButton></template>
   </PanelShell>
   <PanelShell v-if="timeline" title="Batch timelines" @close="timeline = false">
