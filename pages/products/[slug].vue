@@ -34,6 +34,9 @@ onMounted(() => {
 
 <template>
   <MissingPage v-if="missing" />
+  <main v-else-if="selected?.factoryKit" class="kit-page">
+    <FactoryKit :product="selected.product" :description="selected.description" :kit="selected.factoryKit" />
+  </main>
   <main v-else class="product-page">
     <div class="wrap">
       <DataStatus :pending="status === 'pending'" :error="!!error" :empty="!data" @retry="refresh()">
@@ -60,6 +63,7 @@ onMounted(() => {
 </template>
 
 <style scoped>
+.kit-page { background: #f2f2f2; }
 .product-page { padding: 36px 0 80px; background: var(--wash); min-height: 70vh; }
 .wrap { max-width: 1112px; }
 nav { margin-bottom: 40px; line-height: 16px; padding-inline: 8px; }

@@ -4,7 +4,7 @@ import { once } from 'node:events'
 import { existsSync } from 'node:fs'
 import { app } from '../server-api/app.ts'
 import { brands, categories, products } from '../server-api/catalog.ts'
-import type { ProductList, Suggestion } from '../types/api.ts'
+import type { ProductDetail, ProductList, Suggestion } from '../types/api.ts'
 import { productPath } from '../utils/productPath.ts'
 import { modelDetail, models } from '../server-api/models.ts'
 import { articleBySlug, posts, blogPage } from '../server-api/blog.ts'
@@ -121,6 +121,27 @@ describe('Express istekleri', () => {
       assert.equal(response.status, 200, path)
       assert.equal(response.headers.get('access-control-allow-origin'), 'http://localhost:3000')
       assert.ok(await response.json())
+    }
+  })
+
+  test('Factory Seconds kitinde stok dışı işlemciler ve seçilebilir sistemler ayrılır', async () => {
+    const kit = products.find(item => item.sku === 'FRUPFSKIT02')
+    assert.ok(kit)
+    const result: ProductDetail = await (await get('products/' + kit.slug)).json()
+    const { product, factoryKit } = result
+    assert.ok(factoryKit)
+    assert.equal(product.stock, 0)
+    assert.equal(product.images.length, 6)
+    assert.equal(factoryKit.photos.length, product.images.length)
+    const [system, memory, os, storage] = factoryKit.groups
+    assert.ok(system.disabled)
+    assert.equal(system.options[system.initial].price, product.price)
+    assert.deepEqual(system.options.map(item => item.price), [569, 569, 639])
+    assert.equal(system.options[2].previousPrice, 709)
+    assert.deepEqual(os.options.map(item => item.price), [145, 259, undefined])
+    for (const group of [memory, os, storage]) {
+      assert.ok(!group.disabled)
+      assert.equal(group.options[group.initial].label, 'None (bring your own)')
     }
   })
 

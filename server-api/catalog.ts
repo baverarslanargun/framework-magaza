@@ -22,11 +22,7 @@ export const brands = readData<Brand>('brands')
 export const banners = readData<Banner>('banners')
 export const campaigns = readData<Campaign>('campaigns')
 
-const information = readRecord<{
-  title: string
-  description: string
-  options: Record<string, string>
-}>('productInfo')
+const information = readRecord<Pick<ProductDetail, 'title' | 'description' | 'options' | 'factoryKit'>>('productInfo')
 
 export function productDetail(product: Product): ProductDetail {
   const category = categories.find(item => item.slug === product.categories[0])
@@ -46,5 +42,8 @@ export function productDetail(product: Product): ProductDetail {
     const rank = (sku: string) => order.includes(sku) ? order.indexOf(sku) : order.length
     variants.sort((a, b) => rank(a.sku) - rank(b.sku))
   }
-  return { product, brand, category, title, description, options, variants, related: related.slice(0, 4) }
+  return {
+    product, brand, category, title, description, options, variants,
+    related: related.slice(0, 4), factoryKit: info?.factoryKit,
+  }
 }

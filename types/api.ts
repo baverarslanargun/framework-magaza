@@ -5,7 +5,26 @@ export interface ApiError {
   message: string
 }
 
+export interface KitGroup {
+  title: string
+  help: string
+  initial: number
+  disabled?: boolean
+  options: {
+    label: string
+    cpu?: string
+    price?: number
+    previousPrice?: number
+  }[]
+}
+
+export interface FactoryKitInfo {
+  photos: string[]
+  groups: KitGroup[]
+}
+
 export interface ProductDetail {
+  factoryKit?: FactoryKitInfo
   title: string
   options: Record<string, string>
   product: Product

@@ -390,7 +390,81 @@
   "factory-seconds-framework-laptop-13-diy-edition-11th-gen-intel-core-kit-eu": {
     "title": "Factory Seconds Framework Laptop 13 DIY Edition (11th Gen Intel® Core™) Kit - UK/EU",
     "description": "Factory Seconds laptops are new systems that use excess parts. Rather than scrapping this material, we combine it with new parts, run it through our normal factory tests, and make the resulting laptops available at greatly reduced prices. Each laptop comes with a Framework Screwdriver in the box. You can bring your own Memory, Storage, Power Adapter, Operating System, and Expansion Cards, or you can pick them up in the Framework Marketplace. A-stock units contain a 2.2K matte display, while B-stock units contain an original display with slight cosmetic issues: fine lines on the surface that are noticeable from certain angles and/or backlight non-uniformity visible from an angle on a white screen (shown in the GIFs). Aside from the display, the A-stock and B-stock systems match the cosmetic specs we use for new laptops.",
-    "options": {}
+    "options": {},
+    "factoryKit": {
+      "photos": [
+        "Factory Seconds Framework Laptop 13 DIY Edition (11th Gen Intel® Core™) Kit",
+        "Typing on a Framework Laptop 13",
+        "Framework Laptop DIY Edition Top",
+        "Framework Laptop DIY Edition Side 3",
+        "Framework Laptop 13 Display cosmetic damage on white screen",
+        "Framework Laptop 13 Display cosmetic damage on color screen"
+      ],
+      "groups": [
+        {
+          "title": "Factory Seconds Framework Laptop 13",
+          "help": "Choose an option",
+          "initial": 0,
+          "disabled": true,
+          "options": [
+            {
+              "label": "German (1st Gen)",
+              "cpu": "Intel® Core™ i7-1165G7",
+              "price": 569
+            },
+            {
+              "label": "British English (1st Gen)",
+              "cpu": "Intel® Core™ i7-1165G7",
+              "price": 569
+            },
+            {
+              "label": "German (1st Gen)",
+              "cpu": "Intel® Core™ i7-1185G7",
+              "previousPrice": 709,
+              "price": 639
+            }
+          ]
+        },
+        {
+          "title": "Memory",
+          "help": "DDR4-3200",
+          "initial": 0,
+          "options": [
+            {
+              "label": "None (bring your own)"
+            }
+          ]
+        },
+        {
+          "title": "Operating System",
+          "help": "Choose an option",
+          "initial": 2,
+          "options": [
+            {
+              "label": "Windows 11 Home",
+              "price": 145
+            },
+            {
+              "label": "Windows 11 Pro",
+              "price": 259
+            },
+            {
+              "label": "None (bring your own)"
+            }
+          ]
+        },
+        {
+          "title": "Storage",
+          "help": "Western Digital SN770 NVMe SSDs",
+          "initial": 0,
+          "options": [
+            {
+              "label": "None (bring your own)"
+            }
+          ]
+        }
+      ]
+    }
   },
   "fastener-kit-bottom-cover-and-mainboard": {
     "title": "Framework Laptop 13 Fastener Kit - Bottom Cover and Mainboard",

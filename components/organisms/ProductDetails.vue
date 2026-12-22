@@ -64,7 +64,8 @@ function add() {
             />
           </div>
         </div>
-        <NuxtLink v-if="product.model" class="btn" :to="{ path: '/configure/' + product.model, query: { product: product.slug } }">
+        <NuxtLink v-if="detail.factoryKit" class="btn" :to="productPath(product)">View kit options</NuxtLink>
+        <NuxtLink v-else-if="product.model" class="btn" :to="{ path: '/configure/' + product.model, query: { product: product.slug } }">
           {{ product.stock ? 'Configure now' : 'See configurations' }}
         </NuxtLink>
         <AppButton v-else :disabled="!available || quantity > available" @click="add">
@@ -73,14 +74,14 @@ function add() {
         <FavoriteButton :title="product.title" :saved="favorites.skus.includes(product.sku)" @toggle="favorites.toggle(product.sku)" />
         <div class="delivery">
           <AppIcon name="local_shipping" :size="19" />
-          <span>{{ product.stock ? 'Estimated shipping and delivery options appear at checkout.' : 'This option is currently unavailable. Try another configuration.' }}</span>
+          <span>{{ product.stock ? 'Estimated shipping and delivery options appear at checkout.' : 'This option is out of stock. Check the product page for availability.' }}</span>
         </div>
       </div>
       <PanelShell v-if="taxOpen" title="Tax information" @close="taxOpen = false">
         <p>These are sample prices. The order summary includes your selected options and shipping. No payment or tax is collected.</p>
       </PanelShell>
-      <NuxtLink v-if="compact" :to="productPath(product)" class="link">View product details</NuxtLink>
-      <div v-else class="links">
+      <NuxtLink v-if="compact && !detail.factoryKit" :to="productPath(product)" class="link">View product details</NuxtLink>
+      <div v-else-if="!compact" class="links">
         <NuxtLink to="/returns"><AppIcon name="inventory_2" />30-day return guarantee</NuxtLink>
         <NuxtLink :to="'/brands/' + detail.brand.slug"><AppIcon name="storefront" />Shop {{ detail.brand.name }}</NuxtLink>
         <NuxtLink to="/guides"><AppIcon name="build" />Setup and repair guides</NuxtLink>

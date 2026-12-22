@@ -324,7 +324,11 @@
     "stock": 0,
     "images": [
       "/catalog/systems/frupfskit02-1.jpg",
-      "/catalog/systems/frupfskit02-2.jpg"
+      "/catalog/systems/frupfskit02-2.jpg",
+      "/catalog/systems/frupfskit02-3.png",
+      "/catalog/systems/frupfskit02-4.png",
+      "/catalog/systems/frupfskit02-5.gif",
+      "/catalog/systems/frupfskit02-6.gif"
     ],
     "compatibility": [
       "laptop13"
