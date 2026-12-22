@@ -7,19 +7,40 @@ defineProps<{ items: Product[] }>()
 const ui = useUiStore()
 const favorites = useFavoritesStore()
 const { region } = useRegion()
+const router = useRouter()
+const grid = ref<HTMLElement>()
+
+function open(href: string) {
+  const { history } = window
+  history.replaceState({ ...history.state, productFocus: href }, '')
+  router.push(href)
+}
+
+onMounted(() => {
+  const { productFocus, scroll } = router.options.history.state
+  if (typeof productFocus !== 'string' || !grid.value) return
+  const link = Array.from(grid.value.querySelectorAll('a')).find(a => a.getAttribute('href') === productFocus)
+  if (!link) return
+
+  if (scroll && typeof scroll === 'object' && 'top' in scroll && typeof scroll.top === 'number') {
+    window.scrollTo({ top: scroll.top, behavior: 'instant' })
+  }
+  link.focus({ preventScroll: true })
+  window.history.replaceState({ ...window.history.state, productFocus: null }, '')
+})
 </script>
 
 <template>
-  <div class="product-grid">
+  <div ref="grid" class="product-grid">
     <ProductCard
       v-for="(product, index) in items"
       :key="product.sku"
       :product="product"
-      :href="'/products/' + product.slug + '?v=' + encodeURIComponent(product.sku)"
+      :href="productPath(product)"
       :eager="index < 3"
       :region="region"
       :saved="favorites.skus.includes(product.sku)"
-      @open="$router.push($event)"
+      @open="open"
       @favorite="favorites.toggle"
       @preview="ui.preview"
     />

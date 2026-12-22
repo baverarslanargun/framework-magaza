@@ -70,7 +70,7 @@ async function keyboard(event: KeyboardEvent) {
     <span v-if="open" class="sr-only" role="status">{{ suggestions.length }} suggestions. Use the arrow keys to browse.</span>
     <div v-if="open" ref="list" class="suggestions">
       <p v-if="failed">Suggestions couldn’t load. Press Enter to search.</p>
-      <NuxtLink v-for="match in suggestions" :key="match.slug" :to="'/products/' + match.slug">
+      <NuxtLink v-for="match in suggestions" :key="match.slug" :to="productPath(match)">
         <img :src="match.image" width="44" height="48" alt="">
         {{ match.title }}
       </NuxtLink>

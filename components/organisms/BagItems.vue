@@ -20,7 +20,7 @@ const { region } = useRegion()
         :region="region" :review="reviews?.get(item.id)" :version="versions.find(version => version.slug === item.slug)" @remove="cart.remove(item.id)"
       >
         <template #photo>
-          <NuxtLink :to="'/products/' + item.slug">
+          <NuxtLink :to="productPath(item)">
             <img class="computer-photo" :src="item.image" :alt="item.title" width="96" height="116">
           </NuxtLink>
         </template>
@@ -39,7 +39,7 @@ const { region } = useRegion()
         </template>
       </ComputerInBag>
       <template v-else>
-        <CartProduct :item="item" :region="region" :href="'/products/' + item.slug" @open="$router.push($event)">
+        <CartProduct :item="item" :region="region" :href="productPath(item)" @open="$router.push($event)">
           <template v-if="item.configuration" #edit>
             <NuxtLink :to="{ path: '/configure/' + item.configuration.model, query: { product: item.slug, edit: item.id } }">
               Edit configuration

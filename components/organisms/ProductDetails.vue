@@ -79,7 +79,7 @@ function add() {
       <PanelShell v-if="taxOpen" title="Tax information" @close="taxOpen = false">
         <p>These are sample prices. The order summary includes your selected options and shipping. No payment or tax is collected.</p>
       </PanelShell>
-      <NuxtLink v-if="compact" :to="'/products/' + product.slug" class="link">View product details</NuxtLink>
+      <NuxtLink v-if="compact" :to="productPath(product)" class="link">View product details</NuxtLink>
       <div v-else class="links">
         <NuxtLink to="/returns"><AppIcon name="inventory_2" />30-day return guarantee</NuxtLink>
         <NuxtLink :to="'/brands/' + detail.brand.slug"><AppIcon name="storefront" />Shop {{ detail.brand.name }}</NuxtLink>

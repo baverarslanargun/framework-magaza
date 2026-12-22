@@ -1,5 +1,7 @@
 import { test } from 'vitest'
 import assert from 'node:assert/strict'
+import { products } from '../server-api/catalog.ts'
+import { catalogRoutes, computerEditions, retiredLaptop } from '../scripts/catalog-routes.ts'
 import { referenceLocation } from '../utils/reference.ts'
 
 test('model ve yardım adresleri doğru sayfayı açıyor', () => {
@@ -17,6 +19,26 @@ test('model ve yardım adresleri doğru sayfayı açıyor', () => {
   assert.deepEqual(referenceLocation('/fr/en/product_faqs/' + slug, { faqable_id: '276' }), {
     path: '/configure/laptop13pro', query: { product: slug, faq: '276' },
   })
+})
+
+test('mağaza kartları ara sayfaya uğramadan kendi yapılandırmasını açar', () => {
+  const editions = computerEditions()
+  assert.equal(new Set(editions).size, 18)
+  const systems = products.filter(product => product.model)
+  const pages = catalogRoutes()
+  for (const product of systems) {
+    const path = '/products/' + product.slug
+    const to = referenceLocation(path, { v: product.sku }, editions)
+    if (product.bundle || product.slug === retiredLaptop) {
+      assert.equal(to, undefined)
+      assert.equal(pages.includes(path), product.bundle === true)
+      continue
+    }
+    assert.deepEqual(to, { path: '/configure/' + product.model, query: { product: product.slug } })
+    assert.deepEqual(referenceLocation('/fr/en' + path, {}, editions), to)
+    assert.equal(pages.includes(path), true)
+  }
+  assert.equal(referenceLocation('/products/laptop16-mainboard-amd-ai300', {}, editions), undefined)
 })
 
 test('eski filtreler aynı modelin farklı sürümlerini tekilleştiriyor', () => {

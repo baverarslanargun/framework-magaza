@@ -29,7 +29,7 @@ const region = computed(() => orderRegion(order.value?.currency))
           <img v-if="typeof line.image === 'string'" :src="line.image" alt="" width="84" height="104">
           <AppIcon v-else name="inventory_2" :size="48" />
           <div>
-            <NuxtLink v-if="order.currency" :to="'/products/' + line.slug">{{ line.name }}</NuxtLink>
+            <NuxtLink v-if="order.currency" :to="productPath(line)">{{ line.name }}</NuxtLink>
             <strong v-else>{{ line.name }}</strong>
             <p class="small">Qty {{ line.quantity }}</p>
             <p v-if="line.batch" class="small">{{ line.batch }} - {{ line.ships }}</p>

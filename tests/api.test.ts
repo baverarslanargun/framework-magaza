@@ -4,7 +4,8 @@ import { once } from 'node:events'
 import { existsSync } from 'node:fs'
 import { app } from '../server-api/app.ts'
 import { brands, categories, products } from '../server-api/catalog.ts'
-import type { ProductList } from '../types/api.ts'
+import type { ProductList, Suggestion } from '../types/api.ts'
+import { productPath } from '../utils/productPath.ts'
 import { modelDetail, models } from '../server-api/models.ts'
 import { articleBySlug, posts, blogPage } from '../server-api/blog.ts'
 
@@ -121,6 +122,14 @@ describe('Express istekleri', () => {
       assert.equal(response.headers.get('access-control-allow-origin'), 'http://localhost:3000')
       assert.ok(await response.json())
     }
+  })
+
+  test('Sage kartı arama önerisinden stok koduyla açılır', async () => {
+    const suggestions: Suggestion[] = await (await get('suggestions?q=USB-C%20Sage')).json()
+    const sage = suggestions.find(item => item.slug === 'usb-c-expansion-card')
+    assert.ok(sage)
+    assert.equal(productPath(sage), '/products/usb-c-expansion-card?v=FRACCQ000F')
+    assert.equal(productPath({ slug: sage.slug }), '/products/usb-c-expansion-card')
   })
 
   test('favorilerde stok kodlarının sırası korunuyor', async () => {

@@ -50,7 +50,7 @@ export function checkedLines(cart: CartItem[], products: Product[], systems: Con
     if (unit !== line.price) throw new Error('price')
     return {
       key: line.id, unit, quantity: line.quantity, name: product.title, stock: product.stock,
-      image: product.images[0], slug: product.slug, options, ...delivery,
+      image: product.images[0], slug: product.slug, sku: product.sku, options, ...delivery,
     }
   })
 }

@@ -23,6 +23,7 @@ test('sipariş aynı kartın hem bilgisayardaki hem sepetteki adedini sayıyor',
   const products = [version.product, card]
   const lines = checkedLines(cart.items, products, [data])
   assert.equal(lines.length, 2)
+  assert.equal(lines[1].sku, card.sku)
   assert.equal(lines[0].unit, version.product.price + card.price)
   assert.throws(() => checkedLines(cart.items, [version.product, { ...card, stock: 1 }], [data]), /stock/)
   cart.items[0].price = 1

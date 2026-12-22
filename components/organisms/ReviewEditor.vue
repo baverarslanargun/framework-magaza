@@ -15,7 +15,7 @@ function submit() {
     comment: comment.trim().length >= 5 ? '' : 'Describe your experience in at least five characters.',
   })) return
   emit('save', {
-    slug: props.product.slug, title: props.product.title, rating,
+    slug: props.product.slug, sku: props.product.sku, title: props.product.title, rating,
     comment: comment.trim(), created: new Date().toISOString(),
   })
 }

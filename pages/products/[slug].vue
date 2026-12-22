@@ -5,13 +5,14 @@ import type { ProductDetail } from '~/types/api'
 const catalog = useCatalogStore()
 const route = useRoute()
 const slug = String(route.params.slug)
+const retired = slug === useAppConfig().retiredLaptop
 const api = useCatalogApi()
 const { data, status, error, refresh } = await useAsyncData(
   'product:' + slug, () => api<ProductDetail>('/products/' + encodeURIComponent(slug)),
+  { immediate: !retired },
 )
-if (error.value?.statusCode === 404) {
-  throw createError({ statusCode: 404, statusMessage: 'Product not found', fatal: true })
-}
+const missing = retired || error.value?.statusCode === 404
+if (import.meta.server && missing) setResponseStatus(404)
 const selected = computed(() => {
   const detail = data.value
   if (!detail) return
@@ -20,7 +21,7 @@ const selected = computed(() => {
   const product = variant ?? (isGroup ? detail.variants[0] : detail.product)
   return { ...detail, product }
 })
-usePageMeta(
+if (!missing) usePageMeta(
   () => selected.value?.product.title || 'Product details',
   () => data.value?.description || 'Explore Framework products and spare parts.',
   () => selected.value?.product.images[0] || '/favicon.png',
@@ -32,7 +33,8 @@ onMounted(() => {
 </script>
 
 <template>
-  <main>
+  <MissingPage v-if="missing" />
+  <main v-else class="product-page">
     <div class="wrap">
       <DataStatus :pending="status === 'pending'" :error="!!error" :empty="!data" @retry="refresh()">
         <template v-if="data && selected">
@@ -58,10 +60,10 @@ onMounted(() => {
 </template>
 
 <style scoped>
-main { padding: 36px 0 80px; background: var(--wash); min-height: 70vh; }
+.product-page { padding: 36px 0 80px; background: var(--wash); min-height: 70vh; }
 .wrap { max-width: 1112px; }
 nav { margin-bottom: 40px; line-height: 16px; padding-inline: 8px; }
 section { margin-top: 72px; }
 h2 { margin-bottom: 20px; }
-@media (max-width: 767px) { main { padding-top: 24px; } nav { margin-bottom: 28px; } }
+@media (max-width: 767px) { .product-page { padding-top: 24px; } nav { margin-bottom: 28px; } }
 </style>

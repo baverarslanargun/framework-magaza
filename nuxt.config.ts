@@ -1,8 +1,9 @@
-import { catalogRoutes } from './scripts/catalog-routes'
+import { catalogRoutes, computerEditions, retiredLaptop } from './scripts/catalog-routes'
 
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   devtools: { enabled: false },
+  appConfig: { computerEditions: computerEditions(), retiredLaptop },
   telemetry: false,
   runtimeConfig: {
     public: {
@@ -27,7 +28,7 @@ export default defineNuxtConfig({
   nitro: {
     // Aynı sayfanın filtreleri Windows'ta tek önbellek dosyasına yazılmasın.
     storage: { 'internal:nuxt:prerender': { driver: 'memory' } },
-    prerender: { concurrency: 4, ignore: [/\?/], failOnError: true },
+    prerender: { concurrency: 4, ignore: [/\?/, '/products/' + retiredLaptop], failOnError: true },
   },
   routeRules: {
     '/': { ssr: true },

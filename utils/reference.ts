@@ -25,7 +25,7 @@ function marketplaceQuery(source: LocationQuery) {
 }
 
 // Yerel arşivdeki adresleri mağazanın kısa rotalarına çevirir.
-export function referenceLocation(original: string, query: LocationQuery) {
+export function referenceLocation(original: string, query: LocationQuery, editions: string[] = []) {
   const path = original.replace(/^\/fr\/en(?=\/|$)/, '') || '/'
   if (!/^\/[a-z0-9_/-]*$/.test(path) || path.startsWith('//')) return
   const support = path.match(/^\/(desktop|laptop12|laptop13|laptop13pro|laptop16)-support$/)
@@ -33,7 +33,9 @@ export function referenceLocation(original: string, query: LocationQuery) {
 
   const config = path.match(/^\/products\/([a-z0-9-]+)\/(configuration\/new|comparison|help)$/)
   const faq = path.match(/^\/product_faqs\/([a-z0-9-]+)$/)
-  const product = config?.[1] || faq?.[1]
+  const slug = path.match(/^\/products\/([a-z0-9-]+)$/)?.[1]
+  const edition = slug && editions.includes(slug) ? slug : undefined
+  const product = config?.[1] || faq?.[1] || edition
   if (product) {
     const target: LocationQuery = { product }
     if (config?.[2] === 'comparison') target.compare = '1'

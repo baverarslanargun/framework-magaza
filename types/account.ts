@@ -39,6 +39,7 @@ export interface Address {
 }
 
 export interface Review {
+  sku?: string
   slug: string
   title: string
   rating: number
@@ -47,6 +48,7 @@ export interface Review {
 }
 
 export interface OrderLine {
+  sku?: string
   key: string
   batch?: string
   ships?: string

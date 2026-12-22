@@ -89,7 +89,7 @@ api.get('/suggestions', (req, res: Response<Suggestion[]>) => {
   if (q.length < 2) return res.json([])
   const matches = products.filter(product => searchText(product, q)).slice(0, 6)
   res.json(matches.map(item => ({
-    slug: item.slug, title: item.title, image: item.thumbnail || item.images[0],
+    slug: item.slug, sku: item.sku, title: item.title, image: item.thumbnail || item.images[0],
   })))
 })
 

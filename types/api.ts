@@ -17,6 +17,7 @@ export interface ProductDetail {
 }
 
 export interface Suggestion {
+  sku: string
   slug: string
   title: string
   image: string

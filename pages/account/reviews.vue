@@ -19,7 +19,7 @@ async function remove() {
       <template #empty><NuxtLink class="btn" to="/marketplace">Find a product</NuxtLink></template>
       <ReviewCard v-for="review in data" :key="review.slug" :author="review.title" :rating="review.rating" :comment="review.comment">
         <div class="row">
-          <NuxtLink class="link" :to="'/products/' + review.slug + '#reviews'">View or edit</NuxtLink>
+          <NuxtLink class="link" :to="productPath(review) + '#reviews'">View or edit</NuxtLink>
           <button class="link" @click="removing = review.slug; problem = ''">Remove</button>
         </div>
       </ReviewCard>

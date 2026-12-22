@@ -11,6 +11,11 @@ export interface Category {
   description: string
 }
 
+export interface ProductAddress {
+  slug: string
+  sku?: string
+}
+
 export interface Product {
   slug: string
   sku: string
