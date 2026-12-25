@@ -7,7 +7,7 @@ import { startLaptop } from '../utils/laptop.ts'
 import { priceBuild } from '../utils/configuration.ts'
 
 // Beklenen tutarlar katalogdan hesaplanmadı. 24 Aralık'taki tarayıcı denemelerinden geliyor.
-const csv = readFileSync('docs/karsilastirma/laptoplar/senaryolar.csv', 'utf8')
+const csv = readFileSync('tests/fixtures/senaryolar.csv', 'utf8')
 const rows = csv.trim().split(/\r?\n/).slice(1)
 
 test('mağazada görülen 59 fiyat sepeti düzenlerken de geçerli', () => {
